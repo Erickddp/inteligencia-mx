@@ -1296,7 +1296,7 @@ def calc_efos_efectos_receptor(b, f, monto_sin_iva, iva_acreditado, acredito_mat
 
 
 # ---------- comercio exterior, sociedades y estados financieros (plan de 8 fases, fase 6) ----------
-def calc_contribuciones_importacion(b, f, valor_aduana, tasa_igi, regimen="definitiva", otras_contribuciones="0.00"):
+def calc_contribuciones_importacion(b, f, valor_aduana, tasa_igi, regimen="definitiva", otras_contribuciones="0.00", trato=None):
     """Importación: IGI (tasa de la LIGIE o de un tratado, la da quien captura), DTA (LFD 49 fr. I u II, con la cuota de la fr. III
     como mínimo) e IVA (LIVA 27: valor en aduana + IGI + DTA + demás contribuciones, por la tasa general). Al centavo: el pedimento
     redondea cada contribución con las reglas de su Anexo 22, que no se cargan aquí."""
@@ -1305,13 +1305,73 @@ def calc_contribuciones_importacion(b, f, valor_aduana, tasa_igi, regimen="defin
     millar = {"definitiva": "DTA_TASA_GENERAL_MILLAR", "temporal_activo_fijo": "DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR"}
     if regimen not in millar:
         raise SinValor(f"régimen {regimen!r}: solo definitiva o temporal_activo_fijo (las cuotas fijas de la LFD 49 se actualizan por el Anexo 19)")
-    dta = red(v * b.valor(millar[regimen], f) / 1000)
-    minimo = b.valor("DTA_CUOTA_MINIMA", f)
-    if dta < minimo:
-        dta = minimo
+    if trato == "tmec":  # mercancía originaria con trato T-MEC: arancel de la Lista de México (0 para EE. UU.) y DTA de cuota fija
+        if D(tasa_igi) != 0:
+            raise SinValor("trato T-MEC: la Lista de México (Anexo 2-B) da 0 a toda mercancía originaria de EE. UU.; revisa la tasa")
+        dta = red(b.valor("DTA_CUOTA_FIJA_TRATADO", f))
+    elif trato is not None:
+        raise SinValor(f"trato {trato!r}: solo «tmec» está cargado")
+    else:
+        dta = red(v * b.valor(millar[regimen], f) / 1000)
+        minimo = b.valor("DTA_CUOTA_MINIMA", f)
+        if dta < minimo:
+            dta = minimo
     base_iva = v + igi + dta + D(otras_contribuciones)
     iva = red(base_iva * b.valor("IVA_TASA_GENERAL", f) / 100)
     return {"igi": str(igi), "dta": str(dta), "base_iva": str(red(base_iva)), "iva": str(iva), "total": str(igi + dta + iva)}
+
+
+# ---------- T-MEC (México - Estados Unidos - Canadá) ----------
+def _pct2(x):
+    return D(x).quantize(D("0.01"), rounding=ROUND_HALF_UP)
+
+
+def calc_tmec_vcr(b, f, metodo, base, vmno, umbral_pct):
+    """T-MEC art. 4.5: valor de contenido regional. Valor de transacción: (VT − VMNO) / VT × 100; costo neto: (CN − VMNO) / CN × 100.
+    El umbral lo da la regla de origen específica de la fracción (Anexo 4-B), no hay uno general."""
+    if metodo not in ("valor_transaccion", "costo_neto"):
+        raise SinValor("método: valor_transaccion o costo_neto (art. 4.5.2 y 4.5.3)")
+    base, vmno = D(base), D(vmno)
+    if base <= 0 or vmno < 0 or vmno > base:
+        raise SinValor("la base (VT o CN) debe ser positiva y el VMNO estar entre 0 y la base")
+    vcr = _pct2((base - vmno) / base * 100)
+    return {"vcr_pct": str(vcr), "cumple": "si" if vcr >= D(umbral_pct) else "no"}
+
+
+def calc_tmec_de_minimis(b, f, vmn_sin_cambio, base):
+    """T-MEC art. 4.12: la mercancía sigue siendo originaria si los materiales no originarios que NO cumplen el cambio de
+    clasificación no pasan del 10 % del valor de transacción (sin el flete internacional) o del costo total."""
+    base = D(base)
+    if base <= 0:
+        raise SinValor("la base debe ser positiva")
+    pct = _pct2(D(vmn_sin_cambio) / base * 100)
+    tope = b.valor("TMEC_DE_MINIMIS_PCT", f)
+    return {"pct": str(pct), "tope_pct": str(_pct2(tope)), "cumple": "si" if D(vmn_sin_cambio) * 100 <= base * D(tope) else "no"}
+
+
+def calc_tmec_plazos(b, f, fecha_importacion, fecha_certificacion):
+    """T-MEC: hasta cuándo aceptar la certificación (art. 5.3.6), pedir el trato después de importar (art. 5.11.2) y conservar
+    los registros (art. 5.8.1). Fechas AAAA-MM-DD."""
+    imp, cert = dt.date.fromisoformat(fecha_importacion), dt.date.fromisoformat(fecha_certificacion)
+    vig = _mas_meses(cert, 12 * int(b.valor("TMEC_CERTIFICACION_VIGENCIA_ANIOS", f)))
+    return {"certificacion_aceptada_hasta": vig.isoformat(),
+            "certificacion_vigente_al_importar": "si" if cert <= imp <= vig else "no",
+            "solicitud_posterior_hasta": _mas_meses(imp, 12 * int(b.valor("TMEC_SOLICITUD_POSTERIOR_ANIOS", f))).isoformat(),
+            "conservar_hasta": _mas_meses(imp, 12 * int(b.valor("TMEC_CONSERVACION_REGISTROS_ANIOS", f))).isoformat()}
+
+
+def calc_tmec_entrega_rapida(b, f, pais_importador, valor):
+    """T-MEC art. 7.8: montos mínimos del tratado para un envío de entrega rápida (valor en la moneda del país importador)."""
+    tabla = {r[0]: r for r in b.valor("TMEC_ENTREGA_RAPIDA_TABLA", f)}
+    if pais_importador not in tabla:
+        raise SinValor(f"país {pais_importador!r}: MEX, USA o CAN")
+    _p, moneda, sin_arancel, sin_impuesto, simplificado = tabla[pais_importador]
+    v = D(valor)
+    r = {"moneda": moneda, "sin_aranceles": "si" if v <= D(sin_arancel) else "no", "sin_impuestos": "si" if v <= D(sin_impuesto) else "no",
+         "tramite_simplificado": "si" if v < D(simplificado) else "no"}
+    if pais_importador == "USA":
+        r["aviso"] = "EE. UU. suspendió su monto de 800 USD para todos los países (2025): por confirmar en su fuente oficial"
+    return r
 
 
 def calc_reserva_legal(b, f, utilidad_neta, capital_social, reserva_actual="0.00", tipo_sociedad="sa"):

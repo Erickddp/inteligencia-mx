@@ -271,6 +271,17 @@ regla,R-210,CHH-LH,,79,si
 regla,R-210,CHH-LH,,82,si
 regla,R-211,QUE-LH,,70,si
 regla,R-211,QUE-LH,,72,si
+regla,R-212,TMEC,,4.2,si
+regla,R-212,TMEC,,4.5,si
+regla,R-213,TMEC,,4.12,si
+regla,R-214,LFD,,49,si
+regla,R-214,LIVA,,27,si
+regla,R-214,TMEC,,2.16,si
+regla,R-214,TMEC,,2.4,si
+regla,R-215,TMEC,,5.11,si
+regla,R-215,TMEC,,5.3,si
+regla,R-215,TMEC,,5.8,si
+regla,R-216,TMEC,,7.8,si
 regla,R-22,LISR,,113-e,si
 regla,R-22,LISR,,113-j,si
 regla,R-25,LISR,,151,si

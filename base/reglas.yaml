@@ -1711,7 +1711,7 @@ reglas:
     hallazgo: "La tasa del IGI la da quien captura: sale de la fracción arancelaria (fuentes/leyes/LIGIE/tarifa.csv, lectura automática sin cotejar) o del certificado de origen de un tratado. Las cuotas fijas de la LFD 49 se actualizan con el Anexo 19 de la RMF, que no está cargado: DTA_CUOTA_MINIMA queda por confirmar. El pedimento redondea cada contribución según su Anexo 22 (no cargado); aquí va al centavo. No incluye cuotas compensatorias, IEPS de importación ni la prevalidación."
     casos:
       - {nombre: "100,000 de valor con arancel de 15 %: IGI 15,000, DTA 800, IVA 18,528", fecha: "2026-06-30", entradas: {valor_aduana: "100000.00", tasa_igi: "15"}, esperado: {igi: "15000.00", dta: "800.00", base_iva: "115800.00", iva: "18528.00", total: "34328.00"}}
-      - {nombre: "50,000 con T-MEC (0 %): el 8 al millar da 400 y se paga la cuota mínima", fecha: "2026-06-30", entradas: {valor_aduana: "50000.00", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "50461.61", iva: "8073.86", total: "8535.47"}}
+      - {nombre: "50,000 con arancel 0 % sin trato preferencial: el 8 al millar da 400 y se paga la cuota mínima (con T-MEC ver R-214)", fecha: "2026-06-30", entradas: {valor_aduana: "50000.00", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "50461.61", iva: "8073.86", total: "8535.47"}}
       - {nombre: "Límite: 57,701.25 da justo la cuota mínima", fecha: "2026-06-30", entradas: {valor_aduana: "57701.25", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "58162.86", iva: "9306.06", total: "9767.67"}}
       - {nombre: "Activo fijo temporal de una IMMEX: 1.76 al millar", fecha: "2026-06-30", entradas: {valor_aduana: "1000000.00", tasa_igi: "0", regimen: temporal_activo_fijo}, esperado: {igi: "0.00", dta: "1760.00", base_iva: "1001760.00", iva: "160281.60", total: "162041.60"}}
       - {nombre: "Otro régimen con cuota fija: avisa en vez de adivinar", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "0", regimen: exportacion}, espera_error: SinValor}
@@ -1907,3 +1907,86 @@ reglas:
       - {nombre: "Límite: nómina igual a la deducción no paga", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "28529.76"}, esperado: {deduccion: "28529.76", base: "0.00", isn: "0.00"}}
       - {nombre: "Nómina menor a la deducción: la base no es negativa", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "10000.00"}, esperado: {deduccion: "10000.00", base: "0.00", isn: "0.00"}}
       - {nombre: "Edomex no tiene deducción cargada: 3 % de todo", fecha: "2026-06-30", entradas: {entidad: MEX, remuneraciones: "50000.00"}, esperado: {deduccion: "0.00", base: "50000.00", isn: "1500.00"}}
+
+  - id: R-212
+    nombre: "T-MEC: valor de contenido regional (VCR) por valor de transacción o costo neto"
+    estado: NUEVA
+    fase: 3
+    parametros: []
+    calculadora: tmec_vcr
+    citas: [{ley: TMEC, articulo: "4.5"}, {ley: TMEC, articulo: "4.2"}]
+    fuente: "T-MEC art. 4.5 párrafos 2, 3 y 6 y Anexo 4-B (reglas de origen específicas por producto). T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "Para que una mercancía sea originaria por contenido regional, se resta al valor de transacción (sin el flete internacional) o al costo neto el valor de los materiales no originarios, y se compara el porcentaje con el que pide la regla de su fracción en el Anexo 4-B."
+    correcto_si: "VCR = (VT − VMNO) / VT × 100 o (CN − VMNO) / CN × 100, a dos decimales; cumple si VCR ≥ el umbral de la regla específica."
+    hallazgo: "No hay un umbral general: lo da la regla de la fracción en el Anexo 4-B (fuentes/leyes/TMEC/anexos/anexo-4-b.md); es común 60 % por valor de transacción y 50 % por costo neto, y los automotrices tienen su Apéndice (75 % en vehículos ligeros, más valor de contenido laboral y acero y aluminio). Si la regla no ofrece valor de transacción, solo se usa costo neto (art. 4.5.6). El redondeo a dos decimales es de esta base: las Reglamentaciones Uniformes no están cargadas."
+    casos:
+      - {nombre: "VT 1,000 con 350 no originario: 65 %, cumple 60 %", fecha: "2026-06-30", entradas: {metodo: valor_transaccion, base: "1000.00", vmno: "350.00", umbral_pct: "60"}, esperado: {vcr_pct: "65.00", cumple: si}}
+      - {nombre: "Límite: exactamente 60 % cumple", fecha: "2026-06-30", entradas: {metodo: valor_transaccion, base: "1000.00", vmno: "400.00", umbral_pct: "60"}, esperado: {vcr_pct: "60.00", cumple: si}}
+      - {nombre: "Costo neto 800 con 420 no originario: 47.50 %, no cumple 50 %", fecha: "2026-06-30", entradas: {metodo: costo_neto, base: "800.00", vmno: "420.00", umbral_pct: "50"}, esperado: {vcr_pct: "47.50", cumple: "no"}}
+      - {nombre: "Método inventado: avisa", fecha: "2026-06-30", entradas: {metodo: promedio, base: "800.00", vmno: "420.00", umbral_pct: "50"}, espera_error: SinValor}
+
+  - id: R-213
+    nombre: "T-MEC: de minimis (10 % de materiales no originarios que no cambian de clasificación)"
+    estado: NUEVA
+    fase: 3
+    parametros: [TMEC_DE_MINIMIS_PCT]
+    calculadora: tmec_de_minimis
+    citas: [{ley: TMEC, articulo: "4.12"}]
+    fuente: "T-MEC art. 4.12 y Anexo 4-A (excepciones). T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "Si unos pocos materiales no originarios no cumplen el cambio de clasificación arancelaria, la mercancía sigue siendo originaria cuando su valor no pasa del 10 % del valor de transacción (sin flete internacional) o del costo total."
+    correcto_si: "Cumple si valor de esos materiales ≤ 10 % de la base."
+    hallazgo: "No aplica a los materiales del Anexo 4-A (lácteos, cítricos, café, azúcar, entre otros) ni a textiles (art. 6.1, con su propio tope). Ese valor también cuenta dentro del VMNO si la regla pide además contenido regional (art. 4.12.2)."
+    casos:
+      - {nombre: "80 de 1,000: 8 %, cumple", fecha: "2026-06-30", entradas: {vmn_sin_cambio: "80.00", base: "1000.00"}, esperado: {pct: "8.00", tope_pct: "10.00", cumple: si}}
+      - {nombre: "Límite: 100 de 1,000 (10 %) cumple", fecha: "2026-06-30", entradas: {vmn_sin_cambio: "100.00", base: "1000.00"}, esperado: {pct: "10.00", tope_pct: "10.00", cumple: si}}
+      - {nombre: "Un centavo arriba del 10 % ya no cumple", fecha: "2026-06-30", entradas: {vmn_sin_cambio: "100.01", base: "1000.00"}, esperado: {pct: "10.00", tope_pct: "10.00", cumple: "no"}}
+
+  - id: R-214
+    nombre: "Importación desde EE. UU. con trato T-MEC: arancel 0, DTA de cuota fija e IVA"
+    estado: NUEVA
+    fase: 3
+    parametros: [DTA_CUOTA_FIJA_TRATADO, IVA_TASA_GENERAL]
+    calculadora: contribuciones_importacion
+    citas: [{ley: TMEC, articulo: "2.4"}, {ley: TMEC, articulo: "2.16"}, {ley: LFD, articulo: "49"}, {ley: LIVA, articulo: "27"}]
+    fuente: "T-MEC art. 2.4 y Anexo 2-B (Lista de México: las 12,526 fracciones leídas tienen categoría 0 para EE. UU.), art. 2.16.3 (sin derecho de trámite aduanero sobre mercancías originarias); LFD art. 49 fr. IV (cuota fija por operación); LIVA art. 27. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020); LFD y LIVA, texto de la Cámara de Diputados"
+    que_dice: "Una mercancía originaria de EE. UU. con certificación de origen válida entra a México sin arancel, y en lugar del 8 al millar paga el derecho de trámite aduanero de cuota fija por operación. El IVA de importación (16 %) se paga igual."
+    correcto_si: "IGI = 0; DTA = cuota de la LFD 49 fr. IV (461.61 en el texto de la ley, por confirmar con el Anexo 19); base del IVA = valor + DTA + demás contribuciones; IVA = base × 16 %."
+    hallazgo: "Con 1,000,000 de valor la diferencia es grande: 8 al millar serían 8,000 de DTA; con T-MEC es la cuota fija. R-200 tenía un caso llamado «con T-MEC» que calculaba 8 al millar: se renombró (su número es correcto para arancel 0 SIN trato preferencial). Solo vale para la mercancía originaria; si en el pedimento van mercancías no originarias, esas pagan DTA normal. Las listas del Anexo 2-B usan la TIGIE de 2018 (8 dígitos), no la de 2022 con NICO."
+    casos:
+      - {nombre: "1,000,000 originario de EE. UU.: DTA 461.61 e IVA 160,073.86", fecha: "2026-06-30", entradas: {valor_aduana: "1000000.00", tasa_igi: "0", trato: tmec}, esperado: {igi: "0.00", dta: "461.61", base_iva: "1000461.61", iva: "160073.86", total: "160535.47"}}
+      - {nombre: "Límite: valor bajo, el DTA sigue siendo la cuota", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "0", trato: tmec}, esperado: {igi: "0.00", dta: "461.61", base_iva: "1461.61", iva: "233.86", total: "695.47"}}
+      - {nombre: "Trato T-MEC con arancel distinto de 0: avisa", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "5", trato: tmec}, espera_error: SinValor}
+
+  - id: R-215
+    nombre: "T-MEC: vigencia de la certificación de origen, solicitud posterior y conservación de registros"
+    estado: NUEVA
+    fase: 3
+    parametros: [TMEC_CERTIFICACION_VIGENCIA_ANIOS, TMEC_SOLICITUD_POSTERIOR_ANIOS, TMEC_CONSERVACION_REGISTROS_ANIOS]
+    calculadora: tmec_plazos
+    citas: [{ley: TMEC, articulo: "5.3"}, {ley: TMEC, articulo: "5.8"}, {ley: TMEC, articulo: "5.11"}]
+    fuente: "T-MEC arts. 5.3.6, 5.8.1 y 5.11.2. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "La aduana acepta una certificación de origen durante 4 años desde que se llenó; si no se pidió el trato preferencial al importar, se puede pedir (con devolución de aranceles) hasta un año después; el importador guarda la documentación 5 años desde la importación."
+    correcto_si: "Aceptada hasta = fecha de certificación + 4 años; solicitud posterior hasta = importación + 1 año; conservar hasta = importación + 5 años (mismo día del mes, o el último si no existe)."
+    hallazgo: "Una certificación para múltiples embarques ampara como máximo 12 meses (art. 5.3.5(b)). El año para la solicitud posterior es el mínimo del tratado: la ley de cada país puede dar más (en México, ver la Ley Aduanera y las Reglas del T-MEC, DOF 30-jun-2020). Conservar 5 años del T-MEC convive con los 5 del CFF art. 30 y los 10 del Código de Comercio art. 38: se queda el más largo."
+    casos:
+      - {nombre: "Certificación del 15-ene-2026, importación del 10-mar-2026", fecha: "2026-06-30", entradas: {fecha_importacion: "2026-03-10", fecha_certificacion: "2026-01-15"}, esperado: {certificacion_aceptada_hasta: "2030-01-15", certificacion_vigente_al_importar: si, solicitud_posterior_hasta: "2027-03-10", conservar_hasta: "2031-03-10"}}
+      - {nombre: "Límite: importación el último día de aceptación", fecha: "2026-06-30", entradas: {fecha_importacion: "2030-01-15", fecha_certificacion: "2026-01-15"}, esperado: {certificacion_aceptada_hasta: "2030-01-15", certificacion_vigente_al_importar: si, solicitud_posterior_hasta: "2031-01-15", conservar_hasta: "2035-01-15"}}
+      - {nombre: "Un día después ya no se acepta", fecha: "2026-06-30", entradas: {fecha_importacion: "2030-01-16", fecha_certificacion: "2026-01-15"}, esperado: {certificacion_aceptada_hasta: "2030-01-15", certificacion_vigente_al_importar: "no", solicitud_posterior_hasta: "2031-01-16", conservar_hasta: "2035-01-16"}}
+      - {nombre: "29 de febrero: un año después cae en 28 de febrero", fecha: "2028-06-30", entradas: {fecha_importacion: "2028-02-29", fecha_certificacion: "2028-01-10"}, esperado: {certificacion_aceptada_hasta: "2032-01-10", certificacion_vigente_al_importar: si, solicitud_posterior_hasta: "2029-02-28", conservar_hasta: "2033-02-28"}}
+
+  - id: R-216
+    nombre: "T-MEC: envíos de entrega rápida (mensajería) entre México y Estados Unidos"
+    estado: NUEVA
+    fase: 3
+    parametros: [TMEC_ENTREGA_RAPIDA_TABLA]
+    calculadora: tmec_entrega_rapida
+    citas: [{ley: TMEC, articulo: "7.8"}]
+    fuente: "T-MEC art. 7.8.1(f) y 7.8.2. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "El tratado obliga a México a no cobrar aranceles en envíos de mensajería de hasta 117 USD ni impuestos hasta 50 USD, y a dar trámite simplificado a los de menos de 2,500 USD. A EE. UU. lo obligó a 800 USD."
+    correcto_si: "Sin aranceles si valor ≤ monto de aranceles; sin impuestos si valor ≤ monto de impuestos; trámite simplificado si valor < monto del trámite. Valor en la moneda del país importador."
+    hallazgo: "Son mínimos del tratado, no la ley que se aplica: en México lo aplican las Reglas Generales de Comercio Exterior (régimen de mensajería). Estados Unidos dejó de aplicar su de minimis de 800 USD a todos los países en 2025: la calculadora lo avisa y el monto de EE. UU. queda por confirmar en su fuente oficial."
+    casos:
+      - {nombre: "Paquete de 100 USD a México: sin arancel, con impuestos", fecha: "2026-06-30", entradas: {pais_importador: MEX, valor: "100.00"}, esperado: {moneda: USD, sin_aranceles: si, sin_impuestos: "no", tramite_simplificado: si}}
+      - {nombre: "Límite: 50 USD exactos, sin arancel ni impuestos", fecha: "2026-06-30", entradas: {pais_importador: MEX, valor: "50.00"}, esperado: {moneda: USD, sin_aranceles: si, sin_impuestos: si, tramite_simplificado: si}}
+      - {nombre: "Límite: 2,500 USD ya no tiene trámite simplificado", fecha: "2026-06-30", entradas: {pais_importador: MEX, valor: "2500.00"}, esperado: {moneda: USD, sin_aranceles: "no", sin_impuestos: "no", tramite_simplificado: "no"}}
+      - {nombre: "Envío a EE. UU.: da el monto del tratado y avisa de la suspensión", fecha: "2026-06-30", entradas: {pais_importador: USA, valor: "300.00"}, esperado: {moneda: USD, sin_aranceles: si, sin_impuestos: si, tramite_simplificado: si, aviso: "EE. UU. suspendió su monto de 800 USD para todos los países (2025): por confirmar en su fuente oficial"}}

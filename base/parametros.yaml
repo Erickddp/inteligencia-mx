@@ -4150,6 +4150,97 @@ parametros:
         estado: por_confirmar
         fuente: "LFD art. 49 fr. III y penúltimo párrafo de las fracciones («cuando la cantidad que resulte de aplicar las fracciones I y II sea inferior a la de la fracción III, se aplicará esta última»); texto de la Cámara de Diputados (última reforma DOF 07-11-2025), sin cotejar con el DOF ni con el Anexo 19 de la RMF, que actualiza las cuotas"
 
+  # ───────────────────────── T-MEC (México – Estados Unidos – Canadá) ─────────────────────────
+  TMEC_DE_MINIMIS_PCT:
+    nombre: T-MEC, tope de materiales no originarios que no cumplen el cambio de clasificación (de minimis), % del valor de transacción o del costo total
+    tipo: porcentaje
+    valores:
+      - valor: "10"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 4.12 párrafos 1 y 3 (excepciones en el Anexo 4-A; textiles: art. 6.1). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_CONSERVACION_REGISTROS_ANIOS:
+    nombre: T-MEC, años que el importador conserva la certificación de origen y la documentación de la importación
+    tipo: entero
+    valores:
+      - valor: "5"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.8.1 («por un plazo no menor a cinco años después de la fecha de importación»); el exportador o productor que certifica, 5 años desde que la llenó (art. 5.8.2). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_SOLICITUD_POSTERIOR_ANIOS:
+    nombre: T-MEC, plazo para pedir el trato preferencial y la devolución de aranceles después de importar
+    tipo: entero
+    valores:
+      - valor: "1"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.11.2 («a más tardar un año posterior a la fecha de importación o un plazo mayor si está establecido en el ordenamiento jurídico de la Parte importadora»). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_CERTIFICACION_VIGENCIA_ANIOS:
+    nombre: T-MEC, años en que la aduana acepta una certificación de origen desde que se llenó
+    tipo: entero
+    valores:
+      - valor: "4"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.3.6. Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_CERTIFICACION_PERIODO_MAX_MESES:
+    nombre: T-MEC, periodo máximo que ampara una certificación de origen para múltiples embarques de mercancías idénticas
+    tipo: entero
+    valores:
+      - valor: "12"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.3.5(b). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_ENTREGA_RAPIDA_TABLA:
+    nombre: T-MEC, montos mínimos para envíos de entrega rápida sin aranceles, sin impuestos y con trámite simplificado (por país importador)
+    tipo: tabla
+    columnas: [pais, moneda, sin_aranceles_hasta, sin_impuestos_hasta, tramite_simplificado_menos_de]
+    valores:
+      - desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 7.8.1(f) y 7.8.2. Son los MÍNIMOS que cada país se obligó a tener en su ley; lo que se aplica es su ley interna (en México, las Reglas Generales de Comercio Exterior). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+        valor:
+          - ["MEX", "USD", "117", "50", "2500"]
+          - ["USA", "USD", "800", "800", "2500"]
+          - ["CAN", "CAD", "150", "40", "3300"]
+    nota: "Estados Unidos dejó de aplicar su monto de 800 USD (de minimis) a los envíos de todos los países desde 2025 por orden ejecutiva: POR CONFIRMAR en una fuente oficial de EE. UU. (Federal Register / CBP), que no está en la red de esta sesión. La calculadora R-216 avisa en lugar de dar por bueno el monto de EE. UU."
+    firma: {validado: false, por: null, fecha: null}
+
+  DTA_CUOTA_FIJA_TRATADO:
+    nombre: Derecho de trámite aduanero, cuota fija por operación cuando un tratado prohíbe cargos sobre el valor (mercancía originaria T-MEC)
+    tipo: importe
+    unidad: MXN
+    valores:
+      - valor: "461.61"
+        desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. IV («importación y exportación de mercancías en las que, de conformidad con los tratados internacionales, no deban aplicarse cargos o derechos sobre el valor que éstas tengan, por cada operación»); T-MEC art. 2.16.3 (ninguna Parte cobra un derecho de trámite aduanero sobre mercancías originarias). Texto de la Cámara de Diputados, sin cotejar con el DOF ni con el Anexo 19 de la RMF, que actualiza la cuota"
+    firma: {validado: false, por: null, fecha: null}
+
   # ───────────────────────── Sociedades y estados financieros (plan de 8 fases, fase 6) ─────────────────────────
   LGSM_RESERVA_LEGAL_PCT:
     nombre: Reserva legal, porcentaje mínimo de la utilidad neta del ejercicio que se separa

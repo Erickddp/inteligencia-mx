@@ -1,0 +1,480 @@
+{
+ "clave": "TMEC",
+ "nombre": "Tratado entre los Estados Unidos Mexicanos, los Estados Unidos de América y Canadá (T-MEC)",
+ "url": "https://www.gob.mx/t-mec/acciones-y-programas/textos-finales-del-tratado-entre-mexico-estados-unidos-y-canada-t-mec-202730",
+ "urls_pdf": [
+  "https://www.gob.mx/cms/uploads/attachment/file/708697/T.MEC_TOMO_I_CAP_TULO_1_AL_13.pdf",
+  "https://www.gob.mx/cms/uploads/attachment/file/708696/T.MEC_TOMO_II_CAP_TULO_14_AL_34_y_Acuerdos_Paralelos.pdf"
+ ],
+ "fuente": "Secretaría de Economía, publicación consolidada del texto íntegro (incluye el Protocolo modificatorio); cotejar contra el DOF",
+ "tipo": "tratado",
+ "partes": [
+  "MEX",
+  "USA",
+  "CAN"
+ ],
+ "en_vigor": "2020-07-01",
+ "publicacion_dof": "Decreto promulgatorio del Protocolo y del T-MEC, DOF 29-jun-2020",
+ "revision_conjunta": "Art. 34.7: revisión conjunta al sexto aniversario (1-jul-2026); el tratado termina 16 años después de su entrada en vigor salvo que cada Parte confirme su continuación",
+ "ultima_reforma_segun_pdf": null,
+ "ultima_reforma_origen": "publicación consolidada de 2021 (texto con el Protocolo modificatorio de 10-dic-2019)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "518fb8d9d61a5093b7816f4f125335dc3ea6fc436f2c9e26b1cfb07e3d52863c",
+ "sha256_texto": "d78a19974e23afb9e9378a164a6d9486a543974f1b5f5f1ef10f393e6a7f9f0b",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 555,
+ "derogados": 0,
+ "materia": "comercio_exterior",
+ "capitulos": {
+  "1": "Disposiciones iniciales y definiciones generales",
+  "2": "Trato nacional y acceso de mercancías al mercado",
+  "3": "Agricultura",
+  "4": "Reglas de origen",
+  "5": "Procedimientos de origen",
+  "6": "Mercancías textiles y prendas de vestir",
+  "7": "Administración aduanera y facilitación del comercio",
+  "8": "Reconocimiento de la propiedad directa, inalienable e imprescriptible del estado mexicano sobre hidrocarburos",
+  "9": "Medidas sanitarias y fitosanitarias",
+  "10": "Remedios comerciales",
+  "11": "Obstáculos técnicos al comercio",
+  "12": "Anexos sectoriales",
+  "13": "Contratación pública",
+  "14": "Inversión",
+  "15": "Comercio transfronterizo de servicios",
+  "16": "Entrada temporal de personas de negocios",
+  "17": "Servicios financieros",
+  "18": "Telecomunicaciones",
+  "19": "Comercio digital",
+  "20": "Derechos de propiedad intelectual",
+  "21": "Política de competencia",
+  "22": "Empresas propiedad del estado y monopolios designados",
+  "23": "Laboral",
+  "24": "Medio ambiente",
+  "25": "Pequeñas y medianas empresas",
+  "26": "Competitividad",
+  "27": "Anticorrupción",
+  "28": "Buenas prácticas regulatorias",
+  "29": "Publicación y administración",
+  "30": "Disposiciones administrativas e institucionales",
+  "31": "Solución de controversias",
+  "32": "Excepciones y disposiciones generales",
+  "33": "Asuntos de política macroeconómica y tipo de cambio",
+  "34": "Disposiciones finales"
+ },
+ "anexos": {
+  "2-A": {
+   "archivo": "anexos/anexo-2-a.md",
+   "titulo": "EXCEPCIONES AL ARTÍCULO 2.3 (TRATO NACIONAL) Y ARTÍCULO 2.11 (RESTRICCIONES A LA IMPORTACIÓN Y A LA EXPORTACIÓN)",
+   "sha256": "578fcc03ece20bb8745dfd557ff8f61ab6d3d901b58e6d80fd9b474d18783150"
+  },
+  "2-B": {
+   "archivo": "anexos/anexo-2-b.md",
+   "titulo": "COMPROMISOS ARANCELARIOS",
+   "sha256": "a5e4a38725fa6661a24e3d8f3ae051fa4064c28b1604bdfeabf7a20337849a45"
+  },
+  "2-C": {
+   "archivo": "anexos/anexo-2-c.md",
+   "titulo": "DISPOSICIONES ENTRE MÉXICO Y LOS ESTADOS UNIDOS SOBRE MERCANCÍAS AUTOMOTRICES",
+   "sha256": "01eecd54961907f6b7b25dd2ebe9abcf0b9ca0bf5b2b787da7c005b9de6c9b3e"
+  },
+  "3-A": {
+   "archivo": "anexos/anexo-3-a.md",
+   "titulo": "COMERCIO AGRÍCOLA ENTRE CANADÁ Y ESTADOS UNIDOS",
+   "sha256": "099b3d0be98c7cc469e9b755b006d194cc2e8fa0a9cadd28a05f0eaea606ae8d"
+  },
+  "3-B": {
+   "archivo": "anexos/anexo-3-b.md",
+   "titulo": "COMERCIO AGRÍCOLA ENTRE MÉXICO Y ESTADOS UNIDOS",
+   "sha256": "2ebf1d9dd33b2d24d60523d8c74fe7246df9de3e7733bad5d6c14cc5db12d479"
+  },
+  "3-C": {
+   "archivo": "anexos/anexo-3-c.md",
+   "titulo": "BEBIDAS DESTILADAS, VINO, CERVEZA Y OTRAS BEBIDAS ALCOHÓLICAS",
+   "sha256": "91d48c0d8333f199fe455207706aced3d1e8683f8395ca079b51af02bdf11ee3"
+  },
+  "3-D": {
+   "archivo": "anexos/anexo-3-d.md",
+   "titulo": "FÓRMULAS PATENTADAS DE ALIMENTOS PRE-ENVASADOS Y ADITIVOS ALIMENTARIOS",
+   "sha256": "7d168297c18212d5a4b1c620bbd1e700eda5ed5a5e38ace31cbdc49669916621"
+  },
+  "4-A": {
+   "archivo": "anexos/anexo-4-a.md",
+   "titulo": "EXCEPCIONES AL ARTÍCULO 4.12 (DE MINIMIS)",
+   "sha256": "01b069d7911edee3c7dd2fa36c924a0842b44e3b7c0bb95c9016764e432d6c10"
+  },
+  "4-B": {
+   "archivo": "anexos/anexo-4-b.md",
+   "titulo": "REGLAS DE ORIGEN ESPECÍFICAS POR PRODUCTO",
+   "sha256": "6a8058e966fc587d8776885fc89a8474e9160822a09ed2db1421758404a901d8"
+  },
+  "5-A": {
+   "archivo": "anexos/anexo-5-a.md",
+   "titulo": "ELEMENTOS MÍNIMOS DE INFORMACIÓN",
+   "sha256": "08c6f7601028994f5172134206c863f861ae595e82f68976244c88f03e1a36da"
+  },
+  "6-A": {
+   "archivo": "anexos/anexo-6-a.md",
+   "titulo": "DISPOSICIONES ESPECIALES",
+   "sha256": "9659c3cd70dc4155f4e520f8a43d6e9c7b536a7e5358afe55e4d044f20635ce6"
+  },
+  "6-B": {
+   "archivo": "anexos/anexo-6-b.md",
+   "titulo": "FACTORES DE CONVERSIÓN",
+   "sha256": "1c2017ec934f47c48c3a874d76e499fa853213a1fb3c861fddd013e216731bb7"
+  },
+  "10-A": {
+   "archivo": "anexos/anexo-10-a.md",
+   "titulo": "PRÁCTICAS RELACIONADAS CON LOS PROCEDIMIENTOS SOBRE DERECHOS ANTIDUMPING Y COMPENSATORIOS",
+   "sha256": "5f78de6497eaf9c9d7f1fdecb3b59107fb4eae4b0831a6ffccdd4c8cd5631c2d"
+  },
+  "10-B.1": {
+   "archivo": "anexos/anexo-10-b-1.md",
+   "titulo": "INTEGRACIÓN DE PANELES BINACIONALES",
+   "sha256": "8268142ec5b5e674d88f1f5b6165ebad02324d45462ec74266a57e1bdf9c0e46"
+  },
+  "10-B.2": {
+   "archivo": "anexos/anexo-10-b-2.md",
+   "titulo": "PROCEDIMIENTOS DE LOS PANELES CONFORME AL ARTÍCULO 10.11",
+   "sha256": "6144c7568f18dd41df0029669e1692045391d62488ffcd16271f1cd6e7a8e9da"
+  },
+  "10-B.3": {
+   "archivo": "anexos/anexo-10-b-3.md",
+   "titulo": "PROCEDIMIENTO DE IMPUGNACIÓN EXTRAORDINARIA",
+   "sha256": "1bedd386b2a4d4bc8263612e081e071f17467f47160c3e4abd72d2a013e43cd2"
+  },
+  "10-B.4": {
+   "archivo": "anexos/anexo-10-b-4.md",
+   "titulo": "PROCEDIMIENTOS DEL COMITÉ ESPECIAL",
+   "sha256": "2ee0b6f07401290393ab845139bbdf1695cfe47a2c762a0f69d63cb1e068d2d3"
+  },
+  "10-B.5": {
+   "archivo": "anexos/anexo-10-b-5.md",
+   "titulo": "REFORMA A LAS DISPOSICIONES JURÍDICAS INTERNAS",
+   "sha256": "fbdc6d107a679280774a8507d229bf4eddc960ca08b1e37db510a2474f03e51d"
+  },
+  "12-A": {
+   "archivo": "anexos/anexo-12-a.md",
+   "titulo": "SUSTANCIAS QUÍMICAS",
+   "sha256": "a4c0e1b4bbe42669b3de91d268060996b2160246f570c5db63bdf3b5bb646e31"
+  },
+  "12-B": {
+   "archivo": "anexos/anexo-12-b.md",
+   "titulo": "PRODUCTOS COSMÉTICOS",
+   "sha256": "251db3cba496873a8845c6644beb556f4371f385c13c325501a6667422ca6944"
+  },
+  "12-C": {
+   "archivo": "anexos/anexo-12-c.md",
+   "titulo": "TECNOLOGÍA DE LA INFORMACIÓN Y DE LA COMUNICACIÓN",
+   "sha256": "be36b2239ad1ebe8fd3f1bbbe53e367f0f1d3868c503ae93dc1ec7643e345c56"
+  },
+  "12-D": {
+   "archivo": "anexos/anexo-12-d.md",
+   "titulo": "NORMAS DE EFICIENCIA ENERGÉTICA",
+   "sha256": "450ae30896c3777db81bc536a5c452e7b7d5592e55d4c7f31c0821503721f77b"
+  },
+  "12-E": {
+   "archivo": "anexos/anexo-12-e.md",
+   "titulo": "DISPOSITIVOS MÉDICOS",
+   "sha256": "8b16d6929aa90ea27ab97e52e93a2383dbc207df9278cc2cff38bc23997a2578"
+  },
+  "12-F": {
+   "archivo": "anexos/anexo-12-f.md",
+   "titulo": "PRODUCTOS FARMACÉUTICOS",
+   "sha256": "b1d5d94e65c46c894987d28aae84fb4ae90d26afee6951620e3ff785d6a06ad6"
+  },
+  "13-A": {
+   "archivo": "anexos/anexo-13-a.md",
+   "titulo": "LISTA DE MÉXICO",
+   "sha256": "fdd6546c285154f20c7b73c2df307b00a614145ec18ea1a675acc45e28c57233"
+  },
+  "14-A": {
+   "archivo": "anexos/anexo-14-a.md",
+   "titulo": "DERECHO INTERNACIONAL CONSUETUDINARIO",
+   "sha256": "0949ba3c4f3a791a8652df1a4eb95c7dec579b3a5866cbc749a3f3ec952b64d0"
+  },
+  "14-B": {
+   "archivo": "anexos/anexo-14-b.md",
+   "titulo": "EXPROPIACIÓN",
+   "sha256": "e5432f0300ba3fe9d0b0622a07a5f470250765ed130c9c3cb8f6bf1d63f90596"
+  },
+  "14-C": {
+   "archivo": "anexos/anexo-14-c.md",
+   "titulo": "TRANSICIÓN PARA RECLAMACIONES DE INVERSIONES EXISTENTES Y RECLAMACIONES PENDIENTES",
+   "sha256": "20c542a50520cceeff5579ef7d056d10738d75b2acaa99975dbc099c275bdb8e"
+  },
+  "14-D": {
+   "archivo": "anexos/anexo-14-d.md",
+   "titulo": "SOLUCIÓN DE CONTROVERSIAS DE INVERSIÓN MÉXICO-ESTADOS UNIDOS",
+   "sha256": "576a7f204fa3532d8d2b653666b8fe0957be4f52e2bd96a323df64ab9283dd3f"
+  },
+  "14-E": {
+   "archivo": "anexos/anexo-14-e.md",
+   "titulo": "SOLUCIÓN DE CONTROVERSIAS DE INVERSIÓN MÉXICO-ESTADOS UNIDOS RELACIONADAS CON CONTRATOS DE GOBIERNO CUBIERTOS",
+   "sha256": "d479380f1dc3d91507175ef197d17e6b534e7daf4e46254568a598940fa9fb54"
+  },
+  "15-A": {
+   "archivo": "anexos/anexo-15-a.md",
+   "titulo": "SERVICIOS DE ENTREGA",
+   "sha256": "4d8aa8fba77eedf037d4d3460187c7e31d3ec45f5bf6b5a4101481cdde1953b0"
+  },
+  "15-B": {
+   "archivo": "anexos/anexo-15-b.md",
+   "titulo": "COMITÉ DE SERVICIOS DE TRANSPORTE",
+   "sha256": "48943ec80f9d21373a14dec6a8ddb6e9764156b1bd0838797502cbdf2714ed48"
+  },
+  "15-C": {
+   "archivo": "anexos/anexo-15-c.md",
+   "titulo": "SERVICIOS PROFESIONALES",
+   "sha256": "34e14a1d5b38511a2825458456d0d6d2e8c2900fcc77cd00a68b6c077eee4b87"
+  },
+  "15-D": {
+   "archivo": "anexos/anexo-15-d.md",
+   "titulo": "SERVICIOS DE PROGRAMACIÓN",
+   "sha256": "08db430580f09b1374b4af4dd2ca699d7201dd392fc9e77e974a9e63c296e1d0"
+  },
+  "15-E": {
+   "archivo": "anexos/anexo-15-e.md",
+   "titulo": "EXCEPCIONES CULTURALES DE MÉXICO",
+   "sha256": "15c85cc699da3ffd53d4e43684f89634636e9ed87deed718d31548dbc36d9e43"
+  },
+  "16-A": {
+   "archivo": "anexos/anexo-16-a.md",
+   "titulo": "ENTRADA TEMPORAL DE PERSONAS DE NEGOCIOS",
+   "sha256": "e8e4579597a666de8671dfd3e7e8e920c7b2d5d6f667a68e1352c9476e1b2de0"
+  },
+  "17-A": {
+   "archivo": "anexos/anexo-17-a.md",
+   "titulo": "COMERCIO TRANSFRONTERIZO",
+   "sha256": "7105d4e0dbca3e977938d1b54d1b9815c7afd6455c217dce82ac6d09ee921da7"
+  },
+  "17-B": {
+   "archivo": "anexos/anexo-17-b.md",
+   "titulo": "AUTORIDADES RESPONSABLES DE SERVICIOS FINANCIEROS",
+   "sha256": "fb4fc1cd44018c081aef3b56aa7ec0f0efd85c6366174a85cee4e2c91b56fa59"
+  },
+  "17-C": {
+   "archivo": "anexos/anexo-17-c.md",
+   "titulo": "SOLUCIÓN DE CONTROVERSIAS DE INVERSIÓN EN MATERIA DE SERVICIOS FINANCIEROS MÉXICO-ESTADOS UNIDOS",
+   "sha256": "5291ef7d77ff0a5617d31a04f8561fa0dfb30a0ac1721efa2af7d90576cc1c2c"
+  },
+  "18-A": {
+   "archivo": "anexos/anexo-18-a.md",
+   "titulo": "PROVEEDORES DE TELEFONÍA RURAL",
+   "sha256": "1f62f0ab4bb6130bf794a6896701d6c539eed2355a75e4232478d7d752021b91"
+  },
+  "19-A": {
+   "archivo": "anexos/anexo-19-a.md",
+   "titulo": "",
+   "sha256": "1a8e3eee41d3feb66b21f1186a86ad282aaa8681186b2d253b4d721b0dfb9cd1"
+  },
+  "20-A": {
+   "archivo": "anexos/anexo-20-a.md",
+   "titulo": "ANEXO AL ARTÍCULO 20.50",
+   "sha256": "465f3d0cb5ededc68cb67e4f4834b78a41155d62fe38709ce60b718e580d238f"
+  },
+  "20-B": {
+   "archivo": "anexos/anexo-20-b.md",
+   "titulo": "ANEXO A LA SECCIÓN J",
+   "sha256": "d4b6b956d4add75da2773611802ed5aac5193d4a6e793423a2fd5c3be5af6c3c"
+  },
+  "22-A": {
+   "archivo": "anexos/anexo-22-a.md",
+   "titulo": "CÁLCULO DEL UMBRAL",
+   "sha256": "de9476f6e51480450a84560ac742c133050a756156b99c54a90e43a6b2dbad55"
+  },
+  "22-B": {
+   "archivo": "anexos/anexo-22-b.md",
+   "titulo": "PROCESO PARA EL DESARROLLO DE INFORMACIÓN RELACIONADA CON EMPRESAS PROPIEDAD DEL ESTADO Y MONOPOLIOS DESIGNADOS",
+   "sha256": "9eba81e4ef0650c993ffe9a43df72763673fa074c87f8630fcbe865ea69730d0"
+  },
+  "22-C": {
+   "archivo": "anexos/anexo-22-c.md",
+   "titulo": "NEGOCIACIONES FUTURAS",
+   "sha256": "7ac075d9592b324da9e32d1258f26d71a8db86605a07841fa041f27007f25006"
+  },
+  "22-D": {
+   "archivo": "anexos/anexo-22-d.md",
+   "titulo": "APLICACIÓN A EMPRESAS PROPIEDAD DEL ESTADO Y MONOPOLIOS DESIGNADOS SUBCENTRALES",
+   "sha256": "1961cbf2b35995e8c8a366315d9d1c40a963626629a5c0e8acff48648aadade3"
+  },
+  "22-E": {
+   "archivo": "anexos/anexo-22-e.md",
+   "titulo": "ENTIDADES DE PROPÓSITO ESPECÍFICO DE LAS EMPRESAS PRODUCTIVAS DEL ESTADO",
+   "sha256": "1bdf0674b144cdd9fcd428d476bd908d573bb97923152ddb04650b08738b98a9"
+  },
+  "22-F": {
+   "archivo": "anexos/anexo-22-f.md",
+   "titulo": "ASISTENCIA NO COMERCIAL A CIERTAS EMPRESAS PRODUCTIVAS DEL ESTADO",
+   "sha256": "8e40662aef4fe64ec1276e5e3a35cf711e691f8f839044d784d5661cd950c9fc"
+  },
+  "23-A": {
+   "archivo": "anexos/anexo-23-a.md",
+   "titulo": "REPRESENTACIÓN DE LOS TRABAJADORES EN LA NEGOCIACIÓN COLECTIVA EN MÉXICO",
+   "sha256": "039a94749746f41eab13e18d48476275674e44645ab02ad3ec6e88d8385dd72e"
+  },
+  "24-A": {
+   "archivo": "anexos/anexo-24-a.md",
+   "titulo": "",
+   "sha256": "b71d0d76a90f8fd86857789cfb109c3c6a9ac6d9c6605cf1da2d1f38d129d4d0"
+  },
+  "24-B": {
+   "archivo": "anexos/anexo-24-b.md",
+   "titulo": "",
+   "sha256": "0be07de6c9906e3a25dccf00c825e42a99047be4de5a56ade956584fda439a5b"
+  },
+  "28-A": {
+   "archivo": "anexos/anexo-28-a.md",
+   "titulo": "DISPOSICIONES ADICIONALES RELATIVAS AL ALCANCE DE LAS “REGULACIONES” Y LAS “AUTORIDADES REGULATORIAS”",
+   "sha256": "c3383b361a558df9d588e521928ca9209153f083296a5e97b3b4e0f27b1b8607"
+  },
+  "29-A": {
+   "archivo": "anexos/anexo-29-a.md",
+   "titulo": "PUBLICACIÓN DE LEYES Y REGULACIONES DE APLICACIÓN GENERAL",
+   "sha256": "978031b1e7cb11d0a61977c481d01c0e2997ad77622b77943e654554f449b74b"
+  },
+  "29-B": {
+   "archivo": "anexos/anexo-29-b.md",
+   "titulo": "DEFINICIONES ESPECÍFICAS DE LAS PARTES",
+   "sha256": "e193d7d9bd346ebf563250cfa364a68660713182c4d7475da0f13a12868ae19c"
+  },
+  "31-A": {
+   "archivo": "anexos/anexo-31-a.md",
+   "titulo": "MECANISMO LABORAL DE RESPUESTA RÁPIDA EN INSTALACIONES ESPECÍFICAS MÉXICO-ESTADOS UNIDOS",
+   "sha256": "c1d51a5ea98de00c02c980f54463693b9b8900b885d7d3ce5fb9e1aaca613044"
+  },
+  "31-B": {
+   "archivo": "anexos/anexo-31-b.md",
+   "titulo": "MECANISMO LABORAL DE RESPUESTA RÁPIDA EN INSTALACIONES ESPECÍFICAS MÉXICO-CANADÁ",
+   "sha256": "84e8dac89ef3353b4556a7bbcc04ca045ff08f18d90188a63b2c7e5bdc795025"
+  },
+  "I-nota-explicativa": {
+   "archivo": "anexos/anexo-i-nota-explicativa.md",
+   "titulo": "Medidas disconformes existentes (inversión y servicios): Nota explicativa",
+   "sha256": "0530d236d93e1ce565573720507a5439455c598cd30321a7432c67d227c6b9d1"
+  },
+  "I-mexico": {
+   "archivo": "anexos/anexo-i-mexico.md",
+   "titulo": "Medidas disconformes existentes (inversión y servicios): México",
+   "sha256": "070ed4369b50f6414ee0812db850f9a267381e7cf40276ce772a226f2a20f923"
+  },
+  "I-canada": {
+   "archivo": "anexos/anexo-i-canada.md",
+   "titulo": "Medidas disconformes existentes (inversión y servicios): Canadá",
+   "sha256": "c3b6052ff32a392c407c7831dfdc6d274f3141267a9f260ac61ef35b9b482760"
+  },
+  "I-estados-unidos": {
+   "archivo": "anexos/anexo-i-estados-unidos.md",
+   "titulo": "Medidas disconformes existentes (inversión y servicios): Estados Unidos",
+   "sha256": "e89002fa6fa4fc8006fe9e464b4c5f992065c34da10451dc8504197272c400ff"
+  },
+  "II-nota-explicativa": {
+   "archivo": "anexos/anexo-ii-nota-explicativa.md",
+   "titulo": "Medidas disconformes futuras (inversión y servicios): Nota explicativa",
+   "sha256": "e119e6ca593cecdc4ac5298eb06ef92b27c806bd7e622aba95943e49b25b7053"
+  },
+  "II-mexico": {
+   "archivo": "anexos/anexo-ii-mexico.md",
+   "titulo": "Medidas disconformes futuras (inversión y servicios): México",
+   "sha256": "d5e1436f5395d5f813db409de8262dc2934106df1ccf653422111821bcaa1889"
+  },
+  "II-canada": {
+   "archivo": "anexos/anexo-ii-canada.md",
+   "titulo": "Medidas disconformes futuras (inversión y servicios): Canadá",
+   "sha256": "b7e0d514331b10d084f8bd8a2991fb860a3282aff6e1cfee6dbb4b8a6f56574e"
+  },
+  "II-estados-unidos": {
+   "archivo": "anexos/anexo-ii-estados-unidos.md",
+   "titulo": "Medidas disconformes futuras (inversión y servicios): Estados Unidos",
+   "sha256": "73b3766bc16ea8de26e76585079c34d3d634eeac2188f53d8fec4aaf3ef2e685"
+  },
+  "III-nota-explicativa": {
+   "archivo": "anexos/anexo-iii-nota-explicativa.md",
+   "titulo": "Medidas disconformes en servicios financieros: Nota explicativa",
+   "sha256": "6c46be00539e73a7e2e8dba376c761e2487d1c36a68aba9719f52c8434a0f1ca"
+  },
+  "III-mexico": {
+   "archivo": "anexos/anexo-iii-mexico.md",
+   "titulo": "Medidas disconformes en servicios financieros: México",
+   "sha256": "82e5096e712a3207b9184bbb2e92edad1604e58833491bb61d8105f68f42fcb4"
+  },
+  "III-canada": {
+   "archivo": "anexos/anexo-iii-canada.md",
+   "titulo": "Medidas disconformes en servicios financieros: Canadá",
+   "sha256": "6eae534151cd7b8679d1784aeac49ec19d8d54ad8d786e3ef414f58aa55efe6c"
+  },
+  "III-estados-unidos": {
+   "archivo": "anexos/anexo-iii-estados-unidos.md",
+   "titulo": "Medidas disconformes en servicios financieros: Estados Unidos",
+   "sha256": "ca54aa05454512ec742556caa0ab6a7db10629bd9343f5b4aa3f71962080807d"
+  },
+  "IV-nota-explicativa": {
+   "archivo": "anexos/anexo-iv-nota-explicativa.md",
+   "titulo": "Actividades disconformes de empresas propiedad del Estado: Nota explicativa",
+   "sha256": "fff1a821645f3903793002c604665fada6b786c32adf82af742c21c1a07a6a44"
+  },
+  "IV-canada": {
+   "archivo": "anexos/anexo-iv-canada.md",
+   "titulo": "Actividades disconformes de empresas propiedad del Estado: Canadá",
+   "sha256": "a3263e069fff6628be8c3cc778c7199456bb91ff6e2435a9b94262a0024d8b02"
+  },
+  "IV-mexico": {
+   "archivo": "anexos/anexo-iv-mexico.md",
+   "titulo": "Actividades disconformes de empresas propiedad del Estado: México",
+   "sha256": "19112e8dc129b83ea1aad682d3490a298249aaefa798235dca452c34860dbaba"
+  },
+  "IV-estados-unidos": {
+   "archivo": "anexos/anexo-iv-estados-unidos.md",
+   "titulo": "Actividades disconformes de empresas propiedad del Estado: Estados Unidos",
+   "sha256": "29110a1c652fcbc911a1d4b149dd0913e63b06717364f82364d66ae8fb6d1011"
+  }
+ },
+ "listas_arancelarias": {
+  "mexico": {
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/466784/MXTariffSchedule.pdf",
+   "archivo": "listas/mexico.csv",
+   "sha256_pdf": "aef8bd7bcfb35b9205fa7881afa84cb1dda345b83583ad360e7ae8de7d0f4bb8",
+   "fracciones": 12526,
+   "no_leidas": [
+    "6103.43.02",
+    "6103.43.03",
+    "6103.43.04",
+    "6103.43.05",
+    "6203.42.07",
+    "6203.42.08",
+    "6203.42.09",
+    "6203.42.93",
+    "6203.42.94",
+    "6203.42.95"
+   ],
+   "categorias": {
+    "categoria_estados_unidos": {
+     "0": 12526
+    },
+    "categoria_canada": {
+     "0": 12405,
+     "*": 121
+    }
+   }
+  },
+  "estados_unidos": {
+   "url": "https://www.gob.mx/cms/uploads/attachment/file/466786/USTariffSchedule.pdf",
+   "archivo": "listas/estados_unidos.csv",
+   "sha256_pdf": "39af9b4b1e7fd0e7b80e03e581823f505eb9e487802f9db778e53ac57da654d3",
+   "fracciones": 11227,
+   "no_leidas": [],
+   "categorias": {
+    "categoria_canada": {
+     "0": 11045,
+     "*": 182
+    },
+    "categoria_mexico": {
+     "0": 11227
+    }
+   }
+  }
+ }
+}

@@ -55,10 +55,19 @@ Cada fase cierra con pruebas en verde (`pytest`, `validar_oro.py`, `validar_apor
 - **Hallazgo sin regla todavía:** el Código Financiero del Edomex (art. 57, adición G.G. 17-dic-2025) da a las personas físicas con hasta 4 trabajadores una cuota de $250 por trabajador, aplicable hasta 1.5 salarios mínimos mensuales por trabajador. No dice con claridad cómo se grava lo que excede: queda para cotejo antes de hacer regla.
 - **Total:** 88 leyes (53 federales y 35 estatales), 37,563 artículos, 170 cifras, 146 reglas, 443 casos.
 
+## Cuarto bloque: T-MEC (México – Estados Unidos)
+
+- **Texto completo** (`fuentes/leyes/TMEC/`, `scripts/extraer_tratado.py`): la publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio), 555 artículos de los 34 capítulos sin huecos de numeración, 73 anexos (entre ellos el 4-B de reglas de origen con su Apéndice automotriz, el 2-C de autos México–EE. UU., el 31-A del mecanismo laboral de respuesta rápida México–EE. UU. y las listas de medidas disconformes I a IV de México y de EE. UU.) y las cartas paralelas México–EE. UU.
+- **Listas arancelarias del Anexo 2-B** en CSV: México (12,526 fracciones de la TIGIE 2018; 10 con columnas pegadas quedan apartadas) y EE. UU. (11,227 fracciones HTSUS 2017). Entre México y EE. UU. **todas** tienen categoría «0»: la mercancía originaria entra sin arancel en los dos sentidos; el «*» (Apéndice 1, lácteos, aves, azúcar) solo toca a Canadá.
+- **Reglas:** R-212 valor de contenido regional (4.5), R-213 de minimis 10 % (4.12), R-214 importación desde EE. UU. con T-MEC (arancel 0 y DTA de cuota fija de la LFD 49 fr. IV, porque el art. 2.16.3 prohíbe cobrar DTA sobre el valor de mercancía originaria), R-215 plazos de certificación, solicitud posterior y registros (5.3, 5.11, 5.8) y R-216 envíos de mensajería (7.8).
+- **Hallazgo:** R-200 tenía un caso llamado «con T-MEC» que cobraba 8 al millar: con mercancía originaria la diferencia en 1 M de pesos es 8,000 contra 461.61. Se renombró el caso (su cálculo es correcto para arancel 0 sin trato preferencial).
+- **No cubierto todavía:** la ley interna de EE. UU. (Código de los EE. UU. título 19, HTSUS vigente, reglamentos de CBP); sus sitios oficiales no son `.gob.mx` ni están en la red de esta sesión. EE. UU. suspendió su de minimis de 800 USD en 2025: queda por confirmar en su fuente oficial. Tampoco está cargado el resultado de la revisión conjunta del art. 34.7 (julio de 2026), ni las Reglamentaciones Uniformes ni las Reglas del T-MEC (DOF 30-jun-2020).
+- **Total:** 89 leyes y tratados, 38,118 artículos, 176 cifras, 151 reglas, 461 casos.
+
 ## Lo que sigue (después de estas 8 fases)
 
 - **Cotejo humano contra el DOF** de las leyes nuevas: ninguna trae firma; sus artículos son orientación.
-- **Tratados de comercio** (T-MEC y reglas de origen): el texto oficial está en el DOF, no en Diputados; requiere un extractor por anexos.
-- **Leyes aduaneras de otros países** (por ejemplo, para importar desde EE. UU. o China): fuera del alcance de una base mexicana; se puede abrir un índice de referencia con enlaces oficiales.
+- **T-MEC, siguiente paso:** las Reglas del T-MEC (DOF 30-jun-2020) y las Reglamentaciones Uniformes; correlacionar las listas del Anexo 2-B (TIGIE 2018) con la LIGIE 2022 y sus NICO; y, si se agregan dominios oficiales de EE. UU. (uscode.house.gov, hts.usitc.gov, cbp.gov, federalregister.gov), su ley interna.
+- **Leyes aduaneras de otros países** (China, Unión Europea): fuera del alcance por ahora; EE. UU. va primero (ver T-MEC).
 - **Estados**: leyes de hacienda e ISN de los 28 estados restantes con `/inteligencia-fiscal` (el buscador de la SCJN los tiene todos); en el Edomex y Querétaro faltan sus leyes de hacienda municipal por municipio y sus códigos penales.
 - **NIF**: su texto es del CINIF con derechos reservados; aquí solo va el índice y un resumen propio.

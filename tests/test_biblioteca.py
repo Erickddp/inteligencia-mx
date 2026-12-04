@@ -165,3 +165,42 @@ def test_extractor_formas_de_la_scjn_y_de_los_codigos_estatales():
     assert el.nota_previa(previo) == ["(REFORMADO, G.G. 31 DE", "DICIEMBRE DE 2001)", ""] and previo == ["Artículo 1.- Texto.", ""]
     assert el.reflow(["(REFORMADO, G.G. 31 DE", "DICIEMBRE DE 2001)", "Artículo 2.- Los actos"]) == \
         "_(REFORMADO, G.G. 31 DE DICIEMBRE DE 2001)_\n\nArtículo 2.- Los actos"
+
+
+def test_tmec_tratado_completo_y_listas_mexico_estados_unidos():
+    """T-MEC: 34 capítulos sin huecos de numeración, anexos (con las listas de reservas de México y EE. UU.) y el Anexo 2-B leído."""
+    import csv
+    man, idx, d = carga("TMEC")
+    assert man["url"].startswith("https://www.gob.mx/") and man["tipo"] == "tratado" and man["materia"] == "comercio_exterior"
+    assert len(man["capitulos"]) == 34 and man["articulos"] == len(idx) >= 550
+    for cap in range(1, 35):
+        ns = sorted(int(k.split(".")[1]) for k in idx if int(k.split(".")[0]) == cap)
+        assert ns == list(range(1, ns[-1] + 1)), f"capítulo {cap}"
+    for a, t in {"4.5": "Valor de Contenido Regional", "4.12": "De Minimis", "5.8": "Requisitos para Conservar Registros",
+                 "7.8": "Envíos de Entrega Rápida", "34.7": "Revisión y Extensión del Plazo"}.items():
+        assert idx[a]["titulo"].startswith(t[:15]), a
+    texto = (d / idx["7.8"]["archivo"]).read_text(encoding="utf-8")
+    assert "$117 dólares" in texto and "$800 dólares" in texto
+    for x in ("4-B", "2-B", "2-C", "31-A", "I-mexico", "I-estados-unidos", "II-mexico", "II-estados-unidos"):
+        assert (d / man["anexos"][x]["archivo"]).is_file(), x
+    assert "Apéndice" in (d / man["anexos"]["4-B"]["archivo"]).read_text(encoding="utf-8")  # reglas automotrices
+    assert "Lighthizer" in (d / "acuerdos_paralelos.md").read_text(encoding="utf-8")
+    mx = list(csv.DictReader(open(d / "listas" / "mexico.csv", encoding="utf-8")))
+    us = list(csv.DictReader(open(d / "listas" / "estados_unidos.csv", encoding="utf-8")))
+    assert len(mx) > 12000 and len(us) > 11000
+    assert {f["categoria_estados_unidos"] for f in mx} == {"0"} and {f["categoria_mexico"] for f in us} == {"0"}
+    assert {f["fraccion_tigie_2018"]: f["categoria_canada"] for f in mx}["0105.94.01"] == "*"
+
+
+def test_extractor_del_tratado():
+    import sys
+    sys.path.insert(0, str(LEYES.parent.parent / "scripts"))
+    import extraer_tratado as et
+    for l, esperado in [("                         Artículo 4.5: Valor de Contenido Regional", ("4", "5")),
+                        ("                           Artículo19.12: Ubicación de las Instalaciones Informáticas", ("19", "12")),
+                        ("                           Artículo. 20.81: Procedimientos y Recursos", ("20", "81")),
+                        ("                         Artículo 1.4 Personas que Ejercen Facultades Gubernamentales", ("1", "4"))]:
+        m = et.ARTICULO.match(l)
+        assert m and (m.group(1) or m.group(4), m.group(2) or m.group(5)) == esperado, l
+    assert et.ARTICULO.match("           información que se requiera conforme al Artículo 1.4(a) del") is None
+    assert et.texto(["1.      Cada Parte", "dispondrá que", "", "(a) uno;", "(b) dos."]) == "1. Cada Parte dispondrá que\n\n(a) uno;\n\n(b) dos."

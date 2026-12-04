@@ -18,7 +18,7 @@ Base fiscal y contable de **Timbra**: los números de la ley mexicana con su vig
 | `docs/` | Documentación y la ficha de regla |
 | `automatizacion/n8n/` | Flujos de n8n importables |
 
-Versión actual: **0.9.0** (443 casos, 88 leyes federales y estatales, 37,563 artículos). Plan vigente: [8 fases](docs/PLAN_8_FASES.md).
+Versión actual: **0.9.0** (461 casos, 88 leyes federales y estatales más el T-MEC, 38,118 artículos). Plan vigente: [8 fases](docs/PLAN_8_FASES.md).
 
 ## Reglas que no se rompen
 

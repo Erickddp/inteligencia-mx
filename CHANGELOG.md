@@ -22,6 +22,7 @@ Pruebas: 436 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - LFT_HORAS_EXTRA_DOBLES_SEMANA, LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA, LISR_EXENTO_TIEMPO_EXTRA_PCT, LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA, LFT_PRIMA_DOMINICAL_PCT, EXENTO_PRIMA_DOMINICAL_VECES_UMA
 - CFF_MULTA_OMISION_MIN_PCT, CFF_MULTA_OMISION_MAX_PCT, CFF_MULTA_REDUCCION_45_DIAS_PCT, LFDC_MULTA_AUTOCORRECCION_PCT, LFDC_MULTA_DESPUES_ACTA_PCT
 - IEPS_TASAS_AD_VALOREM
+- TMEC_DE_MINIMIS_PCT, TMEC_CONSERVACION_REGISTROS_ANIOS, TMEC_SOLICITUD_POSTERIOR_ANIOS, TMEC_CERTIFICACION_VIGENCIA_ANIOS, TMEC_CERTIFICACION_PERIODO_MAX_MESES, TMEC_ENTREGA_RAPIDA_TABLA, DTA_CUOTA_FIJA_TRATADO
 - ISN_ADICIONAL_TABLA, ISN_DEDUCCION_BASE_TABLA; ISN_TASA_TABLA suma QUE y CHH pasa de 4 a 3 (Ley de Hacienda art. 75)
 
 ### Reglas nuevas
@@ -33,6 +34,7 @@ Pruebas: 436 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - R-204
 - R-205 (medios de defensa), R-206 (horas extra), R-207 (prima dominical), R-208 (multa por omisión), R-209 (IEPS ad valorem)
 - R-210 (ISN de Chihuahua con el adicional universitario), R-211 (ISN de Querétaro con deducción de 8 UMA mensuales)
+- R-212 a R-216 (T-MEC: contenido regional, de minimis, importación desde EE. UU. con DTA de cuota fija, plazos de certificación y registros, envíos de mensajería)
 
 ### Biblioteca (plan de 8 fases, docs/PLAN_8_FASES.md)
 
@@ -46,6 +48,7 @@ Pruebas: 436 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - De 27 a 60 leyes y de 10,830 a 23,007 artículos, todos sin cotejar con el DOF.
 - Sitio: texto de cada artículo con búsqueda dentro de la ley y filtro por área.
 - Leyes estatales: Chihuahua (12, del Congreso), Estado de México (6), Querétaro (7) y CDMX (4, con el Código Fiscal regenerado: M-505), estas del buscador de legislación de la SCJN (`scripts/bajar_scjn.js`). En total 88 leyes y 37,563 artículos.
+- T-MEC completo (`scripts/extraer_tratado.py`): 555 artículos, 73 anexos, cartas paralelas y las listas arancelarias de México y EE. UU. del Anexo 2-B en CSV.
 - El extractor lee Word (`--pdf ley.docx`), la numeración libro.artículo del Edomex y las notas de reforma de la SCJN, y acepta `--ultima-reforma` cuando el texto no la trae.
 
 ## [v0.8.0] - 2026-11-24

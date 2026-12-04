@@ -1,0 +1,3887 @@
+{
+ "1.1": {
+  "archivo": "articulos/art-0001.0001.md",
+  "sha256": "ae4ac2bef540927634d8bb025965b94f939a46e66c10a3ea24de14e929aa170b",
+  "ubicacion": "Capítulo 1 · Disposiciones iniciales y definiciones generales",
+  "titulo": "Establecimiento de una Zona de Libre Comercio",
+  "derogado": false
+ },
+ "1.2": {
+  "archivo": "articulos/art-0001.0002.md",
+  "sha256": "814720847a04f76dd0c481d30f02bf2c86cdba4c4d4d8f08aaf76c9bafbc9751",
+  "ubicacion": "Capítulo 1 · Disposiciones iniciales y definiciones generales",
+  "titulo": "Relación con Otros Acuerdos",
+  "derogado": false
+ },
+ "1.3": {
+  "archivo": "articulos/art-0001.0003.md",
+  "sha256": "fc1e5d6aac702220f790a7af0d2d5c2d9e8540f094d089ecfa1fbdf40bff5b88",
+  "ubicacion": "Capítulo 1 · Disposiciones iniciales y definiciones generales",
+  "titulo": "Relación con Acuerdos de Medio Ambiente y Consevación",
+  "derogado": false
+ },
+ "1.4": {
+  "archivo": "articulos/art-0001.0004.md",
+  "sha256": "0f64628f196535e2e558d1cf26e53c5446651d2650be88a8365c9aba7b9cad98",
+  "ubicacion": "Capítulo 1 · Disposiciones iniciales y definiciones generales",
+  "titulo": "Personas que Ejercen Facultades Gubernamentales",
+  "derogado": false
+ },
+ "1.5": {
+  "archivo": "articulos/art-0001.0005.md",
+  "sha256": "38f24774b2f310012a2cc6bb7e0fe4d57b9722c03fb522cd501aa64f7e161c40",
+  "ubicacion": "Capítulo 1 · Disposiciones iniciales y definiciones generales",
+  "titulo": "Definiciones Generales",
+  "derogado": false
+ },
+ "2.1": {
+  "archivo": "articulos/art-0002.0001.md",
+  "sha256": "fd4b8957aa58227bb817a6df1816d6279750bb492417976c1c7b9700ccf7f1a5",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "2.2": {
+  "archivo": "articulos/art-0002.0002.md",
+  "sha256": "a837c0ea13dcf00d22891f01bff7444b81223678e82c7e8f0ddb7084fd49330f",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "2.3": {
+  "archivo": "articulos/art-0002.0003.md",
+  "sha256": "9722e028406bc57574463c19a984b7954260c1f4492638390f83cb40ae1f8f8b",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Trato Nacional",
+  "derogado": false
+ },
+ "2.4": {
+  "archivo": "articulos/art-0002.0004.md",
+  "sha256": "2e6b2ad22b34827528704d1b7cd90076ed70d9d7be1240c5a2f5343bda54014e",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Tratamiento de Aranceles Aduaneros",
+  "derogado": false
+ },
+ "2.5": {
+  "archivo": "articulos/art-0002.0005.md",
+  "sha256": "72f62eec9bbd3fd240b714f07894927335df6872951a57eff9f5a56806018915",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Programas de Devolución y Diferimiento de Aranceles",
+  "derogado": false
+ },
+ "2.6": {
+  "archivo": "articulos/art-0002.0006.md",
+  "sha256": "43a152d24f90ab1b7d3a407e969f6482a1f2cd29233949b635f35d1863515a61",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Exención de Aranceles Aduaneros",
+  "derogado": false
+ },
+ "2.7": {
+  "archivo": "articulos/art-0002.0007.md",
+  "sha256": "e3655257e51ce9f7ae533b0ba4df0b9518ef61a4f915542346051a77d58c671e",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Admisión Temporal de Mercancías",
+  "derogado": false
+ },
+ "2.8": {
+  "archivo": "articulos/art-0002.0008.md",
+  "sha256": "abdfa7f2c55f28a5d2af634fef577f4bfcffef55cc62add2338e8e46d47940e6",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Mercancías Reimportadas después de la Reparación o",
+  "derogado": false
+ },
+ "2.9": {
+  "archivo": "articulos/art-0002.0009.md",
+  "sha256": "b923fc0bc4a387121e8c5487fbd039dbf4ca712fa235ec0428e763eb84d6d2de",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Importación Libre de Arancel para Muestras Comerciales",
+  "derogado": false
+ },
+ "2.10": {
+  "archivo": "articulos/art-0002.0010.md",
+  "sha256": "42da9b757ad37e565a4c5641c173892f5971447d7db7449357b6eb5e4691205c",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Tasas Arancelarias de Nación más Favorecida para",
+  "derogado": false
+ },
+ "2.11": {
+  "archivo": "articulos/art-0002.0011.md",
+  "sha256": "163ae1a1ef8d2e5d12a4a388547ac5ae3720e1a87683e2b080353231ea4bdaf4",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Restricciones a la Importación y a la Exportación",
+  "derogado": false
+ },
+ "2.12": {
+  "archivo": "articulos/art-0002.0012.md",
+  "sha256": "ac5f9e31ee9e344ff210e3fa66e898477e44dae5ef4419bb0fcab8162476b504",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Mercancías Remanufacturadas",
+  "derogado": false
+ },
+ "2.13": {
+  "archivo": "articulos/art-0002.0013.md",
+  "sha256": "0f198440a21e9b6e82e083ace2b09b2d36d61df33b01b58b16f118831a3ef4b2",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Transparencia en los Procedimientos de Licencias de",
+  "derogado": false
+ },
+ "2.14": {
+  "archivo": "articulos/art-0002.0014.md",
+  "sha256": "677ca2abce5e539c4bb0f751cb07123c340bcc3620b4c4ccded703ed760fa91a",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Transparencia en los Procedimientos de Licencias de",
+  "derogado": false
+ },
+ "2.15": {
+  "archivo": "articulos/art-0002.0015.md",
+  "sha256": "6f4ccfb8d018625f367c6df8cd7f396372f9dbc1efae86796ec74069799a955c",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Aranceles, Impuestos u Otros Cargos a la Exportación",
+  "derogado": false
+ },
+ "2.16": {
+  "archivo": "articulos/art-0002.0016.md",
+  "sha256": "65ffd05743d146149ddc8e52f852c3ce1607d3cd507bd969c0b3164f96564b28",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Cargas y Formalidades Administrativas",
+  "derogado": false
+ },
+ "2.17": {
+  "archivo": "articulos/art-0002.0017.md",
+  "sha256": "05681eab0e80e8d452b43631bd0c5f2d4bac14b022075adb1b499f345f3bcbb9",
+  "ubicacion": "Capítulo 2 · Trato nacional y acceso de mercancías al mercado",
+  "titulo": "Comité de Comercio de Mercancías",
+  "derogado": false
+ },
+ "3.1": {
+  "archivo": "articulos/art-0003.0001.md",
+  "sha256": "1d80a4eea8ead8a788be139a1069b9272de4db4248f73ebb673d75b2c65b8c00",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "3.2": {
+  "archivo": "articulos/art-0003.0002.md",
+  "sha256": "eae33680288fbbe36e8201befae24ecca638cc64428d8117b15f65cf6cf7b72a",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "3.3": {
+  "archivo": "articulos/art-0003.0003.md",
+  "sha256": "3660cf43d68984de02cfea094fd2c8185de0d39e8745ec0f2679878fe11abaaa",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Cooperación Internacional",
+  "derogado": false
+ },
+ "3.4": {
+  "archivo": "articulos/art-0003.0004.md",
+  "sha256": "16816ba13e57440f1fa015e17b9bfe5efe684df79886b055ba63502d9baad9dc",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Competencia de las Exportaciones",
+  "derogado": false
+ },
+ "3.5": {
+  "archivo": "articulos/art-0003.0005.md",
+  "sha256": "b27bfcee2282a3f6c3eebc2747c1aeeb9504d9a8296f95f73e14728722a77de3",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Restricciones a la Exportación – Seguridad Alimentaria",
+  "derogado": false
+ },
+ "3.6": {
+  "archivo": "articulos/art-0003.0006.md",
+  "sha256": "5eb18069b5c4d8fee00ab263bfab1ddfb1b5faf4b6ae3505f11352e01533c4f1",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Ayuda Interna",
+  "derogado": false
+ },
+ "3.7": {
+  "archivo": "articulos/art-0003.0007.md",
+  "sha256": "bd6a25653fc9965f559c451c310ae1e3c1602e4f1c6260ea9492f3f745f834bd",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Comité de Comercio Agropecuario",
+  "derogado": false
+ },
+ "3.8": {
+  "archivo": "articulos/art-0003.0008.md",
+  "sha256": "a095269b738df41064ddebf9867d7363ed3e55f66b99179318b3b4277f4d4541",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Comités Consultivos Agrícolas",
+  "derogado": false
+ },
+ "3.9": {
+  "archivo": "articulos/art-0003.0009.md",
+  "sha256": "7ed34a64cdc844fa6aed5633e638fb20e0141b59721748fbe7d5efcbbeb85242",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Salvaguardias Especiales Agrícolas",
+  "derogado": false
+ },
+ "3.10": {
+  "archivo": "articulos/art-0003.0010.md",
+  "sha256": "1fa14bf88c102e350034d3d793fc43a008fb071108d7f6ea1a6c887c8f71bdc9",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Transparencia y Consultas",
+  "derogado": false
+ },
+ "3.11": {
+  "archivo": "articulos/art-0003.0011.md",
+  "sha256": "b50d6e1fe29a960a1b2678ae97af5a41dd3b6f039687be514a33796f4ba9b915",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Anexos",
+  "derogado": false
+ },
+ "3.12": {
+  "archivo": "articulos/art-0003.0012.md",
+  "sha256": "d90c77890a63a128627d303b3151625fae29de8e8f2ee2149edbc634c719402f",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "3.13": {
+  "archivo": "articulos/art-0003.0013.md",
+  "sha256": "b0088fc964f01e55840e68fc52dcac0e5d456110a5fb90a4c1a3fc3ec896e341",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Puntos de Contacto",
+  "derogado": false
+ },
+ "3.14": {
+  "archivo": "articulos/art-0003.0014.md",
+  "sha256": "2c0ffba26e65639ac2a8136cdbd1ac43b1bd1487e337ad7fa8e3e244a9782904",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Comercio de Productos de la Biotecnología Agrícola",
+  "derogado": false
+ },
+ "3.15": {
+  "archivo": "articulos/art-0003.0015.md",
+  "sha256": "f84608c2daa90809d66905c89caa6c3f388c4e3d5f6c1bcbf9c87542bd38c79a",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Ocurrencia de PBN",
+  "derogado": false
+ },
+ "3.16": {
+  "archivo": "articulos/art-0003.0016.md",
+  "sha256": "d0aed427a534a2024b75d56584757b1d8d1c4be8ac45ed1035c2825f19c1c053",
+  "ubicacion": "Capítulo 3 · Agricultura",
+  "titulo": "Grupo de Trabajo para la Cooperación en Biotecnología",
+  "derogado": false
+ },
+ "4.1": {
+  "archivo": "articulos/art-0004.0001.md",
+  "sha256": "ed8c6c48666164c21365344f4b1c1a91891c8b64d35bc5bc49865c9a843abcaf",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "4.2": {
+  "archivo": "articulos/art-0004.0002.md",
+  "sha256": "7264fd453689c698f125d4797d97153e8c9e33813e982a24c38cabf64a8047e7",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Mercancías Originarias",
+  "derogado": false
+ },
+ "4.3": {
+  "archivo": "articulos/art-0004.0003.md",
+  "sha256": "0a96c7d72c44509b00212aeb4105b2123fd085b393c9c9fc4e7b4530da0b4085",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Mercancías Totalmente Obtenidas o Producidas",
+  "derogado": false
+ },
+ "4.4": {
+  "archivo": "articulos/art-0004.0004.md",
+  "sha256": "21929f00f567fde91a11110cb45efc10c94cb75c61cc8d82a9c9a63cf0a53477",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Tratamiento de Materiales Recuperados Utilizados en la",
+  "derogado": false
+ },
+ "4.5": {
+  "archivo": "articulos/art-0004.0005.md",
+  "sha256": "5681af88fe8ef4ca48a7bd1f648183330fe4b8ff935be94daa1e0cbd19b2b8ab",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Valor de Contenido Regional",
+  "derogado": false
+ },
+ "4.6": {
+  "archivo": "articulos/art-0004.0006.md",
+  "sha256": "703eef2335994d48f4d4a2f09f9e8825cd805be510153164e43b45fc5dbf7527",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Valor de los Materiales Utilizados en la Producción",
+  "derogado": false
+ },
+ "4.7": {
+  "archivo": "articulos/art-0004.0007.md",
+  "sha256": "c111e7afd6768c72d5d1b0cc15b98a54570e9a3c926346c7a58e38674ff4a8fa",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Ajustes Adicionales al Valor de los Materiales",
+  "derogado": false
+ },
+ "4.8": {
+  "archivo": "articulos/art-0004.0008.md",
+  "sha256": "d07b73bc2bc4628b078b533c7fc48497e8da3bd426236208eb5b5561e3dcce2b",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Materiales Intermedios",
+  "derogado": false
+ },
+ "4.9": {
+  "archivo": "articulos/art-0004.0009.md",
+  "sha256": "c12d9341192463ebb20501360edec528a5e676ee6b9b564c09b8af91060dbb12",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Materiales Indirectos",
+  "derogado": false
+ },
+ "4.10": {
+  "archivo": "articulos/art-0004.0010.md",
+  "sha256": "9c09c1c485cfdaff87dcd7b774c59d7b6d93e285bba028e06d54a532e900d68a",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Mercancías Automotrices",
+  "derogado": false
+ },
+ "4.11": {
+  "archivo": "articulos/art-0004.0011.md",
+  "sha256": "c8a8e1984582b42fb891af1397e7f4c8d690bd3c631477846a6b106180a75bbe",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Acumulación",
+  "derogado": false
+ },
+ "4.12": {
+  "archivo": "articulos/art-0004.0012.md",
+  "sha256": "f78383ac55b02612799eb02795fa2d2c26f034f5e24e96059a675cc40738a42d",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "De Minimis",
+  "derogado": false
+ },
+ "4.13": {
+  "archivo": "articulos/art-0004.0013.md",
+  "sha256": "ee4c9656e43c4d6490fb3af8edf9fb5f7bc72d3446efb396b307eb8671a02ac7",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Mercancías o Materiales Fungibles",
+  "derogado": false
+ },
+ "4.14": {
+  "archivo": "articulos/art-0004.0014.md",
+  "sha256": "a394cbf18abf6435a49e78b99ef06e7de43e3924b54bcb531e8823806d8b3ea5",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Accesorios, Repuestos, Herramientas y Materiales de",
+  "derogado": false
+ },
+ "4.15": {
+  "archivo": "articulos/art-0004.0015.md",
+  "sha256": "c15b48dd5f1662c6e58a3be3125711876c6018fdfcc1373e710da76ca8147bd3",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Materiales de Empaque y Envases para la Venta al por",
+  "derogado": false
+ },
+ "4.16": {
+  "archivo": "articulos/art-0004.0016.md",
+  "sha256": "26be32acd1aad0fe355eac86605039e24699c50edb2ef5f94bc3805fb0344c9c",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Materiales de Empaque y Contenedores para Embarque",
+  "derogado": false
+ },
+ "4.17": {
+  "archivo": "articulos/art-0004.0017.md",
+  "sha256": "c5bcf0877d0e44dd836bcc1b0afeb9bf232f99d445f3da1972a27fc51ecb4138",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Juegos de Mercancías, Estuches o Surtidos de",
+  "derogado": false
+ },
+ "4.18": {
+  "archivo": "articulos/art-0004.0018.md",
+  "sha256": "4329461d570c408b2942c79417c2e311de9bd6a476efb17c03583ab4c6777d3b",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Tránsito y Transbordo",
+  "derogado": false
+ },
+ "4.19": {
+  "archivo": "articulos/art-0004.0019.md",
+  "sha256": "aaac285e1659855d6d65da68af3c1f2c8adf9c6aa0e0cbc6374fa0bcb5c45779",
+  "ubicacion": "Capítulo 4 · Reglas de origen",
+  "titulo": "Operaciones que No Confieren Origen",
+  "derogado": false
+ },
+ "5.1": {
+  "archivo": "articulos/art-0005.0001.md",
+  "sha256": "1c46bba86f6c4576b3fed249d6f62ecd5ff0b18107d663650d6c2b3208298441",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "5.2": {
+  "archivo": "articulos/art-0005.0002.md",
+  "sha256": "b077459e2553d05bd641e9e7f8261be58fca14664876eeec7522f7ec6ebf253a",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Solicitudes de Trato Arancelario Preferencial",
+  "derogado": false
+ },
+ "5.3": {
+  "archivo": "articulos/art-0005.0003.md",
+  "sha256": "c393c01b3d320fb4477574971178019e665a4b12a4763ed5187f47188e39d0de",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Bases para una Certificación de Origen",
+  "derogado": false
+ },
+ "5.4": {
+  "archivo": "articulos/art-0005.0004.md",
+  "sha256": "fba522c06eacb930e3cf6574b4bec613f4f44b966a22c77c460157a256ea74e9",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Obligaciones Referentes a las Importaciones",
+  "derogado": false
+ },
+ "5.5": {
+  "archivo": "articulos/art-0005.0005.md",
+  "sha256": "f34ec24959c1d1de720b118f0e8102bba28d6dbfdc34c997842525ebdce02319",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Excepciones a la Certificación de Origen",
+  "derogado": false
+ },
+ "5.6": {
+  "archivo": "articulos/art-0005.0006.md",
+  "sha256": "8d1307c756c30282ddec0d15ee49ec2437ca807ee3dcf92d7953c684a31f2fd3",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Obligaciones Referentes a las Exportaciones",
+  "derogado": false
+ },
+ "5.7": {
+  "archivo": "articulos/art-0005.0007.md",
+  "sha256": "e52999fa867280f3905b578e7487002bd03be81ee1e111986fb4414f6b3647fe",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Errores o Discrepancias",
+  "derogado": false
+ },
+ "5.8": {
+  "archivo": "articulos/art-0005.0008.md",
+  "sha256": "5e43011a6de16590e83b9d5a35667adb1c911a1dcab317080dbcbfeef330fee1",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Requisitos para Conservar Registros",
+  "derogado": false
+ },
+ "5.9": {
+  "archivo": "articulos/art-0005.0009.md",
+  "sha256": "d1e64a40465b6634ef0dc0a86a3d8663e5f4f9cd689df2ba64b5727f4ad904c9",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Verificación de Origen",
+  "derogado": false
+ },
+ "5.10": {
+  "archivo": "articulos/art-0005.0010.md",
+  "sha256": "7418a14bf53cbde3b2f75e1f683d3247282a49cec5177f365ed0fe3b167bb870",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Determinaciones de Origen",
+  "derogado": false
+ },
+ "5.11": {
+  "archivo": "articulos/art-0005.0011.md",
+  "sha256": "a1e3d718fbb4eb46cf6b9934d811dc4171c48a029367603d965edfac8c11bc4c",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Devoluciones y Solicitudes de Trato Arancelario",
+  "derogado": false
+ },
+ "5.12": {
+  "archivo": "articulos/art-0005.0012.md",
+  "sha256": "c0eef23ef2ac91255fa9a2801636a25874c49703b03976358ab316bce36ceb36",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Confidencialidad",
+  "derogado": false
+ },
+ "5.13": {
+  "archivo": "articulos/art-0005.0013.md",
+  "sha256": "632368f7dc03e07d171fd2563f9b142a8f37290fb343309ee5ddf506fdfb55ff",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Sanciones",
+  "derogado": false
+ },
+ "5.14": {
+  "archivo": "articulos/art-0005.0014.md",
+  "sha256": "294e70c6ed5cbfe7d2d427274003a8e6b17276bf6057b8a50cc399f9c71ce751",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Resoluciones Anticipadas Relacionadas al Origen",
+  "derogado": false
+ },
+ "5.15": {
+  "archivo": "articulos/art-0005.0015.md",
+  "sha256": "befc4f9deb92328f9dcf876b53b51d80820f0a6378ef3d3ddae80df40dc17748",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Revisión e Impugnación",
+  "derogado": false
+ },
+ "5.16": {
+  "archivo": "articulos/art-0005.0016.md",
+  "sha256": "549504cba8d48bb09c7624ee0465d33b0515f797c7679b7940ddc8ecf2783657",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Reglamentaciones Uniformes",
+  "derogado": false
+ },
+ "5.17": {
+  "archivo": "articulos/art-0005.0017.md",
+  "sha256": "66faa98e33ab909979b4b5e749fec7d6947feafb5482eac74829e3165c2b0f44",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Notificación de Trato",
+  "derogado": false
+ },
+ "5.18": {
+  "archivo": "articulos/art-0005.0018.md",
+  "sha256": "23b36b02dec7420d2b11348b86cd4a93e445ad234be0cf75febde93831c57153",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Comité de Reglas de Origen y Procedimientos",
+  "derogado": false
+ },
+ "5.19": {
+  "archivo": "articulos/art-0005.0019.md",
+  "sha256": "6003127c2ff2e377244027294aa17a7e19c0273f828cee66e488a3d162a09360",
+  "ubicacion": "Capítulo 5 · Procedimientos de origen",
+  "titulo": "Subcomité de Verificación de Origen",
+  "derogado": false
+ },
+ "6.1": {
+  "archivo": "articulos/art-0006.0001.md",
+  "sha256": "a72df9cebe70e2e087a4b1c1d41eb4f7fcd170cf64742d9d7ca0d2628844c315",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Reglas de Origen y Asuntos Relacionados",
+  "derogado": false
+ },
+ "6.2": {
+  "archivo": "articulos/art-0006.0002.md",
+  "sha256": "d29919a0dd1e65998c4977f791e8b6af6d5d37c139cf8febec554ba290b96a88",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Mercancías Hechas a Mano, Folclóricas, Tradicionales",
+  "derogado": false
+ },
+ "6.3": {
+  "archivo": "articulos/art-0006.0003.md",
+  "sha256": "ff25706759a538f33283c23fcf695ed60ecb1a9f186c7ef324b57b640b1c4015",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Disposiciones Especiales",
+  "derogado": false
+ },
+ "6.4": {
+  "archivo": "articulos/art-0006.0004.md",
+  "sha256": "17ba5605302e164a9f777e4dbe73e868267cb85b95a5e240a9073df9d4345dba",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Revisión y Cambio de Reglas de Origen",
+  "derogado": false
+ },
+ "6.5": {
+  "archivo": "articulos/art-0006.0005.md",
+  "sha256": "b2ed7a063cb575a96b22417626cadf56db21fd4f62fb4306b44e72321d1b703d",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "6.6": {
+  "archivo": "articulos/art-0006.0006.md",
+  "sha256": "e59a04055e825c9a05494827e87042e9606153a7510df4df35581a270a1ff22f",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Verificación",
+  "derogado": false
+ },
+ "6.7": {
+  "archivo": "articulos/art-0006.0007.md",
+  "sha256": "14371fb9117ab19d33758968c5b33d889025731b2636b36e8e7330818af7634a",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Determinaciones",
+  "derogado": false
+ },
+ "6.8": {
+  "archivo": "articulos/art-0006.0008.md",
+  "sha256": "e2196c1516f370e5035d2a0cde6f2a522a0b53f27d93f3b9433b9093fcf3dad5",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Comité de Asuntos Comerciales sobre Textiles y Prendas",
+  "derogado": false
+ },
+ "6.9": {
+  "archivo": "articulos/art-0006.0009.md",
+  "sha256": "8876993ae7c64c4208b296aec063e0bfe461dae8d6a84f305eb509a9d90b141e",
+  "ubicacion": "Capítulo 6 · Mercancías textiles y prendas de vestir",
+  "titulo": "Confidencialidad",
+  "derogado": false
+ },
+ "7.1": {
+  "archivo": "articulos/art-0007.0001.md",
+  "sha256": "77e8859ff937d1f089ef7552245622da02abf344749f269f3db8f558574d0aac",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Facilitación del Comercio",
+  "derogado": false
+ },
+ "7.2": {
+  "archivo": "articulos/art-0007.0002.md",
+  "sha256": "d5bc454b44037a633508543e5e633a649484ea3a888ab4335bb6418235d0e3f0",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Publicación en Línea",
+  "derogado": false
+ },
+ "7.3": {
+  "archivo": "articulos/art-0007.0003.md",
+  "sha256": "dd7fe39f54f3a6eff114327711010cb4d63a77f8718ba4a623e9d09b08b8e9f2",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Comunicación con los Operadores Comerciales",
+  "derogado": false
+ },
+ "7.4": {
+  "archivo": "articulos/art-0007.0004.md",
+  "sha256": "b592fc1ee201208bdc9a1d4b021f1223ae24e47da9c3338c7675151fb1061937",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Servicios de Información",
+  "derogado": false
+ },
+ "7.5": {
+  "archivo": "articulos/art-0007.0005.md",
+  "sha256": "2a8edb5cf11a8772de565ce41b849bc4b36f719cda4e0f248b871031fca362c2",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Resoluciones Anticipadas",
+  "derogado": false
+ },
+ "7.6": {
+  "archivo": "articulos/art-0007.0006.md",
+  "sha256": "45e5e2acc8ee0bef6fb25d5b43c2402adf8b0be3033f38a1be7b37f5132f7cc9",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Asesoría o Información sobre Devolución de Aranceles o",
+  "derogado": false
+ },
+ "7.7": {
+  "archivo": "articulos/art-0007.0007.md",
+  "sha256": "667937f6fed1bd60f493e1c08ab42ab7844fa515164595a126a4f1c1c8434c5e",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Despacho Aduanero de las Mercancías",
+  "derogado": false
+ },
+ "7.8": {
+  "archivo": "articulos/art-0007.0008.md",
+  "sha256": "bdeac1355cfe1210b472edb5228fc28fcb2cd688025c34cf03ec41df687d1732",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Envíos de Entrega Rápida",
+  "derogado": false
+ },
+ "7.9": {
+  "archivo": "articulos/art-0007.0009.md",
+  "sha256": "92f63d36fced49e425882400e2b39c4c5871e67fe47dc5151c1ec2af4c7b4aec",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Uso de Tecnología de la Información",
+  "derogado": false
+ },
+ "7.10": {
+  "archivo": "articulos/art-0007.0010.md",
+  "sha256": "efcdd3165a545834c9e6f57bd3f580a31ebba95df5e65b1d9cec5f79bc703f70",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Ventanilla Única",
+  "derogado": false
+ },
+ "7.11": {
+  "archivo": "articulos/art-0007.0011.md",
+  "sha256": "b68f2eaa78730aafaa93fd358cd4eb2a932eb4dac917d309c933c74f81d50458",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Transparencia, Predictibilidad y Consistencia en los",
+  "derogado": false
+ },
+ "7.12": {
+  "archivo": "articulos/art-0007.0012.md",
+  "sha256": "a64e48da4480549364e06aa18758bf521bffcdc1e9bab28af99c23566341e72f",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Gestión de Riesgos",
+  "derogado": false
+ },
+ "7.13": {
+  "archivo": "articulos/art-0007.0013.md",
+  "sha256": "e7f50f4f623087e12b3d70f7c9bce13d066c505583e7b8d9a5874f748eeb7391",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Auditoría Posterior al Despacho Aduanero",
+  "derogado": false
+ },
+ "7.14": {
+  "archivo": "articulos/art-0007.0014.md",
+  "sha256": "129caf19fa79329ad13c82ee42334e3ec8b1971d37dd902183892b2b361ea223",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Operador Económico Autorizado – OEA",
+  "derogado": false
+ },
+ "7.15": {
+  "archivo": "articulos/art-0007.0015.md",
+  "sha256": "a026dddd8d699b805f7c6e183185b30ccb7a5121bbce50928ddb08d0fe87ec36",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Revisión e Impugnación de las Determinaciones",
+  "derogado": false
+ },
+ "7.16": {
+  "archivo": "articulos/art-0007.0016.md",
+  "sha256": "eec128e2b597f58b0b9df8010785458795977c4efab6c3d181260201ff01ce20",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Orientación Administrativa",
+  "derogado": false
+ },
+ "7.17": {
+  "archivo": "articulos/art-0007.0017.md",
+  "sha256": "a23a51ebc745f11ca0e21bb00e60cafe527b9a9e13f188addef1efa86a64b3f0",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Tránsito",
+  "derogado": false
+ },
+ "7.18": {
+  "archivo": "articulos/art-0007.0018.md",
+  "sha256": "ec453e6cf1eca6f8c380f17ba1185c8e2fbbe01785fa873fc6ffb26572090126",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Sanciones",
+  "derogado": false
+ },
+ "7.19": {
+  "archivo": "articulos/art-0007.0019.md",
+  "sha256": "65138f8c519ba9e6faa55b8e720e1f04f402d20b9005580662124e718659670c",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Normas de Conducta",
+  "derogado": false
+ },
+ "7.20": {
+  "archivo": "articulos/art-0007.0020.md",
+  "sha256": "b9fce48614e2d3a2779a3cd585d01492571b5ece814505e5765b560195cd70e9",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Agentes Aduanales",
+  "derogado": false
+ },
+ "7.21": {
+  "archivo": "articulos/art-0007.0021.md",
+  "sha256": "d681572bc5b11a55306a057016239b7e657ee8f27c3af92fa1ed9310de036d13",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Inspecciones Fronterizas",
+  "derogado": false
+ },
+ "7.22": {
+  "archivo": "articulos/art-0007.0022.md",
+  "sha256": "463ad16cbba87b4b4ecf927e81cd366e98bc074a94e93fee4f42c926f3903abf",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Protección de la Información de los Operadores",
+  "derogado": false
+ },
+ "7.23": {
+  "archivo": "articulos/art-0007.0023.md",
+  "sha256": "f66e6772aaac59e1cec28ac9b92ab818815a3c53d5cb9a71c91f2e2f9fc6a2d5",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Iniciativas Aduaneras para la Facilitación del Comercio",
+  "derogado": false
+ },
+ "7.24": {
+  "archivo": "articulos/art-0007.0024.md",
+  "sha256": "ec6793f7134007702a8ddb7a2a394150fdc26b059ae7e4249d158423474b7d7f",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Comité de Facilitación del Comercio",
+  "derogado": false
+ },
+ "7.25": {
+  "archivo": "articulos/art-0007.0025.md",
+  "sha256": "7ccab9bc26c78ba06834af06fc90219c1edaddf4c97cc4878f18d43a4555c1ed",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Cooperación Regional y Bilateral en materia de",
+  "derogado": false
+ },
+ "7.26": {
+  "archivo": "articulos/art-0007.0026.md",
+  "sha256": "2199ecf0e06035ab643ff5279ee41caf7b8432b03e099aabd926d3467d243e39",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Intercambio de Información Confidencial Específica",
+  "derogado": false
+ },
+ "7.27": {
+  "archivo": "articulos/art-0007.0027.md",
+  "sha256": "c4b7349b4dbe1e54d5c9afd3ba76824110bf7f8a99739c1d2d1a7f10f6deacf6",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Solicitudes de Verificación de Cumplimiento Aduanero",
+  "derogado": false
+ },
+ "7.28": {
+  "archivo": "articulos/art-0007.0028.md",
+  "sha256": "9559bbbb388cd27e87628c1d6921451c671ad148ae1fd0cf433af4fbdf3c5e99",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Confidencialidad entre las Partes",
+  "derogado": false
+ },
+ "7.29": {
+  "archivo": "articulos/art-0007.0029.md",
+  "sha256": "d09017e98d93cbfed65dd7a8db925bdb5a7ce3ec965730fab21afaffccf8cbf3",
+  "ubicacion": "Capítulo 7 · Administración aduanera y facilitación del comercio",
+  "titulo": "Subcomité de Aplicación de la Legislación Aduanera",
+  "derogado": false
+ },
+ "8.1": {
+  "archivo": "articulos/art-0008.0001.md",
+  "sha256": "4b1a88023b8bc9004381c006bee93d917ae1be90b952928dd4d4b3b930f0f528",
+  "ubicacion": "Capítulo 8 · Reconocimiento de la propiedad directa, inalienable e imprescriptible del estado mexicano sobre hidrocarburos",
+  "titulo": "Reconocimiento del Dominio Directo y la Propiedad",
+  "derogado": false
+ },
+ "9.1": {
+  "archivo": "articulos/art-0009.0001.md",
+  "sha256": "4b67e7551975cd9055ead3d837e6fa2986400d0713ec0830576f901119359fcc",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "9.2": {
+  "archivo": "articulos/art-0009.0002.md",
+  "sha256": "3790d010516ff62c81043986729cc66c149100f0e217471c82f58dffed0ac9a7",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "9.3": {
+  "archivo": "articulos/art-0009.0003.md",
+  "sha256": "1c031136e1c319129b2f5c51480628219f69f50989a5253f485d13641f64d25c",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Objetivos",
+  "derogado": false
+ },
+ "9.4": {
+  "archivo": "articulos/art-0009.0004.md",
+  "sha256": "47eb339c1317f5111a75f56215e8fef2908c8ebbab03a204a0fd5173745b803a",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Disposiciones Generales",
+  "derogado": false
+ },
+ "9.5": {
+  "archivo": "articulos/art-0009.0005.md",
+  "sha256": "1561bb45670cbf60a300487895236211a59303a2812e915377533724c4eb95f5",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Autoridades Competentes y Puntos de Contacto",
+  "derogado": false
+ },
+ "9.6": {
+  "archivo": "articulos/art-0009.0006.md",
+  "sha256": "705767f90be43b51c621dda8ccd077678eeec4652633472aae0e0d7b5814ef1e",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Ciencia y Análisis de Riesgo",
+  "derogado": false
+ },
+ "9.7": {
+  "archivo": "articulos/art-0009.0007.md",
+  "sha256": "d11425b774cff9bec93e3d05f20c04281346bd8b8bfd10ecc21fb3a8df99ea02",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Mejoramiento de la Compatibilidad de las Medidas",
+  "derogado": false
+ },
+ "9.8": {
+  "archivo": "articulos/art-0009.0008.md",
+  "sha256": "5be879c6a7ed4689cce91a5d6492687028e8f32bd372fe107f5691ad50386bf6",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Adaptación a las Condiciones Regionales, con Inclusión",
+  "derogado": false
+ },
+ "9.9": {
+  "archivo": "articulos/art-0009.0009.md",
+  "sha256": "36aae79f3af2df8fdf42d94159c4eacf684d0153bcc49b632878a2f7f4b3ee98",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Equivalencia",
+  "derogado": false
+ },
+ "9.10": {
+  "archivo": "articulos/art-0009.0010.md",
+  "sha256": "68b374969351c8ccc8d8c751284a55a43eda4c03fff9c06022090b06fee6bb11",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Auditorías",
+  "derogado": false
+ },
+ "9.11": {
+  "archivo": "articulos/art-0009.0011.md",
+  "sha256": "5cf75a315818b269e429ce9f1a8b3a52c669e0ebc90412bc0015286581860cd6",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Revisiones a la Importación",
+  "derogado": false
+ },
+ "9.12": {
+  "archivo": "articulos/art-0009.0012.md",
+  "sha256": "816d6f1104e96677e98a8956236f445b8f5281fd8e3a2a765e13ad68fd331abe",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Certificación",
+  "derogado": false
+ },
+ "9.13": {
+  "archivo": "articulos/art-0009.0013.md",
+  "sha256": "314e3b97ae95024689f68fa0e9fac8c2a525ad70facc1eef4b7d340e5e43b9c2",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Transparencia",
+  "derogado": false
+ },
+ "9.14": {
+  "archivo": "articulos/art-0009.0014.md",
+  "sha256": "7cbc5d38dbf87e28db5fd4afe523035c8bc90c98237af75f10ebc5e5e95f3d1f",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Medidas de Emergencia",
+  "derogado": false
+ },
+ "9.15": {
+  "archivo": "articulos/art-0009.0015.md",
+  "sha256": "20aefa98c0d936fb1aaf35d0e0d2e87eb47b951ffacf16d6c35771dfc3467f4f",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Intercambio de Información",
+  "derogado": false
+ },
+ "9.16": {
+  "archivo": "articulos/art-0009.0016.md",
+  "sha256": "dc1aefe47da48f716220a73a99631adf874dc8e57830e23f2ba63b6fc3a63f6f",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "9.17": {
+  "archivo": "articulos/art-0009.0017.md",
+  "sha256": "17e029b6ba65650b4c9047e213982d8910a57e4e9891683f8e072f5fdf7d6f33",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Comité de Medidas Sanitarias y Fitosanitarias",
+  "derogado": false
+ },
+ "9.18": {
+  "archivo": "articulos/art-0009.0018.md",
+  "sha256": "236383f6c6897f40a51e54ca31970abe5640a823b9325c03038d8644ca19c59c",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Grupos de Trabajo Técnico",
+  "derogado": false
+ },
+ "9.19": {
+  "archivo": "articulos/art-0009.0019.md",
+  "sha256": "c6395552bc8e8d2fd4a5e4eb7c51ca09ada05e371adacaca0f901c2b11e6d80b",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Consultas Técnicas",
+  "derogado": false
+ },
+ "9.20": {
+  "archivo": "articulos/art-0009.0020.md",
+  "sha256": "7f425181b5b10ebc995053832cc1f0bfd981aa1cebc796f724d743df97213f1e",
+  "ubicacion": "Capítulo 9 · Medidas sanitarias y fitosanitarias",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "10.1": {
+  "archivo": "articulos/art-0010.0001.md",
+  "sha256": "def68cdb4af2da763ba4c3a3cd374934ee03a8f12a1f0569301fbd41e38f23b3",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "10.2": {
+  "archivo": "articulos/art-0010.0002.md",
+  "sha256": "8550689ab9e65cb580ee7f97ca671532f2290dabd0b93a5d47dee2ab336b66f2",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Derechos y Obligaciones",
+  "derogado": false
+ },
+ "10.3": {
+  "archivo": "articulos/art-0010.0003.md",
+  "sha256": "425b2b1f1ce84b808877890cb6e40d17f06d6ec40206a6027ecc78045e729fc5",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Administración de los procedimientos relativos a",
+  "derogado": false
+ },
+ "10.4": {
+  "archivo": "articulos/art-0010.0004.md",
+  "sha256": "f8289f4f5044a1be36f63a9363431c53d3e91d8494a1cb82a4d2ff59bb0a9b24",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "10.5": {
+  "archivo": "articulos/art-0010.0005.md",
+  "sha256": "47110f4c271a4c898c3e9e7d05cade358289763a6571b72318f89e38bb361ab2",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Derechos y Obligaciones",
+  "derogado": false
+ },
+ "10.6": {
+  "archivo": "articulos/art-0010.0006.md",
+  "sha256": "5dd86a51c14efd371d0856468ce2f0742a8fe9eb3417a2f52f2eb091a84321db",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Consideraciones Generales",
+  "derogado": false
+ },
+ "10.7": {
+  "archivo": "articulos/art-0010.0007.md",
+  "sha256": "d75544be908b3ef092eb07bd53c89f153abaf849df62ffd3f068a5b59fc065d9",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Cooperación para Prevenir la Evasión de Derechos",
+  "derogado": false
+ },
+ "10.8": {
+  "archivo": "articulos/art-0010.0008.md",
+  "sha256": "878e5c3b7a41ee715a4f4e098e4256f66c3dcf2af0c9f7d50a20cd9a827997ca",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "10.9": {
+  "archivo": "articulos/art-0010.0009.md",
+  "sha256": "5a7896ed8bb1e4cc9e78a6fd76d65678a7b7035a732f9b3f809f4e2e10f9ebba",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Disposiciones Generales",
+  "derogado": false
+ },
+ "10.10": {
+  "archivo": "articulos/art-0010.0010.md",
+  "sha256": "8991a0cd6060283dc9a6e2b5f08b355cd388de1726199aa955546b8ff19d61a4",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Vigencia de las Disposiciones Jurídicas Internas en",
+  "derogado": false
+ },
+ "10.11": {
+  "archivo": "articulos/art-0010.0011.md",
+  "sha256": "eaed814952f4930c74727aa78352021bd0d2197cb34209ea1df7ad97a7071980",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Revisión de las Reformas Legislativas",
+  "derogado": false
+ },
+ "10.12": {
+  "archivo": "articulos/art-0010.0012.md",
+  "sha256": "e5a7b8e3a1b286af62263ba9dc64cfbb84dd23962eee161f534b388497c29591",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Revisión de Resoluciones Definitivas sobre Derechos",
+  "derogado": false
+ },
+ "10.13": {
+  "archivo": "articulos/art-0010.0013.md",
+  "sha256": "271e85eb5162e3212df381e1db026d47c27dcdd3ea69df214c1781f2a0e32965",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Salvaguarda del Sistema de Revisión ante el Panel",
+  "derogado": false
+ },
+ "10.14": {
+  "archivo": "articulos/art-0010.0014.md",
+  "sha256": "abd70b6e7ca613957f06d3adbb05ddf749f80c35b09e78eb3415f8ac04b5b934",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Aplicación en lo Futuro",
+  "derogado": false
+ },
+ "10.15": {
+  "archivo": "articulos/art-0010.0015.md",
+  "sha256": "474b6c903209fd46fcb401a9304a659d55b51de7b4edf4cc21435fd5484dac6d",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Consultas",
+  "derogado": false
+ },
+ "10.16": {
+  "archivo": "articulos/art-0010.0016.md",
+  "sha256": "3ce2c1828dcd21737b8e0c321117c8ddcdd24c889fab196c740c82d6fbdbf197",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Disposiciones Especiales para el Secretariado",
+  "derogado": false
+ },
+ "10.17": {
+  "archivo": "articulos/art-0010.0017.md",
+  "sha256": "57e02e42778491549d0a91146cc0c598e37127dfc84d46a55de267b5ec9697a0",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Código de Conducta",
+  "derogado": false
+ },
+ "10.18": {
+  "archivo": "articulos/art-0010.0018.md",
+  "sha256": "9991eb4d077ae6cff501c6a4af83fd4f33bcf7d915c672c4012387fcbbd2924f",
+  "ubicacion": "Capítulo 10 · Remedios comerciales",
+  "titulo": "Varios",
+  "derogado": false
+ },
+ "11.1": {
+  "archivo": "articulos/art-0011.0001.md",
+  "sha256": "3cfcffe2c25c77c72f258711e080132a9614778440ea5f9ec280897068d83f27",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "11.2": {
+  "archivo": "articulos/art-0011.0002.md",
+  "sha256": "efd7b84bf15948cd9bc0fd2cc75a84b817f50051556cf266ccb3bca0671cdc3c",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "11.3": {
+  "archivo": "articulos/art-0011.0003.md",
+  "sha256": "ca1d49f18ad15e9cc2f49e5a815fb12d3d86691f8ec989970a5aa03d09078af5",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Incorporación del Acuerdo OTC",
+  "derogado": false
+ },
+ "11.4": {
+  "archivo": "articulos/art-0011.0004.md",
+  "sha256": "da1d5634436e2301563953222f8bd29c51fddbe223eca9170888d0f180d52f10",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Normas, Guías y Recomendaciones Internacionales",
+  "derogado": false
+ },
+ "11.5": {
+  "archivo": "articulos/art-0011.0005.md",
+  "sha256": "313b09322dfb69625675972d8dbd7ddcfe958c9647af0a59a33c1b810d71847b",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Reglamentos Técnicos",
+  "derogado": false
+ },
+ "11.6": {
+  "archivo": "articulos/art-0011.0006.md",
+  "sha256": "3e03415ad79cd5e80aba4b5cd2fecba2193ea56e37c469a81ebc8b28eefc57b1",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Evaluación de la Conformidad",
+  "derogado": false
+ },
+ "11.7": {
+  "archivo": "articulos/art-0011.0007.md",
+  "sha256": "6509c9952b04d733a2272f3dacff432b9015ae2bf776a8ed018bc6544d56f269",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Transparencia",
+  "derogado": false
+ },
+ "11.8": {
+  "archivo": "articulos/art-0011.0008.md",
+  "sha256": "5cb386f0a4ec774e50720b7bdd554bdd7f6764834d8c73c748d902d2dccc9c0d",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Plazo de Cumplimiento para los Reglamentos Técnicos y",
+  "derogado": false
+ },
+ "11.9": {
+  "archivo": "articulos/art-0011.0009.md",
+  "sha256": "9c31df84390b80019892a67f1e7fe47721d3d8a6e954a7e06ccaf1dedb4dabb2",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Cooperación y Facilitación del Comercio",
+  "derogado": false
+ },
+ "11.10": {
+  "archivo": "articulos/art-0011.0010.md",
+  "sha256": "7c833c84903c9dcfee92a746b644c002476c6af3de120f32caccecaf670e253d",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Intercambio de Información y Discusiones Técnicas",
+  "derogado": false
+ },
+ "11.11": {
+  "archivo": "articulos/art-0011.0011.md",
+  "sha256": "63f01f2fddee5493be1775a591b22432ad2aa0b9a33f275f253f95eb21d131b8",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Comité de Obstáculos Técnicos al Comercio",
+  "derogado": false
+ },
+ "11.12": {
+  "archivo": "articulos/art-0011.0012.md",
+  "sha256": "a1ee82d224a48d9fc8451dc288ac3a274419abccb31c2bafb0f543944ac79df3",
+  "ubicacion": "Capítulo 11 · Obstáculos técnicos al comercio",
+  "titulo": "Puntos de Contacto",
+  "derogado": false
+ },
+ "12.1": {
+  "archivo": "articulos/art-0012.0001.md",
+  "sha256": "6d7694f61749ee172bafe115cad603f1475188a1e195c6dd305b07b622eacad5",
+  "ubicacion": "Capítulo 12 · Anexos sectoriales",
+  "titulo": "Anexos Sectoriales",
+  "derogado": false
+ },
+ "13.1": {
+  "archivo": "articulos/art-0013.0001.md",
+  "sha256": "f6c7f24ec1fe337c2c332c989c17c2795ac7d869fd4870a6523bc8e62a9d2d44",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Definiciones",
+  "derogado": false
+ },
+ "13.2": {
+  "archivo": "articulos/art-0013.0002.md",
+  "sha256": "a1b8a5cdfca80acc1663e63dea74292a75e0b439dc648f0708769bd7f33bc680",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "13.3": {
+  "archivo": "articulos/art-0013.0003.md",
+  "sha256": "c887ef75872b533611b0b34b3c6b102ff408ee2d839afcfedb5eb60dd47cef29",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Excepciones",
+  "derogado": false
+ },
+ "13.4": {
+  "archivo": "articulos/art-0013.0004.md",
+  "sha256": "3b668697e7e2b7b8066e97b54290f99cef6895ac272bf4e83ce3a4ce4d66267b",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Principios Generales",
+  "derogado": false
+ },
+ "13.5": {
+  "archivo": "articulos/art-0013.0005.md",
+  "sha256": "3d7e50d8ceda59fe0c6e4f7bc474f1fed44643a731082bb6451f8713a9fbda4b",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Publicación de la Información de la Contratación",
+  "derogado": false
+ },
+ "13.6": {
+  "archivo": "articulos/art-0013.0006.md",
+  "sha256": "e92b0198bd8027ddb6edd573db9fa26116b2532ad4775d952ca87d77b4519f31",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Avisos de Contratación Prevista",
+  "derogado": false
+ },
+ "13.7": {
+  "archivo": "articulos/art-0013.0007.md",
+  "sha256": "744a221ae513731fdefab98d7d093ac855f1205c530efe9003e6ce3a71e119b4",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Condiciones de Participación",
+  "derogado": false
+ },
+ "13.8": {
+  "archivo": "articulos/art-0013.0008.md",
+  "sha256": "a49ffc7842f0d120020afc93c2c0b5b0ad11090a034ddd111664d5f4ca823ac6",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Calificación de Proveedores",
+  "derogado": false
+ },
+ "13.9": {
+  "archivo": "articulos/art-0013.0009.md",
+  "sha256": "b552f17b7c3291a136425b23087c5c4f41b1e462b2d5490a26cd796101abc3e7",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Licitación Restringida",
+  "derogado": false
+ },
+ "13.10": {
+  "archivo": "articulos/art-0013.0010.md",
+  "sha256": "bf597391736bafdc6346d82601a299e1c552ca9877686343a63d80002911b0f2",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Negociaciones",
+  "derogado": false
+ },
+ "13.11": {
+  "archivo": "articulos/art-0013.0011.md",
+  "sha256": "ff5ec204dce916b141d4480ba9abbbb949671e4b2a72e7bd29a608cd58d34913",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Especificaciones Técnicas",
+  "derogado": false
+ },
+ "13.12": {
+  "archivo": "articulos/art-0013.0012.md",
+  "sha256": "54ef49185e66914f8e9255867910fefb13cc5bd7345503da80e0e70350bb7915",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Bases de Licitación",
+  "derogado": false
+ },
+ "13.13": {
+  "archivo": "articulos/art-0013.0013.md",
+  "sha256": "61caae8f324c9c39a8583a3f93a177ebfc80728e8c48b4bc5bdfcd06bf78ded9",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Plazos",
+  "derogado": false
+ },
+ "13.14": {
+  "archivo": "articulos/art-0013.0014.md",
+  "sha256": "06e5bacfff7fe714c9b7148fff91b892a492ed6abf89cb3af503e3ffd25703a5",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Tratamiento de las Ofertas y Adjudicación de Contratos",
+  "derogado": false
+ },
+ "13.15": {
+  "archivo": "articulos/art-0013.0015.md",
+  "sha256": "470a15d6fb19322eda1d1e6524939790efb6148bb18bc3c2122171437cd522a0",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Transparencia e Información Posterior a la Adjudicación",
+  "derogado": false
+ },
+ "13.16": {
+  "archivo": "articulos/art-0013.0016.md",
+  "sha256": "d36604f2281854d527d213c069c16400b2ae7992873f7eef83ac706b710c787b",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Divulgación de Información",
+  "derogado": false
+ },
+ "13.17": {
+  "archivo": "articulos/art-0013.0017.md",
+  "sha256": "0dd6f755458f7185bc2eb6799a4369aa3509373592751c4771890aa4916b4a03",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Garantía de la Integridad de las Prácticas de",
+  "derogado": false
+ },
+ "13.18": {
+  "archivo": "articulos/art-0013.0018.md",
+  "sha256": "739f5040dbeacea060aa9ba0cdc57e71ae6b359bc31463d73f018cb2f4e05730",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Revisión Interna",
+  "derogado": false
+ },
+ "13.19": {
+  "archivo": "articulos/art-0013.0019.md",
+  "sha256": "2d86e367406af5f8b76c70f68a4741000b87ac790c948fc7a9a42a5504e46279",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Modificaciones y Rectificaciones al Anexo",
+  "derogado": false
+ },
+ "13.20": {
+  "archivo": "articulos/art-0013.0020.md",
+  "sha256": "833a09259bde503b56d426d5c167da8fc3a8f2b6c002d9879f3a5cb71974b735",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Facilitación de la Participación de PYMEs",
+  "derogado": false
+ },
+ "13.21": {
+  "archivo": "articulos/art-0013.0021.md",
+  "sha256": "f3e11b2c716ca15c14f938c25dda6dea921856dd699c25790c8d3d960165eb64",
+  "ubicacion": "Capítulo 13 · Contratación pública",
+  "titulo": "Comité de Contratación Pública",
+  "derogado": false
+ },
+ "14.1": {
+  "archivo": "articulos/art-0014.0001.md",
+  "sha256": "a861a5d65ca15ff7fdf10c71157238d447889a1bdd80c79427e89cc8bbfaba6c",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "14.2": {
+  "archivo": "articulos/art-0014.0002.md",
+  "sha256": "278a467ad7ec4306b84c3af0110289585b9cc8cf324355502fb4b8fa671e631d",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "14.3": {
+  "archivo": "articulos/art-0014.0003.md",
+  "sha256": "a8378a26af8126d59d136cfdd1e9dd5e1225b7b2e1164732147efc701f223365",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Relación con Otros Capítulos",
+  "derogado": false
+ },
+ "14.4": {
+  "archivo": "articulos/art-0014.0004.md",
+  "sha256": "111091c5c2aea9569a017c2dfa6ad85aa2b8244d12509f62e4553940f09d512f",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Trato Nacional",
+  "derogado": false
+ },
+ "14.5": {
+  "archivo": "articulos/art-0014.0005.md",
+  "sha256": "d47b43e65f16e63f324acd6efad62eccf4b85e805453a9583544c5ef7751007c",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Trato de Nación Más Favorecida",
+  "derogado": false
+ },
+ "14.6": {
+  "archivo": "articulos/art-0014.0006.md",
+  "sha256": "741ce9aae483fc32757bf6721beff293faeaa436886cd9416d657eb6c2ec936d",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Nivel Mínimo de Trato 6",
+  "derogado": false
+ },
+ "14.7": {
+  "archivo": "articulos/art-0014.0007.md",
+  "sha256": "052f0b0d3015c83b956ba3cfff704297403150c810910bd066c840007d2d1d0f",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Trato en Caso de Conﬂicto Armado o Contienda Civil",
+  "derogado": false
+ },
+ "14.8": {
+  "archivo": "articulos/art-0014.0008.md",
+  "sha256": "4601ebd05cebb03fd90fe01f3da192eb70f48bdeb9beea43c9747b950507861f",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Expropiación y Compensación",
+  "derogado": false
+ },
+ "14.9": {
+  "archivo": "articulos/art-0014.0009.md",
+  "sha256": "a03096c4d7c32ba951f19c0e88bee8c138a5fadaa3bee0a6e1a3b23b26462f20",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Transferencias",
+  "derogado": false
+ },
+ "14.10": {
+  "archivo": "articulos/art-0014.0010.md",
+  "sha256": "863f53f5d951cabe6cc815d2ea78829ae1783d0942b743612c62113ed1f134f7",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Requisitos de Desempeño",
+  "derogado": false
+ },
+ "14.11": {
+  "archivo": "articulos/art-0014.0011.md",
+  "sha256": "37ed0afa520314a880041bf40ca2ee8a0668151141fe497bec72f5252a8e662b",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Altos Ejecutivos y Consejos de Administración",
+  "derogado": false
+ },
+ "14.12": {
+  "archivo": "articulos/art-0014.0012.md",
+  "sha256": "41cce490d4a7c1d66011401cd73d5943414ef9fda90fe8cbd5b3fa9a5c47be76",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Medidas Disconformes",
+  "derogado": false
+ },
+ "14.13": {
+  "archivo": "articulos/art-0014.0013.md",
+  "sha256": "cfc6f01d6a7a6b1e5ef8c8d6943285b1a19c2e7172791d47cad248500eca4028",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Formalidades Especiales y Requisitos de Información",
+  "derogado": false
+ },
+ "14.14": {
+  "archivo": "articulos/art-0014.0014.md",
+  "sha256": "ac314fddd62f06386162d7e5cea714f73014402b156c65a93cc0a9e41c6967b9",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Denegación de Beneﬁcios",
+  "derogado": false
+ },
+ "14.15": {
+  "archivo": "articulos/art-0014.0015.md",
+  "sha256": "50bc81bd88a4e8fdbcb11075dbd4fbbb4bd4aa1317dab294bc8c9d10c7bd4f85",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Subrogación",
+  "derogado": false
+ },
+ "14.16": {
+  "archivo": "articulos/art-0014.0016.md",
+  "sha256": "5de8b1a801b56d305732c6211e15d29eee8b4161386d2e87e068a54e5472491d",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Inversión y Objetivos Ambientales, Salud, Seguridad y",
+  "derogado": false
+ },
+ "14.17": {
+  "archivo": "articulos/art-0014.0017.md",
+  "sha256": "2f3805f76b1fe89e99a05e17a4fd6080fb301f940695e7502e74e40c21ece508",
+  "ubicacion": "Capítulo 14 · Inversión",
+  "titulo": "Responsabilidad Social Corporativa",
+  "derogado": false
+ },
+ "15.1": {
+  "archivo": "articulos/art-0015.0001.md",
+  "sha256": "58be9a2c6e03fdf35f35a452b82795504dac3bedef35f458e374ffa151de643e",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "15.2": {
+  "archivo": "articulos/art-0015.0002.md",
+  "sha256": "e64fb229f38dfa7b0db3d0100ec8953605b979098598136837d501cf72bd2340",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "15.3": {
+  "archivo": "articulos/art-0015.0003.md",
+  "sha256": "265a859e83063da618697aafdcb277dc0dbf311706673844d833bc2696647623",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Trato Nacional",
+  "derogado": false
+ },
+ "15.4": {
+  "archivo": "articulos/art-0015.0004.md",
+  "sha256": "6bf8f8ccf6c0b19e559b6b19b6ad66f6753dbd6334e0b9458c558af3b24bfa53",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Trato de Nación Más Favorecida",
+  "derogado": false
+ },
+ "15.5": {
+  "archivo": "articulos/art-0015.0005.md",
+  "sha256": "b265ebecc8c69bc9ad3a619a35c408cea755e08dd8606f4d47704bc07f32d491",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Acceso a los Mercados",
+  "derogado": false
+ },
+ "15.6": {
+  "archivo": "articulos/art-0015.0006.md",
+  "sha256": "3b53ea5a30d79eea624dabdc4ca2f0a20637f6038a32d28b998393af28d11225",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Presencia Local",
+  "derogado": false
+ },
+ "15.7": {
+  "archivo": "articulos/art-0015.0007.md",
+  "sha256": "2aebf5f47ba2a7dc5241baba1adb37da74ebfbebc2918708c22321412e11e41a",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Medidas Disconformes",
+  "derogado": false
+ },
+ "15.8": {
+  "archivo": "articulos/art-0015.0008.md",
+  "sha256": "387603afbc8a8b07c69ddc84dd88536dcd5321e41452dbbac8d0279661aad6b9",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Desarrollo y Administración de Medidas",
+  "derogado": false
+ },
+ "15.9": {
+  "archivo": "articulos/art-0015.0009.md",
+  "sha256": "a19da2097f01a0f97997dbd2015a1a029037b6c8825ff487fea625c3576b6d05",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Reconocimiento",
+  "derogado": false
+ },
+ "15.10": {
+  "archivo": "articulos/art-0015.0010.md",
+  "sha256": "98b649295879e6627eef4ea7960b3e3bb91186079414be47a994e5cc80fd7cb5",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Pequeñas y Medianas Empresas",
+  "derogado": false
+ },
+ "15.11": {
+  "archivo": "articulos/art-0015.0011.md",
+  "sha256": "0a459023ad73fac4cf8dcf95d57ffc57d35ffea20bf25318e4d59e03c45643a3",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Denegación de Beneﬁcios",
+  "derogado": false
+ },
+ "15.12": {
+  "archivo": "articulos/art-0015.0012.md",
+  "sha256": "02aa64bcac757fc48c9b09a701a7a48057e20744acdd191d2eb0abfa7e0fc746",
+  "ubicacion": "Capítulo 15 · Comercio transfronterizo de servicios",
+  "titulo": "Pagos y Transferencias",
+  "derogado": false
+ },
+ "16.1": {
+  "archivo": "articulos/art-0016.0001.md",
+  "sha256": "04e3a75074e75ecb3e3a735d7dc24607dc62aa17bbf80c90328daa1f2db50e31",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "16.2": {
+  "archivo": "articulos/art-0016.0002.md",
+  "sha256": "3c6cd4933c9140933c4ffd63a6e6271b716c2dc856c01db8323842b69f8430eb",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "16.3": {
+  "archivo": "articulos/art-0016.0003.md",
+  "sha256": "c323ffb94298cd78cf2a4e08cf1f6e5b1a4bfb5515a328fd4135ca34af1c5452",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Obligaciones Generales",
+  "derogado": false
+ },
+ "16.4": {
+  "archivo": "articulos/art-0016.0004.md",
+  "sha256": "ff503dfc0c078205913704d9c88dc885996f97670de02f9608b317ecb93713e2",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Autorización de Entrada Temporal",
+  "derogado": false
+ },
+ "16.5": {
+  "archivo": "articulos/art-0016.0005.md",
+  "sha256": "1389bc4c10b4ac08177358b6b234a541767e245a37f1d193c28af05b61760fd9",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Suministro de Información",
+  "derogado": false
+ },
+ "16.6": {
+  "archivo": "articulos/art-0016.0006.md",
+  "sha256": "ba1bca3a56af3e1537bbd9fcaa203d8e2949e74e56bbd3402292f3f207ffcfc8",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Grupo de Trabajo de Entrada Temporal",
+  "derogado": false
+ },
+ "16.7": {
+  "archivo": "articulos/art-0016.0007.md",
+  "sha256": "2e003796c9fb9c0050688d71675583d71aa58699dd620f4b4dec3dfbc915062f",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "16.8": {
+  "archivo": "articulos/art-0016.0008.md",
+  "sha256": "18654ff869e8be64222a780b7f007f0ae63d53b4622f31ff09411681f5deff4e",
+  "ubicacion": "Capítulo 16 · Entrada temporal de personas de negocios",
+  "titulo": "Relación con Otros Capítulos",
+  "derogado": false
+ },
+ "17.1": {
+  "archivo": "articulos/art-0017.0001.md",
+  "sha256": "69bf5d555a5990fd396d94f76dde460cdf651ae138e8e96b84174ee4f5cc00e0",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "17.2": {
+  "archivo": "articulos/art-0017.0002.md",
+  "sha256": "f6e720b3617e0fc555ddc035fa60da9ada60953484abeeb782faff1303f5de19",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "17.3": {
+  "archivo": "articulos/art-0017.0003.md",
+  "sha256": "8ccf04f7fcf3abb5a22fa55f79ab2cf0a72cc18304b61d7513d51e3093e38dbf",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Trato Nacional",
+  "derogado": false
+ },
+ "17.4": {
+  "archivo": "articulos/art-0017.0004.md",
+  "sha256": "60371956ed1280f9db3c2dcb952c82a9be568d8c0c31ec752c4c673a322b8cca",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Trato de Nación Más Favorecida",
+  "derogado": false
+ },
+ "17.5": {
+  "archivo": "articulos/art-0017.0005.md",
+  "sha256": "27d0aca6dad1f8e9836266a936ae687db34e93f4e48c980dd8ccb84bf045b34e",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Acceso a Mercados",
+  "derogado": false
+ },
+ "17.6": {
+  "archivo": "articulos/art-0017.0006.md",
+  "sha256": "0e43f2486c69aec8293932ecea9f45f0d47cc2f856a1d10d7b26b211c07da9e6",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Consolidación del Comercio Transfronterizo",
+  "derogado": false
+ },
+ "17.7": {
+  "archivo": "articulos/art-0017.0007.md",
+  "sha256": "430b9120d79e84b7655b62ae4370023bb39da50e17d84a6f9e31c982c0dfab79",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Nuevos Servicios Financieros",
+  "derogado": false
+ },
+ "17.8": {
+  "archivo": "articulos/art-0017.0008.md",
+  "sha256": "0011fcaa5f49e64c6a9bc25c559f737d7c5ea1312c217e55d9bc420af58feaa5",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Tratamiento de Información del Cliente",
+  "derogado": false
+ },
+ "17.9": {
+  "archivo": "articulos/art-0017.0009.md",
+  "sha256": "a04219479c17ec978560f1c4d75f61301fd02cbe791f065cb82a5464223838d0",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Altos Ejecutivos y Consejos de Administración",
+  "derogado": false
+ },
+ "17.10": {
+  "archivo": "articulos/art-0017.0010.md",
+  "sha256": "2b675898136fd6db1eba20cc98e17e46b3c98993ca6c93e46257ef6da02d0943",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Medidas Disconformes",
+  "derogado": false
+ },
+ "17.11": {
+  "archivo": "articulos/art-0017.0011.md",
+  "sha256": "1228aa8632357d0dea4f9320c77a7c427c7474c3441199e0dda97a8ef8010826",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Excepciones",
+  "derogado": false
+ },
+ "17.12": {
+  "archivo": "articulos/art-0017.0012.md",
+  "sha256": "e4bf4ea55cf52db0f844afd12da6017d9db369b3fb8b2e450486c47e4db1823a",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Reconocimiento",
+  "derogado": false
+ },
+ "17.13": {
+  "archivo": "articulos/art-0017.0013.md",
+  "sha256": "ac761a84adbfa3d386d00d8a3a4701cb55f777c8fac904a808a63068d76a4f6c",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Transparencia y Administración de Ciertas Medidas",
+  "derogado": false
+ },
+ "17.14": {
+  "archivo": "articulos/art-0017.0014.md",
+  "sha256": "ecde2928afe1d1e6c9582df299f00e669c57bd9c51be5aa98bcf69fcc4be3a63",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Organismos Autorregulatorios",
+  "derogado": false
+ },
+ "17.15": {
+  "archivo": "articulos/art-0017.0015.md",
+  "sha256": "60b2cfe03b4cd2486cc75401a7cc722f5952a0ae57017611735400905bc57697",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Sistemas de Pago y Compensación",
+  "derogado": false
+ },
+ "17.16": {
+  "archivo": "articulos/art-0017.0016.md",
+  "sha256": "9365cdd08b41a1350e3a01cbff8052efcc76fcadf52166dd75ee88cf359b0eac",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Disponibilidad Expedita de Servicios de Seguros",
+  "derogado": false
+ },
+ "17.17": {
+  "archivo": "articulos/art-0017.0017.md",
+  "sha256": "f19d2f0d80565e1dcbc4040f9ea678bb40fdc0c92d4426835b98a29186937aef",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Transferencia de Información",
+  "derogado": false
+ },
+ "17.18": {
+  "archivo": "articulos/art-0017.0018.md",
+  "sha256": "2f9dc3b570521afc9e13583c104e98883ac3aaf8d356832c2bae2afea3080e34",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Ubicación de las Instalaciones Informáticas",
+  "derogado": false
+ },
+ "17.19": {
+  "archivo": "articulos/art-0017.0019.md",
+  "sha256": "d6898535cbd52c8b5e24a3668924fe273243f2ab40b03debde3010e7192748ec",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Comité de Servicios Financieros",
+  "derogado": false
+ },
+ "17.20": {
+  "archivo": "articulos/art-0017.0020.md",
+  "sha256": "b0b1a341e60352893c8a819adfac378b34aff4adc82a6f50e8974e358b28fb40",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Consultas",
+  "derogado": false
+ },
+ "17.21": {
+  "archivo": "articulos/art-0017.0021.md",
+  "sha256": "b1d375e5d5bf42dc37f70ca7e75e9aa8043ef68551a61d99c6c1e37a8b8443c6",
+  "ubicacion": "Capítulo 17 · Servicios financieros",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "18.1": {
+  "archivo": "articulos/art-0018.0001.md",
+  "sha256": "d2289f32b2d37a539080e2e8e2589a7d7a37c7b0d21ec0bc48cfb9c821f58f94",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "18.2": {
+  "archivo": "articulos/art-0018.0002.md",
+  "sha256": "b3234601f6799b2a2f37e194eb679fdcff2662898f464aae61710f1f8f819f00",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "18.3": {
+  "archivo": "articulos/art-0018.0003.md",
+  "sha256": "c78d453cb6cf62167794b97ded8988932e2f9fb4097c34505bb3927eccbbb70b",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Acceso y Uso",
+  "derogado": false
+ },
+ "18.4": {
+  "archivo": "articulos/art-0018.0004.md",
+  "sha256": "13c51a12d06d45638580975ec7ffb0f12b21f64c31009bc475f52d4f3106fd27",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Obligaciones Relativas a los Proveedores de Servicios",
+  "derogado": false
+ },
+ "18.5": {
+  "archivo": "articulos/art-0018.0005.md",
+  "sha256": "eb7a06563b2947c2f37ce5628d026c7699cad98e79860fc5526d5540bcf105c2",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Tratamiento de los Proveedores Importantes de Servicios",
+  "derogado": false
+ },
+ "18.6": {
+  "archivo": "articulos/art-0018.0006.md",
+  "sha256": "d08269bae5889f8e90a1e29af80802b68f687fb1d6c4d82d506a96c3e71610d7",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Salvaguardias Competitivas",
+  "derogado": false
+ },
+ "18.7": {
+  "archivo": "articulos/art-0018.0007.md",
+  "sha256": "94f6bc42aecb4033dc4293d334c0dac4d61d7f24a066d9ac709169ff544c10b6",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Reventa",
+  "derogado": false
+ },
+ "18.8": {
+  "archivo": "articulos/art-0018.0008.md",
+  "sha256": "cb609ccf8450e95989dc64e0fb32424fdd1f668358f21511367c21db6065c1b2",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Desagregación de Elementos de la Red",
+  "derogado": false
+ },
+ "18.9": {
+  "archivo": "articulos/art-0018.0009.md",
+  "sha256": "c32590a9e2d3a158e192397214c7e2eacba5f411897cb33d7176b5533e3a68db",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Interconexión con Proveedores Importantes",
+  "derogado": false
+ },
+ "18.10": {
+  "archivo": "articulos/art-0018.0010.md",
+  "sha256": "05faa9b240c905386f85dec0230c48336bcdc89e5a3607f1689375ad94eb6ec7",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Suministro y Fijación de Precios de Circuitos Arrendados",
+  "derogado": false
+ },
+ "18.11": {
+  "archivo": "articulos/art-0018.0011.md",
+  "sha256": "93c17fffaf6cdbb822fcde90dc147e817607967ec316c227ad0ef2bf625147b6",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Co-Ubicación",
+  "derogado": false
+ },
+ "18.12": {
+  "archivo": "articulos/art-0018.0012.md",
+  "sha256": "55df6da0fb754aa1c4c4f96f818d9bae934f2f57f5529857b095b78dbd186665",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Acceso a Postes, Ductos, Conductos y Derechos de",
+  "derogado": false
+ },
+ "18.13": {
+  "archivo": "articulos/art-0018.0013.md",
+  "sha256": "0e053655b6367aff39fbcde7bb6c4126cf3e0d444a778cc7d04a1e95a4e32fb8",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Sistemas de Cableado Submarino",
+  "derogado": false
+ },
+ "18.14": {
+  "archivo": "articulos/art-0018.0014.md",
+  "sha256": "ceee9e192ce45cb48b89d7f2cf02ad2448c2e01332fb45e4415f4d54f355ae82",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Condiciones para la prestación de Servicios de Valor",
+  "derogado": false
+ },
+ "18.15": {
+  "archivo": "articulos/art-0018.0015.md",
+  "sha256": "837d53331d53a5354790bfb1297f0ef4f50f2a307aa9e8e5e21733f3cad7c9f0",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Flexibilidad en la Elección de Tecnologías",
+  "derogado": false
+ },
+ "18.16": {
+  "archivo": "articulos/art-0018.0016.md",
+  "sha256": "dcb8e6ec573799738d9fc38b5de3e6ff80da6c8a8a77c4d4d92ac228b4c92de9",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Enfoque de las Regulaciones",
+  "derogado": false
+ },
+ "18.17": {
+  "archivo": "articulos/art-0018.0017.md",
+  "sha256": "e20dd2aaefc5b06d08185050ac9cf5a2331d2656745e1de066e1c4c4c1fe97ed",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Organismos Reguladores de Telecomunicaciones",
+  "derogado": false
+ },
+ "18.18": {
+  "archivo": "articulos/art-0018.0018.md",
+  "sha256": "7fc67db0e2ccdf0b7368aa791413c41680ea0c812c977f18efe07ee57e5630e5",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Empresas del Estado",
+  "derogado": false
+ },
+ "18.19": {
+  "archivo": "articulos/art-0018.0019.md",
+  "sha256": "1d82288d8354b0388f86c900fdff81e8e716f1b3222e258fb6a2f43ee357b020",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Servicios Universales",
+  "derogado": false
+ },
+ "18.20": {
+  "archivo": "articulos/art-0018.0020.md",
+  "sha256": "a5f3f56cc7af447512a0fb9d22ff7560bad891e2c25ec190abdd54a080e7f8e8",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Proceso de Licenciamiento",
+  "derogado": false
+ },
+ "18.21": {
+  "archivo": "articulos/art-0018.0021.md",
+  "sha256": "705e4c87968a95a6a4e894d414af722d639c8f4a5c84922c99579b4c406cbd62",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Atribución y Uso de Recursos Escasos",
+  "derogado": false
+ },
+ "18.22": {
+  "archivo": "articulos/art-0018.0022.md",
+  "sha256": "70dfb150ef269cabc98717eedc66b4896a9170e4efc14359e5f783d7d38f1d3a",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Cumplimiento",
+  "derogado": false
+ },
+ "18.23": {
+  "archivo": "articulos/art-0018.0023.md",
+  "sha256": "644edd90fb92b9f123e064b4ea007d1cf2ed9285b94934d5f88b0ec2a350e716",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "18.24": {
+  "archivo": "articulos/art-0018.0024.md",
+  "sha256": "8281833c8a4202f644991d951b0662a919a9bf6cf0e5142b605100579b41878c",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Transparencia",
+  "derogado": false
+ },
+ "18.25": {
+  "archivo": "articulos/art-0018.0025.md",
+  "sha256": "b3e78dcc42e7a3915c17a9a3cfc97559c3f33f046836392c16058fa9eeed9cff",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Servicios de Itinerancia Móvil Internacional (Roaming)",
+  "derogado": false
+ },
+ "18.26": {
+  "archivo": "articulos/art-0018.0026.md",
+  "sha256": "74d65e47b69c6fa2fc89086d23fb7d4468a7ca2bfb0742f75d744e2c11074598",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Relación con Otros Capítulos",
+  "derogado": false
+ },
+ "18.27": {
+  "archivo": "articulos/art-0018.0027.md",
+  "sha256": "690bbf448a24e720803b92b6769c7b9ff57ca1127c16bcb19385936f84205780",
+  "ubicacion": "Capítulo 18 · Telecomunicaciones",
+  "titulo": "Comité de Telecomunicaciones",
+  "derogado": false
+ },
+ "19.1": {
+  "archivo": "articulos/art-0019.0001.md",
+  "sha256": "0678885bac4c41a2acbbd7220514ff69ea2f0d2f96a973b25f29d057b778c2db",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "19.2": {
+  "archivo": "articulos/art-0019.0002.md",
+  "sha256": "5bd898bd530bc09b6f3c2e4b94de66f091d4357452ca1d0d8c56348d413e72c5",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Ámbito de Aplicación y Disposiciones Generales",
+  "derogado": false
+ },
+ "19.3": {
+  "archivo": "articulos/art-0019.0003.md",
+  "sha256": "89eed30784a40081dc3dc629c7d6e38d1401f2a0a8e6a05a7e80837d9bdae97a",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Aranceles Aduaneros",
+  "derogado": false
+ },
+ "19.4": {
+  "archivo": "articulos/art-0019.0004.md",
+  "sha256": "c203d4a7e03302957c2a208f3b1f06de1b79734e860ce9058caae3866c9bd612",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Trato No Discriminatorio de Productos Digitales",
+  "derogado": false
+ },
+ "19.5": {
+  "archivo": "articulos/art-0019.0005.md",
+  "sha256": "4bfde859beeb7455b46d3dac71403cb0216d4802f512e2669ab9d94f26361fc1",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Marco Nacional de las Transacciones Electrónicas",
+  "derogado": false
+ },
+ "19.6": {
+  "archivo": "articulos/art-0019.0006.md",
+  "sha256": "5843747e137286e3058cff35dfaca8c7fbe0aaa6661d116ebcdb66ae756815b1",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Autenticación Electrónica y Firmas Electrónicas",
+  "derogado": false
+ },
+ "19.7": {
+  "archivo": "articulos/art-0019.0007.md",
+  "sha256": "38b2b6823508c3e4d06e8aa1b69bf0956a29ec90e179d9f569dd432db8175476",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Protección al Consumidor en Línea",
+  "derogado": false
+ },
+ "19.8": {
+  "archivo": "articulos/art-0019.0008.md",
+  "sha256": "9e38db15e63fd17142699b11ab103ae526ba8c0afb0a205058b5019a45380d14",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Protección de la Información Personal",
+  "derogado": false
+ },
+ "19.9": {
+  "archivo": "articulos/art-0019.0009.md",
+  "sha256": "a3517ef6384b29a9633e48310aed5a83aafd2afd49b7cbd44c1997f3529a1fc1",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Comercio sin Papeles",
+  "derogado": false
+ },
+ "19.10": {
+  "archivo": "articulos/art-0019.0010.md",
+  "sha256": "e469a524f00520a3aa8ff2c28fc7345be3beb84873cdc8a6d59e69a410634672",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Principios sobre el Acceso y el Uso del Internet para el",
+  "derogado": false
+ },
+ "19.11": {
+  "archivo": "articulos/art-0019.0011.md",
+  "sha256": "0f7addf77d11dd998edd78718cfcca1513071e5304cd339f3d7215a5042390ea",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Transferencia Transfronteriza de Información por Medios",
+  "derogado": false
+ },
+ "19.12": {
+  "archivo": "articulos/art-0019.0012.md",
+  "sha256": "4a8ccfc656bb680c4e615fb0fae5c2e8485d3168262f17d29a0a6dc4a6a9aa34",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Ubicación de las Instalaciones Informáticas",
+  "derogado": false
+ },
+ "19.13": {
+  "archivo": "articulos/art-0019.0013.md",
+  "sha256": "5fafc76cef204fd265a324b244440a3758d4108a4a319f07abf95151932ce2be",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Comunicaciones Electrónicas Comerciales No Solicitadas",
+  "derogado": false
+ },
+ "19.14": {
+  "archivo": "articulos/art-0019.0014.md",
+  "sha256": "5baa1c949901d6a89bc577c530fcfeab1b2ab8fb817e1566d649380f27b790f1",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "19.15": {
+  "archivo": "articulos/art-0019.0015.md",
+  "sha256": "1381fc152c82bdf58a989ad9c387893f6360c8b85cce9a4a64c5d44aea76f350",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Ciberseguridad",
+  "derogado": false
+ },
+ "19.16": {
+  "archivo": "articulos/art-0019.0016.md",
+  "sha256": "519c306a2fb8c9cfc58bbee5a496a410b2a3a300d11be92bf104192b3849a4a0",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Código Fuente",
+  "derogado": false
+ },
+ "19.17": {
+  "archivo": "articulos/art-0019.0017.md",
+  "sha256": "17cf11ebda34803843db0c454b18331c0c08783e81f434e10d605bdf3be04f06",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Servicios Informáticos Interactivos",
+  "derogado": false
+ },
+ "19.18": {
+  "archivo": "articulos/art-0019.0018.md",
+  "sha256": "50b0fb6604a5f07a1fee8370e9a29613935b103dba24ad6c8bfeafa4ca2a655d",
+  "ubicacion": "Capítulo 19 · Comercio digital",
+  "titulo": "Datos Abiertos Gubernamentales",
+  "derogado": false
+ },
+ "20.1": {
+  "archivo": "articulos/art-0020.0001.md",
+  "sha256": "ad8a8e13e8be2727947c09f48e3efc4af62d757debb32d2cb92be7a269c18ae1",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "20.2": {
+  "archivo": "articulos/art-0020.0002.md",
+  "sha256": "d2e67a8c4d9b5df84479de2e46c658be0d2f7fc0cf945375267ca02672e7ae26",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Objetivos",
+  "derogado": false
+ },
+ "20.3": {
+  "archivo": "articulos/art-0020.0003.md",
+  "sha256": "3260999d2143930c4f424a182d0e6c297ecfef7d1037d515204edb90161fc1a5",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Principios",
+  "derogado": false
+ },
+ "20.4": {
+  "archivo": "articulos/art-0020.0004.md",
+  "sha256": "0889cd0f640cb0c122beeacdf1ba5e1c1ed4430d0d9493d1cacabbf327b10a70",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Entendimientos con Relación a este Capítulo",
+  "derogado": false
+ },
+ "20.5": {
+  "archivo": "articulos/art-0020.0005.md",
+  "sha256": "bd940c2938acb15b3ac0ffc462b84a095e4b9c1c4e481c094e1382318a2ac150",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Naturaleza y Ámbito de Aplicación de las Obligaciones",
+  "derogado": false
+ },
+ "20.6": {
+  "archivo": "articulos/art-0020.0006.md",
+  "sha256": "78354fac2fc0566e676cb3b9b34362410bae853d6b9bb0a6837a1866e5e422b2",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Entendimientos Relativos a Ciertas Medidas de Salud",
+  "derogado": false
+ },
+ "20.7": {
+  "archivo": "articulos/art-0020.0007.md",
+  "sha256": "3e29327f2c1f7cedb26a08157fc738fa4ac6142143772b647d8ff236e8d42dd5",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Acuerdos Internacionales",
+  "derogado": false
+ },
+ "20.8": {
+  "archivo": "articulos/art-0020.0008.md",
+  "sha256": "7164df1833882813f179c64fae0cf3a29ad64cdc4398dab9f5345ea9ea89eee9",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Trato Nacional",
+  "derogado": false
+ },
+ "20.9": {
+  "archivo": "articulos/art-0020.0009.md",
+  "sha256": "c40bc4883d087d8ced3f179de5d77091d27d64a1b140024696e9763326b07f4b",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Transparencia",
+  "derogado": false
+ },
+ "20.10": {
+  "archivo": "articulos/art-0020.0010.md",
+  "sha256": "9bc071406f29bf2fa432ad0d77ca1719dbe5e71a364668e3f481280a26baa5d4",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Aplicación del Capítulo a Materia Existente y Actos",
+  "derogado": false
+ },
+ "20.11": {
+  "archivo": "articulos/art-0020.0011.md",
+  "sha256": "a18ca364ffb1605296ef8c0e08903edd20801d7871914bdd1ad1205e5dff6c27",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Agotamiento de los Derechos de Propiedad Intelectual",
+  "derogado": false
+ },
+ "20.12": {
+  "archivo": "articulos/art-0020.0012.md",
+  "sha256": "21edd1a2cd1c6dc3b77d3a29f5fca2e3f0824516ffb176d10834c03456fe12f3",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Puntos de Contacto para Cooperación",
+  "derogado": false
+ },
+ "20.13": {
+  "archivo": "articulos/art-0020.0013.md",
+  "sha256": "779191e6479803fad1ed737eb31b18c0913f0d5ea8fb4fd8ef27db7f87dba81b",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "20.14": {
+  "archivo": "articulos/art-0020.0014.md",
+  "sha256": "5d757009c43c6fe9570b7eb23b5aa29c2b26e11806aa76ea25ace2d757dc5759",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Comité de Derechos de Propiedad Intelectual",
+  "derogado": false
+ },
+ "20.15": {
+  "archivo": "articulos/art-0020.0015.md",
+  "sha256": "d6eede9997ab70b5cf58143de78bad48c325ddb381593fa1cf3069cbb6e024da",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Cooperación en Patentes y Trabajo Compartido",
+  "derogado": false
+ },
+ "20.16": {
+  "archivo": "articulos/art-0020.0016.md",
+  "sha256": "68de1f1283f7b2e2bb326e05811c57f1f96d38d078487782bffe18ce2fc8a3de",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Cooperación por Solicitud",
+  "derogado": false
+ },
+ "20.17": {
+  "archivo": "articulos/art-0020.0017.md",
+  "sha256": "ec11fa0590e35cbff7d65ee307306dfaf6f9dd37d491288878e6af6cf5e6cfac",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Tipos de Signos Registrables como Marcas",
+  "derogado": false
+ },
+ "20.18": {
+  "archivo": "articulos/art-0020.0018.md",
+  "sha256": "c4da09a3e8284eec4c129444c95c9298279e4dc4cd37c7d5d2af961616a8e7f5",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Marcas Colectivas y de Certiﬁcación",
+  "derogado": false
+ },
+ "20.19": {
+  "archivo": "articulos/art-0020.0019.md",
+  "sha256": "51becb42a5efb223ac1be2982fba82cfff0422094fed2314dec80a1416d3bc02",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Uso de Signos Idénticos o Similares",
+  "derogado": false
+ },
+ "20.20": {
+  "archivo": "articulos/art-0020.0020.md",
+  "sha256": "ef2ddeaf3ae67695c1a109b5a06a10ce16326a85dde86b46235e27202c5b0a1e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Excepciones",
+  "derogado": false
+ },
+ "20.21": {
+  "archivo": "articulos/art-0020.0021.md",
+  "sha256": "7069fb0b6b4ab57ef312beae1b5d62f4b3970f3ccc02c756ebdab2909fe351da",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Marcas Notoriamente Conocidas",
+  "derogado": false
+ },
+ "20.22": {
+  "archivo": "articulos/art-0020.0022.md",
+  "sha256": "1fccd0feea877e7b9cafa0f7d0227d40b5d9d4e4eaf0af897e46a49037ce0e8f",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Aspectos Procesales de Examen, Oposición y",
+  "derogado": false
+ },
+ "20.23": {
+  "archivo": "articulos/art-0020.0023.md",
+  "sha256": "6ebdeaeda2da7ff6190f4f4afd3e7f19e3585524000850c3754b9e2599faee5b",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Sistema Electrónico de Marcas",
+  "derogado": false
+ },
+ "20.24": {
+  "archivo": "articulos/art-0020.0024.md",
+  "sha256": "8afe51de8d35106d09fbd8768d36586998ec27920514ee9cb7a9d6f8caee3e82",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Clasiﬁcación de Productos y Servicios",
+  "derogado": false
+ },
+ "20.25": {
+  "archivo": "articulos/art-0020.0025.md",
+  "sha256": "1edce9763eb89ecda5342dd3ddca72db81e3a4f98c4cf6fe5e7bddf5a4ca3984",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Plazo de Protección de las Marcas",
+  "derogado": false
+ },
+ "20.26": {
+  "archivo": "articulos/art-0020.0026.md",
+  "sha256": "44379664d7a975e1fa0031aa31950f59d64d44a06243adeb1af6dd791cd871be",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "No Registro de Licencia",
+  "derogado": false
+ },
+ "20.27": {
+  "archivo": "articulos/art-0020.0027.md",
+  "sha256": "a0735ebd45f963403331d27a261000c29a5bf221a99263d4e2ab2f7771cc880e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Nombres de Dominio",
+  "derogado": false
+ },
+ "20.28": {
+  "archivo": "articulos/art-0020.0028.md",
+  "sha256": "502fc4382c842a7d738ef5b91d3d15d225a8a69138354408f71e14da0fa988eb",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Nombres de Países",
+  "derogado": false
+ },
+ "20.29": {
+  "archivo": "articulos/art-0020.0029.md",
+  "sha256": "e7b0b822028adf70bc4a437cbced5bcde2bb984a9e02cc6f00f7a4431fff460d",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Reconocimiento de Indicaciones Geográﬁcas",
+  "derogado": false
+ },
+ "20.30": {
+  "archivo": "articulos/art-0020.0030.md",
+  "sha256": "91e0751dd91150e2f4abce54323e683aad8ea1b2ff3fc49916060310cd26736e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Procedimientos Administrativos para la Protección o el",
+  "derogado": false
+ },
+ "20.31": {
+  "archivo": "articulos/art-0020.0031.md",
+  "sha256": "17deaf48e95bb7f1bbcea59b94e5ea40eaf7d199e441bffcf585b86595dc49f5",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Fundamentos de Denegación, Oposición y Cancelación",
+  "derogado": false
+ },
+ "20.32": {
+  "archivo": "articulos/art-0020.0032.md",
+  "sha256": "e021f70189c26ade849cef3934a8428a4a6e5db51fc442833c6bbcf0204c9b8e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Directrices para Determinar si un Término es el Término",
+  "derogado": false
+ },
+ "20.33": {
+  "archivo": "articulos/art-0020.0033.md",
+  "sha256": "ad8d3d4252169f4551a56c5b936fb09c0ea6c21b89dc3a828c55d70929b45c6e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Términos Multicompuestos",
+  "derogado": false
+ },
+ "20.34": {
+  "archivo": "articulos/art-0020.0034.md",
+  "sha256": "d84033c23fd5b023f3f22afc17b7a3538743263e47696c73a0a051ac233f916e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Fecha de Protección de una Indicación Geográﬁca",
+  "derogado": false
+ },
+ "20.35": {
+  "archivo": "articulos/art-0020.0035.md",
+  "sha256": "c55249ebfc902aedd178f0856253fa9062ef21579d78fd285dd7e7b2323dd638",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Acuerdos Internacionales",
+  "derogado": false
+ },
+ "20.36": {
+  "archivo": "articulos/art-0020.0036.md",
+  "sha256": "11b1ef024a1d570b68b76e50bfab5265719c7d7a6742707c283cd8c34cadae10",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Materia Patentable",
+  "derogado": false
+ },
+ "20.37": {
+  "archivo": "articulos/art-0020.0037.md",
+  "sha256": "16e795cdacde93c49c722dadf451fe758e87a29f2757b4e794afb59766a0c368",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Periodo de Gracia",
+  "derogado": false
+ },
+ "20.38": {
+  "archivo": "articulos/art-0020.0038.md",
+  "sha256": "d6415bfbe3415d2895b5f751ab6b52fd16488aa2a91bdbf1c66c3cb0bc912e47",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Revocación de Patentes",
+  "derogado": false
+ },
+ "20.39": {
+  "archivo": "articulos/art-0020.0039.md",
+  "sha256": "2ee9cb8bc7822d5a27293a0ad8bf06575d60d62bcb6b636fcc5d9a7265d58e41",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Excepciones",
+  "derogado": false
+ },
+ "20.40": {
+  "archivo": "articulos/art-0020.0040.md",
+  "sha256": "f4808708952c5fa9ec0fd3e88bd615f6817e5ff6c3c933dbc9d0d96fee507d23",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Otros Usos Sin Autorización del Titular del Derecho",
+  "derogado": false
+ },
+ "20.41": {
+  "archivo": "articulos/art-0020.0041.md",
+  "sha256": "6f9a6f20424101741b7fe157f077122c5458b28bf53e349cee7d1ecef22180a2",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Enmiendas, Correcciones y Observaciones",
+  "derogado": false
+ },
+ "20.42": {
+  "archivo": "articulos/art-0020.0042.md",
+  "sha256": "17ec5a3bcd0e223827ac8f2f250ed6209270a6c759850bf866cf73933e259182",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Publicación de las Solicitudes de Patente",
+  "derogado": false
+ },
+ "20.43": {
+  "archivo": "articulos/art-0020.0043.md",
+  "sha256": "585152b8c9f8d48ab9b31e9b841e321a398ffd1b7280db71bd5b506ae8ddd003",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Información Relativa a las Solicitudes de Patentes",
+  "derogado": false
+ },
+ "20.44": {
+  "archivo": "articulos/art-0020.0044.md",
+  "sha256": "1899d88912cea418e469c52c08395a467c9fda011e5e9c4e63b799811dd9b257",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Ajuste de la Duración de la Patente por Retrasos",
+  "derogado": false
+ },
+ "20.45": {
+  "archivo": "articulos/art-0020.0045.md",
+  "sha256": "a785e453c5f8f0349cfebfe782a40f74b85ef93ce5ad275c515840fbc3e675d1",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Protección de Datos de Prueba u Otros Datos No",
+  "derogado": false
+ },
+ "20.46": {
+  "archivo": "articulos/art-0020.0046.md",
+  "sha256": "d789aa46aa006956e7e5838ad25e42ef162eeec1d1aa10232a985066c530ad47",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Ajuste del Plazo de la Patente por Reducciones",
+  "derogado": false
+ },
+ "20.47": {
+  "archivo": "articulos/art-0020.0047.md",
+  "sha256": "82ee93221c6939206a8fec7ec058088b28ddaa849fd2f5955047785772af9002",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Excepción Basada en el Examen Reglamentario de la",
+  "derogado": false
+ },
+ "20.48": {
+  "archivo": "articulos/art-0020.0048.md",
+  "sha256": "59fc0979ad4c814d45359f4fa49d4938a66dcea6866b911c06bfd72270fa20c7",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Protección de Datos de Prueba u Otros Datos No",
+  "derogado": false
+ },
+ "20.49": {
+  "archivo": "articulos/art-0020.0049.md",
+  "sha256": "5053960b8c9b9725c408db9553c2b4aa6ebd16dadf5eafa526485b9087e3cb94",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Deﬁnición de Nuevo Producto Farmacéutico",
+  "derogado": false
+ },
+ "20.50": {
+  "archivo": "articulos/art-0020.0050.md",
+  "sha256": "f7bdd58b83a5eb4b489875824dad3e36f5bf41ad94355cc9b792c6e765685d6f",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Medidas Relativas a la Comercialización de Ciertos",
+  "derogado": false
+ },
+ "20.51": {
+  "archivo": "articulos/art-0020.0051.md",
+  "sha256": "2c8ffedead34da5fcab9645e40f7a0000f45e68f5cc4a28f64e9171e9b0dec5e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Alteración del Periodo de Protección",
+  "derogado": false
+ },
+ "20.52": {
+  "archivo": "articulos/art-0020.0052.md",
+  "sha256": "9e83762d5d32a18d83abff4d059819620a95783eb4066dedb44c2856240e43df",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Protección",
+  "derogado": false
+ },
+ "20.53": {
+  "archivo": "articulos/art-0020.0053.md",
+  "sha256": "f894ca5a90233dbad9ef2b64c412a1d64fcf1b813357c88cd0d146bcf31d4322",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Divulgaciones No Perjudiciales/ Periodo de Gracia 51",
+  "derogado": false
+ },
+ "20.54": {
+  "archivo": "articulos/art-0020.0054.md",
+  "sha256": "e6007aab29ac4609f82e31994a67fcf445206daf557aefa5112dc1e93ddeb4c4",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Sistema de Diseños Industriales Electrónicos",
+  "derogado": false
+ },
+ "20.55": {
+  "archivo": "articulos/art-0020.0055.md",
+  "sha256": "0682a1060e63dcf8d18e3cbe31b95ea1eac1e5962f1f717da68c963541fdcd7a",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Plazo de protección",
+  "derogado": false
+ },
+ "20.56": {
+  "archivo": "articulos/art-0020.0056.md",
+  "sha256": "caa1e238ec1085c8ed23c737a58f4c67b616f3197f7a31aec661ba4acccf00bd",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "20.57": {
+  "archivo": "articulos/art-0020.0057.md",
+  "sha256": "f5f152babb59a31ed42262a0f528a9c61f2205f5405f06953297f82d1238efc9",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Derecho de Reproducción",
+  "derogado": false
+ },
+ "20.58": {
+  "archivo": "articulos/art-0020.0058.md",
+  "sha256": "1cc324f284d4d32fbf3fde5c54ff2dbfc4ded49bd84def9303f2fec0a3066ee2",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Derecho de Comunicación al Público",
+  "derogado": false
+ },
+ "20.59": {
+  "archivo": "articulos/art-0020.0059.md",
+  "sha256": "5f228fb23a318078d1a9847187f765a2006ae329656262056dce44800ca9ed87",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Derecho de Distribución",
+  "derogado": false
+ },
+ "20.60": {
+  "archivo": "articulos/art-0020.0060.md",
+  "sha256": "b0a9e9ce9806dfff032e79f73877a2e4f617c234db606e3020d0a6a24b41de14",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Ausencia de Jerarquía",
+  "derogado": false
+ },
+ "20.61": {
+  "archivo": "articulos/art-0020.0061.md",
+  "sha256": "c1dd85d0ec2396c0b43cdaa9860c72d51da5f5af9d89c68e8df7e6757613c021",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Derechos Conexos",
+  "derogado": false
+ },
+ "20.62": {
+  "archivo": "articulos/art-0020.0062.md",
+  "sha256": "00d6d6a7860e8e50306c10f7c8470910febc8384e42df6ffbeb84c8a774e402a",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Plazo de Protección para el Derecho de Autor y los",
+  "derogado": false
+ },
+ "20.63": {
+  "archivo": "articulos/art-0020.0063.md",
+  "sha256": "c81e6afdf329995693c0eaf0eac9e0b21ee8ade5ef268338af5d8ec8febc6cea",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Aplicación del Artículo 18 del Convenio de Berna y el",
+  "derogado": false
+ },
+ "20.64": {
+  "archivo": "articulos/art-0020.0064.md",
+  "sha256": "ec28b4eee70c613e7b1f4d888326790b1394709bf20ff45a3af50a480b13b970",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Limitaciones y Excepciones",
+  "derogado": false
+ },
+ "20.65": {
+  "archivo": "articulos/art-0020.0065.md",
+  "sha256": "44eda39afe964e3c09810daab3f396c73f1337f32d698d95228debe7f994b5be",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Transferencias Contractuales",
+  "derogado": false
+ },
+ "20.66": {
+  "archivo": "articulos/art-0020.0066.md",
+  "sha256": "102ac2fd4db8da66fb2b77e14af5e23f92ce871206fe75845a683e08db71a7a5",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Medidas Tecnológicas de Protección",
+  "derogado": false
+ },
+ "20.67": {
+  "archivo": "articulos/art-0020.0067.md",
+  "sha256": "2bb30d1c73f20cfe4bc22b04bdda729efce6763e5d435b060a763a8f223cb740",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Información sobre la Gestión de Derechos",
+  "derogado": false
+ },
+ "20.68": {
+  "archivo": "articulos/art-0020.0068.md",
+  "sha256": "1f6b3e313a658700cff1987d21cac22b061f7ed8b238b947443a4d4c0a45371e",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Gestión Colectiva",
+  "derogado": false
+ },
+ "20.69": {
+  "archivo": "articulos/art-0020.0069.md",
+  "sha256": "fb1e29398cbbd51856cb27c912eaa800c731fde3129419cf7d0b6ced37c5e566",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Protección de Secretos Industriales",
+  "derogado": false
+ },
+ "20.70": {
+  "archivo": "articulos/art-0020.0070.md",
+  "sha256": "a65c8f70185ca956141ec1b41a0917219ebb4d8918afc5d674a02729c73b8748",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Protección y Observancia Civiles",
+  "derogado": false
+ },
+ "20.71": {
+  "archivo": "articulos/art-0020.0071.md",
+  "sha256": "4d6ab4e19900e5320b50bb416c4e703c07b9b88c9f3ecf4c0117f7aa3438dacc",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Observancia Penal",
+  "derogado": false
+ },
+ "20.72": {
+  "archivo": "articulos/art-0020.0072.md",
+  "sha256": "996b00575505b8b4904e47e404dd56c89b9e1405ac47e75b268e07ace616a48c",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "20.73": {
+  "archivo": "articulos/art-0020.0073.md",
+  "sha256": "feab560df91af013e5d985a82a1a68ac5453a5d4d57d8b347d6c89f6bacb9f41",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Medidas Provisionales",
+  "derogado": false
+ },
+ "20.74": {
+  "archivo": "articulos/art-0020.0074.md",
+  "sha256": "cd1a6832f00e70046d9514b6c47fc077cf045296721e5e2d1dce730c3c16587c",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Conﬁdencialidad",
+  "derogado": false
+ },
+ "20.75": {
+  "archivo": "articulos/art-0020.0075.md",
+  "sha256": "bb0d430b7343c65c22a154dff23ae9df4ba693fcc816fe504d6748c0eb45a872",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Remedios Civiles",
+  "derogado": false
+ },
+ "20.76": {
+  "archivo": "articulos/art-0020.0076.md",
+  "sha256": "e3504733bbe58b58502e78ce1bb00b1767497974fde4e9f4340eabb9b3e7c491",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Licencia y Transferencia de Secretos Industriales",
+  "derogado": false
+ },
+ "20.77": {
+  "archivo": "articulos/art-0020.0077.md",
+  "sha256": "099c244d621b73056762cb83689c4f753ab112ad0a08d4e9e8e800d931543d76",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Prohibición de Divulgación No Autorizada o Uso de un",
+  "derogado": false
+ },
+ "20.78": {
+  "archivo": "articulos/art-0020.0078.md",
+  "sha256": "f3385b73859007e35a2f1df45b440875548c818923caff6548d5e9b336a9e64f",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Obligaciones Generales",
+  "derogado": false
+ },
+ "20.79": {
+  "archivo": "articulos/art-0020.0079.md",
+  "sha256": "1a575108226c9a16f15888a44c34f5f8492b3cea6db9d29a14e876f571217234",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Presunciones",
+  "derogado": false
+ },
+ "20.80": {
+  "archivo": "articulos/art-0020.0080.md",
+  "sha256": "36dbed74ee8064dd9e8ff51cc3ee7a2de3227044228d93d36614b4df4a5425b0",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Prácticas de Observancia con Respecto a los",
+  "derogado": false
+ },
+ "20.81": {
+  "archivo": "articulos/art-0020.0081.md",
+  "sha256": "cc534885376f7d70f0e24bdc2aab14c4fae4af79db95fcebaa322297c56f1374",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Procedimientos y Recursos Civiles y Administrativos",
+  "derogado": false
+ },
+ "20.82": {
+  "archivo": "articulos/art-0020.0082.md",
+  "sha256": "415499cfc8b82a735696a06d127e9a16411b7e049067bf7fc9b55c078643e594",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Medidas Provisionales",
+  "derogado": false
+ },
+ "20.83": {
+  "archivo": "articulos/art-0020.0083.md",
+  "sha256": "f2a488d113195d93d3a1dbeaa0a2c5fb291bbe3fe32ba310c0164d59d0bef346",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Prescripciones Especiales Relacionadas con las",
+  "derogado": false
+ },
+ "20.84": {
+  "archivo": "articulos/art-0020.0084.md",
+  "sha256": "f5922c5f89bb12746966a05392f787aa5dd4f435338d5b5855e1a5dbfbb535f6",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Procedimientos y Sanciones Penales",
+  "derogado": false
+ },
+ "20.85": {
+  "archivo": "articulos/art-0020.0085.md",
+  "sha256": "003c05c8bc18e481d5825febc5fb7dd28eec722bc7ce87638ae38e3827260c14",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Protección de Señales de Satélite y Cable Encriptadas",
+  "derogado": false
+ },
+ "20.86": {
+  "archivo": "articulos/art-0020.0086.md",
+  "sha256": "3401bc1eca92c241be5c5055c954a4c0212fcf2d9195bdf72ecee487db92b458",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Uso de Software por el Gobierno",
+  "derogado": false
+ },
+ "20.87": {
+  "archivo": "articulos/art-0020.0087.md",
+  "sha256": "18fbc968a5536148f7b3366a6cc73c714353ecbdff8c09fb449571bbac5df990",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Proveedores de Servicios de Internet",
+  "derogado": false
+ },
+ "20.88": {
+  "archivo": "articulos/art-0020.0088.md",
+  "sha256": "3e3a805cf2243007eb5cfe9d20b37a0e4823410689d9d3e114fb051089017115",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Recursos Legales y Limitaciones",
+  "derogado": false
+ },
+ "20.89": {
+  "archivo": "articulos/art-0020.0089.md",
+  "sha256": "69d815370d3decbb043e41dc8570ba31161f5036214055206493b4024cc7975f",
+  "ubicacion": "Capítulo 20 · Derechos de propiedad intelectual",
+  "titulo": "Disposiciones Finales",
+  "derogado": false
+ },
+ "21.1": {
+  "archivo": "articulos/art-0021.0001.md",
+  "sha256": "1aa1dc036c4e9caac325e3d0ff5792ed599a6704482fa57ea496a802350d34e6",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "Ordenamiento Jurídico y Autoridades de Competencia",
+  "derogado": false
+ },
+ "21.2": {
+  "archivo": "articulos/art-0021.0002.md",
+  "sha256": "e64e0bc8afb56cea9f02ea4962f58b402ba7aa84cd552de66006d9e04974b636",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "Equidad Procesal en la Aplicación del Ordenamiento",
+  "derogado": false
+ },
+ "21.3": {
+  "archivo": "articulos/art-0021.0003.md",
+  "sha256": "dd2a87acf4073b6daeab90cd7c4785bb2f0b0d18614f5d577295d85b7653d7f7",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "21.4": {
+  "archivo": "articulos/art-0021.0004.md",
+  "sha256": "3ee2de4ef16f8a18c285c7a6e33197ce073b026c6fad0b0db6d6b17d1123be75",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "Protección al Consumidor",
+  "derogado": false
+ },
+ "21.5": {
+  "archivo": "articulos/art-0021.0005.md",
+  "sha256": "4434bdeea81281b496ef8a11064713b803f55f3b5ba52bf10c6b360166f70262",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "Transparencia",
+  "derogado": false
+ },
+ "21.6": {
+  "archivo": "articulos/art-0021.0006.md",
+  "sha256": "301dcc2d71f24f558749d39018b7d43fcc827ebf22d713434b3bbb376f9987dd",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "Consultas",
+  "derogado": false
+ },
+ "21.7": {
+  "archivo": "articulos/art-0021.0007.md",
+  "sha256": "596b284f9c868c825a93e5ced4a6ca8b14d229fdf60fe606de6f9d953cac124a",
+  "ubicacion": "Capítulo 21 · Política de competencia",
+  "titulo": "No aplicación de Solución de Controversias",
+  "derogado": false
+ },
+ "22.1": {
+  "archivo": "articulos/art-0022.0001.md",
+  "sha256": "5742272f813c4008870d33c2e530832b6d4bc934d902d20501afd249be84464a",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "22.2": {
+  "archivo": "articulos/art-0022.0002.md",
+  "sha256": "b2c42e88fd4f9eea97e83fd8f3691b7bcb9f17ebc39f4f603c6e1e5070167757",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "22.3": {
+  "archivo": "articulos/art-0022.0003.md",
+  "sha256": "b7698b2cb7642ab1ba3fd45957ae3d9a411bf79c474ab9956f92140c1ad277e7",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Autoridad Delegada",
+  "derogado": false
+ },
+ "22.4": {
+  "archivo": "articulos/art-0022.0004.md",
+  "sha256": "0918004c3c166d30194c4c9897becb66bf23fc45ebea9d987e13dc9acd9a2833",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Trato No Discriminatorio y Consideraciones Comerciales",
+  "derogado": false
+ },
+ "22.5": {
+  "archivo": "articulos/art-0022.0005.md",
+  "sha256": "cc9631840f38adb2a894bee39ace45c61987aa9d25de2a6e9cd56ba27e419921",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Tribunales y Órganos Administrativos",
+  "derogado": false
+ },
+ "22.6": {
+  "archivo": "articulos/art-0022.0006.md",
+  "sha256": "a9cca700c95b4c6311d0e53308509afd475ae9cb5aa62ba78f87f36aacc09c21",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Asistencia No Comercial",
+  "derogado": false
+ },
+ "22.7": {
+  "archivo": "articulos/art-0022.0007.md",
+  "sha256": "37e8af2d88e4b7095c502723ef4f58d309cf8fcda0ec40f1f6b632f2676ca144",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Efectos Desfavorables",
+  "derogado": false
+ },
+ "22.8": {
+  "archivo": "articulos/art-0022.0008.md",
+  "sha256": "5f11765979a70f824864c23c27ec8bb9832cefba072928fc6c9859686c33c415",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Daño",
+  "derogado": false
+ },
+ "22.9": {
+  "archivo": "articulos/art-0022.0009.md",
+  "sha256": "b9c437abbd8383e9bf47934e842f99385c3ad815700a355d68d3defff7ec01d2",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Anexos Especíﬁcos de las Partes",
+  "derogado": false
+ },
+ "22.10": {
+  "archivo": "articulos/art-0022.0010.md",
+  "sha256": "ce6c9bf190f86b8121dd1983f6f1b58d3ca0347829c7e1c2629dc1c50d909242",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Transparencia",
+  "derogado": false
+ },
+ "22.11": {
+  "archivo": "articulos/art-0022.0011.md",
+  "sha256": "63a719059b9e1cbc6fcbf3f50c349e0c76b61a614909d0cfe2425ae2937aeb7b",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Cooperación Técnica",
+  "derogado": false
+ },
+ "22.12": {
+  "archivo": "articulos/art-0022.0012.md",
+  "sha256": "5c8bfb6cd0f0984585957720b284f0e46e453748f3e2b77054bccc0bbc0d71b9",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Comité sobre Empresas Propiedad del Estado y",
+  "derogado": false
+ },
+ "22.13": {
+  "archivo": "articulos/art-0022.0013.md",
+  "sha256": "572b9a40addd7da6454b8c215b7597cb943e694aec5c26b62724606949035fbd",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Excepciones",
+  "derogado": false
+ },
+ "22.14": {
+  "archivo": "articulos/art-0022.0014.md",
+  "sha256": "8e66279a7b7ecf8b153ae165748fd2124e0ecab4555df74f2ab931364eaedd3b",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Negociaciones Futuras",
+  "derogado": false
+ },
+ "22.15": {
+  "archivo": "articulos/art-0022.0015.md",
+  "sha256": "d1a982659de4d56c399f2c4da5a35556cdd31df1c58fa6d5ee15a025b9e35a8d",
+  "ubicacion": "Capítulo 22 · Empresas propiedad del estado y monopolios designados",
+  "titulo": "Proceso para el Desarrollo de Información",
+  "derogado": false
+ },
+ "23.1": {
+  "archivo": "articulos/art-0023.0001.md",
+  "sha256": "097b078f602c9605151b9902784743e43c74fb6ecd230f9763065d3b369592fc",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "23.2": {
+  "archivo": "articulos/art-0023.0002.md",
+  "sha256": "8e6d7ba60290b9342904de7d0b7c32872b3fe57947490945593786592f177605",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Declaración de Compromiso Compartido",
+  "derogado": false
+ },
+ "23.3": {
+  "archivo": "articulos/art-0023.0003.md",
+  "sha256": "9b6a3591c056c9d360944b1b704227ea43205eaad4dd92288327124cb35fabae",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Derechos Laborales",
+  "derogado": false
+ },
+ "23.4": {
+  "archivo": "articulos/art-0023.0004.md",
+  "sha256": "77cd20443e86dce6184d68072aa108f4df558a4396533856675e8f8ad33c16c7",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "No Derogación",
+  "derogado": false
+ },
+ "23.5": {
+  "archivo": "articulos/art-0023.0005.md",
+  "sha256": "d47e8353e2adc59e25c2d7b103c981ff7626369ca62fe4b5aee79bf794b53ec5",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Aplicación de las Leyes Laborales",
+  "derogado": false
+ },
+ "23.6": {
+  "archivo": "articulos/art-0023.0006.md",
+  "sha256": "7be326ed952307a15aecfb9db4a1ae9790e1ff91c3a754ca694732da5920e952",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Trabajo Forzoso u Obligatorio",
+  "derogado": false
+ },
+ "23.7": {
+  "archivo": "articulos/art-0023.0007.md",
+  "sha256": "6f067d2f90318537322e582af24203eb7a7a147ca87fa34fd5be401cd5511b28",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Violencia contra Trabajadores",
+  "derogado": false
+ },
+ "23.8": {
+  "archivo": "articulos/art-0023.0008.md",
+  "sha256": "d8eacc379e3b91cf99efcba65127f92e425e0904b6bddf8bf9548c388f0be15f",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Trabajadores Migrantes",
+  "derogado": false
+ },
+ "23.9": {
+  "archivo": "articulos/art-0023.0009.md",
+  "sha256": "c5b4be7cb332ac2bfcb3456b069eb0b6015e165f760a72d080c8a54c44539199",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Discriminación en el Centro de Trabajo",
+  "derogado": false
+ },
+ "23.10": {
+  "archivo": "articulos/art-0023.0010.md",
+  "sha256": "06d3d2aa5bc21bd84708f2f6c2219bbabd6557d900e5ea7c6a58b93c99521769",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Concientización Pública y Garantías Procesales",
+  "derogado": false
+ },
+ "23.11": {
+  "archivo": "articulos/art-0023.0011.md",
+  "sha256": "a6e08d263e7a9dc1973cc12e9717b059d6d312d7a3d54b20c5007ada2e0866be",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Comunicaciones Públicas",
+  "derogado": false
+ },
+ "23.12": {
+  "archivo": "articulos/art-0023.0012.md",
+  "sha256": "8c6efcf81036fcbd0752fde41c7158488ee041a169ce6d72a352120cb4cdd61d",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "23.13": {
+  "archivo": "articulos/art-0023.0013.md",
+  "sha256": "8bc2fe474de5007e5d26378f70066bd0a6aa0600d7107a0f56c11c1a39e8efed",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Diálogo Cooperativo Laboral",
+  "derogado": false
+ },
+ "23.14": {
+  "archivo": "articulos/art-0023.0014.md",
+  "sha256": "555b2a99bb9873fa5cc9d30e4a3d0d6adf8afd42a0a8a7e65bafe49d03da1325",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Consejo Laboral",
+  "derogado": false
+ },
+ "23.15": {
+  "archivo": "articulos/art-0023.0015.md",
+  "sha256": "389ac4c42817847a899123e9ffe3dc75b37ca051050e8f3e55addaed9ee4368e",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Puntos de Contacto",
+  "derogado": false
+ },
+ "23.16": {
+  "archivo": "articulos/art-0023.0016.md",
+  "sha256": "ef96fce1d206ddd9051720fda4ff9b1bd263e406ce2d877069b62f4dad6b0d0d",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Participación Pública",
+  "derogado": false
+ },
+ "23.17": {
+  "archivo": "articulos/art-0023.0017.md",
+  "sha256": "45e9f1bb26f7709afdd7cddc1b58ecd4eea2ca87f614f5edc22d5951bc779975",
+  "ubicacion": "Capítulo 23 · Laboral",
+  "titulo": "Consultas Laborales",
+  "derogado": false
+ },
+ "24.1": {
+  "archivo": "articulos/art-0024.0001.md",
+  "sha256": "e4e41bbf66de8f58594d869108f723035e93a41a89565a2e67a8279c9c524c37",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "24.2": {
+  "archivo": "articulos/art-0024.0002.md",
+  "sha256": "a571182637a22231584b900c67ba9b9348abdc6e6ab78ce0aba8d74506ebb170",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Ámbito de Aplicación y Objetivos",
+  "derogado": false
+ },
+ "24.3": {
+  "archivo": "articulos/art-0024.0003.md",
+  "sha256": "fd7cb8a5b6b82d4f51832b39398aead25140c06c29de020d42bcc6afe86cc875",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Niveles de Protección",
+  "derogado": false
+ },
+ "24.4": {
+  "archivo": "articulos/art-0024.0004.md",
+  "sha256": "fc7914dda9ea727a320ddf81737067e7b2396a9d1fabab3de1aa8fcf06fce83e",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Aplicación de las Leyes Ambientales",
+  "derogado": false
+ },
+ "24.5": {
+  "archivo": "articulos/art-0024.0005.md",
+  "sha256": "55da701fa64cc9e3cf31a92aa73ded9294c37a0ad0a7df289548bca6a36052c6",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Información y Participación Públicas",
+  "derogado": false
+ },
+ "24.6": {
+  "archivo": "articulos/art-0024.0006.md",
+  "sha256": "fd950c724bdca134c9855bfa321b8c1953e32099025f72d57a2fb59e22904595",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Asuntos Procesales",
+  "derogado": false
+ },
+ "24.7": {
+  "archivo": "articulos/art-0024.0007.md",
+  "sha256": "0310ae7ac8275f09e65592571b430045fe2efc0745d65f542f1196c1c28dd1b1",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Evaluación de Impacto Ambiental",
+  "derogado": false
+ },
+ "24.8": {
+  "archivo": "articulos/art-0024.0008.md",
+  "sha256": "8f3b2c6f3da7d8f36ef458ab74e34049126e3a9169fdaa8a13f108b5164676a1",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Acuerdos Multilaterales de Medio Ambiente 6, 7",
+  "derogado": false
+ },
+ "24.9": {
+  "archivo": "articulos/art-0024.0009.md",
+  "sha256": "3527d9e8b16e82b9d8467e37843d985af37133ee1643fddfc731e887f26f8d16",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Protección de la Capa de Ozono",
+  "derogado": false
+ },
+ "24.10": {
+  "archivo": "articulos/art-0024.0010.md",
+  "sha256": "c769649d511275290635e324ae29ce8673844daf9daa2f1e157ea0075194ac0f",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Protección del Medio Marino de la Contaminación por",
+  "derogado": false
+ },
+ "24.11": {
+  "archivo": "articulos/art-0024.0011.md",
+  "sha256": "2ac5c49c8bc8146b1b92155de0331e7a3647eacc705080be287c7a66e12feda7",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Calidad del Aire",
+  "derogado": false
+ },
+ "24.12": {
+  "archivo": "articulos/art-0024.0012.md",
+  "sha256": "ffde7b78ed200362ee06c146288c54f116f5553ae42d0b234bb6d41ed0241a7f",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Basura Marina",
+  "derogado": false
+ },
+ "24.13": {
+  "archivo": "articulos/art-0024.0013.md",
+  "sha256": "d2f202e1ee1acfa74666e5b04346ec6f19e8daa223412cee75b3db3c4c888b34",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Responsabilidad Social Corporativa y Conducta",
+  "derogado": false
+ },
+ "24.14": {
+  "archivo": "articulos/art-0024.0014.md",
+  "sha256": "15b6bbb05d67d4b0bda67fd7c5e8557de2199a5c02a0e256b52efb8ca6c7947d",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Mecanismos Voluntarios para Mejorar el Desempeño",
+  "derogado": false
+ },
+ "24.15": {
+  "archivo": "articulos/art-0024.0015.md",
+  "sha256": "a54159936c70e6174f2f46174f51e7f31bb4898f7d01547cb5aaf997f6a8faf4",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Comercio y Biodiversidad",
+  "derogado": false
+ },
+ "24.16": {
+  "archivo": "articulos/art-0024.0016.md",
+  "sha256": "90c9a8ed2ffb05d1b9d8f0662796828da758d34b9713fe2318712be75eb05e68",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Especies Exóticas Invasoras",
+  "derogado": false
+ },
+ "24.17": {
+  "archivo": "articulos/art-0024.0017.md",
+  "sha256": "e17a5b2fde464907c80eae28a8366fd404dfc974af99e45906f26428c4db0fbf",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Pesca de Captura Marina Silvestre 17",
+  "derogado": false
+ },
+ "24.18": {
+  "archivo": "articulos/art-0024.0018.md",
+  "sha256": "a0945eb3a57cf01633069ca1af3e13c61a9ede4d5e29edaa6c5f6143944c85d2",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Manejo Sostenible de Pesquerías",
+  "derogado": false
+ },
+ "24.19": {
+  "archivo": "articulos/art-0024.0019.md",
+  "sha256": "cbfed0d754769cb08a8a32e8840ecb0c1fe831deaa9b571490f4b6b99a0f9304",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Conservación de Especies Marinas",
+  "derogado": false
+ },
+ "24.20": {
+  "archivo": "articulos/art-0024.0020.md",
+  "sha256": "de26f3b6c9895eb9f330a008a380e918a32fb50c7979baa9b6f024bea0377b35",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Subvenciones a la Pesca",
+  "derogado": false
+ },
+ "24.21": {
+  "archivo": "articulos/art-0024.0021.md",
+  "sha256": "43e7c668018f827113449b91fa49df6cc766cfe2a2147a3919463707eeb04bb3",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Pesca Ilegal, No Declarada y No Reglamentada (INDNR)",
+  "derogado": false
+ },
+ "24.22": {
+  "archivo": "articulos/art-0024.0022.md",
+  "sha256": "6df11f652b7b6e62f7f9664421dd1630222239e0094c998c83d29f57eea3f60c",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Conservación y Comercio",
+  "derogado": false
+ },
+ "24.23": {
+  "archivo": "articulos/art-0024.0023.md",
+  "sha256": "4be3b4c719d28216e3842522bee96a88fb98d28be94bd3feb22f158530c50228",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Gestión Forestal Sostenible y Comercio",
+  "derogado": false
+ },
+ "24.24": {
+  "archivo": "articulos/art-0024.0024.md",
+  "sha256": "f20364ee3b9b9a45921a3514b636d61ce50648496b7a7b66a8fffb3a4ebfc953",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Bienes y Servicios Ambientales",
+  "derogado": false
+ },
+ "24.25": {
+  "archivo": "articulos/art-0024.0025.md",
+  "sha256": "b1d49a9402ce0bd3bfe3238710f3a2cbf89ab8d106775b9fd6f971993e3f8b18",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Cooperación Ambiental",
+  "derogado": false
+ },
+ "24.26": {
+  "archivo": "articulos/art-0024.0026.md",
+  "sha256": "d1a7be6cb5514adf9763b25c62d96b2a9700d202733d0917d79c8fa0b0a2e1e6",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Comité de Medio Ambiente y Puntos de Contacto",
+  "derogado": false
+ },
+ "24.27": {
+  "archivo": "articulos/art-0024.0027.md",
+  "sha256": "2a16168a8afda5e6c7591d1fab53c0d93ed5329aabfca468e6d1fa771a2a9c8f",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Peticiones relativas a la Aplicación de la Legislación",
+  "derogado": false
+ },
+ "24.28": {
+  "archivo": "articulos/art-0024.0028.md",
+  "sha256": "5b93cae7d788f3a3d722be794b95d48d09771a26baaff6239d1c9a272756e596",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Expedientes de Hechos y Cooperación Relacionada",
+  "derogado": false
+ },
+ "24.29": {
+  "archivo": "articulos/art-0024.0029.md",
+  "sha256": "0c7c09e6e06101cb9d32d5e07cf3d424cd859900f9bd71d13007478d0c889026",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Consultas Medioambientales",
+  "derogado": false
+ },
+ "24.30": {
+  "archivo": "articulos/art-0024.0030.md",
+  "sha256": "9cbf5fd6b511b6f25811059bfe135edc71a42c926b38c431c66c0b13bdd5c6d4",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Consultas de Representantes de Alto Nivel",
+  "derogado": false
+ },
+ "24.31": {
+  "archivo": "articulos/art-0024.0031.md",
+  "sha256": "f2a131b8428d5cecef971215ef5a50281209bec03dc1f7a41add8a3133005fc9",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Consultas Ministeriales",
+  "derogado": false
+ },
+ "24.32": {
+  "archivo": "articulos/art-0024.0032.md",
+  "sha256": "29657f3f2436c7df8209d029149a40272416c3191eb8138e58505bdddad35366",
+  "ubicacion": "Capítulo 24 · Medio ambiente",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "25.1": {
+  "archivo": "articulos/art-0025.0001.md",
+  "sha256": "a46250954925797cc01291d19e2f2c1cc38ef190a5a1a5966a92cfc7e1b99529",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "Principios Generales",
+  "derogado": false
+ },
+ "25.2": {
+  "archivo": "articulos/art-0025.0002.md",
+  "sha256": "e807a1f0919ddd510c1b0ee4cb21a6553bfbccbd42d0705333e48661279fa71d",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "Cooperación para Incrementar las Oportunidades de",
+  "derogado": false
+ },
+ "25.3": {
+  "archivo": "articulos/art-0025.0003.md",
+  "sha256": "96bf67be9416cf59601cef19832dca803746cba3c65c0d8de842a4bfbc5dc993",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "Intercambio de Información",
+  "derogado": false
+ },
+ "25.4": {
+  "archivo": "articulos/art-0025.0004.md",
+  "sha256": "e81ec6f1cdd51e00052286f0739e5d5d666a03fe80e1150e77af28b5a60ed945",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "Comité de Asuntos de PyMEs",
+  "derogado": false
+ },
+ "25.5": {
+  "archivo": "articulos/art-0025.0005.md",
+  "sha256": "e9ab1f08d2434004f82703c33dea09781458ae3559d7ecf4c2c7d41e0dd76587",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "Diálogo de PyME",
+  "derogado": false
+ },
+ "25.6": {
+  "archivo": "articulos/art-0025.0006.md",
+  "sha256": "c24a909bf86984824f6b7de0cb2c25fda4afbdf72e5c7fd3acc1d2c613fff34b",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "Obligaciones en el Tratado que Beneﬁcian a las PyMEs",
+  "derogado": false
+ },
+ "25.7": {
+  "archivo": "articulos/art-0025.0007.md",
+  "sha256": "ca50d2f3b4a59f81ab3013b5cf8a9081c42d2942d955ad559b8c02d1724f0dfe",
+  "ubicacion": "Capítulo 25 · Pequeñas y medianas empresas",
+  "titulo": "No Aplicación de Solución de Controversias",
+  "derogado": false
+ },
+ "26.1": {
+  "archivo": "articulos/art-0026.0001.md",
+  "sha256": "cae6fd0f7c698603551bc8142f9dea097b69c82397a3f2b4ec6463413b897c01",
+  "ubicacion": "Capítulo 26 · Competitividad",
+  "titulo": "Comité de Competitividad de América del Norte",
+  "derogado": false
+ },
+ "26.2": {
+  "archivo": "articulos/art-0026.0002.md",
+  "sha256": "e56dc83140c70ce07dd4fe5fc8019c38476e0ebb4f8c12671d555cc0196dd220",
+  "ubicacion": "Capítulo 26 · Competitividad",
+  "titulo": "Participación de Personas Interesadas",
+  "derogado": false
+ },
+ "26.3": {
+  "archivo": "articulos/art-0026.0003.md",
+  "sha256": "221fe41b49dad12ba07df57fd1d3da78b20331287408def691aaf66bd3af24ef",
+  "ubicacion": "Capítulo 26 · Competitividad",
+  "titulo": "No Aplicación de Solución de Controversias",
+  "derogado": false
+ },
+ "27.1": {
+  "archivo": "articulos/art-0027.0001.md",
+  "sha256": "3b4d5ce8e7e59e3f42ac5305b66d581dcb221e20fa5024e3c8e19ceedc392ba6",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "27.2": {
+  "archivo": "articulos/art-0027.0002.md",
+  "sha256": "4ccade31fe41f011e77d88bba8424bc72ff8cb52fd96f4323310b14c4265aae0",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "27.3": {
+  "archivo": "articulos/art-0027.0003.md",
+  "sha256": "d804844b5ba4a5f2e230816a09b19b18f5c99e35327e215ff2f1025a363a810b",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Medidas para Combatir la Corrupción",
+  "derogado": false
+ },
+ "27.4": {
+  "archivo": "articulos/art-0027.0004.md",
+  "sha256": "6d56b8df65fb96fe9a3cc7ad60eb89d7aa433789169ee41422a81f5abe54a6c4",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Promover la Integridad entre los Funcionarios Públicos",
+  "derogado": false
+ },
+ "27.5": {
+  "archivo": "articulos/art-0027.0005.md",
+  "sha256": "6c3d09f25566b9637664771f7f80ee3724dccf7ef216ff35a9dd52bfb7e19495",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Participación del Sector Privado y la Sociedad",
+  "derogado": false
+ },
+ "27.6": {
+  "archivo": "articulos/art-0027.0006.md",
+  "sha256": "201d9c59ef469b5696e0bbaa6b9d14eae1a6973d8c4faafd9176bd402bbc599d",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Aplicación y Observancia de las Leyes Contra la",
+  "derogado": false
+ },
+ "27.7": {
+  "archivo": "articulos/art-0027.0007.md",
+  "sha256": "131b312c564816c010c5b8bbcd061a94d9884edfce7a718071d1f7b9dff84f28",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Relación con Otros Acuerdos",
+  "derogado": false
+ },
+ "27.8": {
+  "archivo": "articulos/art-0027.0008.md",
+  "sha256": "337b110baed045ede4e0c6fa2ee30841285bb314c0b088463bcad3ae2fd77e0b",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "27.9": {
+  "archivo": "articulos/art-0027.0009.md",
+  "sha256": "04c94975334a6b6aae8da9a82bd91023642d7fba0091b8a383a08381a434010d",
+  "ubicacion": "Capítulo 27 · Anticorrupción",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "28.1": {
+  "archivo": "articulos/art-0028.0001.md",
+  "sha256": "825c061a368f0da7d5114c55f4527b21f95896e4a3da05ee103b86506e6a1b92",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "28.2": {
+  "archivo": "articulos/art-0028.0002.md",
+  "sha256": "895b360bcdf693409cc2dc2eaa98d9f3b916958a6a52d41dcfed387ce0961900",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Objeto y Disposiciones Generales",
+  "derogado": false
+ },
+ "28.3": {
+  "archivo": "articulos/art-0028.0003.md",
+  "sha256": "69aa6b0e8885217fe2467291a7a4d94971c24fc82f48d570807e1450d41f960a",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Órgano Central de Coordinación Regulatoria",
+  "derogado": false
+ },
+ "28.4": {
+  "archivo": "articulos/art-0028.0004.md",
+  "sha256": "9ee749ba411eba24065361496421fcef4770e9377b15bc523a454dccf382d482",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Consultas, Coordinación y Revisión Internas",
+  "derogado": false
+ },
+ "28.5": {
+  "archivo": "articulos/art-0028.0005.md",
+  "sha256": "6de3c449f96b710da3afb4ae14a4c5ad329a0f8e005c1d077aa0b5616282aa1c",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Calidad de la información",
+  "derogado": false
+ },
+ "28.6": {
+  "archivo": "articulos/art-0028.0006.md",
+  "sha256": "65f0c851bdbdc623ddfff4b08296834f47ecc6c41c57ec5969f22cb4eb8da686",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Planeación Anticipada",
+  "derogado": false
+ },
+ "28.7": {
+  "archivo": "articulos/art-0028.0007.md",
+  "sha256": "5018a148fc077faca7e4385f4addcefea3d72366ce0bb29f809d75fedd12e1ba",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Sitio Web Dedicado",
+  "derogado": false
+ },
+ "28.8": {
+  "archivo": "articulos/art-0028.0008.md",
+  "sha256": "4ec46f34ab21e90122c121d77fa4d2355d7f8aa1eefc7b2a1b63664eca538a7a",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Uso de Lenguaje Sencillo",
+  "derogado": false
+ },
+ "28.9": {
+  "archivo": "articulos/art-0028.0009.md",
+  "sha256": "064cad6479f27615e651d72a15d33137eb6f2a742b30e7871e0b800d6094b50c",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Elaboración Transparente de Regulaciones",
+  "derogado": false
+ },
+ "28.10": {
+  "archivo": "articulos/art-0028.0010.md",
+  "sha256": "dcb0a14210075497ac717226d3d304d570fc88a6a4bc9190319214344054c33c",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Grupos Consultivos de Expertos",
+  "derogado": false
+ },
+ "28.11": {
+  "archivo": "articulos/art-0028.0011.md",
+  "sha256": "240d0b5d760840729c6397d5dae3db441e182808e64434e6769777fc7dfb9522",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Evaluación del Impacto Regulatorio",
+  "derogado": false
+ },
+ "28.12": {
+  "archivo": "articulos/art-0028.0012.md",
+  "sha256": "3014e5050e488acdcb2e0ef73ed00b011e94563e9dad1bd43aec527c86e9d579",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Publicación Final",
+  "derogado": false
+ },
+ "28.13": {
+  "archivo": "articulos/art-0028.0013.md",
+  "sha256": "b854fed7cdcdff2e533c89931244ee2383eac21dff7e2e51bffa9651ece44e70",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Revisión Retrospectiva",
+  "derogado": false
+ },
+ "28.14": {
+  "archivo": "articulos/art-0028.0014.md",
+  "sha256": "f5d278034c02a328d733db1a8d07bc90c89e514b49150054f2bba3ccbe38c5b1",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Sugerencias para la Mejora",
+  "derogado": false
+ },
+ "28.15": {
+  "archivo": "articulos/art-0028.0015.md",
+  "sha256": "cf689519e342ae5c9a39209a9c51b351855046a0f544f00538eb657977bc7d7d",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Información sobre el Proceso Regulatorio",
+  "derogado": false
+ },
+ "28.16": {
+  "archivo": "articulos/art-0028.0016.md",
+  "sha256": "d4eaffb6ab7d434cb31113c831b5244636606bc368a2af76abd63605a5f3c41b",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Reporte Anual",
+  "derogado": false
+ },
+ "28.17": {
+  "archivo": "articulos/art-0028.0017.md",
+  "sha256": "3b3ad0f4135defc6cb67bf12e2529951ba86ea252da1a8e7fc4f760aedb3ab9b",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Fomento de la Compatibilidad y Cooperación Regulatoria",
+  "derogado": false
+ },
+ "28.18": {
+  "archivo": "articulos/art-0028.0018.md",
+  "sha256": "843c60ba5f347cabf66610e6859e726ede5acd05d867cb4da89d1954f17a1756",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Comité de Buenas Prácticas Regulatorias",
+  "derogado": false
+ },
+ "28.19": {
+  "archivo": "articulos/art-0028.0019.md",
+  "sha256": "779c2fcd520ad5ea0908f1b8dbfd94644a6663a4cc5263f17ca49660317da59d",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Puntos de Contacto",
+  "derogado": false
+ },
+ "28.20": {
+  "archivo": "articulos/art-0028.0020.md",
+  "sha256": "ffc54eeec2ca5e6c8ad0d4fb702feb59a10941907be4370dad08f3c636553597",
+  "ubicacion": "Capítulo 28 · Buenas prácticas regulatorias",
+  "titulo": "Aplicación de la Solución de Controversias",
+  "derogado": false
+ },
+ "29.1": {
+  "archivo": "articulos/art-0029.0001.md",
+  "sha256": "7ba3f011b7b7a3ecaabff99a09f8a73c45cbfa659677fecc4b7eb33e203196a1",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "29.2": {
+  "archivo": "articulos/art-0029.0002.md",
+  "sha256": "6eed9d40f5293c41d9621b429bf2ba0955c6649a7fdd047beb71914aa7637ca9",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Publicación",
+  "derogado": false
+ },
+ "29.3": {
+  "archivo": "articulos/art-0029.0003.md",
+  "sha256": "96a58ed1578c71d632c7268494992b25f845b02173be005e693a6e479ca1e6e8",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Procedimientos Administrativos",
+  "derogado": false
+ },
+ "29.4": {
+  "archivo": "articulos/art-0029.0004.md",
+  "sha256": "3830b7909d4615593c9d122c84efdc30d2299634972a57a3d5251b5f261a5b8d",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Revisión y Apelación",
+  "derogado": false
+ },
+ "29.5": {
+  "archivo": "articulos/art-0029.0005.md",
+  "sha256": "f9aa77dc633403c99e6b9ef043b156b6bdebeed27f6e08c36f309d51aedec590",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "29.6": {
+  "archivo": "articulos/art-0029.0006.md",
+  "sha256": "89a3a33478508e7b9813420d4d070807ecf2a2c7cf12cc910b80e91c460c9f21",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Principios",
+  "derogado": false
+ },
+ "29.7": {
+  "archivo": "articulos/art-0029.0007.md",
+  "sha256": "f75235e910cf3e84680105405d580b3b7a80fc9461fdbef1bb688921041ffb48",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Equidad Procesal",
+  "derogado": false
+ },
+ "29.8": {
+  "archivo": "articulos/art-0029.0008.md",
+  "sha256": "f881b7b57896ff2c3c7511bb4fceeac338080ea725513055972fb8cf558635d6",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Diseminación de Información a Profesionales de la Salud",
+  "derogado": false
+ },
+ "29.9": {
+  "archivo": "articulos/art-0029.0009.md",
+  "sha256": "f3eef489105fbfc111847b19f26aee4ebc644d73c39a5e8c44fb388cad64d271",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "Consultas",
+  "derogado": false
+ },
+ "29.10": {
+  "archivo": "articulos/art-0029.0010.md",
+  "sha256": "b506e124a592708829743c035206b06f935a456b22353046e50ffc38443295c1",
+  "ubicacion": "Capítulo 29 · Publicación y administración",
+  "titulo": "No Aplicación de Solución de Controversias",
+  "derogado": false
+ },
+ "30.1": {
+  "archivo": "articulos/art-0030.0001.md",
+  "sha256": "14149954eef12fdc329ec74deee94496af5df3648e52a4a355c1c83bbf35b974",
+  "ubicacion": "Capítulo 30 · Disposiciones administrativas e institucionales",
+  "titulo": "Establecimiento de la Comisión de Libre Comercio",
+  "derogado": false
+ },
+ "30.2": {
+  "archivo": "articulos/art-0030.0002.md",
+  "sha256": "b24f24b0fd92186fb983b65c935ab1a2ed2168d158a250c5e5b1b21432511dd6",
+  "ubicacion": "Capítulo 30 · Disposiciones administrativas e institucionales",
+  "titulo": "Funciones de la Comisión",
+  "derogado": false
+ },
+ "30.3": {
+  "archivo": "articulos/art-0030.0003.md",
+  "sha256": "e3e3ef60422c66385e2dcd074ace71f7beedf7e6e886d062a226f70e7929d62d",
+  "ubicacion": "Capítulo 30 · Disposiciones administrativas e institucionales",
+  "titulo": "Toma de Decisiones",
+  "derogado": false
+ },
+ "30.4": {
+  "archivo": "articulos/art-0030.0004.md",
+  "sha256": "520124680c215fc6e628df99cc1ee9548ec4fd153e7deb3217c73e55fdcc95da",
+  "ubicacion": "Capítulo 30 · Disposiciones administrativas e institucionales",
+  "titulo": "Reglas de Procedimiento de la Comisión y Órganos",
+  "derogado": false
+ },
+ "30.5": {
+  "archivo": "articulos/art-0030.0005.md",
+  "sha256": "a729ed5882c2cc97e647d1a84d748f953a2f78521ae0405ab58ed76a431fbef2",
+  "ubicacion": "Capítulo 30 · Disposiciones administrativas e institucionales",
+  "titulo": "Coordinador del Tratado y Puntos de Contacto",
+  "derogado": false
+ },
+ "30.6": {
+  "archivo": "articulos/art-0030.0006.md",
+  "sha256": "ff6e3445497d5182a8ae2deeb5404f64e47aa2e81bbb52facfa82fa0eea40200",
+  "ubicacion": "Capítulo 30 · Disposiciones administrativas e institucionales",
+  "titulo": "El Secretariado",
+  "derogado": false
+ },
+ "31.1": {
+  "archivo": "articulos/art-0031.0001.md",
+  "sha256": "3aa02599c721dc867003be1d01d41e9d7687767db59ae99a85b1e1c991950f42",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Cooperación",
+  "derogado": false
+ },
+ "31.2": {
+  "archivo": "articulos/art-0031.0002.md",
+  "sha256": "49eaefe654a84e2e0385a29650d3bd17b3ba8c4ef8708114d232b863f7ed939a",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "31.3": {
+  "archivo": "articulos/art-0031.0003.md",
+  "sha256": "0fbbd5b1eeb52559f4facaf6c206678c9938fc0c1c5230841874ade3cf9e1205",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Elección del Foro",
+  "derogado": false
+ },
+ "31.4": {
+  "archivo": "articulos/art-0031.0004.md",
+  "sha256": "09e95ed9621113b020acdeaf05f27bc76c02dfa51e9adfd5f74445780422428d",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Consultas",
+  "derogado": false
+ },
+ "31.5": {
+  "archivo": "articulos/art-0031.0005.md",
+  "sha256": "cf21d295404d53304b0bfb5cff70a78cced4d27db8cd46ccdb606d549eba7336",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Buenos Oﬁcios, Conciliación y Mediación",
+  "derogado": false
+ },
+ "31.6": {
+  "archivo": "articulos/art-0031.0006.md",
+  "sha256": "5d68443549a7d0443d4f2b2670b0052f077402ff2e5bdd82b86efa634af56479",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Establecimiento de un Panel",
+  "derogado": false
+ },
+ "31.7": {
+  "archivo": "articulos/art-0031.0007.md",
+  "sha256": "e7c24ed8ea33eb039dc46e9f02bee0de690bb439c6cbf5c38f516e0a20dce01f",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Términos de Referencia",
+  "derogado": false
+ },
+ "31.8": {
+  "archivo": "articulos/art-0031.0008.md",
+  "sha256": "c4fb2066fe19fb314e77d3888d9d12970451a42a2b7a92267180e1018f1c3ea0",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Lista y Requisitos de los Panelistas",
+  "derogado": false
+ },
+ "31.9": {
+  "archivo": "articulos/art-0031.0009.md",
+  "sha256": "1ff4486e497b155d0e6f94c552fe0d89eb3ceb572fb2bd286d80683ca82f00cd",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Composición del Panel",
+  "derogado": false
+ },
+ "31.10": {
+  "archivo": "articulos/art-0031.0010.md",
+  "sha256": "9bb8261a8dbf39940a7f0ee130721db65337d9cf61932901b9f01b53e0a7efd4",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Reemplazo de Panelistas",
+  "derogado": false
+ },
+ "31.11": {
+  "archivo": "articulos/art-0031.0011.md",
+  "sha256": "9551997a9ccffc6bf8f466d068c865bbfc7290f356ef5c69c45c3c04f6533a64",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Reglas de Procedimiento para los Paneles",
+  "derogado": false
+ },
+ "31.12": {
+  "archivo": "articulos/art-0031.0012.md",
+  "sha256": "9071a6f5dec6241d43ddeb7990712aaf544de6ecd9e98f4609198b4deb8036a2",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Presentación Electrónica de Documentos",
+  "derogado": false
+ },
+ "31.13": {
+  "archivo": "articulos/art-0031.0013.md",
+  "sha256": "122fd0ccdf1b21e7404f1d6206257eae639dc86fc53415147359788dab557089",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Función de los Paneles",
+  "derogado": false
+ },
+ "31.14": {
+  "archivo": "articulos/art-0031.0014.md",
+  "sha256": "7d21db3d9c4680b4881fd437f609dc6be605a0c61f0ed8c9e89763233cb2992d",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Participación de una Tercera Parte",
+  "derogado": false
+ },
+ "31.15": {
+  "archivo": "articulos/art-0031.0015.md",
+  "sha256": "6ddf8f737c23b917ce2a1999c9bdb841b255b20de9d13ab964179b739e60f8f3",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Función de los Expertos",
+  "derogado": false
+ },
+ "31.16": {
+  "archivo": "articulos/art-0031.0016.md",
+  "sha256": "a7c1f97f0995fe7912d2c50b745722d4c2294c313885a87dc0e0913753abd8d6",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Suspensión o Terminación de los Procedimientos",
+  "derogado": false
+ },
+ "31.17": {
+  "archivo": "articulos/art-0031.0017.md",
+  "sha256": "8e5207831637f6eed017ac9954f2fed8c8c1cb1147a9f203514f8cb6c8fe7166",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Informe del Panel",
+  "derogado": false
+ },
+ "31.18": {
+  "archivo": "articulos/art-0031.0018.md",
+  "sha256": "97322b3b3e069e9d530ee4a5461bab58a91aaf440f654b174eb4ce457ac66c26",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Cumplimiento del Informe Final",
+  "derogado": false
+ },
+ "31.19": {
+  "archivo": "articulos/art-0031.0019.md",
+  "sha256": "c6a263d1fd8effea860e59d1f0a12e5b92120b27bb2175b303b4a585df46c91a",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Incumplimiento – Suspensión de Beneﬁcios",
+  "derogado": false
+ },
+ "31.20": {
+  "archivo": "articulos/art-0031.0020.md",
+  "sha256": "3802be65739c49c564469371bb37b3c387eaf1a842fbf38176f807785cb4b353",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Interpretación del Tratado ante Instancias Judiciales y",
+  "derogado": false
+ },
+ "31.21": {
+  "archivo": "articulos/art-0031.0021.md",
+  "sha256": "b445d3cf15661866fc626501a985fe9875dc51e954359d8fabec67c7cf53ed26",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Derechos de Particulares",
+  "derogado": false
+ },
+ "31.22": {
+  "archivo": "articulos/art-0031.0022.md",
+  "sha256": "bdfbd4169b6da9f5ea6944bb2cfe90a692dad575360906c049516bf9e162f1ef",
+  "ubicacion": "Capítulo 31 · Solución de controversias",
+  "titulo": "Medios Alternativos para la Solución de Controversias",
+  "derogado": false
+ },
+ "32.1": {
+  "archivo": "articulos/art-0032.0001.md",
+  "sha256": "e21644842d65f2011bad53a9a7e842f36cd6354e7924097b3559df3754bb5252",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Excepciones Generales",
+  "derogado": false
+ },
+ "32.2": {
+  "archivo": "articulos/art-0032.0002.md",
+  "sha256": "c7e01db3c021294b38baf6414cf62671a6c63e806216f20c221f28a421bab6f5",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Seguridad Esencial",
+  "derogado": false
+ },
+ "32.3": {
+  "archivo": "articulos/art-0032.0003.md",
+  "sha256": "89aee58b32e47059a30cfd623931777be443e79f2113182c6a5a288526e58b04",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Medidas Tributarias",
+  "derogado": false
+ },
+ "32.4": {
+  "archivo": "articulos/art-0032.0004.md",
+  "sha256": "652d50c27eea033db6f0341bfe908547e2eaf2ebc32ccb444082bbe1003133e1",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Medidas Temporales de Salvaguardia",
+  "derogado": false
+ },
+ "32.5": {
+  "archivo": "articulos/art-0032.0005.md",
+  "sha256": "5b6d8ca121186913a28cc8272ef25c0758931765054825c149747c7703f2cc5a",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Derechos de los pueblos indígenas",
+  "derogado": false
+ },
+ "32.6": {
+  "archivo": "articulos/art-0032.0006.md",
+  "sha256": "5b562f5ef92bc1ac13e30b6fe68cc16dfe916cfacc8c5525f1383b948ccf2e4d",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Industrias Culturales",
+  "derogado": false
+ },
+ "32.7": {
+  "archivo": "articulos/art-0032.0007.md",
+  "sha256": "7cf8a0df5d66541c5fdc4dc7c80cb0d42686c417fa69d56933512243c98b8423",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Divulgación de la información",
+  "derogado": false
+ },
+ "32.8": {
+  "archivo": "articulos/art-0032.0008.md",
+  "sha256": "cf7cc65accc65a93778b9824a12e61c473a257d194b923ae1f918fc92483cdcb",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Protección de la Información Personal",
+  "derogado": false
+ },
+ "32.9": {
+  "archivo": "articulos/art-0032.0009.md",
+  "sha256": "aba1e6fa4ff1d31b87b845c415e15f3e162592be7bc4f1600b918c9187474a8d",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Acceso a la Información",
+  "derogado": false
+ },
+ "32.10": {
+  "archivo": "articulos/art-0032.0010.md",
+  "sha256": "82d794ffc8340abc5c2ee1822c48af90b2bed5af6b419f819fc2bfa825b76709",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "TLC con un País de Economía que no es de Mercado",
+  "derogado": false
+ },
+ "32.11": {
+  "archivo": "articulos/art-0032.0011.md",
+  "sha256": "e59ada35ae3e6089a6ec20ce46ade3a95398d82c2577a5abbbb964f459648b75",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Disposiciones Especíﬁcas sobre Comercio Transfronterizo",
+  "derogado": false
+ },
+ "32.12": {
+  "archivo": "articulos/art-0032.0012.md",
+  "sha256": "783dd86606cf4ca79ea6f0246da5c7cde7c027eff51b1d524c87bde71b79d75e",
+  "ubicacion": "Capítulo 32 · Excepciones y disposiciones generales",
+  "titulo": "Exclusión del Mecanismo de Solución de Controversias",
+  "derogado": false
+ },
+ "33.1": {
+  "archivo": "articulos/art-0033.0001.md",
+  "sha256": "1d0ab68dd9c2ae0359f2cffe6fd626bdac4c0d8a3beebb1fb60ef6dbda4f8d10",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Deﬁniciones",
+  "derogado": false
+ },
+ "33.2": {
+  "archivo": "articulos/art-0033.0002.md",
+  "sha256": "164bdc5b2db709cfc62118b066b0eaf5ac99f40dd405cfa646a3fb0a6535cb1a",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Disposiciones Generales",
+  "derogado": false
+ },
+ "33.3": {
+  "archivo": "articulos/art-0033.0003.md",
+  "sha256": "d5aba034d3fbcc00168f666377f5199989a4dab902018886fa658a34dd31c218",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Ámbito de Aplicación",
+  "derogado": false
+ },
+ "33.4": {
+  "archivo": "articulos/art-0033.0004.md",
+  "sha256": "63198e199839e9996bf10a8ef1bc65e133b3cf94ad16c28fe78b0ecd712b63c7",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Prácticas Cambiarias",
+  "derogado": false
+ },
+ "33.5": {
+  "archivo": "articulos/art-0033.0005.md",
+  "sha256": "2054b82c758f22aa520fda7ac1570d4000dc5706e2bc027ab091fa81260bed14",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Transparencia e Informes",
+  "derogado": false
+ },
+ "33.6": {
+  "archivo": "articulos/art-0033.0006.md",
+  "sha256": "0214fc25ce2e4cc09677a2b16796bfac778cec9f3033b181d51ad6e23e254faf",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Comité Macroeconómico",
+  "derogado": false
+ },
+ "33.7": {
+  "archivo": "articulos/art-0033.0007.md",
+  "sha256": "d3905b73e85adbc4c099041ad29107bfdd7a702f91e8f34c0b666dcafbefaeeb",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Consultas de Representantes Principales",
+  "derogado": false
+ },
+ "33.8": {
+  "archivo": "articulos/art-0033.0008.md",
+  "sha256": "0b54b09c0c81ea89b649d9527219c66a343db186a29a8f4ca083aa6c68e5ec7c",
+  "ubicacion": "Capítulo 33 · Asuntos de política macroeconómica y tipo de cambio",
+  "titulo": "Solución de Controversias",
+  "derogado": false
+ },
+ "34.1": {
+  "archivo": "articulos/art-0034.0001.md",
+  "sha256": "2935674a8cb54792de3d357e64e4421ca9324a512698c5e58e60652ff934e258",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Disposición transitoria del TLCAN de 1994",
+  "derogado": false
+ },
+ "34.2": {
+  "archivo": "articulos/art-0034.0002.md",
+  "sha256": "3bcd8ff199920e2028c83bb29b061876c1a88d156d76b781d1720707b25a1e47",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Anexos, Apéndices y Notas a Pie de Página",
+  "derogado": false
+ },
+ "34.3": {
+  "archivo": "articulos/art-0034.0003.md",
+  "sha256": "98b57738a53effb517deea2dc4a44e5c8238d674050dadd1de44146f3ad0c367",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Enmiendas",
+  "derogado": false
+ },
+ "34.4": {
+  "archivo": "articulos/art-0034.0004.md",
+  "sha256": "543c1efe940651d54206108cc356f41fbf9dfaebbafd33c8a96e474b9b555c77",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Enmiendas del Acuerdo sobre la OMC",
+  "derogado": false
+ },
+ "34.5": {
+  "archivo": "articulos/art-0034.0005.md",
+  "sha256": "5a2c7efa7912dd26b33b1a9d6c065747e3e15e07420dc64f773e2d8bb10e2938",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Entrada en Vigor",
+  "derogado": false
+ },
+ "34.6": {
+  "archivo": "articulos/art-0034.0006.md",
+  "sha256": "783bb5ae7a80e8f99040ca242e1fbbc2cdb129865a599b8b88ba62b90a1723f2",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Denuncia",
+  "derogado": false
+ },
+ "34.7": {
+  "archivo": "articulos/art-0034.0007.md",
+  "sha256": "8d6e9e992f4358c4f58b040d2adf81f01ecf1c9a0add2cc44977f02c1012e0a9",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Revisión y Extensión de la Vigencia",
+  "derogado": false
+ },
+ "34.8": {
+  "archivo": "articulos/art-0034.0008.md",
+  "sha256": "597e36a7c4beeaa9f761210b816c85a33795b8d96f5ff8b9353716e34014b697",
+  "ubicacion": "Capítulo 34 · Disposiciones finales",
+  "titulo": "Textos Auténticos",
+  "derogado": false
+ }
+}
