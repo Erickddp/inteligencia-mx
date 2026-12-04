@@ -1,0 +1,19 @@
+{
+ "clave": "LFPC",
+ "nombre": "Ley Federal de Protección al Consumidor",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-12-12",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "7fea623841fd6e05e8c0d01d2cf09f85b0b8e58ba4d9e4f6711f8bad1f448e55",
+ "sha256_texto": "b7ad5390a3457d204f44b2ec8f250f356636c35ec550d76fcc045f9c7ccbdbfe",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 190,
+ "derogados": 9,
+ "materia": "civil"
+}

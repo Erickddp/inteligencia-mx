@@ -1,0 +1,19 @@
+{
+ "clave": "CFPC",
+ "nombre": "Código Federal de Procedimientos Civiles",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFPC.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2021-06-07",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "db545f3918f1c1907dac23d6431d5076c8de91af1fbf97dcf5b5b2a68b165299",
+ "sha256_texto": "1f40dc22cda18acef00844d8f357b87cbcda6c12eba6759c13e38197263965df",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 630,
+ "derogados": 13,
+ "materia": "civil"
+}

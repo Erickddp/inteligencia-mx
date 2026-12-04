@@ -1,0 +1,1142 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "0930ecb4570bd3fc0935f57365c40a3e0cfd0320260a629ecbf569c762504ff0",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "fb284019c4073895eb1e8e918ec79e24e61c1394b4db41bfa531097c0d970bc1",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "c12400f16f0c2d802e2763b33448a775419a8eb28fd82402866d6cc8a9b27c7c",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "2b710ee662313ab2f3c5ef8cd3843ccde0aad9389baa1c087fa6c7d498ace6d2",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "cc47ee3bb12fd33ee4a30a90c7ce453fe121654df78eb7c2be784f70101522be",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "992c0e0a338d1fc4c8305f2db50c244a6ad36ca12a27f9ae1f38506f8cd5fc8c",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "88b61823790390992f64abd8dfa9ff93925e94e44a382e7d408c4f441e7c14a0",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "7-bis": {
+  "archivo": "articulos/art-0007-bis.md",
+  "sha256": "f3c19a61fd7c82eda71fd9d64c29d355e563527e712e0125aeb48a03d925dff5",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "bb95304badfaf40f2e4937d21c7c784e281316e1984001493272da6fdea47e67",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "8-bis": {
+  "archivo": "articulos/art-0008-bis.md",
+  "sha256": "461a2a741051f3287bfa5650f9ca4e54138db5e8708512c07038592ae3cd9176",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "67f27cf47579d26390b54fd0e93f9acf2f8553fe6ccb3d6d8f3e81eede9784b4",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "cb771275ce316bbcdc6f1527a8a3fa69d6971734df3332ef5a33921edeac243f",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "10-bis": {
+  "archivo": "articulos/art-0010-bis.md",
+  "sha256": "de87c4e4fdc2e6fadfd1691d86fe675813cb685d99f336f599dc5014dd12b3dd",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "455b3414047488833f25f40066aed11cd72b1d8066ed282b3b066f98a7ef4b4e",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "2652f36f02b59c127cec1a4aa9842380b0348c3d3b904e7a52edda6f78ef96fb",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "a6bc0a40b3ac832146443b2636d0d07e2360438a3fd6a4f571409479c2bcdfb7",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "893ac2b0ecf09584d0c15449ef8c812110528d5b77f63960e5ba8d7d9a5eb8c5",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "ee94e10bce266ace2c66e81615d57283315f3da351804e4da6133c6eaccc772c",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "2a38039964eff599ab272664e247a05f21d8f91d677a0e34622ef63818242ec0",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "11789c1bd8350f945b73e7a658fdefc9628fab17f9461429c22b2237fdb7f662",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "9a60a10760e64f458bf498264310897dcdbb54794ef7c86464970a05446b6f1b",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "18-bis": {
+  "archivo": "articulos/art-0018-bis.md",
+  "sha256": "6511bd5671dfa1efde1ac0d98e057215a868577bc0e5b761258dc1b169158cfb",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "8b832032ee1fb2c3cf357a31cc75fdd2c24dda34897dc309aefa2ba1d87212db",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "35eff018d00c88ea14cf3b20a8689f15413a52a692b3bd49149f45609aba9137",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "c1d0e41f657513286a8c079284c331aff8e284b73f9aa1488716ae1d12374bb2",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "85fa336f0f30db50abcb54c825bae6f0360f28aa655a51b831660f3c0c137cd2",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "719808351362e15a3372cfbddfb4af316349a37f1069a9e32c71cde003bcc877",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "b7bbfa26d90a5540c0c95675fbba8d78a0b2d6ad72ef1f98f6dab9f443527846",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "7b89b39fc42d9c011e1baca412999e0499c2121a205e3b19ed8741397d3b9c8e",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "25-bis": {
+  "archivo": "articulos/art-0025-bis.md",
+  "sha256": "1050a98823a0d088a4426c4380333ae30169051d7cea13946ef8f9c5c317171f",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "40af3e4c7b3aece8fe018b4717db7d25098baf7af64c3c557eaaa254c7343976",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "80bedd60885c901bed36b72c10df34d66454435555ec4adfadf085a77a03c57c",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "5b19ce088a356e1f0fb26bc535a801d9edc8a78d751997ff0eea862e1f0c1f01",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "2493323a1808040073a054d7d8ad6e4d7bd9c2a8ad6f1d823c85314d946ac541",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "29-bis": {
+  "archivo": "articulos/art-0029-bis.md",
+  "sha256": "20a412bdb1eadb2a88cece7c329f2ce89846b0cbaae24726f6dd48fc0b5d7973",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "5e882d41855a02cb61523428c4e5636fa22f20eda582aa0b9e701dd052a4124b",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "848fa17f67dd38dc6fdb072ee7851daf90a56dd66fcf915b1c41599fb8e3ae31",
+  "ubicacion": "Capítulo II · De las autoridades",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "f9e5435f8038dbf48b4afa31a4651d31528c7251fda41ecfbddf7f03ba76d8f8",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "866bbf6d4d4629c9f5a4429c3e60a9c1c4fac42dd1caa9c89016561825026163",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "2664f8459445244cc35ceb205ce3af32acdfbdccac569af364d2a618af68ba9a",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "ac781ec57bc4e87da911702b7c2f64a5dc35bb4d8da31d0f1d7d29dbf9fcdf1b",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "b7fa46994449f160b586d38d21e918e42e57912e78f67b7783408a690dc21bc9",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "87653b640b8d228e7161ddd073d8cb4b7d6e0e7ddf28c841d948379103f23edd",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "6a9487198d7468cc6ffae72daac9aa5931ba11746b69e3262dde0cefc3808832",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "a642ad5633d9d7f2571330528e6f6563b0d6d1b8a40559f0459b1aa3a0a8e291",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "a1e236f4b4330900b4be39f76ca96f5ad11e85743fc14c6eb6e6d200b0d21c7b",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "ad9f6c44aa4f715462261076a6f07eae9f3bf02fdb6015eb193f80b7635abdba",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "8ca4e42828fc2ad964e70d1e2397c9798a057007ceaacb5a08133308d1e1728e",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "601f894e0ab8208c466885a809b6224df864abd9a7da4003f8f208948b57527b",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "16bc28971eff65b464088142ded825468b0c731d044f07989811e7da862efda6",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "8044347591e330ae1b87fd933167ee8c39683c05938265f2f3cf72e2ce84f095",
+  "ubicacion": "Capítulo III · De la información y publicidad",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "e5069badc22566c44c817383129cffacb75bf1304a828759361b7ce5827f652c",
+  "ubicacion": "Capítulo IV · De las promociones y ofertas",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "48c27ecf51c81e88de5358ff714e409f6112d019174e4ec69bdd565487a9f20f",
+  "ubicacion": "Capítulo IV · De las promociones y ofertas",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "7a816d4694d10306d2cc35751d55d08843ec8f66c04bab02b8541cec2a60bbd7",
+  "ubicacion": "Capítulo IV · De las promociones y ofertas",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "d2c4bc117838b4a70af1e1c6b8324b97b39e2527696ce486f2fe69cb7127173b",
+  "ubicacion": "Capítulo IV · De las promociones y ofertas",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "17c51042c508098f6e624b1b3a8baa657e3c1fee34356138d6078fa5f733088b",
+  "ubicacion": "Capítulo IV · De las promociones y ofertas",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "ddc5b0d403612ededbb86475bc01e987a47e2d642bfd2a687b2e3f801c0738f8",
+  "ubicacion": "Capítulo V · De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas Denominación del Capítulo reformada DOF 11-01-2018",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "2161575af00988c334ce1344d163b2ee4d02a803fbed6a1f1d685c5fae8a72a0",
+  "ubicacion": "Capítulo V · De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas Denominación del Capítulo reformada DOF 11-01-2018",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "d47288f56421c7562236e0ebffa9c3d7a20126c06d137b5eed64d4865bb88fe8",
+  "ubicacion": "Capítulo V · De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas Denominación del Capítulo reformada DOF 11-01-2018",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "eea299b574bdaec12f6f1f8571411a2437a7e19169ab79994d89cd2585b9ef7d",
+  "ubicacion": "Capítulo V · De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas Denominación del Capítulo reformada DOF 11-01-2018",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "fe3cee39505d46dba0926cbac70716dc5c7f57268e5efc13495478b72295f97c",
+  "ubicacion": "Capítulo V · De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas Denominación del Capítulo reformada DOF 11-01-2018",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "840f405db9483ad8f7cf5bf2ce5c065f032c1d1db3bf549b3cf14b3831101cdd",
+  "ubicacion": "Capítulo V · De las ventas a domicilio o fuera del establecimiento mercantil, mediatas o indirectas Denominación del Capítulo reformada DOF 11-01-2018",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "4b8bbb8725c1fa941474499f118e10dd5c4e0743beba214eb1dc82833ffd7490",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "be82030fa90da6d1c87e7468781a616c7f0e394a7ccfcece51395f1129592bdf",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "973611262008454685e5fc55eb0e20ae38881e54453ec2dc12ad9ac6332922b6",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "53b46046b921bc166dd394bfb4ad0fc750fa09d043bded312c26a1369fbb018f",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "70176af6b9086a25a387e940716e9779452f03ee5a99e9b947e1d92a7c6c3677",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "aed48d9916a117fc1d53a558253ac88bdbfa76f7ce1a4aa0ab8de167551b4c54",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "7760719b463d07d8c52ac425e126a4c85276a155ed121ff62700f5e2b5f9a22f",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "63-bis": {
+  "archivo": "articulos/art-0063-bis.md",
+  "sha256": "1dc8c5865cda3a63e7c5655bb6055dac75acb5a6a7a5d18a9d4ca035d58380f8",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "63-ter": {
+  "archivo": "articulos/art-0063-ter.md",
+  "sha256": "ba87628f35222875d05e3cb9e3c5106358bd7af72417ee8a8cf5779f28cb7e39",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "63-quater": {
+  "archivo": "articulos/art-0063-quater.md",
+  "sha256": "6b87bbfc93c03caa3f5916847bcf076198a1f72d6aa50376650bfd32a61f20f3",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "63-quintus": {
+  "archivo": "articulos/art-0063-quintus.md",
+  "sha256": "10c4435d1cd281e7c91771cfde383db1c4dfa6fc7945a848d3cd8eade4fba095",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "d2fd22355aabe7657b25a9058f780ed13ea6d7c8c8dfcedb031afd3840c963e2",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "adce2960ceaaea85e8a33460fdd56b24e42572e381b0d36e844d5d1e607a5cee",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis": {
+  "archivo": "articulos/art-0065-bis.md",
+  "sha256": "b8720c44db340e973a04ec17b894930ab5e70129e33dee781585c31636b0ff9a",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-1": {
+  "archivo": "articulos/art-0065-bis-1.md",
+  "sha256": "d295ed2598738f683880083a098af47eb25f9428e458616fed745e3fd7a11e46",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-2": {
+  "archivo": "articulos/art-0065-bis-2.md",
+  "sha256": "c72b77c05c215261c8ee14d03a90d69db666ace6a7bd2c8b188913ffb3077b2a",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-3": {
+  "archivo": "articulos/art-0065-bis-3.md",
+  "sha256": "c6c3ce3c0cd69181490b40dd256ae245f2001aafb7541debf7f8630dd60438aa",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-4": {
+  "archivo": "articulos/art-0065-bis-4.md",
+  "sha256": "ca11ee38c51c7d6f7580ab62eec0d08a1c04b1f75d2d4a7795940587876454e5",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-5": {
+  "archivo": "articulos/art-0065-bis-5.md",
+  "sha256": "2891353a34872cbc9231e6c599b15dd65b089ddca587bb299008156480974f75",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-6": {
+  "archivo": "articulos/art-0065-bis-6.md",
+  "sha256": "edd669ba4a920a16203bcaee76638c0b11f49e6fdd72d4ab1042ac5fb384a4d3",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-bis-7": {
+  "archivo": "articulos/art-0065-bis-7.md",
+  "sha256": "be4e8450241fe7fe8232385fb6161b4d553bef5cebc63666cf991646b1f2d2c7",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-ter": {
+  "archivo": "articulos/art-0065-ter.md",
+  "sha256": "ab5aa8f7a95b74e796c7b05d3cb5d4730b53c0d2776ec34b0a16b7f35e411f9b",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "65-ter-1": {
+  "archivo": "articulos/art-0065-ter-1.md",
+  "sha256": "1d9c5b03e3b76b74cf16a58b2cf05202ed94e8ed4833829e9e4a8baf797f014d",
+  "ubicacion": "Capítulo VI · De los servicios",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "93070eac966e11c703ebc6b86c618245bcb79e670b21741eeb54a6c2be9d2a72",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "34913ed2537641806527e6bf20704980e6ab567a3766580f85dd910a900fe8b0",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "6b3d9ca2c6259e71eda5d295a2c33d59eb7864f1fcaa2ddd29331b09da3d2636",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "0e3ee060638ce8b58d8f1432a8ef290fd7410a4c4b10858ef39e1469868a0a4d",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "4cd738c29b39a0b0e52cedf6233b5a542dfd13165b3e04a7876981d9ee087ab8",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "44325f6f66e76e8c758c32061c454ee10582dc01049d25b36a4eec812d2ca896",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "bdb036b53b4b13d5d54a22c18b446499be11c5986ed106761f684bab205930d2",
+  "ubicacion": "Capítulo VII · De las operaciones a crédito",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "aecdfc984dfb4433ab45bbec0a3b77cd7f5fb79ae4bf650ee2d185faa08f37d1",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "73-bis": {
+  "archivo": "articulos/art-0073-bis.md",
+  "sha256": "5d11533a8a0b492691aa97122b3ac9d9d8a2a8ac0deea6a283ac40cd4b10687d",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "73-ter": {
+  "archivo": "articulos/art-0073-ter.md",
+  "sha256": "1b145325e51e2e86e60e062ccf92b30c2eb9a709daced8e712eaadd0ba60622c",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "73-quater": {
+  "archivo": "articulos/art-0073-quater.md",
+  "sha256": "fec71f8f348658f82fbfd115e1b90b10cfe8a49a2e8f08b829dc40458c9cb0a0",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "73-quintus": {
+  "archivo": "articulos/art-0073-quintus.md",
+  "sha256": "a6418cf729c72ba941b4e01633935de8833ded5a5315f0702b5a0f2e228d0f03",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "ae8ce92f0127d1f7a959e5f399a602568a5383ef4186fbc6ec3f881432642416",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "af989701750c8f99be926335fd5e9df28706618f972a0890769770c2db22ca94",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "b11a3223d6a4baa97aa35821e0ff8777f93bbf10fa2e947077d648ae25558693",
+  "ubicacion": "Capítulo VIII · De las operaciones con inmuebles",
+  "derogado": false
+ },
+ "76-bis": {
+  "archivo": "articulos/art-0076-bis.md",
+  "sha256": "1953bb8d39b0df3971ce53d5a097c24208e6028dfe8413e62cb22abd7cd66e2a",
+  "ubicacion": "Capitulo VIII BIS · DE LOS DERECHOS DE LOS CONSUMIDORES EN LAS TRANSACCIONES EFECTUADAS A TRAVES DEL USO DE MEDIOS ELECTRONICOS, OPTICOS O DE CUALQUIER OTRA TECNOLOGIA Capítulo adicionado DOF 29-05-2000",
+  "derogado": false
+ },
+ "76-bis-1": {
+  "archivo": "articulos/art-0076-bis-1.md",
+  "sha256": "df07d81c555609037c0800c6b522ccebf4145d31d5b8f8f46d81bd7772496441",
+  "ubicacion": "Capitulo VIII BIS · DE LOS DERECHOS DE LOS CONSUMIDORES EN LAS TRANSACCIONES EFECTUADAS A TRAVES DEL USO DE MEDIOS ELECTRONICOS, OPTICOS O DE CUALQUIER OTRA TECNOLOGIA Capítulo adicionado DOF 29-05-2000",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "923be6c29c13459f1680da873d8e9be04e39a1e85972cffaf0b68cdd68b1a013",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "bd676e78deba7e0d1f83e5fc8392dee1156a0a88fb78c4947b943b9b08df9c62",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "44c13a48c0b567f9eab9b26da5f64d9132c4bac4400f19db4d772e95ff2d8162",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "b8e2438cde600b2e082eb4799069b27a3b4a93a11caaf07ebba669aabd80797d",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "48ce4992813a890f2d9af414637d2a8b8576180a8929c74ca5f5e2ca9ac10f3c",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "438d1335f86e56fe3441249690f826b68a10f13623f265041babf4cf05ff16df",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "466fd0213810d8e7bd234aaab4f01e07e5a2fe9d2127d339eca39f6c4f0f5520",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "e68b0750655fcbbea2f33c79a6e833ac78ead659595957a284fb0171da53b8b3",
+  "ubicacion": "Capítulo IX · De las garantías",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "a09555ca0f028b0134e9315c056b007a9fead96ca2b0d2c4e47d2fb5d2a22b26",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "b0a3181b36c485d0b6e2df99efc6d9f2fb6d2abf7ed3e891ae364fdacd675616",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "86-bis": {
+  "archivo": "articulos/art-0086-bis.md",
+  "sha256": "e36110ddcc6a74b4ae6f9b09017e9e68e24c524517f3afa18f837b12bcb21e6d",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "86-ter": {
+  "archivo": "articulos/art-0086-ter.md",
+  "sha256": "31bc065a8bd48c7251870cd1a22c0bf0199e60d26b0ab97f7e62f1de28793d74",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "86-quater": {
+  "archivo": "articulos/art-0086-quater.md",
+  "sha256": "563d519137a1f9677fa81b79c271d775022be86af63a17ff0ce4a79afa2dfd0d",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "c442ac6d2770d4e123f2f1dbf8cb18a882c1b4fef1fb38931194fbe21dccae27",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "87-bis": {
+  "archivo": "articulos/art-0087-bis.md",
+  "sha256": "8644136ea9870a95a0695e7154fe7340aca0f604de8347a169ffae0cf51176b5",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "87-ter": {
+  "archivo": "articulos/art-0087-ter.md",
+  "sha256": "531eb38e34fc0e78da4ce19e9eae64f4dddcb88d6ef44e739ac5d294416a72e0",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "cc68064103d4ead8fa918e92065a64ab974611313ea56aa21ebbf56877ecb9f8",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "b4f1e67430df17bb46a5ceffa08a21c3605637bb5c179cee4655dabedba672f9",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "fad6fb13f1a06e1223e87d8315851cef6f97d1818af83e90fa2b2346d427270e",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "90-bis": {
+  "archivo": "articulos/art-0090-bis.md",
+  "sha256": "85033646d715bdcc8cd65bfd46d5fa831a7f7a6dc7de3bc4900452c17a29a030",
+  "ubicacion": "Capítulo X · De los contratos de adhesión",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "26b2d5464552006481d0e646562c1b4c8a1f81c7d278e446bff66bb2fa93bbd9",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "53e687cc876d927176097acad67b5114de5997c5f204314e11f1f9c43266ff22",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "92-bis": {
+  "archivo": "articulos/art-0092-bis.md",
+  "sha256": "967eac3901e26c13cce11a1fef72fcf0ef412d017293871787f3d411c1550437",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "92-ter": {
+  "archivo": "articulos/art-0092-ter.md",
+  "sha256": "4e520d10b6a5814ab35901bce1dd3ca17af234c11154a2bdcc404cda84e66300",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "4cdc6deff4d5e809cb7a890cc96f13ed49aa2b80829225e89f168a12275ed1e9",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "1207d066a2594d86835d66440fd89420cc0d5ce22dde7f4bd96ff2cac9ed9a13",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "6bcb04cf202e186a73d5bfbd59e96fb4c6737f5a24cea5e9e55f917bc601cb33",
+  "ubicacion": "Capítulo XI · Del incumplimiento",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "6c4ea2287ae95b576fb6fc87006bf4a493b5cf268bc5f96245d76bc9b974813f",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "0b9931c22378cd6816560c79c527ca944115fbedc48b8e6b64e66376d225fbca",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "97-bis": {
+  "archivo": "articulos/art-0097-bis.md",
+  "sha256": "79737a2a59518effbcd8668f2432668aba092f2e11a705c3b351c317a28130a9",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "97-ter": {
+  "archivo": "articulos/art-0097-ter.md",
+  "sha256": "a2487811faddde4733a65ae9805941b43873f958105983d47792c5a7d5bfd9ec",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "97-quater": {
+  "archivo": "articulos/art-0097-quater.md",
+  "sha256": "8a04008bf959e26d6ff51a68f560fafec1a8a29917b83ff7a50bf4d1ae21f850",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "d5217236c4183e311a23b01b683d77fa66059f2767f2d863629fb102336826e1",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "98-bis": {
+  "archivo": "articulos/art-0098-bis.md",
+  "sha256": "26f2ed3fafdc67d577ed8d49509bc7fbdcc446f643fa57f9e3385aebc9d03a6b",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "98-ter": {
+  "archivo": "articulos/art-0098-ter.md",
+  "sha256": "d6a5ffb4d563fdb2958ee35368cd265daf999f8a4182cfd6d9d04e0655862788",
+  "ubicacion": "Capítulo XII · De la vigilancia y verificación",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "49e44f151c8c02f1388cb0ffe467ba3c34862ebcfeb5912239953d8193b3e718",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "c533ec0dc922b40047f46d8c11e303ad59db3024d6f226b6d38aa3797ed48fc0",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "a8f473bf5de102c552628e5b77b513d0966691f17330c7cd8880a206e9a5b23f",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "7696df429da68cc427cf82aade69910dec30bedfa803c8c210ff826a7f6ffe0e",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "a20c3e9eda3ea3288be0e794cfdae6c48b81140664c95bb3ef492e884412ed7f",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "1286640f75ef296bee79d3d7d1845f7ff6fc3a3838ade44a7f44e371e2628f18",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "9b06ffd36b508dc8de31f5bed86a72f1c05ebc02741249b473e2c34f435f1cec",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "d31cd71e58b9f37be8f79d89d061fc66b831a3f7a8f5582d45dd87722287f7fc",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "cff51ad57a6ebfc575d78e8be5e2cfe7fae19efb9bb42211f33ff6a208d86a80",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "12acc44ff0fb8cf4f8bbe5b2b5acb5bf09fe37da556e3d7b2c1b621e55c968c1",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "c44ab54e4747d6010281b558a5d1610a134959348b89bee41310e728b4a3ad4a",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "5bfb4ee5f1cd55f03d4f34490f46dc31c39a0c7eb40c0f6ace5aace46e650ff7",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "43c827b3d70aa4d4b36e9b41eb3d355bfcb4dce4db761707fd014f44399ac220",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "1d6841729929fe9ca8d2a3e7cf2f56e0c358558f49b19867f91b2e67f08c3bb9",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "7bf83f61308dd88c5f7abc93a611d29542ed3ae3de4bbbeb65a9d9d1da5239c1",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "a999e830cea4e6631b77de45f948b909b84870caf86c2734bdbbe9017148d744",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "114-bis": {
+  "archivo": "articulos/art-0114-bis.md",
+  "sha256": "7c8ef1ac1dcbdfba503c71e10ca8a50f2c1fe7e504ec1e58aeabe2377df350a6",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "114-ter": {
+  "archivo": "articulos/art-0114-ter.md",
+  "sha256": "4aba148ba8a22a0689308655f763ba94db9f4a08658e27c650775d7167e4cf5a",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "d96821fbb06d537fa01624b162c5cf73319c492fb3a398b608344168fe01f7a1",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "68829a85dd69eedd6f49897f0cd84e87f1df3cd193832ac9b6c8f14cef4a90ea",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "d1575fb602b3e259b3e7b29203a60cd01db601bfd27f2fb111f6fc22f5b0335e",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "24011131435cd2a0256108908cc0837df5c61823791ccdc1d851589e508e770a",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "646ab37198bd00580ae3be2e25405b7748a6f3bec49802b47b90b4b04ef72a3a",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "6c85c4fde4e1c3a2d68fea717d6f725201a91f2458e497a8fb694f79f87a0b4b",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "5c92e9b72bf5f9c5c71f0b5b8c0592d4ddf28423ea8b861a489cc85ebdbc2244",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "c9122481a5c764fabeda3586db4da01e35d4b4380654cadf5f5a2b03eca94b7f",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": true
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "44755ddbbb9a6f64a9e49c0fd93f6b8f44b8df0086fce9254b41a2b009edfce0",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "7233c91fa023c21db059106004b751cbf220f3bec4b5cd853e9d615eac47bb0a",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "124-bis": {
+  "archivo": "articulos/art-0124-bis.md",
+  "sha256": "2af9f9798fa380931d1c4d38fc68f832a5804f80446c9c16c296dffdcb5452f3",
+  "ubicacion": "Capítulo XIII · Procedimientos",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "3cf44bfe74611f724f88f9cf10ae6dac5b49dbda200a906c0f734989a7cc19b0",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "909a0878d6ad50d4b50e201cde19a1c09a0cbfbe7184f60867f0007d91bcab88",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "45c9a4e6738306319be4ba033048c6e5dcbea35c4893f4b475dc7b55e9ffd6fe",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "c402ad1a4ba1ac8c20d3167fd79128ee4cfcc19bf220ba1bb2c1ecb6bf2cd564",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "128-bis": {
+  "archivo": "articulos/art-0128-bis.md",
+  "sha256": "97b8a27a1e3cc7bf9c3a321e01b98db9855980e70087754fa73876cebcd7bbf3",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "128-ter": {
+  "archivo": "articulos/art-0128-ter.md",
+  "sha256": "e8fe249c32d7574db6d90451dd13af7194bfc7f2593813e0961809ef9b6d4bee",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "128-quater": {
+  "archivo": "articulos/art-0128-quater.md",
+  "sha256": "b7daec21761d571cf2a3af844e4d9975a7bc9db7a7593a057f5ee312fa21fb17",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "8331a37005e8bfe000e7c274f4c30d8a37f572795e59a25713156ecefa786e8d",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "129-bis": {
+  "archivo": "articulos/art-0129-bis.md",
+  "sha256": "05621abb74f3d04570890c7f19ddce2b13d219e2662b8b8286490df24cc6958c",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "5e809c8879115ba0c805ff650387159bdc95140fe735c5ef241990d7f9206abd",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "d2f4d4ba763294d829a884193d25ad47ab0842e5d0a082d292bfb5f8b8c70431",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "27c9b213440ab15f246d31cd43466d776d1d9405410e7ec521f71421359cec23",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "378dfbf3875b38fd6123644e2d577e6a093999f985de60f36842a79a48e1cb5a",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "6a719e8551fe50e198478493f6e99c817499ccfe88a60c1ded7a7bb482e56d7b",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "134-bis": {
+  "archivo": "articulos/art-0134-bis.md",
+  "sha256": "92fae6ed837795011616fa8b84543fa742801fce71edd40c08daa316950dcd93",
+  "ubicacion": "Capítulo XIV · Sanciones",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "d8a4d2a0df465ecab34af35a38317f2a91d0cd2f65c2892f35b7106cc41421ea",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "c149c3bd64ba38e132b5b37c2408c1cf8da94ed5fb72e7cc8ba2907cf4771c7b",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "685c9e6d54fbe54917cc8dd01480962539968e3e3164b6a873214a17d2b45a22",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "949863e65c6959c5844dfc71d5182c6879129fc889c3a1e9f66a3d6e0e8e5c93",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "95db5a647b91964f170a3b90ca9200df1fcbdd2ce2d7ea71e1014a9272824120",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "637946eb6a3c96f50b08fab0ed3756359a28e82edafc37959255a47ae47622f8",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "45c538e90f94e450acff150c47b17f39ffdf8b1a00536a162ca7b01dee73a90d",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "9c115967a22060944d49db2079eeccde3f2307dfd7ce648818380bea1010cddf",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "9985c4fc2955815332eb974b07c00ee9d0ece376fd08deb0c843b7650969e587",
+  "ubicacion": "Capítulo XV · Recursos administrativos",
+  "derogado": true
+ }
+}
