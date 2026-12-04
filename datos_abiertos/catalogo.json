@@ -20,8 +20,8 @@
     "formula",
     "fuente_ultimo"
    ],
-   "filas": 162,
-   "sha256": "d9959b6f847d6c37658ac72191354be498f3fc83d6b90585d674d69133b7ea5c"
+   "filas": 168,
+   "sha256": "4d3781d54f4f2b7e1557bf3fd11ce9e8b5a9f3fe3b36389efcedee9235e2fed8"
   },
   "reglas.csv": {
    "descripcion": "Cada regla R-xx con su estado, calculadora, número de casos y citas.",
@@ -37,8 +37,8 @@
     "tiene_que_dice",
     "fuente"
    ],
-   "filas": 142,
-   "sha256": "21dec50197468af31f77cb8e6f98f447d14efff5b524af45571af4f1e6e28144"
+   "filas": 144,
+   "sha256": "70ff43afbb4c8cae68181f8fbac7030fa074e2a3000830838fb27a95f6ef535e"
   },
   "leyes.csv": {
    "descripcion": "Cada ley, código o reglamento de la biblioteca con su ámbito, materia, huella y si tiene cotejo humano.",
@@ -69,8 +69,8 @@
     "articulo",
     "existe_en_biblioteca"
    ],
-   "filas": 280,
-   "sha256": "1cb382b1e1d9d5ebe6430b6e2209b8fa0539480c68715beba35ba86516a2b851"
+   "filas": 284,
+   "sha256": "9d10abbc4cdb7ea22d6f54a484d5d22de804c16cd01c07e67146624cfcf8dc72"
   },
   "cotejo_pendiente.csv": {
    "descripcion": "Artículos citados por la base que nadie ha cotejado con el diario oficial, por prioridad.",
@@ -82,8 +82,8 @@
     "origenes",
     "cotejado"
    ],
-   "filas": 120,
-   "sha256": "b0f684bf80123aa422b09e59ebe28b864a2052a93e89deea44e121db6a1e67e5"
+   "filas": 124,
+   "sha256": "7f907411bd3a01f5cc53522cce4592af00ff642a05a88331b5b2ce70391c03b9"
   },
   "nif.csv": {
    "descripcion": "Índice de las NIF (sin texto, que es del CINIF): si se cotejó, contra qué documento del CINIF y qué reglas o parámetros la citan.",

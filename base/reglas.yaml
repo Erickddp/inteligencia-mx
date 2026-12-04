@@ -1837,3 +1837,40 @@ reglas:
       - {nombre: "Salario de 800 y 2 domingos: prima 400, exentos 234.62", fecha: "2026-07-01", entradas: {salario_diario: "800.00", domingos: 2}, esperado: {prima: "400.00", exento_isr: "234.62", gravado_isr: "165.38"}}
       - {nombre: "Límite: salario de 469.24 y 1 domingo: la prima es justo 1 UMA", fecha: "2026-07-01", entradas: {salario_diario: "469.24", domingos: 1}, esperado: {prima: "117.31", exento_isr: "117.31", gravado_isr: "0.00"}}
       - {nombre: "Salario de 400: la prima (100) queda exenta completa", fecha: "2026-07-01", entradas: {salario_diario: "400.00", domingos: 1}, esperado: {prima: "100.00", exento_isr: "100.00", gravado_isr: "0.00"}}
+
+  - id: R-208
+    nombre: "Multa por omisión de contribuciones según el momento en que se paga (CFF 76 y LFDC 17)"
+    estado: NUEVA
+    fase: 3
+    parametros: [CFF_MULTA_OMISION_MIN_PCT, CFF_MULTA_OMISION_MAX_PCT, CFF_MULTA_REDUCCION_45_DIAS_PCT, LFDC_MULTA_AUTOCORRECCION_PCT, LFDC_MULTA_DESPUES_ACTA_PCT]
+    calculadora: multa_omision
+    citas: [{ley: CFF, articulo: "76"}, {ley: CFF, articulo: "73"}, {ley: LFDC, articulo: "17"}]
+    fuente: "CFF arts. 73 y 76; Ley Federal de los Derechos del Contribuyente art. 17 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Si pagas lo omitido por tu cuenta antes de que el SAT te revise, no hay multa. Si te corriges durante la revisión, antes del acta final o del oficio de observaciones, la multa es 20 % de lo omitido; después del acta y antes de la resolución, 30 %. Si el SAT lo determina, la multa es de 55 % a 75 %, y baja 20 puntos si pagas dentro de los 45 días siguientes a la resolución."
+    correcto_si: "Multa = lo omitido (sin actualización ni recargos) × porcentaje del momento; en «determinada» y «pago_45_dias» sale un rango (mínimo y máximo)."
+    hallazgo: "No aplica a contribuciones de comercio exterior (tienen sus multas en la Ley Aduanera). El pago espontáneo sin multa exige que no haya mediado requerimiento ni facultades de comprobación (CFF 73). Sobre la multa determinada pueden caber reducciones de los arts. 70-A y 75 y el acuerdo conclusivo (PRODECON) con condonación: no se calculan. La multa se actualiza (CFF 70); aquí va sin actualizar. Los porcentajes vigentes del 76 vienen de la reforma de 2014: fecha POR CONFIRMAR."
+    casos:
+      - {nombre: "Pago espontáneo: sin multa", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: espontaneo}, esperado: {multa_minima: "0.00", multa_maxima: "0.00"}}
+      - {nombre: "Autocorrección antes del acta final: 20 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: antes_acta_final}, esperado: {multa_minima: "20000.00", multa_maxima: "20000.00"}}
+      - {nombre: "Después del acta final y antes de la resolución: 30 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: despues_acta_final}, esperado: {multa_minima: "30000.00", multa_maxima: "30000.00"}}
+      - {nombre: "Determinada por el SAT: 55 % a 75 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: determinada}, esperado: {multa_minima: "55000.00", multa_maxima: "75000.00"}}
+      - {nombre: "Pago dentro de 45 días de la resolución: 35 % a 55 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: pago_45_dias}, esperado: {multa_minima: "35000.00", multa_maxima: "55000.00"}}
+      - {nombre: "Límite: un centavo omitido", fecha: "2026-06-30", entradas: {omitido: "0.01", momento: determinada}, esperado: {multa_minima: "0.01", multa_maxima: "0.01"}}
+
+  - id: R-209
+    nombre: "IEPS ad valorem por bien o servicio (LIEPS 2, tasas 2026)"
+    estado: NUEVA
+    fase: 2
+    parametros: [IEPS_TASAS_AD_VALOREM]
+    calculadora: ieps_ad_valorem
+    citas: [{ley: LIEPS, articulo: "2"}]
+    fuente: "LIEPS art. 2 (Decreto DOF 07-11-2025, en vigor el 1-ene-2026); texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Algunos bienes y servicios pagan IEPS además del IVA: bebidas alcohólicas (26.5 %, 30 % o 53 % según graduación), cigarros y tabacos (200 %), bebidas energetizantes (25 %), botanas y dulces de alta densidad calórica (8 %), juegos con apuestas (50 %), telecomunicaciones (3 %), entre otros."
+    correcto_si: "IEPS = valor del acto sin IVA × tasa del concepto; las cuotas fijas (cigarro, litro de bebida saborizada, combustibles) van aparte."
+    hallazgo: "Las cuotas por unidad (por cigarro, por litro de bebida saborizada o de combustible) se actualizan cada diciembre por acuerdo en el DOF: no están cargadas. Hay exenciones y casos especiales (LIEPS 8: exportación, algunos telecomunicaciones de internet, alimentos con ciertos requisitos) que no se resuelven aquí. El IEPS forma parte de la base del IVA (LIVA 12). Tasas anteriores a 2026: no cargadas, la base avisa."
+    casos:
+      - {nombre: "Cerveza (hasta 14 °G.L.) por 10,000: 2,650", fecha: "2026-06-30", entradas: {concepto: bebidas_alcoholicas_hasta_14_gl, valor: "10000.00"}, esperado: {tasa: "26.5", ieps: "2650.00"}}
+      - {nombre: "Cigarros por 10,000: 200 % = 20,000 (más la cuota por cigarro, no calculada)", fecha: "2026-06-30", entradas: {concepto: cigarros, valor: "10000.00"}, esperado: {tasa: "200", ieps: "20000.00"}}
+      - {nombre: "Botanas de 275 kcal o más por 1,234.56: 98.76", fecha: "2026-06-30", entradas: {concepto: alimentos_no_basicos_275_kcal, valor: "1234.56"}, esperado: {tasa: "8", ieps: "98.76"}}
+      - {nombre: "Límite: primer día de las tasas 2026", fecha: "2026-01-01", entradas: {concepto: juegos_con_apuestas_y_sorteos, valor: "1000.00"}, esperado: {tasa: "50", ieps: "500.00"}}
+      - {nombre: "Antes de 2026 la base no trae las tasas: avisa", fecha: "2025-12-31", entradas: {concepto: cigarros, valor: "1000.00"}, espera_error: SinValor}

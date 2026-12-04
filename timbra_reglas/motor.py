@@ -1389,6 +1389,38 @@ def calc_prima_dominical(b, f, salario_diario, domingos):
     return {"prima": str(prima), "exento_isr": str(exento), "gravado_isr": str(prima - exento)}
 
 
+# ---------- multas por omisión (después del plan de 8 fases) ----------
+def calc_multa_omision(b, f, omitido, momento):
+    """CFF 76 y LFDC 17: multa por omitir contribuciones (no de comercio exterior) según el momento en que se paga.
+    espontaneo: sin multa (CFF 73); antes_acta_final: 20 %; despues_acta_final: 30 %; determinada: 55 % a 75 %;
+    pago_45_dias: la de la resolución menos 20 % de lo omitido."""
+    o = D(omitido)
+    if momento == "espontaneo":
+        a = z = D(0)
+    elif momento == "antes_acta_final":
+        a = z = b.valor("LFDC_MULTA_AUTOCORRECCION_PCT", f)
+    elif momento == "despues_acta_final":
+        a = z = b.valor("LFDC_MULTA_DESPUES_ACTA_PCT", f)
+    elif momento in ("determinada", "pago_45_dias"):
+        a, z = b.valor("CFF_MULTA_OMISION_MIN_PCT", f), b.valor("CFF_MULTA_OMISION_MAX_PCT", f)
+        if momento == "pago_45_dias":
+            r = b.valor("CFF_MULTA_REDUCCION_45_DIAS_PCT", f)
+            a, z = a - r, z - r
+    else:
+        raise SinValor(f"momento {momento!r}: espontaneo, antes_acta_final, despues_acta_final, determinada o pago_45_dias")
+    return {"multa_minima": str(red(o * a / 100)), "multa_maxima": str(red(o * z / 100))}
+
+
+# ---------- IEPS ad valorem (después del plan de 8 fases) ----------
+def calc_ieps_ad_valorem(b, f, concepto, valor):
+    """LIEPS 2: tasa ad valorem del bien o servicio sobre el valor del acto (sin IVA). Las cuotas por litro, por cigarro o por
+    tonelada se actualizan cada año por acuerdo en el DOF y no se calculan aquí."""
+    tasas = {c: D(t) for c, t in b.valor("IEPS_TASAS_AD_VALOREM", f)}
+    if concepto not in tasas:
+        raise SinValor(f"IEPS: concepto {concepto!r} sin tasa ad valorem cargada")
+    return {"tasa": str(tasas[concepto]), "ieps": str(red(D(valor) * tasas[concepto] / 100))}
+
+
 CALC = {k[5:]: v for k, v in globals().items() if k.startswith("calc_")}
 
 
