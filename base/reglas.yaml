@@ -1890,3 +1890,20 @@ reglas:
       - {nombre: "Nómina de 100,000 en Chihuahua: 3,000 + 180 = 3,180", fecha: "2026-06-30", entradas: {entidad: CHH, remuneraciones: "100000.00"}, esperado: {isn: "3000.00", adicional: "180.00", total: "3180.00"}}
       - {nombre: "Límite de redondeo: 12,345.67 da 370.37 + 22.22", fecha: "2026-06-30", entradas: {entidad: CHH, remuneraciones: "12345.67"}, esperado: {isn: "370.37", adicional: "22.22", total: "392.59"}}
       - {nombre: "CDMX no tiene adicional cargado: solo el 4 %", fecha: "2026-06-30", entradas: {entidad: CMX, remuneraciones: "100000.00"}, esperado: {isn: "4000.00", adicional: "0.00", total: "4000.00"}}
+
+  - id: R-211
+    nombre: "ISN de Querétaro: 3 % sobre la nómina menos 8 UMA mensuales"
+    estado: NUEVA
+    fase: 4
+    parametros: [ISN_TASA_TABLA, ISN_DEDUCCION_BASE_TABLA, UMA_MENSUAL]
+    calculadora: isn_desglose
+    citas: [{ley: QUE-LH, articulo: "70"}, {ley: QUE-LH, articulo: "72"}]
+    fuente: "Ley de Hacienda del Estado de Querétaro arts. 70 y 72 (texto del buscador de legislación de la SCJN, última reforma P.O. 15-07-2026, sin cotejar con La Sombra de Arteaga)"
+    que_dice: "En Querétaro el impuesto sobre nóminas es 3 % de las erogaciones del mes, pero antes se resta una deducción de ocho veces el salario mínimo «elevado al mes», que hoy se entiende como 8 UMA mensuales. Una nómina menor a esa deducción no paga."
+    correcto_si: "deducción = 8 × UMA mensual (2026: 8 × 3,566.22 = 28,529.76); base = remuneraciones − deducción (nunca negativa); ISN = base × 3 %."
+    hallazgo: "Querétaro no estaba en la tabla de ISN. Al leer su Ley de Hacienda apareció la deducción a la base del art. 72, que ninguna calculadora modelaba: sin ella, una nómina de 50,000 pagaría 1,500 en vez de 644.11. La equivalencia salario mínimo → UMA viene de la nota del editor (transitorio de 2016) y «elevado al mes» se toma como × 30.4: POR CONFIRMAR."
+    casos:
+      - {nombre: "Nómina de 50,000 en Querétaro: base 21,470.24, ISN 644.11", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "50000.00"}, esperado: {deduccion: "28529.76", base: "21470.24", isn: "644.11"}}
+      - {nombre: "Límite: nómina igual a la deducción no paga", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "28529.76"}, esperado: {deduccion: "28529.76", base: "0.00", isn: "0.00"}}
+      - {nombre: "Nómina menor a la deducción: la base no es negativa", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "10000.00"}, esperado: {deduccion: "10000.00", base: "0.00", isn: "0.00"}}
+      - {nombre: "Edomex no tiene deducción cargada: 3 % de todo", fecha: "2026-06-30", entradas: {entidad: MEX, remuneraciones: "50000.00"}, esperado: {deduccion: "0.00", base: "50000.00", isn: "1500.00"}}

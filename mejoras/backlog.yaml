@@ -249,7 +249,8 @@ mejoras:
     titulo: Regenerar el Código Fiscal de la CDMX con el extractor corregido
     que_es: "Los arts. 449-1 a 449-34 (procedimiento de e-Revocación) quedaron pegados a otro artículo porque el extractor no leía «449-1.-». Ya lo lee; falta bajar de nuevo el PDF de data.consejeria.cdmx.gob.mx."
     criterio_de_aceptacion: "fuentes/leyes/CMX-CF/articulos/ trae art-0449-1.md a art-0449-34.md y validar_aportacion.py sale en verde."
-    estado: abierta
+    estado: hecha
+    resultado: "4-dic-2026: el sitio de la Consejería no responde desde la red de la sesión; se regeneró del buscador de legislación de la SCJN (texto con reforma G.O. 08-10-2026): 624 artículos, del 449-1 al 449-34 cada uno en su archivo."
     quien: abierto
     rama: null
     datos: [fuentes/leyes/CMX-CF, scripts/extraer_ley.py]

@@ -1,0 +1,1406 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "4d364047b6b5806aa9851cca0b7216769bd5edbe8c275246227d7bb24dc44eaf",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "91e40e5764ec673f87d4e485384afd3551408af09aa7f4bb1fb8a644cfda63af",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "ce1a0e2cb14964df1ab1b7d525c792706f021098dce45dcb073cd3df4905aad6",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "de79a61cd20a40639acd32b791056d2c27f9f1fd0e2998803ed532e2d3cf3c91",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "9547be46ed2a3aa12f3a88e88f17791d14c72226272fd6f2cc14ba99a405be95",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "d97ee319db3475ce93b03e0119c2b994bc9f3892185609512599362ab3183748",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "6e24237e524bd4a03d5700a4368c075cec7e9cbb7ad8175210dbaaccdf3c9291",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Único",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "f1a17742f8e79d45663902f0a369ec2cca720e6a97ff85de80e06fd5a201732d",
+  "ubicacion": "Título Segundo · De la Hacienda Pública del Estado / Capítulo Único",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "4d88be7dfaa4de4a2749f7f64cb60d5c0a3c908eeba4b849adaf95070d424ca8",
+  "ubicacion": "Título Segundo · De la Hacienda Pública del Estado / Capítulo Único",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "88a2a710c65a7b2f0e4dedd2c9ac65b77345cae4e0961a46f7a6ebeac9523277",
+  "ubicacion": "Título Segundo · De la Hacienda Pública del Estado / Capítulo Único",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "d347b2a80be84c68940f6f03ad147b2a803dfe53d58e27aa7d0e28a4086aa075",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "1acf99888d479c25e236e1a40f5e587f87a0b5f9751e8461fdaf40cce96264fd",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "e7951a975a3adaf1878c34c284628e21ebce561b531bbdfefac9aa57613eb54e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "d2d34a177ee5acf8cfe89c784c17c3ff0a49bf289b1662466c0734b7ca3d7be2",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "4560a4a69595f2fae2ffff6ee83da4011fa44c3dbffea832fc958d26bf35f034",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "0835c4471618506a1321b2946fda6cbfdbb8c6fc5720ca850e62b91d3577dfa2",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "764420c766c69ad04576bff066e8b2811a964f141a5877372ba9f192cba7cf99",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "8289adbf1c3b4aa77ddc72141a372c7e572d66a466872d67fbf3a42874a5859a",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Primero · Impuesto por la Adquisición de Vehículos de Motor o Remolques que no sean nuevos",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "a9c85d2a8519f319837a01f392407ddb67d487c864c76dc737ad288b0aba7c92",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "8227e3ebd7fd4cdab13c0e741adcbf0d6b82122f4a2505937d4f174292606e3d",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "c82d21dc79f7486f8dd002b67b4b2b3a8a595f17fe829cb6f529bbe5ffded962",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "6dd785ae3c9b99145958e0f9227c4a0e2fce859b7f1df2e747a1668534fba65e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "4cfafb7bdec7d53f882bbb1b0f704e56b37ccfa6c73f9ce5fc15c441b1dc4e52",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "d712fc5e1977c441a4559cd3de28cb7ad623df45b8b5ceda2d539a943938a10a",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "c97d078f904a57ed559e085911a45ad6581c1c9e001b6affb91541f84cbb1c1c",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "5ddfe8742294c3da67ae9a467f06c919637035d8006bf4f0d0cac365d1325df6",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "11737b4e8b80d077be098f86bef5b0abc035c8128f9eafd832e036e00315f23c",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "3a6a36c7664f83464e6b1ae8251280dae5be1a210f014187663c192e86a484f1",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "0cef0bbed4faff800475a10601cb48644986182e29a71ad331ce713d85db72ff",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "b909b38975761e079119af7d1a4311ee53f076391ac193e50fed9743aa50175d",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "d3fb99ca8591a1dc1694168a4341af71633a7a194511c658f56cc599d658db17",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección I · Automóviles",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "19b79c1861904a41c3e12f3965053d4f93ed41d71ae45da094b2156f8b87781e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "5c122199594ed8d2d58a4238b908b27ec05017f735095be9075586916e58e66f",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "ed5d369eba0d85597a5c321bfadb9c8a9b459b88ced04909fe9ca3bf723bb184",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "a3b0d8c174801926c53a87dd410cad8859a5c1c0e13db7959b29e8f526f6dcde",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "2567256ca5891402ba36101ad9237cc659e89a00ff31abdc0673bef3b22643f9",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "109953c71a6a68c74b24d52da598440007fb78c04ef002accd12c92558237166",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "2d2a3812c56b05b4117598a0f9e724b3d3e87f1856a41a21347ab69c364b2844",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección II · Otros Vehículos",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "a7031968a7e5878d2a0101c22b20448203978c2e8a200df47ac067539c5324c0",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección III · Vehículos Usados",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "4d6a7eead4ca81f927586d61c877ccf9a84a3e8e39d35fead61227b7143872c8",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección III · Vehículos Usados",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "25798fb2023b6bd9cd7558692b58ab6fc02f62380a3f4df900c36ca9a2caa97b",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección III · Vehículos Usados",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "3263a6ae6c8f7d3347247737fd563a4465d221b2fe4e9685d76408d25294c55e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Segundo · Impuesto Sobre Tenencia o Uso de Vehículos / Sección III · Vehículos Usados",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "08f3a6fa0bf5294745adb623959ce1fcbb9bd98aa29fa9d92f4feb9c48a7f0e5",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "2e81bab845540468b221712149a923913a528b4bbf2a1d50422377e313328566",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "7721f6152d80bb09221b6fa4f557ea433a176fbd8aa2e8483fb05461bd8c4491",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "5c875412b3bad95d0aeb379c7398b7ef6bc0380c07fdce1ac5bb8f950a91c69a",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "1a4101759d78ea9f30e682a526ae11c998a52c8b993a3afd8a983c40b0e56aad",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "438b35df518576ed253a1013ad24af1747be5541f04b035a99475bdc40ca24e3",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "4476f4e6edb9ebe390580b128d7614acfe1a213d8539470774fc0903b404a90d",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Tercero · Impuesto por la Prestación de Servicio de Hospedaje",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "894e0d0c51280b327d644b415afd6b4307deabdf9059c59d9b68ddfc1741afbf",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Cuarto · Del Impuesto para el Fomento de la Educación Pública en el Estado, para Caminos y Servicios Sociales",
+  "derogado": true
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "65f94ef8719bf1cb0f3b969ed70c4f7db4d9dac4f265bd776175901343746f10",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Cuarto · Del Impuesto para el Fomento de la Educación Pública en el Estado, para Caminos y Servicios Sociales",
+  "derogado": true
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "ab0c20aefc4545bf8d710f048e9ea9da4c2e2b987501a63529bb7fcfa8fbf735",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Cuarto · Del Impuesto para el Fomento de la Educación Pública en el Estado, para Caminos y Servicios Sociales",
+  "derogado": true
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "a36a7a42626d90e870afe91c49a74924cd9d7eda7b09ca24fe60364b81572fd9",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Cuarto · Del Impuesto para el Fomento de la Educación Pública en el Estado, para Caminos y Servicios Sociales",
+  "derogado": true
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "1dcca1f701d7deb5f89cd1e72554fdaa3030a054191dda22db1920d97082754a",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Cuarto · Del Impuesto para el Fomento de la Educación Pública en el Estado, para Caminos y Servicios Sociales",
+  "derogado": true
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "0e709a7b07d73e17aa049baf798784b362aa1a3ec68f44e23e96f04ea213095f",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "b521a2fa4eac8d4b984fa2df69a1726a9ba58e60074b86263e8225ae858c79dd",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "cc0e7fb3e9577ba79f9761da61b75dff9efe503be92ea2ad7a36d25b43069052",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "2f4c7ba5facfced0459b3dc5af111d93a2e2cea50003d0bf7db4f8d0704a48b3",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "4f5fa651254fdca4ce1dbb4eb6505f921ad4a6ad73e3eb79c265aca8e3b0772d",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "88fc2968f146d857b7a439f7482a51ad9dc3e2c57b33738bb767892f531c090f",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "bde6c59c6eaa05cb744a97ee04c23d81678243292df0f28078321bcdf8d57890",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Quinto · Impuesto Sobre Diversiones y Espectáculos Públicos",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "8abdfb7b218f36fec244a98640ed8c82db6e98f597e1103441a37c60f1023187",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "57f8d093743389cbbafcb199c3fb72533109deb4860a430cac212188922a8e53",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "0cc788d19a4e95bf156a41bb22b14689546f1eb02f2147754574591519713cde",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "833d0200370a509199f6dd92d00525e7b2e45045d61f0a3574ee370779235866",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "e3f44a5a53d04462d9ffa8ee24ea735032d1619e00adae3b976ed24d1452b906",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "195d26fa0b45b2ceb592bd44c0fff4f36b785ddeea3c4b5d7b70393de6695d69",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "a071f815406aa914e108e11f16969d0b915d9098b746456c4d8cca682b3725f7",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "fe6cea4e006f0178b140018ed6f9a11e204f8d1dae3f161bf5d7dd70ec23341e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto · Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas",
+  "derogado": false
+ },
+ "69-bis": {
+  "archivo": "articulos/art-0069-bis.md",
+  "sha256": "cce27abf07cf40a8e5f0d9ba335806025a982864a51480ee2a6e9356c7f8b865",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "69-ter": {
+  "archivo": "articulos/art-0069-ter.md",
+  "sha256": "e53cdafa07623e1ef8fa5303bea153405138077bc400627446449a042bc40137",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "69-quater": {
+  "archivo": "articulos/art-0069-quater.md",
+  "sha256": "9807a113d3aa75cae140f9ef99fbb092daf846f74305c1b5a2daea6a4eed56e3",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "69-quinquies": {
+  "archivo": "articulos/art-0069-quinquies.md",
+  "sha256": "c110c902ed63776cf943861e58b82eef98293c6a4b1cbe24b1eea12e63d2f6b9",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "69-sexies": {
+  "archivo": "articulos/art-0069-sexies.md",
+  "sha256": "a162100ae63ab2b514ef541166b51e49b413bb13660737bc5959ba10869e5810",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "69-septies": {
+  "archivo": "articulos/art-0069-septies.md",
+  "sha256": "e1a5493af72194f1edc1ef042a1576e54e62253558e71ca27425961752d60467",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "69-octies": {
+  "archivo": "articulos/art-0069-octies.md",
+  "sha256": "7dd47c49f62da60bdc94e3729be54503ea481280cb966281265e86a081843fc6",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Sexto Bis · Del Impuesto a las Erogaciones en Juegos y Concursos con Apuestas",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "2ccec9f9d9e0eb3c91c6468dab4d1b6cfbd86ffa4818a21c42be02a1bc3f0984",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Séptimo · Impuesto Sobre Nóminas",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "f8ad69ef8274f73e7d0d247738d1df1aa45adec286aed4ce004922b49a5120f1",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Séptimo · Impuesto Sobre Nóminas",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "bff68c3bf049e736eff9a6e9c64bc6614b4469fb494f9ad8e4b0f856db0e0e47",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Séptimo · Impuesto Sobre Nóminas",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "d016bfa14939e0b62ac313c9254bbf0dfa8fb93f397d818fdfe152d4f6d9af9c",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Séptimo · Impuesto Sobre Nóminas",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "8a50ca27b900db2940261684b93f74fcfec53179a4666e3c579ac8ebce996c6a",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "5ba8399f2088dec064606823646d26bfbe7ed52a400fb03136f72118e7a407f0",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "844a849037bfee2f072f134391660aa7e5cd1b1d31d996b4b6cc64f3489f7c75",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "e070ecc6804fd3ead2febac1cbea970427a76dc628be3bc2356e11547c8ea4bd",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "46eed506e446dee7124a04a2e56a30bdca2ad8d23014113b06ec46bd0532afdb",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "c5245a6291d180fb3052970f56e7f91651bf342f71e66e71685a50255fac5ceb",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "d1ae38706eabfea768c720db22e21b576d8a84feedb833be4ad3f5a12b32f2dc",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "d3f44cb3a20fe25d8854d2a828fb436aad0436685498b4542dadaf0f2d2aa874",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": true
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "d95d65ed73ac27c747618fb9e2a52b8cc4e22cf8b0baaba86845ef62a2380438",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": true
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "a2b4679ec85ada5d3b4eb339cdd3ee27cae979f419a94e17a36e4f9fb2d91ad7",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Octavo · Impuesto Sobre la Venta de Bienes cuya Enajenación se encuentra gravada por la Ley del Impuesto Especial Sobre Producción y Servicios",
+  "derogado": true
+ },
+ "83-bis": {
+  "archivo": "articulos/art-0083-bis.md",
+  "sha256": "6aab20ea88659bef0efa897b5f1fb1c809fa5ab966aed6d34011ef8d5f8a2fed",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección I · Disposiciones Generales",
+  "derogado": false
+ },
+ "83-bis-1": {
+  "archivo": "articulos/art-0083-bis-1.md",
+  "sha256": "53561b900db87fba2a790862214afcd2d2b8543dbba1b752ec39f66fe1677b1d",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección I · Disposiciones Generales",
+  "derogado": false
+ },
+ "83-bis-2": {
+  "archivo": "articulos/art-0083-bis-2.md",
+  "sha256": "d5c086c69ba692e37e67b337e1900459ce297f93c1d987f4c2a25b25518a8e2c",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección II · Impuesto por Remediación Ambiental causado por la Erosión del Suelo",
+  "derogado": false
+ },
+ "83-bis-3": {
+  "archivo": "articulos/art-0083-bis-3.md",
+  "sha256": "f8db9eb458af9b1844194edef089e983dcf52338a305adf4d3171e538e8eca66",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección II · Impuesto por Remediación Ambiental causado por la Erosión del Suelo",
+  "derogado": false
+ },
+ "83-bis-4": {
+  "archivo": "articulos/art-0083-bis-4.md",
+  "sha256": "c679f6793d49b5443948e7a8478c52df1b1353a65c21e22e9bc9a0c733ec0021",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección II · Impuesto por Remediación Ambiental causado por la Erosión del Suelo",
+  "derogado": false
+ },
+ "83-bis-5": {
+  "archivo": "articulos/art-0083-bis-5.md",
+  "sha256": "2eee5d6b4f6a1f140086b41d234ff27e91a17aa23ade863fbdcf8c527c772470",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección II · Impuesto por Remediación Ambiental causado por la Erosión del Suelo",
+  "derogado": false
+ },
+ "83-bis-6": {
+  "archivo": "articulos/art-0083-bis-6.md",
+  "sha256": "504a0da86005ba9fa3108ee99692710e5c6e2a4a845d183d099a488a73a98cef",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección II · Impuesto por Remediación Ambiental causado por la Erosión del Suelo",
+  "derogado": false
+ },
+ "83-bis-7": {
+  "archivo": "articulos/art-0083-bis-7.md",
+  "sha256": "72049c062b4472afd0aef5efbe0261cf51b405d5161e628174415c1c413ea24f",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección II · Impuesto por Remediación Ambiental causado por la Erosión del Suelo",
+  "derogado": false
+ },
+ "83-bis-8": {
+  "archivo": "articulos/art-0083-bis-8.md",
+  "sha256": "dec0d7fbcbf287ae654a833f2d6e3a10348a776e2d316674372a7183d2eda302",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección III · Impuesto por la Emisión de Gases a la Atmósfera",
+  "derogado": false
+ },
+ "83-bis-9": {
+  "archivo": "articulos/art-0083-bis-9.md",
+  "sha256": "f70215d4f4fdcd47db0b42a0c922f7431dfaff5c42cc5ec8fd1272fab873af40",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección III · Impuesto por la Emisión de Gases a la Atmósfera",
+  "derogado": false
+ },
+ "83-bis-10": {
+  "archivo": "articulos/art-0083-bis-10.md",
+  "sha256": "14110f1c2bcad2fdce9c43fc694a9f9d9fe1b4a89782d75e3eac4d9bf4f8add9",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección III · Impuesto por la Emisión de Gases a la Atmósfera",
+  "derogado": false
+ },
+ "83-bis-11": {
+  "archivo": "articulos/art-0083-bis-11.md",
+  "sha256": "b722acef30e3ea9e786d1db689d85e37be2e27b6b6f869f67d762fbc6643947c",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección III · Impuesto por la Emisión de Gases a la Atmósfera",
+  "derogado": false
+ },
+ "83-bis-12": {
+  "archivo": "articulos/art-0083-bis-12.md",
+  "sha256": "9aff6196881d393936ca7d17d5709fd11dc88ce895397652fd35b53ff422e38c",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección III · Impuesto por la Emisión de Gases a la Atmósfera",
+  "derogado": false
+ },
+ "83-bis-13": {
+  "archivo": "articulos/art-0083-bis-13.md",
+  "sha256": "14cca8d1d0d77194c9a26d146ac318375eafcf98af641a1d00c783704f13224e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección III · Impuesto por la Emisión de Gases a la Atmósfera",
+  "derogado": false
+ },
+ "83-bis-14": {
+  "archivo": "articulos/art-0083-bis-14.md",
+  "sha256": "d6d00887405a41a8e43ca611acdce5c5b2c56ae8905f2e684041d097300cb314",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-15": {
+  "archivo": "articulos/art-0083-bis-15.md",
+  "sha256": "40c9da63d47afd13805618bb05a88b62a8903bc3ced99eaffd8b8367790a2f41",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-16": {
+  "archivo": "articulos/art-0083-bis-16.md",
+  "sha256": "89911c9b86f3b0c30bc311d9a875646779a6759054b692db765f5d4c170ed040",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-17": {
+  "archivo": "articulos/art-0083-bis-17.md",
+  "sha256": "64825820f8ad318275b49edcd2e43e0f69085e27aba42e8c2286c7f7fa34ceee",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-18": {
+  "archivo": "articulos/art-0083-bis-18.md",
+  "sha256": "d13cc781a5adfb79507ab6bf41dad197667a5c93d58a6f765e9c25d21c7b4bc8",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-19": {
+  "archivo": "articulos/art-0083-bis-19.md",
+  "sha256": "4e9f965e9867f3cedba00c2504163926ac96b0689ae7fb420428c0e699bcd87e",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-20": {
+  "archivo": "articulos/art-0083-bis-20.md",
+  "sha256": "6872952d6d69830bdb527aa9710cc22b3fca0378678269e8ec5aa232e11b8e2f",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección IV · Del Impuesto por la Disposición Final de Residuos de Manejo Especial y Peligrosos",
+  "derogado": false
+ },
+ "83-bis-21": {
+  "archivo": "articulos/art-0083-bis-21.md",
+  "sha256": "2e3eb4269c9f0134bcac4ee23629e3a3480b41300a94dbda6fb53d6f4c5b25c6",
+  "ubicacion": "Título Tercero · De los Impuestos / Capítulo Noveno · Impuestos Ecológicos / Sección V · Disposiciones Complementarias",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "f14483215fcb556eaf8e8c11546e0f39e9897dce8bc82535cef2a4c94cdc3206",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Primero · Por la Licencia para el Almacenaje, Venta, Porteo y Consumo de Bebidas Alcohólicas",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "f666b2aa0b0960f2f4c3a724e65da8cd25ae32c97eb1c64016a806a81d0ad5be",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Primero · Por la Licencia para el Almacenaje, Venta, Porteo y Consumo de Bebidas Alcohólicas",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "294c833846388bc89a1d6c03a7cbb453a3e4c714bf35a767c75fff969309f793",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Primero · Por la Licencia para el Almacenaje, Venta, Porteo y Consumo de Bebidas Alcohólicas",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "5d3b7ee46d0dfaa9a7baf48534b2cba8430c5ccd186966363efccce06e7580b5",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Primero · Por la Licencia para el Almacenaje, Venta, Porteo y Consumo de Bebidas Alcohólicas",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "316c44457d82b5a5fffca193dda00c5f3917c60198151126957b599d3aba8ef9",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Primero · Por la Licencia para el Almacenaje, Venta, Porteo y Consumo de Bebidas Alcohólicas",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "1ab6b19038c73ef67556f6610edb9ca745faec7f921b766f1517fec238853608",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Primero · Por la Licencia para el Almacenaje, Venta, Porteo y Consumo de Bebidas Alcohólicas",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "55b2f18119c8464f8eac0b52d5f7558a169707cb989cfd8d4f964edd9164c53f",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "9138afb0e92d21e10c35368700560f79788e21ed5c3303400a0175b611269fbb",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "21ee81bfc7e5d8a1a6c75d7b2a71e1745abe0efe347f37aa65f04bab5753c940",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "f33a69e30c63ac1e987da13a585924d33b67354e9b4c52980c156fbc325960d2",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "533a7db6504d231ac11e56f0620a86d7bbda4e16838ec96c71b2ec6d8319466f",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "94-bis": {
+  "archivo": "articulos/art-0094-bis.md",
+  "sha256": "989ba50a674d0c9edc9ad36c0e90ccfb0188c8372a3236970c92b636b39a963c",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "97bb70f5fc9a4db550a73f7a0bbebc538267343d64b5fe6f7964328923786181",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "6775e3bccd14fb53aea0f8dbf2732becc6c95f6862e067698c3dacacfc7edaa6",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "e900c173bf4d61c05bc9bb453a53aebf2e65b76803fd081083f0ee6538f64878",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "71cac969826915596f55ca9ac631c0879fcd144b79a892ba581a2d7d10aabbe2",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "5cd6260188b4c2669ce72b3d19e1e0ca54196d70421f21beb865fef87a9c6ace",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "9a02421fdba675554d0f34b412c7ea88a49323a41d65183c33f0fadefb7fa9ce",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "6e3c8f2e69b9485e7dbdd03e5aa4f8db23f59d181e32742e27975df907a2ca08",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "7438d063ec468ec1035f38623e71db8e62f575b03a5e52c50008e7ff332d178a",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "56bba3a3b442829a0c8e88c61653c4589d05e59b4febc1dbf71260430f289fc2",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "36b8941af2ab3fa2b7d9294a8e978d1035c5d8432a460ceda630d8f6856cab73",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "38c8263ddad334120eb01ab28689e20d52865bdc572dc7e072fb95d3d225d280",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "747ab26ed010d9d05b43fdf38dd23d2e2ee12ddf665ef13d44b1a18bb260fd1a",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "63e4374f9e79ed0d95ce355aa6f3d53b22fd398d615b6823b13c2b3e33ff91a6",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "107-bis": {
+  "archivo": "articulos/art-0107-bis.md",
+  "sha256": "e9eed6a77818a0643862ad886f572de057ad6adefa8793eac112cc7a3a17a2a8",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "1f46ec307d14b6b4f68e71a7501f87cc8476689e9850cf32e5f03b7b176b1930",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "7a768b70de4193718a94af7c8ac0bc22ec97ea44a314419efd2a973a6eb487c7",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "fa509c3dd4d768fa6cb7d04248d7d02cd23c112d32491136c1f44a46c0309f59",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "110-bis": {
+  "archivo": "articulos/art-0110-bis.md",
+  "sha256": "b8d388ac36605e4ad775b3a396329740733facc417a58dc26f09ece0a088a693",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "110-ter": {
+  "archivo": "articulos/art-0110-ter.md",
+  "sha256": "e4df39f3cc4e9593b2c771d49a572c92ddecb044fa6aaffdcdb7724a05547ebc",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "110-quater": {
+  "archivo": "articulos/art-0110-quater.md",
+  "sha256": "db216dc870a69378027cfb3cc6cea94a003a9690e4a977d235cf0b5765c94a3f",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "110-quinquies": {
+  "archivo": "articulos/art-0110-quinquies.md",
+  "sha256": "b0b81e8af665a6334695d14d1baa7978e2d75945ef92392bed43a453c0da14a0",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Segundo · Por los servicios prestados por el Registro Público de la Propiedad adscrito al Instituto Registral y Catastral del Estado de Querétaro",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "53e3cf498d4408b24be89c532e5537ce3a457f804e1768db8fd23f267c4aef3e",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Tercero · Por los servicios prestados por el Archivo General de Notarías",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "6f6bc2436e25243272849d64f11f08d7312c1a80c8e39c2fc888d91a7583be80",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Tercero · Por los servicios prestados por el Archivo General de Notarías",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "a5b191b628781afb71b0a9ced0be01f6cd3e5e9ebf913060546d2e99beb84529",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Tercero · Por los servicios prestados por el Archivo General de Notarías",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "7f986fbaed3c18834db3b80d5f9249b97da0f3b60ef8f5ca73d699769dd70410",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Tercero · Por los servicios prestados por el Archivo General de Notarías",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "69075f4a4173e2e49f2eaf1d96c03ce2fb16da71105763e1c1af90d549c3e31d",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "6abf61ea2f1bdbf823a61c375324a0712c59d722986a036a41f7c2bc40eff9b3",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "a92fa4dff593293c3472db29b08509c21c343d94255f492d36e44dd5b2e143ff",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "f9c14a2ddc081d374668bb45fb17ece98a27fc1b13ec8f9c2d4ac0c9a0da5dea",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": true
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "93138ef9484d9ddb5917c67def7d92ade7b4ef7b62da269cd33ac40a48009ca2",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "119-bis": {
+  "archivo": "articulos/art-0119-bis.md",
+  "sha256": "87bc309c6d63c03bab3579c2b5c93d7d02ec0f93f7bced4ce0288a7609c4417b",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "2053fb44f5f28026b1f4822580db6f9fb1a2c3af815b51f43c0b449b21d70bb3",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "163b4ccbbb9dd344a148b0d138a50e67b357ab08eeb1f3e0695395dc542dc4bf",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "f6289752e3798a351dae903fa03f0945fd267936e7f8febc846f0dc100cd18c3",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "82c7a982ceafd8b6f5bdc9a9956e3e84535b00ff910bab8959bba8309de0e78b",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "ad029af441334175b71362658382e02c5268a532c492ebc9a350cb34514434f1",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "5f0711ddb8e918a21f27221c2407aeb0e843ca12cc2827272b7615d32be57e23",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "faaffe2a4c6fb07a4c9b8632ff0fdcf7a348adcc2c9909c9ce095ad403163266",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "97b021aad1581753d75bd0f0c4973cc729ff4ee944fb9525a7bdeaaea0dcbf46",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "11e1ecf3011e21ac2a6e5fe3245b9f76553dbfb2611edb26f69e721bf61161e0",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Cuarto · De los servicios prestados por Autoridades Catastrales",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "761bc991189c7d5aa3bd9c51319ebb937b39edf255e76df666216abdd75e2f21",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Quinto · Por los servicios prestados por Autoridades del Trabajo y Previsión Social",
+  "derogado": false
+ },
+ "129-bis": {
+  "archivo": "articulos/art-0129-bis.md",
+  "sha256": "13bb65cb7fed8684d7af77243456f7a9f2c5e73a5cce57b06d8d90f389363235",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Quinto · Por los servicios prestados por Autoridades del Trabajo y Previsión Social",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "053a2548a8d78e9dc8650651c5afe6ed516eb314e8ba60d97cd871f211d64d84",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Sexto · Por los servicios prestados por las Autoridades de Educación",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "19182cddad00450f2326865756ddf611529f8bf89612fce7f1d223c9f69e3925",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Sexto · Por los servicios prestados por las Autoridades de Educación",
+  "derogado": true
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "3e7f29034396a9b09c4b8bcb4bfcf458d37f6e16a25917c32b17d3e9237f4d1b",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Sexto · Por los servicios prestados por las Autoridades de Educación",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "cdabc4a48bf212167ab9272d9475224be124f9a7a90b232ed459be70d8657783",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Sexto · Por los servicios prestados por las Autoridades de Educación",
+  "derogado": true
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "0fee4b96a88a95e29517a0360d6865baa3d3b80eaa1b2fa661e426d51d92f349",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Sexto · Por los servicios prestados por las Autoridades de Educación",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "c9db1f285fcb9f8c8ad888c60cc8f8164c6ec87b7dd6a65ca937aba4921db27c",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Sexto · Por los servicios prestados por las Autoridades de Educación",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "a2dfb0c2544a236d783f37bdbf8553f71fd321bbc46ae15fb30189c9726d4a6b",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "af07bc9fbfb7e3f07a4675f1931afc3805aa250f669800dace83c4fc9be807d8",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": true
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "8ecc54e8db71d61384e9ff343e9d1164c022dca1bee55219ddc48a462cbd51ec",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": false
+ },
+ "138-bis": {
+  "archivo": "articulos/art-0138-bis.md",
+  "sha256": "efdc3cf9db2b04d91f532c69a28b6db7424f42baf1e85ff59f32a116d8420846",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "46283ea3c631f65ebd4fd689d3b3153048f285fcae08b511d7d48122e9a02754",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": false
+ },
+ "139-bis": {
+  "archivo": "articulos/art-0139-bis.md",
+  "sha256": "936fce67c3442bb499b6d4bd55daaee647691bb5e51d221b8e94f797c27d50de",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": false
+ },
+ "139-ter": {
+  "archivo": "articulos/art-0139-ter.md",
+  "sha256": "b163cee73714cd18d32d7df3730f03b0649e3692e4dfc2d4586bdb3363dbc627",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Séptimo · Por los servicios prestados por las Autoridades de la Secretaría de Desarrollo Urbano y Obras Públicas",
+  "derogado": true
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "7051ade10c164a9e4f3468c39011cc749099feda607a1a7b7c36a965079527c8",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "140-bis": {
+  "archivo": "articulos/art-0140-bis.md",
+  "sha256": "9338bef702cb44158c8f7dfe169a25a020978f90b4a4ae9c3545a575f4e1aac1",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "58d4c9b80e448c6b047f8f94c550cb63d549987a7549aafddb54e3475f1ece03",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "22b6acdbfd93758c703dac84aa77ae246da5d710a001a554fee6bfb289778192",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "1e5508a3c6c1fb62ec179c90434faa440838a1da7f7bf7cae172b856002e20ae",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "143-bis": {
+  "archivo": "articulos/art-0143-bis.md",
+  "sha256": "6b14fd809d81449d8741ec4a6e40524fe5fba0d9c422813b6fc11d8756a44ab8",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "52fb6cae2b1dd3802f5b0a4f637e0065d70316ea96f9d8ffbc9822baa717f717",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Octavo · Por los servicios prestados por las Autoridades de la Secretaría de Gobierno",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "37dfb86646954ec577b0af25d820ae22eb3a94a1db48dd1c24647bc876a1ba85",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Noveno · Por los servicios prestados por la Procuraduría General de Justicia del Estado",
+  "derogado": true
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "9efebcfdd4c1921a688ad70ada7dba50316c5ae4d7684159704d680946c9a89e",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": true
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "0b7f50a24427d76c5417c16301d754bf12bca25c0949df28704df55b1fea0ddc",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": true
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "a1f1a5fd7a3df57b578461152930bf6a0777da31652b4554af412eacbac2af1f",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": true
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "62db60ba7be8582698be27bb86490be3f30a5676e7d0178cee5a5ffa8b94edfb",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "13467491d84476b56a709150580df346a79643aec2bd2f0b3ed7bf5477c758e8",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "9d197781188b6d7d53b86776a4e4c7fa269fff80b6f89bc9c26af4466f360094",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "c1daf8e52ac6d915c8b1e06dc2b1cf691fc68cec56258db73dc03d8a28d758d8",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "8aa189d142f979c613fb68b800c2be3b1107fea81069ebd909ecd0e0858c4dc2",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "980dda2bd5632fd79475e58c3994ba1d0765f23ab9c9c39f02f1fdaa697e12c0",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "7d8b44fef1668bd5d121d357c3ecaff99e42c37edeae1a2570d9bbccc6b158c3",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "b7bf4017cec509d624e1cba08038b8771fede71b38a9aa8693229a0f364d717d",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "d8988e76f9bd58758009692da3a733d332469c72ce9f8977da40df06536f9a09",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "0d0907b9fb9fc948b940f3af2cdcac6a1e0b9d1a77a48f9952c58fe1180d5c2d",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "268cf5931c0e0672bc01e2546e1ead7203925507b0f4da93d4b9ec9a8fd3773b",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "3b7e27e27ba186db0a3787a6b9bb435deadc12dc0e0e43d369639e5602699887",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "b562eeeecb5564d53503b8ef9ec6b663152357ae21784d0db325cec2c8b3da5f",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "68b802728043cbffebdd06763666c731b9fbdaa32fbdc250fbe55abf43427333",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "b2401a954649de23e53281e8ca9df668d44c47014c7827cd55b61e19c38d8c9f",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "1a1c00298a46e6ef3f1f8aa606decb9eb945fa4cfa47fc525014dde7d7a3d2dd",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "40edcff3fb10730f15a51dbcb6ed573b4e12f0facaefbce09bf9830b4f5b72d9",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "3fcd01061ac73305141274a463053df4f01b801fd758b1c2e34099f115ce550c",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "41417bcf0c1b4de2ee624a0cf8b3d66f4b0ff8719c7b4cdb95d1d9b902aedd71",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "8160f2c809042e972cd401b03e6656739f803b4e768df13babea1df0f6152cef",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "71b0e11dbaaca6c528299243fcfc6e44d8d136d410e871a196c7fab66503cc92",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "169-bis": {
+  "archivo": "articulos/art-0169-bis.md",
+  "sha256": "a9904bca53fb593360bce1948038ca56098974f7108f985959812f0a382b21c5",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "169-ter": {
+  "archivo": "articulos/art-0169-ter.md",
+  "sha256": "9fa4168ce741f1e3386cdedab337cf38c8f744a6ddcf1d88d76a8eca79cfb91b",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "169-quater": {
+  "archivo": "articulos/art-0169-quater.md",
+  "sha256": "f8673fca191bab0b52f6738bad6eb4385f3a26e604477f004227ac893e9bd29c",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "9d204464bb29669d9a0f7a3fd57299866d2aa86de734b26c1f1ddf1cdfd8629d",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "a5349b583adeccefb328e47aaf1430b7278047979126145c16a55bf7a7ffa0cf",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "171-bis": {
+  "archivo": "articulos/art-0171-bis.md",
+  "sha256": "85878de9db2ae3ea077161e7f1b16698d27319ec723097752651a3971db34f71",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "b5fa30d3e0b046627d6d0d44720244946ca5d9274152bae02f1799173bb52335",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "172-bis": {
+  "archivo": "articulos/art-0172-bis.md",
+  "sha256": "4feb7c914285ee4f1cfb0364acfa076a1c840002d878b25310392bbb4cc91bff",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "172-ter": {
+  "archivo": "articulos/art-0172-ter.md",
+  "sha256": "bea51f6b2b1f3ee85d464979f43c6e65337c475371deb43b72c3e329d54955b9",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "172-quater": {
+  "archivo": "articulos/art-0172-quater.md",
+  "sha256": "cba3b49c8c1dba00ba92056320456fe58e796bdbbfb6fa3370ac4336b5372920",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "172-quinquies": {
+  "archivo": "articulos/art-0172-quinquies.md",
+  "sha256": "c78a0408db8094ae6f63ae2523fe1cbe659e2886a32fce91f20241edf1da1651",
+  "ubicacion": "Título Cuarto · De los Derechos / Capítulo Décimo · Por los servicios prestados por la Secretaría de la Contraloría / Sección 2",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "18b77dba11ab0581314ba9978fb8baf0657f8b3fa61bf55e0052a2067660da93",
+  "ubicacion": "Título Quinto · De los Productos / Capítulo Único",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "892a7c9ea158ec33de8660bb5e74f0e2cd4ded8e27afbb9c3ea62b4eb9d760cc",
+  "ubicacion": "Título Quinto · De los Productos / Capítulo Único",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "714fd90324acb88c43a3fb3a0551ae88a079e52835a2eb5f6510399d71b9738c",
+  "ubicacion": "Título Sexto · De los Aprovechamientos y Contribuciones Especiales / Capítulo Primero · De los Aprovechamientos",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "dbbfdeffd612c56252f713315c830c786ff367ff632de1d42c6d0d0c2e028654",
+  "ubicacion": "Título Sexto · De los Aprovechamientos y Contribuciones Especiales / Capítulo Primero · De los Aprovechamientos",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "47810a348f711e7de6381ab0dc7f81996ee9e57b6b38f109064e45b17a55c4ed",
+  "ubicacion": "Título Sexto · De los Aprovechamientos y Contribuciones Especiales / Capítulo Primero · De los Aprovechamientos",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "05dba8e2faa906999e34a2d076c1838bd1c40f42cba85dcc6368510dbc77a99e",
+  "ubicacion": "Título Sexto · De los Aprovechamientos y Contribuciones Especiales / Capítulo Primero · De los Aprovechamientos",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "69a30a46bb79aafb7f64848b11aada30e48093b40a484b2d2a04e83d585356ae",
+  "ubicacion": "Título Sexto · De los Aprovechamientos y Contribuciones Especiales / Capítulo Primero · De los Aprovechamientos",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "8cd3327d29b1242f62f0278e50666620ce21bf5fe2d615dfa74c511916e958ab",
+  "ubicacion": "Título Sexto · De los Aprovechamientos y Contribuciones Especiales / Capítulo Segundo · De las Contribuciones Especiales",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "3ac8941c33afe66a146af786b7a9a30da0e4c87c7dd481075925ff5a29c5ebf5",
+  "ubicacion": "Título Séptimo · De las Participaciones Federales / Capítulo Único",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "a492900a28211fb3914b03ee0db1aada95cdf049ff84248c8060e4fb7c110c51",
+  "ubicacion": "Título Octavo · De las Aportaciones y Otras Transferencias Federales / Capítulo Único",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "122a8441922fbdae8d3c6203c94aa905d0a0b13cf8af4dca148fb72dfa79e735",
+  "ubicacion": "Título Noveno · De Los Ingresos Extraordinarios / Capítulo Único",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "a8c5aea08b9a9051e3c1e8495c13c7ee3fa7550037713f9979d4a37ce4af1298",
+  "ubicacion": "Título Noveno · De Los Ingresos Extraordinarios / Capítulo Único",
+  "derogado": false
+ }
+}

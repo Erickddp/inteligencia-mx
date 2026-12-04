@@ -1,0 +1,25 @@
+{
+ "clave": "QUE-LI",
+ "nombre": "Ley de Ingresos del Estado de Querétaro para el Ejercicio Fiscal 2026",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=IVz8F8DP9/gEfO8lsq6Ruiz0Zlrc0amcZd9wBYdMJB5HEsFhe7uj+9LjRDmlhUtL",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "ultima_reforma_segun_pdf": "2025-12-23",
+ "ultima_reforma_origen": "ficha del ordenamiento («Última actualización» del buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "2c810ab575f4baf8d2c7d7db0b88c80477a6d3cedd76b6b7596b416710976243",
+ "sha256_texto": "33e83c3c80d8087e54854c22624adbbf8c6112c92a71dfca0cdaf1daabccb400",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 25,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "QUE",
+ "materia": "fiscal",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

@@ -105,6 +105,7 @@ R-208,Multa por omisión de contribuciones según el momento en que se paga (CFF
 R-209,"IEPS ad valorem por bien o servicio (LIEPS 2, tasas 2026)",NUEVA,2,ieps_ad_valorem,5,IEPS_TASAS_AD_VALOREM,1,si,"LIEPS art. 2 (Decreto DOF 07-11-2025, en vigor el 1-ene-2026); texto de la Cámara de Diputados, sin cotejar con el DOF"
 R-21,Provisional 606 arrendamiento,CORREGIR,3,,0,ARREND_DEDUCCION_CIEGA_PCT;ARREND_TRIMESTRAL_VECES_UMA;ISR_RET_ARRENDAMIENTO_PM;ISR_TARIFA_MENSUAL;UMA_MENSUAL,0,no,
 R-210,ISN de Chihuahua: 3 % más 6 % de impuesto adicional universitario sobre el impuesto,NUEVA,4,isn_con_adicional,3,ISN_TASA_TABLA;ISN_ADICIONAL_TABLA,4,si,"Ley de Hacienda del Estado de Chihuahua arts. 72, 75, 79 y 82 (texto del Congreso del Estado, última reforma POE 24-12-2025, sin cotejar con el Periódico Oficial)"
+R-211,ISN de Querétaro: 3 % sobre la nómina menos 8 UMA mensuales,NUEVA,4,isn_desglose,4,ISN_TASA_TABLA;ISN_DEDUCCION_BASE_TABLA;UMA_MENSUAL,2,si,"Ley de Hacienda del Estado de Querétaro arts. 70 y 72 (texto del buscador de legislación de la SCJN, última reforma P.O. 15-07-2026, sin cotejar con La Sombra de Arteaga)"
 R-22,RESICO PF pago mensual,OK,1,resico_pf_mensual,4,RESICO_PF_TABLA;RESICO_PF_TOPE_ANUAL;RESICO_PF_RETENCION_PM,2,si,
 R-23,RESICO PM provisional,REVISAR,3,,0,ISR_PM_TASA;RESICO_PM_TOPE_ANUAL,0,no,
 R-24,601 provisional con coeficiente de utilidad,REVISAR,3,,0,ISR_PM_TASA,0,no,

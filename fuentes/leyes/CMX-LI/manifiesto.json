@@ -1,0 +1,25 @@
+{
+ "clave": "CMX-LI",
+ "nombre": "Ley de Ingresos de la Ciudad de México para el Ejercicio Fiscal 2026",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=IVz8F8DP9/gEfO8lsq6Rui6AC40w30kV1lNstFoNIixzk/GfwDbxM0KwwlDm5qWz",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Gaceta Oficial de la Ciudad de México",
+ "ultima_reforma_segun_pdf": "2025-12-19",
+ "ultima_reforma_origen": "ficha del ordenamiento («Última actualización» del buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "b389b471dfd600f5de28de311407dd804c833b403b90c2a0e434f520d8e758fe",
+ "sha256_texto": "6c24f29e670a2a42f7d64ed13cb521cec081ec9cf5beda0065792aaf4334bde0",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 10,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CMX",
+ "materia": "fiscal",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Gaceta Oficial de la Ciudad de México",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

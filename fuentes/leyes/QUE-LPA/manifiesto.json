@@ -1,0 +1,25 @@
+{
+ "clave": "QUE-LPA",
+ "nombre": "Ley de Procedimientos Administrativos del Estado de Querétaro",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=aahInhY1q/y8ENfNOr3ZD6L/47I+kaEraqbCza39BMukt7uU3mJ7Km7KppMN0Z41",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "ultima_reforma_segun_pdf": "2023-12-27",
+ "ultima_reforma_origen": "encabezado del texto (buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "81a4252086b9cc7bca2c681410c7fc544258f35f9e3fd7f6fd4fd90b54210df8",
+ "sha256_texto": "95749ea798e2736e6e06a842bad7f6756d2c6b9330c2b94f1a5799c862785077",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 123,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "QUE",
+ "materia": "administrativo",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

@@ -125,3 +125,43 @@ def test_las_nif_apuntan_a_articulos_que_existen():
         for c in n["obliga"]:
             idx = json.loads((LEYES / c["ley"] / "indice.json").read_text(encoding="utf-8"))
             assert c["articulo"] in idx, (n["id"], c)
+
+
+ESTATALES_SCJN = {"MEX-CF": ["56", "57"], "MEX-CC": ["1.5-bis", "4.189", "7.364", "7.551"], "MEX-CPC": ["5.3-bis"], "MEX-CPA": ["1"],
+                  "MEX-LI": ["1"], "MEX-LIM": ["1"], "QUE-LH": ["70", "72"], "QUE-CF": ["1"], "QUE-LHM": ["1"], "QUE-CC": ["724", "2009"],
+                  "QUE-CPC": ["1"], "QUE-LPA": ["1"], "QUE-LI": ["1"], "CMX-CF": ["158", "449-1", "449-34"], "CMX-LI": ["1"],
+                  "CMX-LPA": ["14-bis"], "CMX-LJA": ["1"]}
+
+
+@pytest.mark.parametrize("c", sorted(ESTATALES_SCJN))
+def test_leyes_estatales_del_buscador_de_la_scjn(c):
+    """Edomex, Querétaro y CDMX: texto del buscador de legislación de la SCJN, con su entidad, su ficha y sus artículos clave."""
+    man, idx, d = carga(c)
+    assert man["url"].startswith("https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=")
+    assert man["ambito"] == "estatal" and man["entidad"] == c.split("-")[0] and man["materia"]
+    assert man["articulos"] == len(idx)
+    for a in ESTATALES_SCJN[c]:
+        assert a in idx, f"{c} art. {a}"
+        texto = (d / idx[a]["archivo"]).read_text(encoding="utf-8")
+        assert texto.startswith(f"# {c} · Artículo") and len(texto) > 300
+        assert not __import__("re").search(r"\d{2}/\d{2}/\d{4} \d{1,2}:\d{2} [ap]\. m\.", texto), "pie de página de la SCJN"
+
+
+def test_extractor_formas_de_la_scjn_y_de_los_codigos_estatales():
+    import sys
+    sys.path.insert(0, str(LEYES.parent.parent / "scripts"))
+    import extraer_ley as el
+    assert el.encabezado("Artículo 1.5 Bis.- La nulidad") == "1.5-bis"           # Edomex: libro.artículo
+    assert el.encabezado("Artículo 4. 189.- (DEROGADO") == "4.189"               # espacio después del punto
+    assert el.encabezado("Artículo. 724. Los bienes") == "724"                    # errata «Artículo.»
+    assert el.encabezado("Artículo 69 S Ter.- Este") == "69-s-ter"
+    assert el.encabezado("Artículo 2. Para efectos") == "2"                       # el punto final no es libro.artículo
+    assert el.encabezado("Artículo 16 Constitucional") is None                    # cita
+    assert el.encabezado("Artículo 7.1144 Ter;") is None                         # cita en una lista
+    assert el.sin_puntuacion("Artículo 2009 Cuando el adquirente", "2008") == "2009"
+    assert el.sin_puntuacion("Artículo 2015 Cuando el adquirente", "2008") is None   # no sigue en número: es texto
+    assert el.nombre_archivo("7.1144-ter") == "art-0007.1144-ter.md"
+    previo = ["Artículo 1.- Texto.", "", "(REFORMADO, G.G. 31 DE", "DICIEMBRE DE 2001)", ""]
+    assert el.nota_previa(previo) == ["(REFORMADO, G.G. 31 DE", "DICIEMBRE DE 2001)", ""] and previo == ["Artículo 1.- Texto.", ""]
+    assert el.reflow(["(REFORMADO, G.G. 31 DE", "DICIEMBRE DE 2001)", "Artículo 2.- Los actos"]) == \
+        "_(REFORMADO, G.G. 31 DE DICIEMBRE DE 2001)_\n\nArtículo 2.- Los actos"

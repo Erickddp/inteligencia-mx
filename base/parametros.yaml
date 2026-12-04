@@ -1467,6 +1467,7 @@ parametros:
         valor:
           - ["CMX", "4",    "vigente: Código Fiscal CDMX art. 158"]
           - ["MEX", "3",    "vigente: Código Financiero Edomex art. 56"]
+          - ["QUE", "3",    "por_confirmar: Ley de Hacienda del Estado de Querétaro art. 72 (texto del buscador de la SCJN, sin cotejar con La Sombra de Arteaga); la base se reduce con ISN_DEDUCCION_BASE_TABLA"]
           - ["PUE", "3",    "por_confirmar: fuente secundaria"]
           - ["OAX", "3",    "por_confirmar: fuente secundaria"]
           - ["JAL", "3",    "por_confirmar: asimilados posible 5%"]
@@ -1474,6 +1475,21 @@ parametros:
           - ["CHH", "3",    "por_confirmar: Ley de Hacienda del Estado de Chihuahua art. 75 (texto del Congreso, sin cotejar con el POE); más 6 % de impuesto adicional universitario sobre el impuesto (art. 82, ISN_ADICIONAL_TABLA)"]
           - ["NLE", "3",    "por_confirmar: fuentes en conflicto"]
     nota: "Faltan 24 entidades. Si la entidad no está en la tabla, NO calcular: avisar."
+    firma: {validado: false, por: null, fecha: null}
+
+  ISN_DEDUCCION_BASE_TABLA:
+    nombre: Deducción a la base del ISN por entidad (veces la UMA mensual)
+    tipo: tabla
+    columnas: [entidad, veces_uma_mensual, fuente]
+    valores:
+      - desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Ley de Hacienda del Estado de Querétaro art. 72 («deducción a la base equivalente a ocho veces el salario mínimo general vigente en el estado elevado al mes»); la nota del editor de la SCJN remite al transitorio tercero de la ley publicada en el P.O. 16-dic-2016: las referencias al salario mínimo se entienden hechas a la UMA. Texto del buscador de la SCJN, sin cotejar con La Sombra de Arteaga"
+        valor:
+          - ["QUE", "8", "Ley de Hacienda del Estado de Querétaro art. 72"]
+    nota: "«Elevado al mes» se toma como la UMA mensual (UMA diaria × 30.4, Ley para Determinar el Valor de la UMA art. 4 fr. II): POR CONFIRMAR con la Secretaría de Finanzas de Querétaro."
     firma: {validado: false, por: null, fecha: null}
 
   ISN_ADICIONAL_TABLA:

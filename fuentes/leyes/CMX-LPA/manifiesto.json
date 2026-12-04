@@ -1,0 +1,25 @@
+{
+ "clave": "CMX-LPA",
+ "nombre": "Ley de Procedimiento Administrativo de la Ciudad de México",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=xHhDornr9Y7jiHCMYbEywS5NCPX6Ptac3i/wcC0BM3eqkcrKqGIAiNWK9slmV9GP",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Gaceta Oficial de la Ciudad de México",
+ "ultima_reforma_segun_pdf": "2026-07-13",
+ "ultima_reforma_origen": "encabezado del texto (buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "f6269c855069d72a65befa9417a692d6a4f922eb97fc5f347f3a5e9be49436fa",
+ "sha256_texto": "ebb99a67edc44c5b5ff6cd9add85b1668bb023be45ed546d7cd9c5a614982532",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 150,
+ "derogados": 1,
+ "ambito": "estatal",
+ "entidad": "CMX",
+ "materia": "administrativo",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Gaceta Oficial de la Ciudad de México",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

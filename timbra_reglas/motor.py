@@ -612,7 +612,25 @@ def calc_isn(b, f, entidad, remuneraciones):
     tabla = {e: t for e, t, _c in b.valor("ISN_TASA_TABLA", f)}
     if entidad not in tabla:
         raise SinValor(f"ISN: entidad {entidad} sin tasa cargada")
-    return str(red(D(remuneraciones) * tabla[entidad] / 100))
+    return str(red(isn_base(b, f, entidad, remuneraciones) * D(tabla[entidad]) / 100))
+
+
+def isn_base(b, f, entidad, remuneraciones):
+    """Base del ISN: las remuneraciones del mes menos la deducción a la base que dé la ley de la entidad
+    (Querétaro: 8 veces la UMA mensual, Ley de Hacienda art. 72). Sin deducción cargada, la base son las remuneraciones."""
+    try:
+        deduc = {e: D(v) for e, v, _f in b.valor("ISN_DEDUCCION_BASE_TABLA", f)}
+    except SinValor:
+        deduc = {}
+    if entidad not in deduc:
+        return D(remuneraciones)
+    return max(D(0), D(remuneraciones) - red(deduc[entidad] * b.valor("UMA_MENSUAL", f)))
+
+
+def calc_isn_desglose(b, f, entidad, remuneraciones):
+    """ISN con su base a la vista: remuneraciones, deducción a la base, base gravable e impuesto."""
+    base = isn_base(b, f, entidad, remuneraciones)
+    return {"deduccion": str(red(D(remuneraciones) - base)), "base": str(red(base)), "isn": calc_isn(b, f, entidad, remuneraciones)}
 
 
 def calc_isn_con_adicional(b, f, entidad, remuneraciones):

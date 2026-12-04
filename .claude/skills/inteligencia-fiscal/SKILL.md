@@ -40,9 +40,10 @@ Si hay GitHub CLI: `gh pr list` y `gh issue list` por la entidad. Si la ley ya e
 ## 2. Identifica las leyes y su fuente oficial
 
 1. Con búsqueda web, encuentra en el **sitio oficial** del congreso o del periódico oficial del estado (o del municipio) la lista de leyes de esa materia. Solo cuentan dominios de `fuentes/dominios_oficiales.yaml` (`.gob.mx`, INEGI, Banxico).
-2. Un blog, un despacho o una nota de prensa sirven para **encontrar** la fuente, jamás para citarla. No adivines URLs: si no encuentras la oficial, **pide la URL a la persona**.
-3. Enséñale la lista corta («encontré estas 4 leyes fiscales vigentes de Querétaro: ...») y pregunta cuáles subir. Si dice «todas», sube las que sean de la materia pedida.
-4. Elige el documento **vigente** (la versión consolidada o la última reforma). Anota la fecha de la última reforma que diga el PDF.
+2. Si el sitio del congreso no responde o no tiene el texto vigente, usa el **buscador de legislación de la SCJN** (`legislacion.scjn.gob.mx`, oficial): `node scripts/bajar_scjn.js lote.json carpeta` baja el Word de cada ley (título exacto, vigente, de esa entidad) con su ficha, y luego `extraer_ley.py --pdf carpeta/CLAVE.docx --url <ficha>` (ver docs/ESTANDAR_APORTACION.md).
+3. Un blog, un despacho o una nota de prensa sirven para **encontrar** la fuente, jamás para citarla. No adivines URLs: si no encuentras la oficial, **pide la URL a la persona**.
+4. Enséñale la lista corta («encontré estas 4 leyes fiscales vigentes de Querétaro: ...») y pregunta cuáles subir. Si dice «todas», sube las que sean de la materia pedida.
+5. Elige el documento **vigente** (la versión consolidada o la última reforma). Anota la fecha de la última reforma que diga el PDF.
 
 ## 3. Descarga con cuidado y registra la ley
 

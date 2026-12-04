@@ -1,11 +1,13 @@
 # CMX-CF · Artículo 155-BIS-1
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro PRIMERO · DE LOS INGRESOS / Título TERCERO · DE LOS INGRESOS POR / Capítulo IV BIS · Del Impuesto a las Erogaciones en Juegos con Apuestas y Concursos
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro PRIMERO · DE LOS INGRESOS / Titulo TERCERO · DE LOS INGRESOS POR CONTRIBUCIONES / Capitulo IV BIS · Del Impuesto a las Erogaciones en Juegos con Apuestas y Concursos
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
 
-ARTÍCULO 155 BIS 1.- Se entiende por juegos con apuestas, los juegos de todo orden en que se apuesta, previstos en la Ley Federal de Juegos y Sorteos y su Reglamento, autorizados por la Secretaría de Gobernación.
+_(ADICIONADO, G.O. 23 DE DICIEMBRE DE 2019)_
+
+ARTICULO 155 BIS 1.- Se entiende por juegos con apuestas, los juegos de todo orden en que se apuesta, previstos en la Ley Federal de Juegos y Sorteos y su Reglamento, autorizados por la Secretaría de Gobernación.
 
 Asimismo, para efectos de este impuesto se consideran juegos con apuestas aquellos en los que el participante deba estar presente en el juego activamente o como espectador, y aquellos juegos en los que el participante haga uso de máquinas que utilicen algoritmos desarrollados en sistemas electrónicos o cualquier otro método mecánico, electrónico o electromagnético en el que el resultado no dependa de factores controlables o susceptibles de ser conocidos o dominados por el participante.
 
@@ -17,6 +19,8 @@ El sorteo de números predeterminados por el participante, consiste en el sorteo
 
 También quedan comprendidos en los juegos con apuestas, los efectuados en aquellos establecimientos autorizados por autoridad competente, en los que se reciban, capten, crucen o exploten apuestas.
 
-Asimismo, se considerarán como erogaciones para participar en juegos con apuestas, las cantidades que entreguen a operadores de los establecimientos, organizadores, supervisores o encargados por concepto de acceso y utilización de máquinas o instalaciones relacionadas con los juegos con apuestas y concursos, cualquiera que sea el nombre con el que se les designe; incluyendo la carga y cualquier recarga adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio que permitan participar en los juegos con apuestas a que se refiere este Capítulo, ya sea que dichos medios o dispositivos se usen en la fecha en que se efectúe el pago o en una posterior.
+Asimismo, se considerarán como erogaciones para participar en juegos con apuestas, las cantidades que entreguen a operadores de los establecimientos,
+
+organizadores, supervisores o encargados por concepto de acceso y utilización de máquinas o instalaciones relacionadas con los juegos con apuestas y concursos, cualquiera que sea el nombre con el que se les designe; incluyendo la carga y cualquier recarga adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio que permitan participar en los juegos con apuestas a que se refiere este Capítulo, ya sea que dichos medios o dispositivos se usen en la fecha en que se efectúe el pago o en una posterior.
 
 Para efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego permitido y de los que requieran permiso especial de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto, sumado a la cantidad arriesgada sea superior a ésta.

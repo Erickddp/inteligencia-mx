@@ -43,10 +43,22 @@ Cada fase cierra con pruebas en verde (`pytest`, `validar_oro.py`, `validar_apor
 - **Total:** 60 leyes, 23,007 artículos, 168 cifras, 144 reglas, 436 casos.
 - **Pendiente:** el Código Fiscal de la CDMX tiene el mismo defecto (arts. 449-1 a 449-34, e-Revocación), pero su sitio oficial no está en la red permitida de esta sesión: hay que regenerarlo con el extractor corregido.
 
+## Tercer bloque: leyes estatales (CDMX, Estado de México, Chihuahua y Querétaro)
+
+- **Chihuahua (12):** Código Fiscal, Ley de Hacienda, Ley de Coordinación Fiscal, Ley de Catastro, Ley de Deuda Pública, Ley de Presupuesto, Contabilidad y Gasto Público, Código Civil, Código de Procedimientos Civiles, Código Administrativo, Ley de Procedimiento Administrativo, Ley de Justicia Administrativa y Ley Orgánica del Tribunal Estatal de Justicia Administrativa. Texto del Congreso del Estado.
+- **Estado de México (6):** Código Financiero, Código Civil, Código de Procedimientos Civiles, Código de Procedimientos Administrativos, Ley de Ingresos del Estado 2026 y Ley de Ingresos de los Municipios 2026.
+- **Querétaro (7):** Ley de Hacienda del Estado, Código Fiscal, Ley de Hacienda de los Municipios, Código Civil, Código de Procedimientos Civiles, Ley de Procedimientos Administrativos y Ley de Ingresos 2026.
+- **Ciudad de México (4):** Código Fiscal regenerado (M-505: los arts. 449-1 a 449-34 ya van cada uno en su archivo), Ley de Ingresos 2026, Ley de Procedimiento Administrativo y Ley de Justicia Administrativa.
+- **Fuente:** los sitios de la Consejería Jurídica de la CDMX, de la Legislatura del Edomex y de la de Querétaro cortan la conexión desde la red de esta sesión. Edomex, Querétaro y CDMX salen del **buscador de legislación de la SCJN** (`legislacion.scjn.gob.mx`, fuente oficial), que entrega el texto vigente en Word: `scripts/bajar_scjn.js` lo baja (busca el título exacto, vigente y de esa entidad; nunca «el más parecido») y `extraer_ley.py --pdf ley.docx` lo lee. El Word se genera en cada descarga, así que la huella que cuenta es `sha256_texto`.
+- **Extractor:** lee la numeración libro.artículo del Edomex («Artículo 1.5 Bis.-», «4. 189»), las notas de reforma de la SCJN que van **arriba** del artículo («(REFORMADO, G.G. …)» y su epígrafe pasan al artículo que reforman), «69 S Ter», erratas del texto oficial («Artículo. 724.», «Artículo 2009 Cuando…» sin «.-», «Quinquiés») y descarta citas («Artículo 16 Constitucional», «Artículo 7.1144 Ter;»). Regenerar CCF, LFT, CFF, LFPCA y LGTOC da la misma huella: lo anterior no cambió.
+- **Reglas:** R-210 ISN de Chihuahua (3 % más 6 % adicional universitario, 3.18 % efectivo) y R-211 ISN de Querétaro (3 % sobre la nómina menos 8 UMA mensuales, Ley de Hacienda art. 72; la deducción no estaba modelada). La tabla de ISN suma QUE; Edomex y CDMX ya citan artículos que están en la biblioteca.
+- **Hallazgo sin regla todavía:** el Código Financiero del Edomex (art. 57, adición G.G. 17-dic-2025) da a las personas físicas con hasta 4 trabajadores una cuota de $250 por trabajador, aplicable hasta 1.5 salarios mínimos mensuales por trabajador. No dice con claridad cómo se grava lo que excede: queda para cotejo antes de hacer regla.
+- **Total:** 88 leyes (53 federales y 35 estatales), 37,563 artículos, 170 cifras, 146 reglas, 443 casos.
+
 ## Lo que sigue (después de estas 8 fases)
 
 - **Cotejo humano contra el DOF** de las leyes nuevas: ninguna trae firma; sus artículos son orientación.
 - **Tratados de comercio** (T-MEC y reglas de origen): el texto oficial está en el DOF, no en Diputados; requiere un extractor por anexos.
 - **Leyes aduaneras de otros países** (por ejemplo, para importar desde EE. UU. o China): fuera del alcance de una base mexicana; se puede abrir un índice de referencia con enlaces oficiales.
-- **Estados**: leyes de hacienda e ISN de los 31 estados restantes con `/inteligencia-fiscal`.
+- **Estados**: leyes de hacienda e ISN de los 28 estados restantes con `/inteligencia-fiscal` (el buscador de la SCJN los tiene todos); en el Edomex y Querétaro faltan sus leyes de hacienda municipal por municipio y sus códigos penales.
 - **NIF**: su texto es del CINIF con derechos reservados; aquí solo va el índice y un resumen propio.

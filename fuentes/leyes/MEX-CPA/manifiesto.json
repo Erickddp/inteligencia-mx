@@ -1,0 +1,25 @@
+{
+ "clave": "MEX-CPA",
+ "nombre": "Código de Procedimientos Administrativos del Estado de México",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=yLCRK3+ahFHoVMbofUuBwEt78GMDY972TH51JRTQJsn56mL9D5K3vG7dUp5rZ4Mb",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Gaceta del Gobierno del Estado de México",
+ "ultima_reforma_segun_pdf": "2026-09-25",
+ "ultima_reforma_origen": "encabezado del texto (buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "64afc27c83b46bad3ae7ecd065f8a5ff9fc940c4c4f5b586c7f96dbea6d8052f",
+ "sha256_texto": "5c6a07acb9dc113ff20efecff432f261eeee56f31d3d607fb3ce06f03c0820c6",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 317,
+ "derogados": 86,
+ "ambito": "estatal",
+ "entidad": "MEX",
+ "materia": "administrativo",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Gaceta del Gobierno del Estado de México",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

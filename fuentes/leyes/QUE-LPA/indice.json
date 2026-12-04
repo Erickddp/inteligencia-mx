@@ -1,0 +1,740 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "97b8abf0e4a7222186dc1b9e2f6af33f061137fc721dc2887a2ac17799ba638f",
+  "ubicacion": "Título Primero · Del ámbito de aplicación y principios generales / Capítulo Único · Disposiciones generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "1908f2e59a35a0134d3a6057e20cb6b19e18d27eadeb5170b024ee5cdaff9ac5",
+  "ubicacion": "Título Primero · Del ámbito de aplicación y principios generales / Capítulo Único · Disposiciones generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "c1e7a8efdfaf85832d5f2a4ec397a7e245fa1fac3eef1f2a5e7f1d4950d55800",
+  "ubicacion": "Título Primero · Del ámbito de aplicación y principios generales / Capítulo Único · Disposiciones generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "03651cd727d3e4e0f9b1090d6dc26d4e63951f82a1be8731ad1154b189074a0a",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Primero · Del acto administrativo",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "705e45434960dd53f6b89ad55150e38929ef6f15150af0c617b2399fb4555158",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Primero · Del acto administrativo",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "7e68da52c37822ff3537561d1a572f2744d4c6fa25aa49e91849cb79e7f2a400",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Segundo · De la nulidad del acto administrativo",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "c70d7a00121506dccd511f28dee972218f9d2331c19b1e47cf9c33864d44abfa",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Tercero · De la eficacia del acto administrativo",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "cbe3caa6d670b4be95d6bea3c87562db1ad7ca8b6ef8b29dd7d8c370b3a9fb31",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Tercero · De la eficacia del acto administrativo",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "a4b3df25504beb672bd9c64be4d20bb72325e76c9d31d889639a4ca01939a08c",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Tercero · De la eficacia del acto administrativo",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "13f4ba9ef117fb9cea23c527ac1c9e174fcac411fe5dddf5be13987a0dd9b4f7",
+  "ubicacion": "Título Segundo · Del régimen jurídico de los actos administrativos / Capítulo Cuarto · De la extinción del acto administrativo",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "0bfefbb8acf5bf9cc5c9ad7da40a705a50cf1b79ea3d653d754070bac62bd9ac",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "580845e73c7f4a8b87de79743eb8d13c2adf583289f5cc75693ae136c8694a31",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "7b358ab91f5eab5de98a399f37cfab74a6f7ad4714084119931c860de385d432",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "c384c1d988a6156a850a1057e646aa1cdc7957ef3b42d1c5480cba106740ebf8",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "e4e62b1f5d56467acb6d35c26740db6c62d1a49176519f43ac56978e7dffd341",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "4eb7bf471919ab0af1c7749de8cbdc9c9b8696be8d98344f696ff6f7fbf58d92",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "e3eff32db588987fb4434edc56a8480f7b1ec24fb6f872d2293cd1ef044adba7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "77cde6f6c2766d5785929bb6d63d67869d4a16b6dcff2b2159459ace28d534f7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "8dca7e20309c3dcbe37ab09f2d0f373b74dbb59aecc1de8e7ef2208069e78dc2",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "19-bis": {
+  "archivo": "articulos/art-0019-bis.md",
+  "sha256": "2ade9ea6ca880fd94f197904474036a80ab618aeada153c7e6a7eb1e1c54d595",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "746053fc5b42346dad0ae7bc61ce8eaef39e32e28bf54a8f420630fd87f570c8",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Segundo · De los interesados",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "278926799522a8a7fd4627c41c809896d89b1ce9eaafac9a08cc24775d81620f",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Segundo · De los interesados",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "a58b44c7b7c0c2234f2ef85197a3ead58259274fdb70fdb7a5fe345c2729ed97",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "56257bb62cff302e3598229312c39f2da8f9273f92499cac7404f63a72ae771b",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "09dae863509e821220923c512a1bebb6d5c7f2065b89a19f4a9c96ddbe452368",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "008f112b41f0a01f30cb0d903b3fc8c94e6d83f34e9127e523baecc9031f2e5e",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "7b8d725cc53fcbf51ee7f303661594c4921758f0ebdeae23a40f1d6ef9c99fd7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "4bb1d9c5ab228cf0948ef9d7ea74236c9f2f223577bbfe2a3be1ed23cbe3149f",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "f98fd6f20803fcd84aebc2c3029a214d50d272c55cc7b1b66c2f463aaf80b21b",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Tercero · Impedimentos, excusas y recusaciones",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "b1a13e14d0f27203624c128e1295b4700ba52ab239666b60b168fe45ac0b375f",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Cuarto · De los términos y plazos",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "e7974a1169bcf1c7d46a68c3faa21a89433ce1b8f5419dbbcb9e77b73ed65260",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Cuarto · De los términos y plazos",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "7e4760aca85eb7adf3335aeb0d2e0f1ee5b0a6b06e4ea72297dedfe7ffcaa7c7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Cuarto · De los términos y plazos",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "1e79013815378b80bb1d2fab2c9cad6481fcce6b13b0ea4af94f25bc19ee9b3e",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Quinto · De las notificaciones",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "f6b7ca4d3f4b74a4c02a9bb6019e75c43df30755990f440367e68ee6807647f9",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Quinto · De las notificaciones",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "87972f576501e852db03bfb1c96df35a92e403c39d94311f38adb6ffe222523d",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Quinto · De las notificaciones",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "b2c2f6a172e7bd995c6819b63b4a40bf94ac86b7f4abeddf9ba89ae1ae310c4d",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Quinto · De las notificaciones",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "09b739a41775f80cc2fe37f1f21beb877a476ba559dda2a80a082957f86d663c",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Quinto · De las notificaciones",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "dbe47ae1b5d9b2ee24ba59fb58f002bdcfda514b1b434f0743ccab2698edd793",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Quinto · De las notificaciones",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "03c5a8c80a4f78f7b1952b7d213d7896f069dda8f466d0863e9020f253bf4284",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Sexto · De la iniciación",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "47613bc7142babd917726be3de36610dcfac3912e8564c89d87ed62960b5f9d7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Sexto · De la iniciación",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "577d2eb80cb02a1c7f1f8fbb9811c967e106e9e9344b3c2b3cc92e885b6c1d31",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Sexto · De la iniciación",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "da5b36afc9505a92cf61f9a9e23e6a2581857c4256b349d017b3a93c93e3a683",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Séptimo · De la tramitación",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "8f6c5ad7ee347ec8940c5b9b7f2fbedc7f60bbb3b6b3e6b02d607dba916fc3d7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Séptimo · De la tramitación",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "5a0241e567dfc5e78df39cefc6cef8bbc4471eed2af2552eff263b75d8105c41",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Séptimo · De la tramitación",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "3b204dad7c268177d76fe1f9bc97dffb9ba5416331fb749ab93ef6ef4a8ff537",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "a03be9fd4dba87489638f6ed2c311eebfa887322224dd9fdb712aff734ad8f84",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "3783aa1687fe31d8a39c3ad834ff4627dd0c1c914b1da5759f72a9fe52eb81ab",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "0ea855bd374dd83589a8dd03bba9bcc8082b7b03028f2d25c05a448e8224aebc",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "edbf334f252a01502e88b5cb9c58047ebfe16240b7eb1b41376f120ded2864d0",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "bc13ba1e15b942c55097f13cb4fc51b1fbd0c9e6082b442c0db7ee2860a20457",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "120324f0353b1a6c14239b035c94a9105272a5ccbe0218d701f303e6c5c53b5d",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "fcc56e744d8ee93d9d80d3e819326d861878d1aab8ba5ad2c8d0cd2eedd7460e",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "75b9bbf704ed0767c6464f429b9d7e501f8266f2b2371f5220d7461d04d4b84e",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "b3e90f68b1d6fe237db35cbcff874abad86ade93795cfa07132f7d06fa0bd3bd",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "cd51b3b092c42ce579f8d8441e6340041e66c7ab5028cf863eca0e36e3388ef7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "f6b8bb71cec14d6336a13144a6a650e8023723e52a93965fa93cdfad2a1d5a9f",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "8f5c72b8f7d7d07f61cb49ccf0652a25ae7e97d34b5b7b7014da716dcad84ab7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "2a01b1626d9c070c75c41bb402a66348a4fb11b00ce4f5e3fba20b41f9c90640",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "d7ae8d0bb94f61fb629de9264e3653e4ac5afb4ab3b36bc16d01d742504aa8cb",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "8ed557de3a47541bb391424e3b35b5784e0b4c9bd86eb44c8b2b66e79febfca5",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "6666b9f36664c0a724979a6d01a029074e686180d1e830b4bc0d2cad3751a402",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "760fc3d1cf2ae92c063e874bf6e13597c2b102e29d01172aed62cad1f69ce2e7",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "a0a6a2058343c1c01ca02ca5a22c2ba3f985dfa6c105b8a111e4cd51160d7f1d",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "ac643e55497a23b1c249dbc398fd4b27a2750601b98e237e37aa3a761050e91a",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "f9c862d7c5f046cee66ddc1a3e1119b5affb82d275042a57029207305ac76736",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "bce0fd52946bb293aa0c85e32a9bce7e62fbbc9c2b973e9da5b8abf5c1d8d12e",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "aee3097c0fc3d8d384d03ed0ceaf7372f29aae53b4888a67a00738c5c660ae24",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "4f4d0b01b4e21f82deb130ca93167a7f61e9973811947ecaf3a5c89924019a14",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "efa2fc963fa3c441a869470180d3158d935b868fc8f5b70f45647ba25a3415ad",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "c430b7ae6e5a744d92a43e8e41916e782a27a6af83999560fdafa52c8ed102a6",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "bab82e47862de29fc67049d93e1e12bcc7227b2f750ae57b400c0d86d0f01bf8",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "9417026428108bc2321278e4b0c499b34a3402398f7b31db254c7acb9f550206",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "21a991487a01c29a2eac7bc669412727cc4a98212329c3f8953766ab0ecf3772",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "2a4945171504dc88ca1afc7ac5fa637c482cb61d4556c0dbdfde73c750ddb4ac",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "42ae64d9bb34a7a804e2c0b8fe878884f326b20ed7bea1e071c9dc9bb53811d4",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "02f28f306cc52082c2651ef02b22b75718b16e3a1a8373b9a615ae09981ea693",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "f4236936e5c232764964aa7ee1b8efdac647bb2135c630c0a60739d4bf212838",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "79ce8cd07edf369afa8985a2bf2626309e60fca83b0445834217967e7f7a432b",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "c1d2659ecf2635140bb97bbb075629babc09a04d14a729052a3a561d65b2fcf2",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "6dd38b774cecec9f7195cf028a1781761aec3357c3febe3f0d21cebe92d52e3c",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Octavo · De la prueba",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "11b1d4b713bd904c2c5752105d7d239d78ded2ffb691ff2f53f4223777b193b9",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Noveno · De los alegatos",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "3f85accc601683803453130857e63acaab071c11e1c70c93224516e40b1f53bf",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "584bf5909e2998bbab51abbb6e53707040892a73c2cde2947f10406c3ce36b2c",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "9abc9b510d785dd445f1d08048e58fc3d22e12aeea562c36176e161b682fd5a1",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "b9d0f7532fe3d57ea8b7a8fca82fef59a5e49ca8051a78baaa9231618d5c4a6f",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "7f6069d2c9cae9324686c8cfecb9c5d48fabe6721ca83f47ff08b49f21818aff",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "8be41835886245b0d6191960c9c629bb3be42988b09edaebaa61fc6a7b74c599",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "5c014b9d4961d29a5e4b38093bca15dfd23b188fbfe4b5459b941906618bd290",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "87-bis": {
+  "archivo": "articulos/art-0087-bis.md",
+  "sha256": "4556d6209723140d9e4f31ad4248230b581aed124858afb83cb22c1b9c84a3e3",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "7c024b5316c35ef9b9d42dccc212d553c8cf6c3b6a9ddd59f63d8db23f486220",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "88-bis": {
+  "archivo": "articulos/art-0088-bis.md",
+  "sha256": "322248124d223326eb75ee07db498d0464f731da08f7dc1feb2378e47b710b20",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "6aeef50181097437282f127c412ff22ef9463c7730498a709e4de382dabfb46b",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "62fc9f3c5385c1bdf3b6823712476c7b1a1b8fc13e79cb1628033fe4b249f120",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "20e434f270e53dc93be8f697599c85f409ff01d442c432561c2375575b7eca64",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "04e503a0f95bb41bda612c8166cdc2b149aa756c6d0cfab48999cc888f798624",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "a1215af42bb0e9e85ad1a2a5898b5c4d69a193f3e2273f802567a721641f19e2",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "0fdab676aff430f1b3b44f858f3a9726df64ce47d66a8b3cf0066c9316398350",
+  "ubicacion": "Título Tercero · Del procedimiento administrativo / Capítulo Décimo · De la terminación",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "250238a2932fa85c9e75f05b76545e093a2d02691d2bd8fd52fa8cdaf0f327f8",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "d70e6743c83e715efacc3f7b016322afb6cb3097f7aa8943fd35bad2629cd4ce",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "3914cf58436e6c5d1b3805be996a253945a6e7cc231ec9a213d2312777f3efb7",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "89193abc98fe2edf36326a072c22ee06dce5088ab962b4878151bdcbc628a859",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "05fe3fad8dc687ffec7217443309442bab91a3260210ff13f46ae5d537f5cd6d",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "5a1d0be100f4106e1913fbc562a3e1dbac7f0fee4602de0dcef65880200105ee",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "44f89c189e1ceb1f8018b31ba3a9c2a686a757e43d86dcebc7017aabb592879d",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "9431b4b605f826dbd6d93f5c8374ef7dc31e2c1979e1dea69504ba9654b38b7b",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "2187030a2b5c5e07247026b62a34dbf3cbf3ef2a471fddd82afa315f041f4ee1",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "df66a6ff29c454ca3ad6329c4223b4233d7281e0228fe0c9372d33e48f4b8f26",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "5dbece889c9d6e3305686887119e26c3cb6a410b6861b9b11ce644189de8e658",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "8f9b548db2d50317ad237da49a1ef8ed40351413277459b1edad4439e37c5a6a",
+  "ubicacion": "Título Cuarto · De las infracciones y sanciones administrativas / Capítulo Único",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "d6300f0cb6f036fb4a66625f535ad5188a6d4cc214e92b8b183b8d3dc69380c7",
+  "ubicacion": "Título Quinto · De las medidas de seguridad / Capítulo Único · De las medidas de seguridad",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "80cb419091c6d190c7ec34e68b26e862e31bf73065b8bda8b593f594e765404c",
+  "ubicacion": "Título Quinto · De las medidas de seguridad / Capítulo Único · De las medidas de seguridad",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "2cf0166cc552141e003714a75aed86d4574b42abf04850a3aff66482bca27067",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "cc8f1f7fd278a91e2f02906e74a6edaf50fd146083562dec9eb74abe72a3d44f",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "a9294f1e80c8492f8918fad3904c0fed009b96c56387beff544ffb58dab639b7",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "bea1ac47ba746a271c6bfc930805eccc184163cfad159f19ebc2b01cfa313198",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "24644b033b9215738df9a8f2723105fea10f7577e9a761efc86fc29fb8c59be2",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "fa56a0707c87e1dc0d44a11ccbadea73e75ae9e11ef1ca762ef72bed86aebddf",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "d1c251a83a6d642f6ddeee7d94ba328bbb738be92489ceed810edb29b3811477",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "f008968df18b338956fa137c5bf6bf1fe6fff4d42c78c171f51497a4352cccbe",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "9c515a3d61ceaf5a3b8b04c14e0ade3e266ef1b403c13acccd63f882bf49da2f",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "6e15e97f9e721b52e1ca26352cf530c3e02c8bd727a74681145c6c6511d2d940",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "abc1d547829f40539290ed8d4777cfa1763f7629f9da55fe728dcb8f76ac3b0f",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "163ec389f577d832643d120b264d2e1b7c0d63f78d47ad9f06e11e7a2aa7d914",
+  "ubicacion": "Título Sexto · Del recurso de revisión / Capítulo Primero · Disposiciones generales",
+  "derogado": false
+ }
+}

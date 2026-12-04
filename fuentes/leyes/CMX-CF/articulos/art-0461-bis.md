@@ -1,13 +1,17 @@
 # CMX-CF · Artículo 461-BIS
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro CUARTO · DE LAS INFRACCIONES Y SANCIONES, RESPONSABILIDADES RESARCITORIAS Y DELITOS EN / Título SEGUNDO · DE LAS RESPONSABILIDADES / Capítulo II · Del Procedimiento Resarcitorio en Línea
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro CUARTO · DE LAS INFRACCIONES Y SANCIONES, RESPONSABILIDADES RESARCITORIAS Y DELITOS EN MATERIA DE HACIENDA PUBLICA / Titulo SEGUNDO · DE LAS RESPONSABILIDADES RESARCITORIAS / Capitulo II · Del Procedimiento Resarcitorio en Línea
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
 
-ARTÍCULO 461 BIS.- El procedimiento resarcitorio se tramitará y resolverá en línea, a través del Sistema en Línea que establezca y desarrolle la Secretaría, en términos de lo dispuesto por el presente Capítulo. En todo lo no previsto, se aplicarán las demás disposiciones que resulten aplicables de este ordenamiento.
+_(ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020)_
 
-El procedimiento resarcitorio en línea podrá ser tramitado de manera opcional cuando el solicitante así lo manifieste, y el probable responsable acepte su tramitación por este medio, en este supuesto, la Procuraduría Fiscal deberá substanciar dicho procedimiento por esta vía. Si el probable responsable no señala expresamente su dirección de correo electrónico, se tramitará el procedimiento resarcitorio en la vía tradicional y el acuerdo correspondiente se notificará mediante los procedimientos formales previstos en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones.
+ARTICULO 461 BIS.- El procedimiento resarcitorio se tramitará y resolverá en línea, a través del Sistema en Línea que establezca y desarrolle la Secretaría, en términos de lo dispuesto por el presente Capítulo. En todo lo no previsto, se aplicarán las demás disposiciones que resulten aplicables de este ordenamiento.
+
+El procedimiento resarcitorio en línea podrá ser tramitado de manera opcional cuando el solicitante así lo manifieste, y el probable responsable acepte su tramitación por este medio, en este supuesto, la Procuraduría Fiscal deberá substanciar dicho procedimiento por esta vía.
+
+Si el probable responsable no señala expresamente su dirección de correo electrónico, se tramitará el procedimiento resarcitorio en la vía tradicional y el acuerdo correspondiente se notificará mediante los procedimientos formales previstos en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones.
 
 Una vez que se haya elegido la opción para la tramitación del procedimiento resarcitorio, no podrá variarse.
 
@@ -15,11 +19,7 @@ En el Sistema en Línea se integrará el expediente electrónico, mismo que incl
 
 La Clave de Acceso y Contraseña se proporcionarán, a través del Sistema en Línea, previa obtención del registro y autorización correspondientes. El registro de la Firma Electrónica Avanzada, Clave de Acceso y Contraseña, implica el consentimiento expreso de que dicho Sistema registrará la fecha y hora en la que se abran los archivos electrónicos que contengan las constancias que integran el expediente electrónico, para los efectos legales establecidos en este Código.
 
-Para hacer uso del Sistema en Línea se deberán observar los lineamientos que para tal efecto emita la
-
-CONSEJERÍA JURÍDICA Y DE SERVICIOS LEGALES
-
-Secretaría.
+Para hacer uso del Sistema en Línea se deberán observar los lineamientos que para tal efecto emita la Secretaría.
 
 Solamente el solicitante y el probable responsable, tendrán acceso al expediente electrónico, exclusivamente para su consulta, una vez que tengan registrada su Clave de Acceso y Contraseña.
 

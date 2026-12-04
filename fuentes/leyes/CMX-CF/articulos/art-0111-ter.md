@@ -1,9 +1,11 @@
 # CMX-CF · Artículo 111-TER
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro PRIMERO · DE LOS INGRESOS / Título SEGUNDO · DE LOS ELEMENTOS GENERALES DE LAS CONTRIBUCIONES / Capítulo V · De la Mediación Fiscal
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro PRIMERO · DE LOS INGRESOS / Titulo SEGUNDO · DE LOS ELEMENTOS GENERALES DE LAS CONTRIBUCIONES / Capítulo V · De la Mediación Fiscal
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
+
+_(ADICIONADO, G.O. 29 DE DICIEMBRE DE 2016)_
 
 ARTÍCULO 111 TER.- El contribuyente que opte por el acuerdo de mediación lo tramitará a través de la Procuraduría Fiscal. En el escrito inicial deberá señalar los hechos u omisiones que se le atribuyen con los cuales no esté de acuerdo, expresando la calificación que, en su opinión, debe darse a los mismos, y podrá adjuntar la documentación que considere necesaria.
 
