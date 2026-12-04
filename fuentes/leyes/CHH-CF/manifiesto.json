@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-CF",
+ "nombre": "Código Fiscal del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/65.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2025-12-24",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "d808b51165819729c6687131bc9d34c3c996b9dc9462b929e9bf0eddc5d42d69",
+ "sha256_texto": "76792a973f0137fcbc668e23284654b68519a0e7615c5d571be394a863c4930e",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 271,
+ "derogados": 1,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "fiscal",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

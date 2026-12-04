@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LDP",
+ "nombre": "Ley de Deuda Pública para el Estado de Chihuahua y sus Municipios",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/96.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2019-03-16",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "36e4581228cd32c3c169f4c55c9affdfc14be79cce1e437096866c08c5443e68",
+ "sha256_texto": "a1cd45130901f1d0e55d6adc5bab11e5ce25fe63a61026938c8d0e4c297ca92b",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 41,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "fiscal",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

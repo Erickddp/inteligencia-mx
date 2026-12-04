@@ -1,0 +1,194 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "130bb40073b4598542579a9c3f7df39a93236cd4e88853e8c802a88560aba100",
+  "ubicacion": "Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "737ccac002af33b048f0ac02a36f3e113fe731be23bfeddf3a51d6c9f34f3ac1",
+  "ubicacion": "Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "f6ff38ba0473ae321657e7eaa023db8507451101ff77f7321c506afde9afac4a",
+  "ubicacion": "Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "e6da79543c6d9cdb8e2df0305ee39661f5fa891d4ff2b63ffd6a08a098745c57",
+  "ubicacion": "Capítulo SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "be6024a031241e0e47556a1252ea22dbf0039278e9e47fa50ed5623be8b44a26",
+  "ubicacion": "Capítulo SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "6cf4307adc12e2ddfeb0c582507fc3081b9ada8ede9e00f53f2665c5279beba1",
+  "ubicacion": "Capítulo SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "34ce2cf244da8c11da2df7876d320d03afc45f8743edf714bee1603407fe3c1b",
+  "ubicacion": "Capítulo SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "a6ddb1d29c1fa51970c8007c2caa8875d4d997d9102700f313008d932cbb9edc",
+  "ubicacion": "Capítulo SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "bcbf7877e8d65f1624df929541d9558a717bcc1db176c37d5a433d315f803dfc",
+  "ubicacion": "Capítulo SEGUNDO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES",
+  "derogado": true
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "927a780c9b022236b3acce0d4f6c94fee26b63b036a5f3a75d3a49d8f8248707",
+  "ubicacion": "Capítulo TERCERO · DEL OBJETO Y REGISTROS DE INFORMACIÓN DEL CATASTRO",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "14f08770e68067d2db05568eea287f3f34887528d216f0257f7caf70273fa5d3",
+  "ubicacion": "Capítulo TERCERO · DEL OBJETO Y REGISTROS DE INFORMACIÓN DEL CATASTRO",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "b512634b086068accdd0f67564d5fd0211b9828e2a261d1fa4d0d44d1b8b594c",
+  "ubicacion": "Capítulo TERCERO · DEL OBJETO Y REGISTROS DE INFORMACIÓN DEL CATASTRO",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "ddd0125ff0005dda304b69078b25e936a62aa449870c2055a8876ffd28ab2642",
+  "ubicacion": "Capítulo CUARTO · DE LA CEDULA CATASTRAL",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "f31478294b7fde4ff05c0db0e246d84fe395aed16f89557a8bc3d63bc65b6737",
+  "ubicacion": "Capítulo CUARTO · DE LA CEDULA CATASTRAL",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "edbd343cf05563889679c1b095dcf8397034e6542cda7060b25f3c93fb58eedb",
+  "ubicacion": "Capítulo CUARTO · DE LA CEDULA CATASTRAL",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "03ea29dba2d958692521baf371c756113d57ff85f64a1161bd26f957cfa1d4d9",
+  "ubicacion": "Capítulo CUARTO · DE LA CEDULA CATASTRAL",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "d041cddab31c406b999b39f76abd960d8ee729c4e86f577f105a3a0edec15c4b",
+  "ubicacion": "Capítulo QUINTO · DE LAS OBLIGACIONES Y PRERROGATIVAS DE LOS PROPIETARIOS O POSEEDORES",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "a74c094b05430c4ebba7151d52acb597556a3ebad951afceed0020079407b7b2",
+  "ubicacion": "Capítulo QUINTO · DE LAS OBLIGACIONES Y PRERROGATIVAS DE LOS PROPIETARIOS O POSEEDORES",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "ea2c96272cc59204846730589a55dc04a231ca59f45adba31d1252da43df1faf",
+  "ubicacion": "Capítulo QUINTO · DE LAS OBLIGACIONES Y PRERROGATIVAS DE LOS PROPIETARIOS O POSEEDORES",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "a43a108fb118f226dce7a7bfc7055b2e53ab27e1b9ef77621e1ce2d107c9cc35",
+  "ubicacion": "Capítulo QUINTO · DE LAS OBLIGACIONES Y PRERROGATIVAS DE LOS PROPIETARIOS O POSEEDORES",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "0fbe44794af1d15f786249ab26ac5baeb458744148c8f309ffc07f4b513c32e2",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "63cf74985427064a3319922ae5753157e9f6c3090dd4032676aaefbb44f3bec1",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "df90351735abb4521decba24142b6b42b3694456596c834127e005f32998643c",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "712b4b9d2a7391f96f530167bef36ad5d53a19f46e0a939edf815aeaaed35479",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "f0baf01cdbaaf54079f09785b7e1c00a71290cbd80d5611e0a080c57606bf051",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "beb194efcf1c0ca59dd72d7305a3d05ce6e7b695c10add035225079f2a754424",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "90272aa01e775688d1a7bd615fe1a3d4b69a42089fe2a3133b1dc625881d3501",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "b454e5c3d8073fb3eb1089ba6073c06221d16b0e1d65776bed6d12f572da7c54",
+  "ubicacion": "Capítulo SEXTO · DE LA ELABORACIÓN Y ACTUALIZACIÓN DE TABLAS DE VALORES UNITARIOS DE SUELO, CONSTRUCCIÓN Y LA VALUACIÓN DE LOS PREDIOS [Título reformado mediante Decreto No. 786-06 I P.O. publicado en el Periódico Oficial No.103 del 27 de diciembre del 2006]",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "ac4ebd431ea82f9469f9c63ac695fb9c9983422533f1bca792baa632f3df6110",
+  "ubicacion": "Capítulo SÉPTIMO · DE LAS INFRACCIONES, SANCIONES Y MEDIOS DE IMPUGNACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "be65b5669fa9e1f748ed662525b538c38e2dcaeb459004b0d74c0aaf3743a74a",
+  "ubicacion": "Capítulo SÉPTIMO · DE LAS INFRACCIONES, SANCIONES Y MEDIOS DE IMPUGNACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "5f085df03225ee1cfff53ea9b8298c258decacbd6bae95e9a1964ff9a3d3c8d1",
+  "ubicacion": "Capítulo SÉPTIMO · DE LAS INFRACCIONES, SANCIONES Y MEDIOS DE IMPUGNACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "c9548af35139d5c1346cbc8e2bc51aedf860b0db94d1980271c32ff5ed7f6d8e",
+  "ubicacion": "Capítulo SÉPTIMO · DE LAS INFRACCIONES, SANCIONES Y MEDIOS DE IMPUGNACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ }
+}

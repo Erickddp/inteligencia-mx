@@ -1,0 +1,248 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "27676bb8a031450578b5f562632c552c24a48d0d8959f5f01f9966853ba4fdaf",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "03320d2cd48772db303e19dcd40d8c497876798140c438bec84965dab0430ee8",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "cce839379878299c7c1ccb65e5a3df98bf86a5447184488b25f8a40e178be034",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "8ba9e08ff1d15858c59cb2fb30270a7eec604f579edebfd075b31718ecf3b0d6",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "ad5be3c5d714f76d1874faf976d2c2057d37789c7bfde995a5b2a343fe299ff6",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "23ffc28101648d1d53863f1ee40ac83c26610fe17baacf1c8ef7dcca8a18b953",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "08b4132b18c5849144ccd47042aceb8e93cdfad581f953554afbeb296b5a0a57",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "f29be5079c74b604a06f921c46a8d0d00dbee57a58a38240c8d2507f5906c068",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "5023f8957729607f4b8bf9e3fca7ad1f2632323ce14f0ad6d4950e0a53c342dd",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "e5b8ab6399e1a38ffec806f5af0fe0b324f664f8fed67a29edb85794ecca4970",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "697feb74727add13e7ceb5faaca33b59ad461456ff0163868608782a8432f59c",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "d72bad41abeb8372c53d3e0cdc0f1c647aa170f3f29f1813ba4b807a91086f92",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "78d8ab657c2f75833c39fa459a17be126afe682b1c8d6f643436c8613c69c815",
+  "ubicacion": "Capitulo PRIMERO · DISPOSICIONES PRELIMINARES",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "d60f5e68f26f20cc7cf3ee108ea42aed99a31623b8d180a285a59c6a5e3330f8",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "1ab79240aa5d26b459a1e4db21093a0898cafd1a5a973b8378c3134545e252f6",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "f24060b31df3fefa358ec3d54c2fccbe3e7540916578acee52b23375113de7f2",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "6d259695562336abe1095938501cb40e995931f9e7a2a465145818a7c70d8f80",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "17-bis": {
+  "archivo": "articulos/art-0017-bis.md",
+  "sha256": "4a1ae037f7992695c7e862e1f27480a937b0b5fb2947baf13a3dff87051b7f1c",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "be34d9c123b5bac1e98f8ab2f97268549a46d9d224482adcfd6be893233a2f9e",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "87e23d58c2f550a70792d8e7ac33c3cd2d050f22d78b4e5a639c6700fae72351",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "b46c58976b551fa8f0c2536c15046207e62a6ec4add198b90833cd5715860781",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "b6d183af515f7425a78d6ac1605067433a39657b76ecb98f0d9d8cf653153270",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "50d54e26d758835d509efaab0c2bf124f8f743e998003640db10ec091d739893",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "7afb72349d4bed9d9bef5b03527f24787405676630a5571bd8e9e4f16e11cee9",
+  "ubicacion": "Capitulo SEGUNDO · DE LAS FACULTADES Y OBLIGACIONES DE LOS ÓRGANOS DE DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "fa76ad8664d943eef15b2f7e52065904e694b22bcb7ced6413bd902f76e445b2",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "5c299c26290db5c83fc1863311bf2e15ef6bd85ef039c00f0a05c110009a3119",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "9a3d10267fbb935d44e3e39817192c3bdeaab2913dc9ae0f7f13670fb54ca6e7",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "c7653339ddc0c619631f666c3abc0d8a910430bc1bd898d4690a6ee466290933",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "974d353fbc3c6e802af01a0cd1815575b5498ac1844e93f6cdf163a528dd0b90",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "2851b6e3702bdb8d40068910cc0e316ca6b89267aa0750b8f135d40d872dc840",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "ed456ec3a6f45a3342e6b44906a05e70999d714e57d4ee0b345480ba3a2e61c1",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "0f77e44857b478d2b021c09f8bdc6a7f8305cdab1d9212390cf44ecd390bdcdb",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "42a32d1adf0f29ddcf31ad8ab83f115f68ee52cffc2f94f18273cb959f6011d8",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "33915131a9bf7f10379cc3e4e569988df1e0303b0d2ce0bf1381227b80c5a33f",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "0dc3759ae29a43bb47b8a45ba8b480128d6e71825a63144b6c05a111920070a3",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "34-bis": {
+  "archivo": "articulos/art-0034-bis.md",
+  "sha256": "3ede64a3adcd307efe49eaa47cd737c589a02487c35ac54cae7a7c86f59d4e83",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "34-ter": {
+  "archivo": "articulos/art-0034-ter.md",
+  "sha256": "8d83a3a89c477e4e4a2fbd5d7eff192a3d52b3571ec5c296346582d3967be65e",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "a6d726459ab20b9baddbd9a1bc4ba8d1596ca7081968f2a295aaa587d690db75",
+  "ubicacion": "Capitulo TERCERO · DE LA CONTRATACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "7e48bc5e1aa98555a5f8ee0e8a59a92459b7d62e52b361c4ca16ae566d6e9178",
+  "ubicacion": "Capitulo CUARTO · DEL REGISTRO DE LA DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "fee6c3c5dbc6fea162f4cd9cfd7354ef389d85e548751413b5620d661584fe80",
+  "ubicacion": "Capitulo CUARTO · DEL REGISTRO DE LA DEUDA PÚBLICA",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "434c93412a726f51ce528d791cfa8d9c866d9177dc3014df6c5db61ee9ecaa9d",
+  "ubicacion": "Capitulo CUARTO · DEL REGISTRO DE LA DEUDA PÚBLICA",
+  "derogado": false
+ }
+}

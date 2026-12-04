@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LPA",
+ "nombre": "Ley de Procedimiento Administrativo del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/1535.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": null,
+ "ultima_reforma_origen": "sin dato",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "e7becd4c783f9ddf1a0699dcabd20463f2a0c1a2e1174788c9662e1a981272a9",
+ "sha256_texto": "ea552205836cdfab776f0d94dcec077e59f3b2420347010cb564ba9b99f20d9a",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 139,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "administrativo",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

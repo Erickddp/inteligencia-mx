@@ -1,0 +1,632 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "2cc32439bc02222b53ccb2e27912c0c919cf30badc01c9b4b09159fb69864bd9",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "0b26a851a970cac6cba1ac164e4fee12cd27cb11447f43a8df3de87172709ff8",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "57c60a35daa37fabc46e77b06c2d06f2939826ec49e5b03290348c70d1232571",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "4b29d8243476e41040c5573263c19331536685be6a484773b27b003c5718307f",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "e0c25c88cd87d534c1a858812567c3499b9c89def4ae63048b9f74505c2712cc",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección II",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "2e4a914a24404bef84a94649c02096a8d15d4400690233239a39e36a9b7f26cb",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección II",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "0b8f98c5d5f531b855f72fd1d24f8d206c4cdb372c40b7764bd10e520bc703b8",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección II",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "ffdba3d91c388433d14a964736a52339a3a9554adc9c522f33538bfa5e5cfd6f",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección III · DEL IMPUESTO A LOS INGRESOS PERCIBIDOS POR LA ORGANIZACIÓN DE JUEGOS CON APUESTAS Y/O SORTEOS.",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "a63a5fa40a445c5af3f4175c3334ac1a083655f77139f9bc8381c5a4e82fcf9c",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección III · DEL IMPUESTO A LOS INGRESOS PERCIBIDOS POR LA ORGANIZACIÓN DE JUEGOS CON APUESTAS Y/O SORTEOS.",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "393b8fa8b79eb0c0b09be6e67e4b0b93a6ea81d8b5e4ef7c7e5bd6d20185d96f",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección III · DEL IMPUESTO A LOS INGRESOS PERCIBIDOS POR LA ORGANIZACIÓN DE JUEGOS CON APUESTAS Y/O SORTEOS.",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "1e10a5a8926358389d321bfdee40d967effed76a8588e680ec3942c086bb1f2e",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección III · DEL IMPUESTO A LOS INGRESOS PERCIBIDOS POR LA ORGANIZACIÓN DE JUEGOS CON APUESTAS Y/O SORTEOS.",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "0b7670d7dc7037c666fe1886a3341fc7be23dc49b99887a9ec1b16afe85b9dd2",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección III · DEL IMPUESTO A LOS INGRESOS PERCIBIDOS POR LA ORGANIZACIÓN DE JUEGOS CON APUESTAS Y/O SORTEOS.",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "d1567b33ad7f19f15f57d9a2cebc23425eac75b1751385787e0d6408008685cd",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección III · DEL IMPUESTO A LOS INGRESOS PERCIBIDOS POR LA ORGANIZACIÓN DE JUEGOS CON APUESTAS Y/O SORTEOS.",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "66715f8759ed91221eca6ed8d9cb179be8c9ac685fda7aec82348ca9b08258f9",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "33d99850c152a16e3550ada5ec104251845ecb4ce329f11b8fa4f442e5f31fea",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "4220329e642b0142bce3d2310b38a1d3aebc798a5ceea6b8134a3a9622c401c1",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "dc70457c9aefb8e94a83552c0c564cb9f78ec9bb04cd8fde940610afbaef019a",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "51834a0507b48498287e402f6b94908b993e62b96595340688d710c50d3a980f",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "fdf83c7bd0a8b621df9547287ad48938b564c92d600c915877e225897716f7a2",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "8072328bcbb5993a13beed22dc6b45da924dbc12af2632cb41fd8aa4f04ddbb6",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "0635da681aa2446901fcb10d9bc00b0ab2bb9423306b45db488337a6bac35a6d",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "3c00866d6997e7ab126d30f099037be8f4a6a2dff9c3bced5556342f03c77d48",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección IV · IMPUESTO A LA OBTENCIÓN DE PREMIOS EN LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y/O CONCURSOS DE TODA CLASE.",
+  "derogado": false
+ },
+ "31-1": {
+  "archivo": "articulos/art-0031-1.md",
+  "sha256": "52ea2b327b775341820bb0b98b36774e7fd90a09779c8a32a2a9c9c37f9a3f72",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección V · IMPUESTO A LAS EROGACIONES QUE SE REALICEN EN JUEGOS CON APUESTAS [Sección adicionada, y los artículos 31-1, 31-2, 31-3, 31-4, 31-5 y 31-6 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "31-2": {
+  "archivo": "articulos/art-0031-2.md",
+  "sha256": "1c266e38e0dd00d5b46bc40deedac2cb347c4694888e76159c8ebc53b852bc38",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección V · IMPUESTO A LAS EROGACIONES QUE SE REALICEN EN JUEGOS CON APUESTAS [Sección adicionada, y los artículos 31-1, 31-2, 31-3, 31-4, 31-5 y 31-6 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "31-3": {
+  "archivo": "articulos/art-0031-3.md",
+  "sha256": "dd0df4f4b02e2c9686fa81fb83eec58ef7b6a4ca31d622a8868380ac3647a78d",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección V · IMPUESTO A LAS EROGACIONES QUE SE REALICEN EN JUEGOS CON APUESTAS [Sección adicionada, y los artículos 31-1, 31-2, 31-3, 31-4, 31-5 y 31-6 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "31-4": {
+  "archivo": "articulos/art-0031-4.md",
+  "sha256": "50e3f8230bf68a16ea8e95829882eea4c176e139b2b31e50d2ad0469e9cd8768",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección V · IMPUESTO A LAS EROGACIONES QUE SE REALICEN EN JUEGOS CON APUESTAS [Sección adicionada, y los artículos 31-1, 31-2, 31-3, 31-4, 31-5 y 31-6 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "31-5": {
+  "archivo": "articulos/art-0031-5.md",
+  "sha256": "af871b7d6d6da5072832c52a8136d65752b9b265d87d5a6e97fb34142cc4a817",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección V · IMPUESTO A LAS EROGACIONES QUE SE REALICEN EN JUEGOS CON APUESTAS [Sección adicionada, y los artículos 31-1, 31-2, 31-3, 31-4, 31-5 y 31-6 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "31-6": {
+  "archivo": "articulos/art-0031-6.md",
+  "sha256": "ffcb31ed0e1aa2d7e884ab3311461593922d56923abd06d2a30f40318ceddabb",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo I · IMPUESTOS SOBRE LOS INGRESOS / Sección V · IMPUESTO A LAS EROGACIONES QUE SE REALICEN EN JUEGOS CON APUESTAS [Sección adicionada, y los artículos 31-1, 31-2, 31-3, 31-4, 31-5 y 31-6 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "1119ac4c6ff15f239efb97ccd3dfc63b8f26b4deb6e17b6620a24b5ee37155e6",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección I · IMPUESTO CEDULAR A LOS INGRESOS POR ARRENDAMIENTO Y EN GENERAL POR OTORGAR EL USO O GOCE TEMPORAL DE INMUEBLES",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "b2902250b29290bb52f6e343fde1a3fb6fd1eaef79225f0d8fd071d3f94d4031",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección I · IMPUESTO CEDULAR A LOS INGRESOS POR ARRENDAMIENTO Y EN GENERAL POR OTORGAR EL USO O GOCE TEMPORAL DE INMUEBLES",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "dee174e880264870a6e5299e1c11f6c6bf0f6b89b91fe5adfcf62830d925f7e0",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección I · IMPUESTO CEDULAR A LOS INGRESOS POR ARRENDAMIENTO Y EN GENERAL POR OTORGAR EL USO O GOCE TEMPORAL DE INMUEBLES",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "4d7802d99eec6b872198c0f7e4746a3c415841f6ebf5c922b85c7fb904cf2ac8",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección I · IMPUESTO CEDULAR A LOS INGRESOS POR ARRENDAMIENTO Y EN GENERAL POR OTORGAR EL USO O GOCE TEMPORAL DE INMUEBLES",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "f8816433ee0a5bb70d2af40b2c45e3ff6cc67c1f0ac4f251412132ac1de824dd",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección I · IMPUESTO CEDULAR A LOS INGRESOS POR ARRENDAMIENTO Y EN GENERAL POR OTORGAR EL USO O GOCE TEMPORAL DE INMUEBLES",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "3d46ff6630fa51c092084e1bd7805ba260a14e0457a122ca128ad80ba5188c46",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección II · IMPUESTO CEDULAR A LOS INGRESOS DERIVADOS DE LA ENAJENACIÓN DE INMUEBLES",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "eee89520f8fc22850f453b8fdd87f76f365654cfacd97873cf7cfac63e0905df",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección II · IMPUESTO CEDULAR A LOS INGRESOS DERIVADOS DE LA ENAJENACIÓN DE INMUEBLES",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "10f509ef71aee47483d297e9db08fddebc33cd2cad2b0bf29cc94025f747c745",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo II · IMPUESTOS SOBRE EL PATRIMONIO / Sección II · IMPUESTO CEDULAR A LOS INGRESOS DERIVADOS DE LA ENAJENACIÓN DE INMUEBLES",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "6ec2dcde2729a4af02e822c42b50b5bbb446fd6295c2c7605fecd752e8b65664",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "92dcdb8b8b178de541643aad17c196ccbf03e2aa45fa175884cc44e095c03ae9",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "4-2": {
+  "archivo": "articulos/art-0004-2.md",
+  "sha256": "4f4b35c36de0c75cf7a8b48dc42d4c48895b599cc8cbe1d957a846ce9b479d04",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "f6665dde299843ac806e3fb75fb71386fb9c91d692cc030312dcd1fa220ae0a2",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "26f8a5cb5e121f109c3b69dd0bd6cea984325c9612357800f593e574f6f5d799",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "517e9a53796e3820eade0f8b881e1ffa5dfa48d0353baaef5c8fb806569cc562",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "eb508f295dc4c161373ab803ba460d37cafec42f86dabc4aab3eb29f84140d88",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "dffd99a7042eaba3a52443d61a5afc6a25941fae03e8b6533a5aa5c5ca81eef1",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "1cad9af2eab5396ea7db90c17f31e4e5831bab2134dbf75a992c1ef26cb9626a",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "aec1268b859c297d5b5696ad288bb47d563680b830195f77c820731bbf2423dc",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "6307e976270c372770ddd65ecc1250fd7562e333ec6c1e7e79a4516920d9ffcf",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "29bbb557c950846206ee30c914299f38fc4ac3ef7f50fb50ac6b36ac66a8bd14",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "d3e1dcf07456a24fccc75037ccc040275da8ce456d22ef6b5bc878e580d72c06",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "3e10d6fa1b1fe059e981453e497766ba05da0f655b6774c5bf2f45e56cabe53f",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "6d9e894584ab825b40899a6fefcd7972a400ccfb1115d4728f2d93a42a637ac1",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección I · IMPUESTO SOBRE HOSPEDAJE",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "024a2130dcdc8c52d90aec9e367e156811e007d1bf5b7371e66e9c28d345fefe",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "01b35227eddb520cd25ced52bc9ea34ccc83cafd7430767a2d495aafde5e1f42",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "07061868c83cf0ba820efb060531e0d1cb5c8be9c070b0fce445fc02c80aa8a8",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "768935ba11c8d5112a5a1ade9f29ca8e613037241c531d6b16b857ab5d236a15",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "d478c2a184316b849713dc4c5243b29f767baf77cf27088e6ae30cd57382c682",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "1508fa23b7a899486215cacebe8bf71350fd115f9bc34c25cf7ab70bf392a4c4",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "8330480eb3e0a899d30372a48b17b269a457ed0598bbadee8a10498bf10433e8",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "de3eb282ebcd9fe086722371c7077d0ce1b3ff9f38bd2ba21e1d8a5479fe8b39",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "322a81795db86749ad282ffafa3e04ba925632605480c25c7733ec3ac736e33e",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección III · IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES Y OTROS BIENES MUEBLES USADOS",
+  "derogado": false
+ },
+ "71-1": {
+  "archivo": "articulos/art-0071-1.md",
+  "sha256": "4c9111606c1d0de17de5c651fdd1c07411c4861881ec9c8a1482f1a6ae1188c9",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección IV · IMPUESTO A LAS DEMASÍAS CADUCAS [Sección adicionada con sus artículos 71-1, 71-2, 71-3 y 71-4 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "71-2": {
+  "archivo": "articulos/art-0071-2.md",
+  "sha256": "e09912f384f7af0a4bb8248145c9f61c5649a8440099df973b90ebefa5155e1f",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección IV · IMPUESTO A LAS DEMASÍAS CADUCAS [Sección adicionada con sus artículos 71-1, 71-2, 71-3 y 71-4 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "71-3": {
+  "archivo": "articulos/art-0071-3.md",
+  "sha256": "1e7a0f81572569f362b326bab5ee126037cebb15c6dc0d27276f9da0c93f0881",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección IV · IMPUESTO A LAS DEMASÍAS CADUCAS [Sección adicionada con sus artículos 71-1, 71-2, 71-3 y 71-4 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "71-4": {
+  "archivo": "articulos/art-0071-4.md",
+  "sha256": "7415c405fe7f0e3899c1142041a034dc03cbd868c528851533f65ece3298c3db",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección IV · IMPUESTO A LAS DEMASÍAS CADUCAS [Sección adicionada con sus artículos 71-1, 71-2, 71-3 y 71-4 mediante Decreto No. LXVII/RFLEY/0108/2021 I P.O. publicado en el P.O.E. No. 102 del 22 de diciembre de 2021]",
+  "derogado": false
+ },
+ "71-5": {
+  "archivo": "articulos/art-0071-5.md",
+  "sha256": "98d379447eb8714289098593f36ea3673bbbb9a62fe478e7bb4b9d52a3640fcb",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-6": {
+  "archivo": "articulos/art-0071-6.md",
+  "sha256": "c107a97cd4b2b66799ca84b0ac3a363d20ce1440d4c705598c6e979437342a12",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-7": {
+  "archivo": "articulos/art-0071-7.md",
+  "sha256": "b2e6f6a76d83b0d5e1dff1c0ae4689af94a3d7b259bb105ba732d2bdff98a253",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-8": {
+  "archivo": "articulos/art-0071-8.md",
+  "sha256": "66460f85941fd6bea54f8590c78a954bb1918c5e7684e7a8f855c1bb0e5de7bb",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-9": {
+  "archivo": "articulos/art-0071-9.md",
+  "sha256": "aad42da6aafdf9f3e4fcace673cc6ecd0153db18e95b8dbb59ffaad5e5f9580c",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-10": {
+  "archivo": "articulos/art-0071-10.md",
+  "sha256": "f6d64a755f00bd063d17541189a1e00870581e74963abcb284eb539ef15f7f16",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-11": {
+  "archivo": "articulos/art-0071-11.md",
+  "sha256": "a6ffc6af4123f56645f153799c8d88e41e22bfc03296af6d4e7a3a9c47ccc751",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-12": {
+  "archivo": "articulos/art-0071-12.md",
+  "sha256": "fa37c31bfa70bd675a41c866e9e9f969019325fe263859fdb15ebddffbb94625",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-13": {
+  "archivo": "articulos/art-0071-13.md",
+  "sha256": "17cb202ab146c1b6e21594fa6172a72310896820b7cd1ef0da8d4654daf2001c",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-14": {
+  "archivo": "articulos/art-0071-14.md",
+  "sha256": "7f577526b24043adf3c5495181a1813815ce5f370964d00231411730c0a959be",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "71-15": {
+  "archivo": "articulos/art-0071-15.md",
+  "sha256": "c6a97bbafea5cde0d8d32385d33fef9972c070b3772bf113c67dbbafbe54ef6a",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo III · IMPUESTOS SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES / Sección V",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "998f9ab0e5a3308d00c3baf9b99e04c77e46f060582439deedffa12bdacea3d6",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "aa2d885f42c627f46192764b72ce23d4ab00810b968e626d3f834c19f348ff1b",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "a7dfa13ac70564a8ec40ab30124c19d8e75501791b7776e9d151198deaeb1891",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "4bf3ac1a5ba4b4ce5136e6d564f6e6863ff09c105b15778ebc18335cef98610b",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "250d8890fc982fc342cd9e153de07f631ff68b0a8fd18faa623105e6c6832d2f",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "f5ed72c7a6fb741eabbd46cefc7b6451f40c1ba1698fb489c16a5f4a24790633",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "3241df401432720c975bcdf0071fbdda705212cc0ab9b3b54af7b308e4fa75dc",
+  "ubicacion": "Título SEGUNDO · IMPUESTOS ORDINARIOS / Capítulo IV · IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "08bcfd273bb2f8ee4f6f368088d45afc649d69748645a248e8711012efab5500",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección I · IMPUESTO ADICIONAL UNIVERSITARIO [Denominación reformada mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "c68201b609d4d5551e88f4a34ec467150439b481c19c8d266e491e7a8b9d4a95",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección I · IMPUESTO ADICIONAL UNIVERSITARIO [Denominación reformada mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "479b4a958e2a1c9af45bd76ad493265561cc319c5a17a377abfdb4a82eef0c8e",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección I · IMPUESTO ADICIONAL UNIVERSITARIO [Denominación reformada mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "8a5679ca3db7510951260d6c3cb59f0430fb92b239a037043bf038de6e1168f0",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección I · IMPUESTO ADICIONAL UNIVERSITARIO [Denominación reformada mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "5b4bba3c171c656ff5557c0c8c35427930fcd89fe5eaf0032cd65cc0af1c389f",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección I · IMPUESTO ADICIONAL UNIVERSITARIO [Denominación reformada mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "83-a": {
+  "archivo": "articulos/art-0083-a.md",
+  "sha256": "aaba1248fcf07c474922aa559d0ddfb6c1504f94bb909d590cb366bca3aba3ae",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección II · CONTRIBUCIÓN A LA CRUZ ROJA [Sección adicionada con sus artículos 83-A, 83-B, 83-C y 83-D mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "83-b": {
+  "archivo": "articulos/art-0083-b.md",
+  "sha256": "8fb7550be6fbe1b5ae03e17abf8256397544ce548369acbfdb5a72b1dd6c3e26",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección II · CONTRIBUCIÓN A LA CRUZ ROJA [Sección adicionada con sus artículos 83-A, 83-B, 83-C y 83-D mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "83-c": {
+  "archivo": "articulos/art-0083-c.md",
+  "sha256": "6afebae43a18b07acd4b6c8ed6d5885c1b86b9914861775c968940246321e7c6",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección II · CONTRIBUCIÓN A LA CRUZ ROJA [Sección adicionada con sus artículos 83-A, 83-B, 83-C y 83-D mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "83-d": {
+  "archivo": "articulos/art-0083-d.md",
+  "sha256": "39a95564ef2a3a8264f1c12af8160b0224126567f67b114c25138d9d83bc1e79",
+  "ubicacion": "Título TERCERO · OTROS IMPUESTOS / Sección II · CONTRIBUCIÓN A LA CRUZ ROJA [Sección adicionada con sus artículos 83-A, 83-B, 83-C y 83-D mediante Decreto No. LXVI/RFLYC/0636/2019 I P.O. publicado en el P.O.E. No. 104 del 28 de diciembre de 2019]",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "0373d5e80f2670ed1acbc8478cbe50efbe8a05980180697ef924726fbafaedf3",
+  "ubicacion": "Título CUARTO · OTROS INGRESOS / Capítulo ÚNICO · CONTRIBUCIÓN DE MEJORAS PARA OBRAS PÚBLICAS",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "f2ec5b0d7a142b605bc35b49abdd688d1c0dfd3c78d8c762f7f69a98f85c2199",
+  "ubicacion": "Título CUARTO · OTROS INGRESOS / Capítulo ÚNICO · CONTRIBUCIÓN DE MEJORAS PARA OBRAS PÚBLICAS",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "933f514ae771d15dc497539ef4dce9a635aa16dfa668e3d736e3f6315a85626c",
+  "ubicacion": "Título QUINTO · Se deroga. [Título derogado con su Capítulo Único y los artículos 86, 87, 88, 89 y 90 mediante Decreto No. - LXVII/EXLEY/0107/2021 I P.O. publicado en el P.O.E. No. 104 del 29 de diciembre de 2021] / Capítulo ÚNICO · Se deroga.",
+  "derogado": true
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "368e78d1f2b5be4ef8b13a77cf18fae2f8690e5f7f4090b84b55a50ff714a2a0",
+  "ubicacion": "Título QUINTO · Se deroga. [Título derogado con su Capítulo Único y los artículos 86, 87, 88, 89 y 90 mediante Decreto No. - LXVII/EXLEY/0107/2021 I P.O. publicado en el P.O.E. No. 104 del 29 de diciembre de 2021] / Capítulo ÚNICO · Se deroga.",
+  "derogado": true
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "19428ba825f67bb26c6bbb677d9436eea10863c333e31f04b18e9918d02cc6f9",
+  "ubicacion": "Título QUINTO · Se deroga. [Título derogado con su Capítulo Único y los artículos 86, 87, 88, 89 y 90 mediante Decreto No. - LXVII/EXLEY/0107/2021 I P.O. publicado en el P.O.E. No. 104 del 29 de diciembre de 2021] / Capítulo ÚNICO · Se deroga.",
+  "derogado": true
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "2a405217b52d04fa85aa5b647b17e9471af7673d3ee0e45095f91d60b4fc677d",
+  "ubicacion": "Título QUINTO · Se deroga. [Título derogado con su Capítulo Único y los artículos 86, 87, 88, 89 y 90 mediante Decreto No. - LXVII/EXLEY/0107/2021 I P.O. publicado en el P.O.E. No. 104 del 29 de diciembre de 2021] / Capítulo ÚNICO · Se deroga.",
+  "derogado": true
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "ac7ac4ec1e0d8000e81960eba8bac34f74e1fee78a243b55807fe6a3a6a609ba",
+  "ubicacion": "Título QUINTO · Se deroga. [Título derogado con su Capítulo Único y los artículos 86, 87, 88, 89 y 90 mediante Decreto No. - LXVII/EXLEY/0107/2021 I P.O. publicado en el P.O.E. No. 104 del 29 de diciembre de 2021] / Capítulo ÚNICO · Se deroga.",
+  "derogado": true
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "b96b8c0bd205f304be8bd155c7485628de813117c1e72a2ba2811a609ea8c107",
+  "ubicacion": "Título SEXTO · PRODUCTOS / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "4f48bdb32ea5525140582035feea962d378842536af0a05c71e9fb4fbae3fec4",
+  "ubicacion": "Título SEXTO · PRODUCTOS / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "f7b0dfb5a481a84664aa3d5a295ae29efcf3d85aea5974629b74d77051b2e05c",
+  "ubicacion": "Título SEXTO · PRODUCTOS / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "7dcdcc7868dd4a99d9c393d59adcbae13938729220097e26cdbad9a1088aff16",
+  "ubicacion": "Título SÉPTIMO · APROVECHAMIENTOS / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "f0988ab5bcde9141391b38040937bd64db93d2445fb276e7f838f4413afaf1a1",
+  "ubicacion": "Título SÉPTIMO · APROVECHAMIENTOS / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "62a9db0151d600edc5f837d5bfac7a94e21741a89cca2a27559c85db3dbaa29e",
+  "ubicacion": "Título SÉPTIMO · APROVECHAMIENTOS / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "aec622e1394d866ccb603cefd6f2ab99f60edd011ac5aa16547c1c871b1a0ed1",
+  "ubicacion": "Título OCTAVO · PARTICIPACIONES Y APORTACIONES FEDERALES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ }
+}

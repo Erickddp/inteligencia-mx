@@ -1,0 +1,1106 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "ae54f8933e2ac9bb4cf5e5ac7ba5dc67f57b98baf9ef1c3cc4b4ea7ba1f5b0f7",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "6878b86f449c3c0afd73430d0910be8441bf80538ae0fe6e733171a4a0df9ec2",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "1fae4b990cb7fdf63c0ad7d7ff619111fd477e5b94848992a76bc69239447744",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "53bddeef11ac2220c9753a7bd12b78c40d2ea588c48aff2529605565ca0ce0f1",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "eaeb519eab1a75ae8253c99443f196c271bc8e78eec8104e91d3570191efc1e2",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "4ce4cbd8a9bc60a133f07cef4f948ec54c1b0afbba6388db3505570a1f015b1b",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "15e95539e0ad8fb168e887ba601c9a9a51215fa0b38731e83ca12c8ce220c6fa",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "902db74f3c3cb4e7e958b129dd1e42d2ac142c0b106656ea4d04a4262f6a1def",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "f4d2e70b7d3398bb39618fe4531e6be25ba90289ebf8ce8f54755b1a17313d66",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "979eda50fc9cd75e5076a5c838ab55b887ffca86ca051e3f7a27ea5bed02551e",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "981c9fcc12d12e6073d5351928716627945b128534462aeff1f731ffe3e8e5bb",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "6af3fef3225805d22e443045863a5000ac8dac5437aadf01559dd5376236c63b",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "97335a73d345c3aedbcdd7a6c9fc50194d3daf8be6a5274a02d827fd44c81b0b",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "18c93f5885178a29f2da6ba15a7c6d85cfb5a41cccea76071af6c295c278741c",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "54ea7bcb6026326fec389a7fa33839be7e932deecf917cc37d80bf0cae5b707b",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO · DEL OBJETO DE LA LEY",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "cf8989e6a42b1fe36a6c296d4644dfc47627f0bfb1eadf8fae8536a2cf3e9ef3",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo PRIMERO · DE LA PROGRAMACIÓN Y PRESUPUESTACIÓN",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "23260a116eca7acc15eb245b8fcab2d9f7cc5f95f01cb3abd23028fceb3e0c4f",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo PRIMERO · DE LA PROGRAMACIÓN Y PRESUPUESTACIÓN",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "b65d4b0938a36ed0d24f7a30b458937f84ae2318260510eb97e17c9a202dc08c",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo PRIMERO · DE LA PROGRAMACIÓN Y PRESUPUESTACIÓN",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "8e92d6c4e0a6a72b4c31df175eaeb3cc82695b32567aea0964abcad9086df362",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo PRIMERO · DE LA PROGRAMACIÓN Y PRESUPUESTACIÓN",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "8ec5fb618b87b3e5b49e6999eb159ad2031fc4f60b692e1d37c71f9a7a71f25f",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "cfb0640d8844eeae6d3a67442283b341ad81c7f63413d45639783e3cd649917e",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "9d17bc0020fa29156768797caccbd2cceb4e2d6dc9fa445845503aa05c862919",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "840cb7687ad78bca31b7a76f5c6486dafbc6c0a11f2f64088f2799239b079937",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "30bab8caa58370b96304ba9b5c7adfebc2bb9c3b8c3f6eccf2e8c1f84ad36097",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "db1f6e9b822725616fbe847e1109928de53c49e2bcaf09ba4f18661d321ea0fd",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "5e5e8aaee51196ebdad5c7ac61f9cfc6991b40209d68ddc91ed255b84aa70301",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "cb674708099e6483b3d75b54e2024616e7ddd7e01007b89a04ed392f5be2eefb",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "672f814d73c14fa7bbda4d17e0f6d2b97d68a536d876c1885d95bab51905e938",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEGUNDO · DE LOS PROGRAMAS OPERATIVOS ANUALES",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "cdac7c7474069435f330c09bc69da0ad5e496cb018c3ca3cf1063a08f7e71dfa",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "05d893da9a47a153b2461d3d3f954f08455ab46e10bd523255c0aef14768dbf0",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "cea91d492d4f1ca9d61e67a8862e3bae5bd871d74d394b8bfef449d98fb78b07",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "0f0171049dc3679b54ad0e52598e5dc84f1cfad66b13372c94a94d9e5a1b01b9",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "ffbadfa93cab770145cb5009020c58ebe4ba5ed5745046c2d62302c464656f0a",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "5d37de805a65f8371952d679fe5fbce25132154335efeeb1b0b4e04351073a6a",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "9f24fcc0f6e04d7400199a5f970ab4e44bf519dd68fb62d4bec87bf06ecfc42d",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo TERCERO · DE LOS ANTEPROYECTOS DE PRESUPUESTO",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "17e9b9fceecf871b08150a687aea7e453a92ac191dae93f77f536d203176c861",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "a16cbb6227b37d79ee7b6ce7b2e7eb211ff3748951af0bbe7e5de838a353ac31",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "fcf154a0596def07291bc98ee54fa0fb86af01e59d34f694cc77ef4e19fd104f",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "348cb00c459ff07416cd8e38ff597121a8504cc014d84d42a13a61ae8b22487e",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "5f664cdcfca94ef256658da45d678eab9433978a09284bda11b23b578003cd19",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "42c8bde9dc49e5b4d2bf06f16ef019511da1c7c43311fea85302d94d770886ed",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "fc2525d72a680e82af595294065df9e4300db77f1bfdc48fdb8ba5a4b1981017",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo CUARTO · DE LA FORMULACIÓN DEL PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "f758921f06124305d7f5c1dbd52341e19a66279742cc544dc0f6cc5a04dd0be2",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "6400911fd4cf04e13cf39b5f58b20e430954c496edad17b342f1d17ee2158f94",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "5119abfdad2777c820ee372645b364d37d42227c88b49c1b163943c0a53a06a5",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "01ae64f80eacf309247c50b8b746a475d1d6dce25ab6b50bfbbf68375b379fa5",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "46-bis": {
+  "archivo": "articulos/art-0046-bis.md",
+  "sha256": "4b329b4f29b120b5f362bf627ce546a0e31c9ce36000d2274a39a8020c6982a3",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "4d0f79e1454a4cfdd39d6dc03724b5508399241530665a38e585a589b3cf3a7b",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "aad2e8c94ab8733c38bf84934e93906e302dabdaecf81f6d7ff5b998837fb7e8",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "8be3aeb08a2a3ce25e3e5d9a5e49762af179471f196da8b0fa3376bf45b32dd5",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "65b4d5db3aef56388be6a9343ad955cdf787889f7eb1e6108b2a9ef7c3fcbbfb",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "8bfd6b0aa4750bfff3878c6ac764c2d8e5e745c1abd760e6d5f56bd9edc9a9cb",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "23968cf0c26cb057e74b2c3348483bab31e4b181e0caa29322d9e53fcfc1dd99",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "7b4ae00e666097e6fc96c737ffbee81330223c47d9cb9cc282899e4177e85829",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "2a5b6672857553562864fcd59da216122506732032c1ec042c30587a4a56064d",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "0e4b02848baa3db8fc6776cbae44bf8e0cb54499f5344772514434f40b7bc2c3",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "20f1cdc397ed52f2b0fb2b81bb6949d075c8c6505f45c322ccd5fd64d426fffa",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "aca98e93aef6ab498eceb19eb4e415d4825df9f624053373e60f96088dd56d7a",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "6e3f562891e5492fa3c4e2b64005b957243e7d74c2103436ed8d736c295fa46d",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "c9ac3bc9044562ef3db71df4055ecc51c0dc5f92885228e809bc7dc49702394f",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "8254ca223f3828c91bdd14d31ab731968b019e1348b8ff048c10f263ab58b0a8",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "0c28d05efe71ae586a2e7034c4971ac648f833792ed05a5be490bf3859959f93",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "a64c79a11a7510670d3c1d35949076949aa0f0bae3930b3a8680b327a8d08c0f",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "c5773d5686a02fd298aef83df5bbcea473c4cd85209df1e8ca0c8064aed9fe70",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "7a065da614880b45f8788277a9010947f52dc51bd0bde645b478fe32b65ddf24",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "c441f11cf2f264666b4181afb2e0e39c2c63f4a2ba67dc1c7f60732c3adb13be",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "a7ec41181ab277eee633a4914bd53eb4b49e09738217a7dc5a8b1483547c2d47",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "e59ce3f30fd4880812f71d67afc4a017e91535c0e034e960e19f45eba45bc5e8",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "f2ddff3911dfb7d5aebb50206a3f5dca6a05ab550b04c4ef00a5b8cfaf5bf609",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "f39cabda2acd44cf5344ad3d92c2d667f08a83b7701c35810e1ac8810ab8a007",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "c80acd5fdc11dba7e8c6fa23a0982303f816440573a8dd865619845aa4d96996",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "527b65cec27e697de504c2980732f05a2d5a6329a9c82746c2528a8238dc30d0",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "511a932c34799868c637b742804f27ab533b5724dd810832533adf1b2be5dd63",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "01b0a431a326f10dd3bdf069d55e82ed2c0fcd3cfabbae993038f7f3f5a0f5dd",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo QUINTO · DE LA EJECUCIÓN DEL PRESUPUESTO",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "55faf087560e85372f8535d639c9138037bc4c41cc8e7b6d22f354f79e022c29",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEXTO · DE LOS TABULADORES Y MANUALES DE REMUNERACIÓN DE LOS SERVIDORES PÚBLICOS",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "163f85af072621bd09e5b3318913ef1fd02ef1d85c0b3ebabea2a0246bc4e11d",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEXTO · DE LOS TABULADORES Y MANUALES DE REMUNERACIÓN DE LOS SERVIDORES PÚBLICOS",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "d547f77cfeb07b94ee38bfed47635e5756a7e51aad62a6c020cb2d23e214eac9",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEXTO · DE LOS TABULADORES Y MANUALES DE REMUNERACIÓN DE LOS SERVIDORES PÚBLICOS",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "8077da03bad1ebaf9f164c3091cdbfa3383c3cf2c57b03da3356218658fb124d",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEXTO · DE LOS TABULADORES Y MANUALES DE REMUNERACIÓN DE LOS SERVIDORES PÚBLICOS",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "7497460776dc7cea5ac475a736fdcadaf2b91da14a8e3e295148a173993506b2",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEXTO · DE LOS TABULADORES Y MANUALES DE REMUNERACIÓN DE LOS SERVIDORES PÚBLICOS",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "070c2d7c2b1679b01bc5e3ee613ae1ae91101b7321b24956017be509e9036f83",
+  "ubicacion": "Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS / Capítulo SEXTO · DE LOS TABULADORES Y MANUALES DE REMUNERACIÓN DE LOS SERVIDORES PÚBLICOS",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "cd0091cdf156691fdc77adc95a9b235738cb80d43d7b2e1f0b8b38946b1f0375",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "2c5bba7d9f98c31e450ed5e6ff8f56fa383348dcde4f7abb8cc080d055449b7a",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "24ae14e5b8393008be350041589fcef316e160c614a8262de750a55cc9dd917c",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "b52a0fc5b372611923f09f2715bf32f73ebaf978f2e3fc8259e72adaab3cdd56",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "da29f04c0554a8a2f5ceef60900da4405ea2b4517e51c7237c01a83f7155a376",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "70769359ff69445822c1bca308d05414b45f4a8d6f69613c51a2e883a176eb34",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "324b1f97332de7c2f56577e91543f061c25a8316a3226769b4ed7b9ecc4f3fce",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "7794852247632e22e9b15981dfc75b8a593ea04b48b83986ac8dbebf228279b5",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo PRIMERO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "a69b6352bd2538632c6c3b1d4dab3b92535f7236992361769c6b94664831933a",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "5fd04f1f3b09350cde212754ff194b21d0f657ca2ecf066211dbc4996f433a27",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "0ececb11d2acc299cb847ac8d7d80d8b5790d0fe7be562e77010fba88d86123e",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "1adcb75a320eafa7e6008cf6bcca3edc9e10cf91fe20c2345087186bd7165a9f",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "d83291949aad1098816ba16702bfb6ce686410993a17e2f59ec1570737c3a4ac",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "b772b61c9b1d20c10fe72ee00b46dcf765c673e368a253dac9497d4eda72d511",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "cf34f157d725e19b5f44b55d99895e054eeb4ecb2754964ccdda19475f99f69e",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "c6a0c6bf631f6c75c087907c0502d6379d4065587f1cc6f7f8e180740818d1d5",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "60934152c22657caca0c7bf792028249847d5e5d05554703d98e45690d145436",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "fe60a883e478fb6367794e5307ac12872c39d5315dde6a5980d651d8c77febc3",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "f3ef8c647994a9fe621470fe3bc4cfa8e74b69a6894b3aed96c46197ec0c017f",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "7f6f3b6e715e5b78a8a2c1f280243ea6bb551a17d50a14203438d9ae1063e547",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo SEGUNDO · DEL REGISTRO PATRIMONIAL",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "5e59edf129bac8bb5e05c3781c57c55b0f7062d9843fce432058310e020f91c6",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "0ed59a24d8f8351942d112c08b75a40960a2f70c7c0807d8b111e158c31e8f42",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "b0f3840819faebf46208005d86824323e5ac8199914e3d3364b76029e211ad18",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "42057b0b099d38f6dd95e5548d9b96b8fdc53d98a4c34bc9e148c21d0d75471d",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "e6d4a7f678ddd4acde14c8b31fd1c53024c7c28c675cd6fe614728df70fc7088",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "fd0ad2342e020199fb985e1ad7a64b1ce6107b89ae80acd6690a874c6eed4549",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "d65ca89f1f30f8d321d023cca7219a6305b6bd5e6966da28faf70969db06e8c9",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "a9ba1aeca034d35af74dd1bb768fd31a23dd3740b6883a42e447b6f59415590c",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "e1ab97547cec0208a80a67a53aeaf47ae0a1a311bc5d93e47c164b18e5836828",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "de0f71d1cda4c93108be7620060b55379ab219e02ba9cae17a6774b8fed38672",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "7bd4e927b89b1bf5e26dbb0b9fd781476d22d186f7746e6401983a0069d0abab",
+  "ubicacion": "Título TERCERO · DEL SISTEMA DE CONTABILIDAD GUBERNAMENTAL / Capítulo TERCERO · DEL REGISTRO CONTABLE DE LAS OPERACIONES",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "769711fd628dc9559dbfe4bbef9347324292976ad166f800c016e79434e14f40",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "3820714e4e2ff6461dfba7c43775ec4c390599790c7d85c17715017381a6fd0a",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "cd2a11da0417b73e0fb77037f24856eec1783b448eaf692a041f58f8ab7d92e7",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "4bf69b829fe5018da656ce36fb8afb11a09031270ed941256e042ffe363a29b7",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "fa676816487335c0b808de2d0a81749cac5a50f5b850f6a983fa13753a3b5ff8",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "91d4250d14d8e547e2515f73e0754d1fcc496d1cd734a6fdd26462522cfd362a",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "fe135d1c083dd69b07c373524226da54af70015608dce03114477a3fa7d0b969",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo PRIMERO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "b67190411bf8947dd78e1f48f2d88efa30f4d96b6674b80bb0a2e4d2d964510b",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo SEGUNDO · DE LOS INFORMES TRIMESTRALES Y DE LA CUENTA PÚBLICA [Denominación reformada mediante Decreto No. 867-2015 II P.O. publicado en el P.O.E. No. 34 del 29 de abril de 2015]",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "deff09e4c60069c1a2ba86cdb2cdac245bb98b504354ff1fa3d5ef9071a82455",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo SEGUNDO · DE LOS INFORMES TRIMESTRALES Y DE LA CUENTA PÚBLICA [Denominación reformada mediante Decreto No. 867-2015 II P.O. publicado en el P.O.E. No. 34 del 29 de abril de 2015]",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "eac5c27de8470500c6a7f2f60086185c4d400f8e41ac57b7e6521f5fafca4d92",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo SEGUNDO · DE LOS INFORMES TRIMESTRALES Y DE LA CUENTA PÚBLICA [Denominación reformada mediante Decreto No. 867-2015 II P.O. publicado en el P.O.E. No. 34 del 29 de abril de 2015]",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "9608f3e15772cc041871f8e7010a6b46b52ccf7b72fb53ad586e4846ac300c87",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo SEGUNDO · DE LOS INFORMES TRIMESTRALES Y DE LA CUENTA PÚBLICA [Denominación reformada mediante Decreto No. 867-2015 II P.O. publicado en el P.O.E. No. 34 del 29 de abril de 2015]",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "6501097e442449be5acf2cdd04c650e2eebecc0d1016c126d02bc3ad3993fdd4",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo SEGUNDO · DE LOS INFORMES TRIMESTRALES Y DE LA CUENTA PÚBLICA [Denominación reformada mediante Decreto No. 867-2015 II P.O. publicado en el P.O.E. No. 34 del 29 de abril de 2015]",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "3b2ba85f9b7cfb1c70c17605a7fa05ac6f4feb71772cdbdfd29276b2e4f637ab",
+  "ubicacion": "Título CUARTO · DE LA INFORMACIÓN FINANCIERA GUBERNAMENTAL Y DE LA CUENTA PÚBLICA / Capítulo SEGUNDO · DE LOS INFORMES TRIMESTRALES Y DE LA CUENTA PÚBLICA [Denominación reformada mediante Decreto No. 867-2015 II P.O. publicado en el P.O.E. No. 34 del 29 de abril de 2015]",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "415fa14a9d13724cc23c6a07bbc024e8500441d55fd253af2d52bf5e0b682ff9",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo PRIMERO · DE LA PUBLICACIÓN DE LA INFORMACIÓN FINANCIERA",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "e37fcd3368ece7f5b0507716cdcf3ba88aeee435b375a8437cd8e146731904d6",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo PRIMERO · DE LA PUBLICACIÓN DE LA INFORMACIÓN FINANCIERA",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "c9f18fc81704c9b906c8dcf2452573530e0c5fb3509d28bbdec697af78107947",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo PRIMERO · DE LA PUBLICACIÓN DE LA INFORMACIÓN FINANCIERA",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "674a7791fcd501b62a97dec9c7a0265db813c80dbe146d6448494bbb4260fb7e",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEGUNDO · DE LA PUBLICACIÓN Y DIFUSIÓN DE LA INFORMACIÓN RELATIVA A LAS INICIATIVAS DE LEY DE INGRESOS Y DE PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "1ee94778f73adb888f6f4c43c75cbd923a2158b0ca6f956fef71a52194b17368",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEGUNDO · DE LA PUBLICACIÓN Y DIFUSIÓN DE LA INFORMACIÓN RELATIVA A LAS INICIATIVAS DE LEY DE INGRESOS Y DE PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "9f5e6df8172cc1bad2bb8d4022f8acd4293286c5619aa194ebb2460c37e34a53",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEGUNDO · DE LA PUBLICACIÓN Y DIFUSIÓN DE LA INFORMACIÓN RELATIVA A LAS INICIATIVAS DE LEY DE INGRESOS Y DE PRESUPUESTO DE EGRESOS",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "477fcb80c56cb2a372e9454d8f50b97d323bc1a88817d2b2bd3e53caeb86057b",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo TERCERO · DE LA PUBLICACIÓN Y DIFUSIÓN RELATIVA A LA APROBACIÓN DE LAS LEYES DE INGRESOS Y DE LOS PRESUPUESTOS DE EGRESOS",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "b7f177790f430fb7a07ebe93887bf1486ebacfaf2e9cb63aa359de26a624235f",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo TERCERO · DE LA PUBLICACIÓN Y DIFUSIÓN RELATIVA A LA APROBACIÓN DE LAS LEYES DE INGRESOS Y DE LOS PRESUPUESTOS DE EGRESOS",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "44b15e83f14e687bad33a085cb87996e03779cb384e4d8fdb57b8241b721a59a",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo TERCERO · DE LA PUBLICACIÓN Y DIFUSIÓN RELATIVA A LA APROBACIÓN DE LAS LEYES DE INGRESOS Y DE LOS PRESUPUESTOS DE EGRESOS",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "973146509969683b75052d66bf142526767e7fb7a19db21202c3c6d012e4cfae",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "ed88c025011059f6e333d82a5c5a7c38dba8faa40c31adaf38622b8c38b1c5f7",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "5b28fc73ff3af09e4cd0190007fee2a774e0d5988c78ceff68a185a54effae11",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "d53a6ea674440c0f299c4d4b67752348857e3af7aff9eced55135b831fc13b5e",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "c6a9d3dbb8d665f0022463e929446432dbb2153cb30611ec9f3a594ec34ad7ae",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "093a7a9417717fad99de7c5f8544f94fb6fa515e709026505be84a39fe22326e",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "c94c4003dab99f62184e4a562462caed3bcfea52786f7a40ae2526b562cdef81",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "3bcf5cc1fa9388e2eae0747c1d14dc441984517d36910492edca49f29b66b69f",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "61c1d03f8a59c0289010f7ea5bcc1ba1e3df83689fd7ab52d02604d659c657c3",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "a8740b943230b41f379af471a411f29b9950be881f4d9f6a7dd0037935d49456",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "784696c35e92f3a70e8d1973753d3f02882897e7ff049862c40aaed2933cf3ba",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "429761b6e3043f89368476e25a3619dfdb322edf27d6151c5b32a93bae8209e7",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "9231398e2e0ae11fe427dd1158f9eb500b6446249d98c2d8dffbda13605e5fd9",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "50d435b30dea4f18f67c1effe4577d8a933cfe290a597ca7103c1dd541fb5f12",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "c94184f90a902d2ebe518e68dbf874b765c0560dd9c8c18819be274e621519e3",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "b633e03b039e1a485343689404f8fc39681251b737ba95e70bb06710d0d10740",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "76f7b61bdf82fe84d865ee4aa0ee0c992cc94528fe0ac913d313db1d1987fe47",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "69f2d70b9af3aa9ad89139a3a0b2fe39a1e98674f62ad023a81af5f6297b2f1c",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "bf6856421952cd1f225628add57e83e93f0fd0f19f65dd85857977fc5149e331",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "874487c92ad49b529007f1b99009563acfca8bcad6e46cbf063e5f4488dd489b",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "f8a9ebac644356329bc8b1c14dcbaebe57d1596fe4c01797bbea18899f96837e",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "c860cd6523576cd580a80cf4e8f89efdeb29d472eecd57a38859a6ad5bef1e2b",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "dcbbd404f430de57ddcb7437755b34ee5a13cf3be3e4acae02281622a15e9d08",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo CUARTO · DE LA INFORMACIÓN RELATIVA AL EJERCICIO PRESUPUESTARIO",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "e7b7da8ca2565442f8c959c0ce44d890fba9bb0602275d4addb3455fb297b37d",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "bcac8855238d1c6e4a745a68945efcdfced8722cd3cb30dd0a7632dc12b2d009",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "a62e4e706407dcb811266d512987bd72807c1040c0788be8eafe831084d20c44",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "0e5b3240d09725c80185cbf38eed0788a8e287c91919e754171f505e54e77118",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "048d77166df8479c4f8bc1d5594a8f63bb1d9d832db8f74ddd5858ab5cf69637",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "d5d214b9ffba2a925da19236cf6adc6892120aef4b499739c21fc2c2044e1952",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "260a7f8c13d58906c502c89fd2c076d82b1831628de8570375a9fb11707d1809",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "0512237b729d7efcb7535d97bb419cf6ae8605672117962cc7cfae7341a45537",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "793e7e29ef5c8b4782f00f23440709d38312e636d53a78d0be9f9001ce80fc78",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo QUINTO · DE LA INFORMACIÓN FINANCIERA RELATIVA A LA EVALUACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "06b18a72c87f584a9b873a96425e4d0b28e4b591468e5784287fa3a272ee2336",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "78a83498ca79a4e5120c83a9e6013a1a1f212f9c2264fe811d1e9cd291448c4d",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "9ad114dc05acd2731784b962fef89618c177202260ef865d15a349a6c52a58e3",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "ff2bfc383bab77b6342c478ac1f8bc21fcc9847e0f30283e78c3439c483cce39",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "6a6f3d5d47fc41fe87442971458787c2407a0cbc0e755d22d6a29b2b516c08f4",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "1dcaa31917e80381d4d10f641101e3ed56214877c37c1c8813f012f8b0cd5b35",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "ded23e08f506e6f717598eb95d24537e9fa6c1ec2610f659fc260377f960baed",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "091c3026b0726adcac578b45fa3a88e4fea59e52fdecd6960d96fb62213d4134",
+  "ubicacion": "Título QUINTO · DE LA TRANSPARENCIA, DIFUSIÓN Y CONSERVACIÓN DE LA INFORMACIÓN FINANCIERA / Capítulo SEXTO · DE LOS ARCHIVOS CONTABLES",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "135c11bdf842ef6769ac9c627710f6ccb27021309196c9b8ca983a18d0b78e30",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "5eff35e50185fede19ddf52da206439159648670b9180270385dabf2f88f387c",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "fe417a9f66ffde02c76b879a30ea654fa3a39b2feecb13090085824cfabbf009",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "4120e1841b3ae58df864ac102c78e14cfe5f07e0ad6314cb15d6b85e43ab65b8",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "680df3c7b3dcbecb446eedec8ca413feae0a205276ed10208e625ad494f665fb",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "d5813f05b0ace51f02cfa0666ea4c0c25c7fc385053da19a92541dcf5044c052",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "3941e6d14d1583753502c0246f85b2357e3c39ccf557b73d0d179ee674a986d7",
+  "ubicacion": "Título SEXTO · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "f365398bc64bd8a2ff0cbe1e77563ff296687f29438510fedbf88875aec3468c",
+  "ubicacion": "Título SÉPTIMO · DE LAS RESPONSABILIDADES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "43319a977b3e5cf889800b1a7d605a120014962abb941b6e8997379822e12fe7",
+  "ubicacion": "Título SÉPTIMO · DE LAS RESPONSABILIDADES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "5a64e4cc5aed97d941f510715538a731d0904ae023b9f29c5b51c9338a855dee",
+  "ubicacion": "Título SÉPTIMO · DE LAS RESPONSABILIDADES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "971381b4f15c1b89da399358d3991c10699e108607389a1fb5a03f6cc15f6f2f",
+  "ubicacion": "Título SÉPTIMO · DE LAS RESPONSABILIDADES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ }
+}

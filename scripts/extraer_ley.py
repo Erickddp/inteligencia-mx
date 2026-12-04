@@ -107,8 +107,9 @@ SUF_RE = [re.compile(r"\s*\(SIC\)\s*-?\s*([A-ZÑ])\b(?=\s*[.\-:])"),            
 
 
 NO_ENCABEZADO = re.compile(r"^\s*ART[ÍI]CULOS?\s+\d+\S*?(?:\s+DE\s+LAS?\s+DISPOSICIONES\s+TRANSITORIAS|,\s+SE\s+RECOMIENDA\s+CONSULTAR)"
-                           r"|^\s*Art[íi]culo\s+\d+,\s+[a-záéíóúñ]"
-                           r"|^\s*Art[íi]culo\s+\d+[A-Za-z0-9 ]{0,12}\s+de\s+(?:la\s+presente|esta)\s+Ley\b")  # «Artículo 43 Bis 1 de la presente Ley.» (LGSC): cita  # «Artículo 94, cualquier parte…»: cita partida al inicio de línea (LCE), no encabezado
+                           r"|^\s*Art[íi]culo\s+\d+,\s+[a-záéíóúñ]"                         # «Artículo 94, cualquier parte…» (LCE): cita partida
+                           r"|^\s*ART[ÍI]CULOS?\s+\d+\.?\s+al\s+\d+"                         # «ARTÍCULO 2921 Al 2936 Derogado» (Chihuahua): rango derogado
+                           r"|^\s*Art[íi]culo\s+\d+[A-Za-z0-9 ]{0,12}\s+de\s+(?:la\s+presente|esta)\s+Ley\b", re.I)  # «Artículo 43 Bis 1 de la presente Ley.» (LGSC): cita
 
 
 def encabezado(linea: str) -> str | None:
@@ -234,6 +235,9 @@ def ultima_reforma(texto: str):
     m = re.search(r"[ÚU]ltima reforma publicada en la\s+G\.?\s*O\.?\s*(?:C\.?\s*D\.?\s*M\.?\s*X\.?)?\s+el\s+(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})", texto[:3000], re.I)
     if m and m.group(2).lower() in MESES:
         return f"{m.group(3)}-{MESES[m.group(2).lower()]}-{int(m.group(1)):02d}", "encabezado del PDF (Gaceta Oficial)"
+    m = re.search(r"[ÚU]ltima [Rr]eforma\s+(?:P\.?\s*O\.?\s*E\.?\s+)?(?:No\.\s*)?(\d{4})\.(\d{2})\.(\d{2})", texto[:3000])
+    if m:  # Chihuahua: «Última Reforma POE 2025.12.24/No. 103»
+        return f"{m.group(1)}-{m.group(2)}-{m.group(3)}", "encabezado del PDF (Periódico Oficial del Estado)"
     fechas = []
     for linea in texto.splitlines():
         if re.search(r"reformad|adicionad|derogad|Reforma DOF|Fe de erratas", linea, re.I) and not re.search(r"Acuerdo", linea):
