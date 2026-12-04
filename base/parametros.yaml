@@ -4242,3 +4242,40 @@ parametros:
         confirmado_hasta: "2026-12-31"
         estado: por_confirmar
         fuente: "Ley de Amparo art. 17 (regla general; las excepciones de sus fracciones no se calculan) y art. 18 (cómputo desde el día siguiente a que surta efectos la notificación); texto de la Cámara de Diputados, sin cotejar con el DOF"
+
+  # ───────────────────────── Tiempo extra y prima dominical ─────────────────────────
+  LFT_HORAS_EXTRA_DOBLES_SEMANA:
+    nombre: Horas extra por semana que se pagan al doble (tope de la jornada extraordinaria)
+    tipo: numero
+    unidad: horas
+    valores:
+      - {valor: "9", desde: "1970-05-01", hasta: "2027-12-31", estado: por_confirmar, fuente: "LFT art. 66 (antes: tres horas diarias, tres veces por semana; desde el 1-may-2026: Transitorio Cuarto del Decreto DOF 01-05-2026, 9 horas en 2026 y 2027); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+      - {valor: "10", desde: "2028-01-01", hasta: "2028-12-31", estado: por_confirmar, fuente: "LFT art. 66 y Transitorio Cuarto del Decreto DOF 01-05-2026; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+      - {valor: "11", desde: "2029-01-01", hasta: "2029-12-31", estado: por_confirmar, fuente: "LFT art. 66 y Transitorio Cuarto del Decreto DOF 01-05-2026; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+      - {valor: "12", desde: "2030-01-01", hasta: null, confirmado_hasta: "2030-12-31", estado: por_confirmar, fuente: "LFT art. 66 (doce horas en una semana, hasta cuatro diarias en máximo cuatro días) y Transitorio Cuarto del Decreto DOF 01-05-2026; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA:
+    nombre: Horas por semana que pueden pasar del tope del art. 66 (se pagan con 200 % más)
+    tipo: numero
+    unidad: horas
+    valores:
+      - {valor: "4", desde: "2026-05-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LFT art. 68, segundo párrafo (reformado DOF 01-05-2026, en vigor el 1-may-2026); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LISR_EXENTO_TIEMPO_EXTRA_PCT:
+    nombre: Porcentaje exento de ISR del tiempo extra doble (trabajadores que no ganan el salario mínimo)
+    tipo: porcentaje
+    valores:
+      - {valor: "50", desde: "2014-01-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LISR art. 93 fr. I; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA:
+    nombre: Tope semanal de la exención del tiempo extra, veces UMA diaria
+    tipo: numero
+    valores:
+      - {valor: "5", desde: "2016-01-28", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LISR art. 93 fr. I («cinco veces el salario mínimo general... por cada semana»; desde la desindexación, DOF 27-01-2016, las referencias al salario mínimo como unidad de medida se entienden hechas a la UMA, como en EXENTO_PRIMA_VAC_VECES_UMA); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LFT_PRIMA_DOMINICAL_PCT:
+    nombre: Prima dominical mínima, % del salario diario por domingo laborado
+    tipo: porcentaje
+    valores:
+      - {valor: "25", desde: "1970-05-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LFT art. 71, segundo párrafo (reformado DOF 01-05-2026 sin cambiar el porcentaje); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  EXENTO_PRIMA_DOMINICAL_VECES_UMA:
+    nombre: Prima dominical exenta de ISR, veces UMA diaria por cada domingo laborado
+    tipo: numero
+    valores:
+      - {valor: "1", desde: "2016-01-28", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LISR art. 93 fr. XIV, último enunciado (un salario mínimo por domingo; UMA desde la desindexación, como EXENTO_PRIMA_VAC_VECES_UMA); texto de la Cámara de Diputados, sin cotejar con el DOF"}

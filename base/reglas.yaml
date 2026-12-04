@@ -1801,3 +1801,39 @@ reglas:
       - {nombre: "Nulidad: un centavo más va por la vía ordinaria", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "1283839.21"}, esperado: {plazo_dias_habiles: "30", via: ordinaria, vence: "", aviso: "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}}
       - {nombre: "Amparo: 15 días", fecha: "2026-07-01", entradas: {medio: amparo, surte_efectos: "2026-07-01"}, esperado: {plazo_dias_habiles: "15", via: "", vence: "", aviso: "Días inhábiles de la Ley de Amparo (art. 19) no cargados."}}
       - {nombre: "Resolución emitida antes de la reforma del 09-06-2026: el tope de la vía sumaria no está cargado, avisa", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "100000.00", fecha_emision: "2026-05-15"}, espera_error: SinValor}
+
+  - id: R-206
+    nombre: "Horas extra: dobles, triples, tope legal (reforma de 40 horas) y parte exenta de ISR"
+    estado: NUEVA
+    fase: 4
+    parametros: [LFT_HORAS_EXTRA_DOBLES_SEMANA, LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA, LISR_EXENTO_TIEMPO_EXTRA_PCT, LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA, UMA_DIARIA]
+    calculadora: horas_extra
+    citas: [{ley: LFT, articulo: "66"}, {ley: LFT, articulo: "67"}, {ley: LFT, articulo: "68"}, {ley: LISR, articulo: "93"}]
+    fuente: "LFT arts. 66 y 68 (reformados DOF 01-05-2026, Transitorio Cuarto: 9 horas dobles en 2026-2027, 10 en 2028, 11 en 2029 y 12 desde 2030); LISR art. 93 fr. I. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Las horas extra dentro del tope semanal se pagan al doble; las que lo pasan, al triple, y desde mayo de 2026 no pueden ser más de 4 por semana. Para ISR, quien gana el salario mínimo no paga impuesto por el tiempo doble; los demás exentan la mitad del tiempo doble sin pasar de 5 UMA por semana. El tiempo triple siempre paga ISR."
+    correcto_si: "Dobles = mín(horas, tope del año) × salario por hora × 2; triples = el resto × salario por hora × 3; exento = todo el tiempo doble (salario mínimo) o mín(50 % del tiempo doble, 5 × UMA diaria); gravado = total − exento."
+    hallazgo: "Se calcula por SEMANA: el tope y la exención son semanales. El tope de horas dobles crece por la reforma de 40 horas (la jornada baja de 48 a 40 entre 2027 y 2030, LFT_JORNADA_MAX_SEMANAL). Pasar las 4 horas triples es infracción (LFT 994 fr. IV Bis), no cambia el pago. La ley dice «cinco veces el salario mínimo»: aquí UMA por la desindexación, como el resto de la base; hay quien sostiene salario mínimo, POR CONFIRMAR. Antes del 1-may-2026 no había tope de horas triples: `excede_maximo_legal` sale vacío. Para IMSS el tiempo extra no integra al SBC dentro de los límites (LSS 27 fr. IX): no se calcula aquí."
+    casos:
+      - {nombre: "9 horas a 100 por hora: todo doble, exentos 586.55 (5 UMA)", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "9"}, esperado: {horas_dobles: "9", horas_triples: "0", pago_dobles: "1800.00", pago_triples: "0.00", total: "1800.00", exento_isr: "586.55", gravado_isr: "1213.45", excede_maximo_legal: "no"}}
+      - {nombre: "12 horas: 9 dobles y 3 triples", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "12"}, esperado: {horas_dobles: "9", horas_triples: "3", pago_dobles: "1800.00", pago_triples: "900.00", total: "2700.00", exento_isr: "586.55", gravado_isr: "2113.45", excede_maximo_legal: "no"}}
+      - {nombre: "Límite: 13 horas = 4 triples, todavía dentro del máximo", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "13"}, esperado: {horas_dobles: "9", horas_triples: "4", pago_dobles: "1800.00", pago_triples: "1200.00", total: "3000.00", exento_isr: "586.55", gravado_isr: "2413.45", excede_maximo_legal: "no"}}
+      - {nombre: "14 horas: 5 triples pasan el máximo legal (se pagan igual)", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "14"}, esperado: {horas_dobles: "9", horas_triples: "5", pago_dobles: "1800.00", pago_triples: "1500.00", total: "3300.00", exento_isr: "586.55", gravado_isr: "2713.45", excede_maximo_legal: "si"}}
+      - {nombre: "Salario mínimo (315.04 / 8 = 39.38 por hora): el tiempo doble está exento completo", fecha: "2026-07-01", entradas: {salario_hora: "39.38", horas_extra_semana: "9", salario_minimo: "si"}, esperado: {horas_dobles: "9", horas_triples: "0", pago_dobles: "708.84", pago_triples: "0.00", total: "708.84", exento_isr: "708.84", gravado_isr: "0.00", excede_maximo_legal: "no"}}
+      - {nombre: "2028: el tope sube a 10 horas dobles", fecha: "2028-07-01", entradas: {salario_hora: "39.38", horas_extra_semana: "10", salario_minimo: "si"}, esperado: {horas_dobles: "10", horas_triples: "0", pago_dobles: "787.60", pago_triples: "0.00", total: "787.60", exento_isr: "787.60", gravado_isr: "0.00", excede_maximo_legal: "no"}}
+      - {nombre: "Antes del 1-may-2026 no había tope de horas triples", fecha: "2026-03-01", entradas: {salario_hora: "100.00", horas_extra_semana: "14"}, esperado: {horas_dobles: "9", horas_triples: "5", pago_dobles: "1800.00", pago_triples: "1500.00", total: "3300.00", exento_isr: "586.55", gravado_isr: "2713.45", excede_maximo_legal: ""}}
+
+  - id: R-207
+    nombre: "Prima dominical (25 %) y su parte exenta de ISR (1 UMA por domingo)"
+    estado: NUEVA
+    fase: 4
+    parametros: [LFT_PRIMA_DOMINICAL_PCT, EXENTO_PRIMA_DOMINICAL_VECES_UMA, UMA_DIARIA]
+    calculadora: prima_dominical
+    citas: [{ley: LFT, articulo: "71"}, {ley: LISR, articulo: "93"}]
+    fuente: "LFT art. 71 y LISR art. 93 fr. XIV (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Quien trabaja en domingo cobra una prima de al menos 25 % de su salario diario por cada domingo. Para ISR está exenta hasta una UMA por domingo; lo que pase paga impuesto."
+    correcto_si: "Prima = salario diario × 25 % × domingos; exento = mín(prima, 1 UMA × domingos)."
+    hallazgo: "Es un mínimo: el contrato puede dar más. Si además el domingo es su día de descanso, se paga también el salario doble del LFT 73 (no se calcula aquí). La ley dice «un salario mínimo»: aquí UMA, como el resto de la base; POR CONFIRMAR."
+    casos:
+      - {nombre: "Salario de 800 y 2 domingos: prima 400, exentos 234.62", fecha: "2026-07-01", entradas: {salario_diario: "800.00", domingos: 2}, esperado: {prima: "400.00", exento_isr: "234.62", gravado_isr: "165.38"}}
+      - {nombre: "Límite: salario de 469.24 y 1 domingo: la prima es justo 1 UMA", fecha: "2026-07-01", entradas: {salario_diario: "469.24", domingos: 1}, esperado: {prima: "117.31", exento_isr: "117.31", gravado_isr: "0.00"}}
+      - {nombre: "Salario de 400: la prima (100) queda exenta completa", fecha: "2026-07-01", entradas: {salario_diario: "400.00", domingos: 1}, esperado: {prima: "100.00", exento_isr: "100.00", gravado_isr: "0.00"}}

@@ -1358,6 +1358,37 @@ def calc_medio_defensa(b, f, medio, surte_efectos, monto=None, fecha_emision=Non
     raise SinValor(f"medio {medio!r}: solo revocacion, nulidad o amparo")
 
 
+# ---------- tiempo extra y prima dominical (después del plan de 8 fases) ----------
+def calc_horas_extra(b, f, salario_hora, horas_extra_semana, salario_minimo="no"):
+    """LFT 66 y 68 (reforma DOF 01-05-2026: tope gradual de horas dobles por semana; las que lo pasan se pagan triples, hasta 4)
+    y LISR 93 fr. I: del tiempo doble se exenta todo si gana el salario mínimo; si no, el 50 % sin pasar de 5 UMA por semana."""
+    h, sh = D(horas_extra_semana), D(salario_hora)
+    limite = b.valor("LFT_HORAS_EXTRA_DOBLES_SEMANA", f)
+    dobles = min(h, limite)
+    triples = h - dobles
+    pago_d, pago_t = red(dobles * sh * 2), red(triples * sh * 3)
+    try:
+        excede = "si" if triples > b.valor("LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA", f) else "no"
+    except SinValor:
+        excede = ""
+    if salario_minimo == "si":
+        exento = pago_d
+    else:
+        exento = min(red(pago_d * b.valor("LISR_EXENTO_TIEMPO_EXTRA_PCT", f) / 100),
+                     red(b.valor("LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA", f) * b.valor("UMA_DIARIA", f)))
+    total = pago_d + pago_t
+    return {"horas_dobles": str(dobles), "horas_triples": str(triples), "pago_dobles": str(pago_d), "pago_triples": str(pago_t),
+            "total": str(total), "exento_isr": str(exento), "gravado_isr": str(total - exento), "excede_maximo_legal": excede}
+
+
+def calc_prima_dominical(b, f, salario_diario, domingos):
+    """LFT 71 (prima de al menos 25 % del salario diario por domingo laborado) y LISR 93 fr. XIV (exenta hasta 1 UMA por domingo)."""
+    n = int(domingos)
+    prima = red(D(salario_diario) * b.valor("LFT_PRIMA_DOMINICAL_PCT", f) / 100 * n)
+    exento = min(prima, red(b.valor("EXENTO_PRIMA_DOMINICAL_VECES_UMA", f) * b.valor("UMA_DIARIA", f) * n))
+    return {"prima": str(prima), "exento_isr": str(exento), "gravado_isr": str(prima - exento)}
+
+
 CALC = {k[5:]: v for k, v in globals().items() if k.startswith("calc_")}
 
 
