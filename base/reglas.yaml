@@ -1697,3 +1697,88 @@ reglas:
       - {nombre: "10 M deducidos y 1.6 M de IVA: 4.6 M, fracción III", fecha: "2026-06-30", entradas: {monto_sin_iva: "10000000.00", iva_acreditado: "1600000.00", acredito_materialidad: "no"}, esperado: {isr_omitido: "3000000.00", iva_omitido: "1600000.00", impuesto_omitido_total: "4600000.00", tramo_cff_108: fraccion_iii}}
       - {nombre: "Límite: 8,439,733.34 deducidos dan 2,531,920.00, tope de la fracción I", fecha: "2026-06-30", entradas: {monto_sin_iva: "8439733.34", iva_acreditado: "0.00", acredito_materialidad: "no"}, esperado: {isr_omitido: "2531920.00", iva_omitido: "0.00", impuesto_omitido_total: "2531920.00", tramo_cff_108: fraccion_i}}
       - {nombre: "Tres centavos más de deducción: 2,531,920.01, fracción II", fecha: "2026-06-30", entradas: {monto_sin_iva: "8439733.37", iva_acreditado: "0.00", acredito_materialidad: "no"}, esperado: {isr_omitido: "2531920.01", iva_omitido: "0.00", impuesto_omitido_total: "2531920.01", tramo_cff_108: fraccion_ii}}
+
+  - id: R-200
+    nombre: "Importación definitiva: IGI, derecho de trámite aduanero (DTA) e IVA de importación"
+    estado: NUEVA
+    fase: 3
+    parametros: [DTA_TASA_GENERAL_MILLAR, DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR, DTA_CUOTA_MINIMA, IVA_TASA_GENERAL]
+    calculadora: contribuciones_importacion
+    citas: [{ley: LFD, articulo: "49"}, {ley: LIVA, articulo: "27"}, {ley: LIGIE, articulo: "1"}, {ley: LA, articulo: "64"}]
+    fuente: "LFD art. 49 fr. I, II y III; LIVA art. 27; LIGIE art. 1 (tarifa); LA art. 64 (valor en aduana). Texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Al importar se paga el impuesto general de importación (la tasa de la fracción arancelaria en la LIGIE, o la preferencial de un tratado), el derecho de trámite aduanero (8 al millar del valor, nunca menos de la cuota fija) y el IVA sobre el valor en aduana más esas contribuciones."
+    correcto_si: "IGI = valor en aduana × tasa; DTA = valor × 8/1000 (1.76/1000 para activo fijo temporal de IMMEX) y, si sale menos, la cuota de la fracción III; base del IVA = valor + IGI + DTA + demás contribuciones; IVA = base × tasa general."
+    hallazgo: "La tasa del IGI la da quien captura: sale de la fracción arancelaria (fuentes/leyes/LIGIE/tarifa.csv, lectura automática sin cotejar) o del certificado de origen de un tratado. Las cuotas fijas de la LFD 49 se actualizan con el Anexo 19 de la RMF, que no está cargado: DTA_CUOTA_MINIMA queda por confirmar. El pedimento redondea cada contribución según su Anexo 22 (no cargado); aquí va al centavo. No incluye cuotas compensatorias, IEPS de importación ni la prevalidación."
+    casos:
+      - {nombre: "100,000 de valor con arancel de 15 %: IGI 15,000, DTA 800, IVA 18,528", fecha: "2026-06-30", entradas: {valor_aduana: "100000.00", tasa_igi: "15"}, esperado: {igi: "15000.00", dta: "800.00", base_iva: "115800.00", iva: "18528.00", total: "34328.00"}}
+      - {nombre: "50,000 con T-MEC (0 %): el 8 al millar da 400 y se paga la cuota mínima", fecha: "2026-06-30", entradas: {valor_aduana: "50000.00", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "50461.61", iva: "8073.86", total: "8535.47"}}
+      - {nombre: "Límite: 57,701.25 da justo la cuota mínima", fecha: "2026-06-30", entradas: {valor_aduana: "57701.25", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "58162.86", iva: "9306.06", total: "9767.67"}}
+      - {nombre: "Activo fijo temporal de una IMMEX: 1.76 al millar", fecha: "2026-06-30", entradas: {valor_aduana: "1000000.00", tasa_igi: "0", regimen: temporal_activo_fijo}, esperado: {igi: "0.00", dta: "1760.00", base_iva: "1001760.00", iva: "160281.60", total: "162041.60"}}
+      - {nombre: "Otro régimen con cuota fija: avisa en vez de adivinar", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "0", regimen: exportacion}, espera_error: SinValor}
+
+  - id: R-201
+    nombre: "Reserva legal de la sociedad mercantil (LGSM 20)"
+    estado: NUEVA
+    fase: 3
+    parametros: [LGSM_RESERVA_LEGAL_PCT, LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL]
+    calculadora: reserva_legal
+    citas: [{ley: LGSM, articulo: "20"}, {ley: LGSM, articulo: "21"}, {nif: "C-11"}]
+    fuente: "LGSM art. 20 (texto de la Cámara de Diputados, sin cotejar con el DOF); NIF C-11 para su presentación en el capital contable"
+    que_dice: "Cada año, de la utilidad neta, la sociedad separa al menos el 5 % para el fondo de reserva, hasta que la reserva llegue a la quinta parte del capital social. Si la reserva baja, se reconstituye igual. La sociedad por acciones simplificada no está obligada."
+    correcto_si: "Separar = el menor entre 5 % de la utilidad neta y lo que falta para llegar al 20 % del capital social; sin utilidad no se separa nada; en una S.A.S. es cero."
+    hallazgo: "Es un MÍNIMO: la asamblea puede separar más. Repartir utilidades sin separar la reserva es nulo (LGSM 21). La utilidad neta es la contable del ejercicio, después de ISR y PTU, una vez aprobados los estados financieros. Se presenta como parte de las utilidades acumuladas o como reserva dentro del capital ganado (NIF C-11)."
+    casos:
+      - {nombre: "Utilidad de 1 M con capital de 2 M y sin reserva: 50,000", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", reserva_actual: "0.00"}, esperado: {separar_minimo: "50000.00", reserva_despues: "50000.00", tope: "400000.00"}}
+      - {nombre: "Límite: faltan 20,000 para el tope y el 5 % daría 50,000", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", reserva_actual: "380000.00"}, esperado: {separar_minimo: "20000.00", reserva_despues: "400000.00", tope: "400000.00"}}
+      - {nombre: "La reserva ya llegó a la quinta parte: nada", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", reserva_actual: "400000.00"}, esperado: {separar_minimo: "0.00", reserva_despues: "400000.00", tope: "400000.00"}}
+      - {nombre: "Ejercicio con pérdida: nada", fecha: "2026-06-30", entradas: {utilidad_neta: "-100000.00", capital_social: "2000000.00", reserva_actual: "0.00"}, esperado: {separar_minimo: "0.00", reserva_despues: "0.00", tope: "400000.00"}}
+      - {nombre: "Sociedad por acciones simplificada: no está obligada", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", tipo_sociedad: sas}, esperado: {separar_minimo: "0.00", reserva_despues: "0.00", tope: "400000.00"}}
+
+  - id: R-202
+    nombre: "Estados financieros que la sociedad presenta a su asamblea y fecha límite (LGSM 172, 181 y 272)"
+    estado: NUEVA
+    fase: 3
+    parametros: [LGSM_ASAMBLEA_ANUAL_MESES]
+    calculadora: estados_financieros_obligatorios
+    citas: [{ley: LGSM, articulo: "172"}, {ley: LGSM, articulo: "177"}, {ley: LGSM, articulo: "181"}, {ley: LGSM, articulo: "272"}, {ley: CCOM, articulo: "33"}, {nif: "B-6"}, {nif: "B-3"}, {nif: "B-4"}, {nif: "B-2"}]
+    fuente: "LGSM arts. 172, 177, 181 y 272; Código de Comercio art. 33 (obligación de llevar contabilidad). Texto de la Cámara de Diputados, sin cotejar con el DOF. La forma de presentarlos la dan las NIF de la serie B (índice en fuentes/nif)"
+    que_dice: "La S.A. presenta cada año a su asamblea el informe de los administradores con el estado de situación financiera, el de resultados, el de cambios en la situación financiera, el de cambios en el capital y las notas, más el informe de los comisarios; la asamblea ordinaria se reúne dentro de los cuatro meses siguientes al cierre. La S.A.S. publica su situación financiera anual en el sistema de la Secretaría de Economía."
+    correcto_si: "S.A.: los siete puntos del art. 172 más el informe del comisario, aprobados a más tardar 4 meses después del cierre (30 de abril si cierra el 31 de diciembre). S.A.S.: informe anual en el sistema de la SE; dos ejercicios sin presentarlo dan lugar a la disolución. S. de R.L.: el art. 86 no le aplica el 172; lo fijan sus estatutos."
+    hallazgo: "El «estado de cambios en la situación financiera» del 172 hoy se presenta como estado de flujos de efectivo (NIF B-2); el de resultados como estado de resultado integral (NIF B-3). Los accionistas pueden pedir que se publiquen 15 días después de aprobados (LGSM 177). La fecha de la S.A.S. la fijan las reglas de la SE (LGSM 263), no la ley: no se calcula."
+    casos:
+      - {nombre: "S.A. que cierra el 31-dic-2026: asamblea a más tardar el 30-abr-2027", fecha: "2026-06-30", entradas: {tipo_sociedad: sa, cierre_ejercicio: "2026-12-31"}, esperado: {estados: "situacion_financiera;resultados;cambios_situacion_financiera;cambios_capital;notas;politicas_contables;informe_administradores;informe_comisarios", fundamento: "LGSM 172", aprobar_a_mas_tardar: "2027-04-30"}}
+      - {nombre: "Límite: cierre el 31-oct (ejercicio irregular de liquidación) da 28-feb", fecha: "2026-06-30", entradas: {tipo_sociedad: sa, cierre_ejercicio: "2026-10-31"}, esperado: {estados: "situacion_financiera;resultados;cambios_situacion_financiera;cambios_capital;notas;politicas_contables;informe_administradores;informe_comisarios", fundamento: "LGSM 172", aprobar_a_mas_tardar: "2027-02-28"}}
+      - {nombre: "S.A.S.: informe anual en el sistema de la Secretaría de Economía", fecha: "2026-06-30", entradas: {tipo_sociedad: sas, cierre_ejercicio: "2026-12-31"}, esperado: {estados: "situacion_financiera_anual_publicada_en_sistema_se", fundamento: "LGSM 272", aprobar_a_mas_tardar: ""}}
+      - {nombre: "S. de R.L.: el 172 no le aplica por remisión", fecha: "2026-06-30", entradas: {tipo_sociedad: srl, cierre_ejercicio: "2026-12-31"}, esperado: {estados: "", fundamento: "LGSM 86 (no remite al 172: lo fijan los estatutos)", aprobar_a_mas_tardar: ""}}
+
+  - id: R-203
+    nombre: "Interés legal cuando no se pactó: civil (9 %) y mora mercantil (6 %)"
+    estado: NUEVA
+    fase: 3
+    parametros: [CCF_INTERES_LEGAL_PCT, CCOM_INTERES_MORATORIO_LEGAL_PCT]
+    calculadora: interes_legal
+    citas: [{ley: CCF, articulo: "2395"}, {ley: CCOM, articulo: "362"}]
+    fuente: "Código Civil Federal art. 2395 y Código de Comercio art. 362 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Si un contrato no fijó intereses, el interés legal civil es de 9 % anual; en una deuda mercantil, quien paga tarde debe el interés pactado o, si no se pactó, 6 % anual desde el día siguiente al vencimiento."
+    correcto_si: "Interés = monto × tasa anual × días de atraso / 365; los días se cuentan desde el día siguiente al vencimiento hasta el día del pago."
+    hallazgo: "Ningún código fija si el año es de 360 o de 365 días: aquí 365 (criterio). Es interés SIMPLE. Para la CDMX el Código Civil local tiene su propio artículo (CMX-CC). Un interés pactado desproporcionado lo puede reducir el juez (CCF 2395); el pactado manda sobre estos. No aplica a créditos fiscales: ahí son recargos (CFF 21, R-108)."
+    casos:
+      - {nombre: "Deuda civil de 100,000 con 365 días de atraso: 9,000", fecha: "2026-06-30", entradas: {monto: "100000.00", vencimiento: "2025-06-30", pago: "2026-06-30", materia: civil}, esperado: {dias: "365", tasa_anual: "9", interes: "9000.00"}}
+      - {nombre: "Factura mercantil de 58,000 pagada 45 días tarde: 429.04", fecha: "2026-06-30", entradas: {monto: "58000.00", vencimiento: "2026-03-01", pago: "2026-04-15", materia: mercantil}, esperado: {dias: "45", tasa_anual: "6", interes: "429.04"}}
+      - {nombre: "Límite: pagada el día del vencimiento, sin interés", fecha: "2026-06-30", entradas: {monto: "58000.00", vencimiento: "2026-03-01", pago: "2026-03-01", materia: mercantil}, esperado: {dias: "0", tasa_anual: "6", interes: "0.00"}}
+      - {nombre: "Límite: un día de atraso", fecha: "2026-06-30", entradas: {monto: "100000.00", vencimiento: "2026-03-01", pago: "2026-03-02", materia: civil}, esperado: {dias: "1", tasa_anual: "9", interes: "24.66"}}
+
+  - id: R-204
+    nombre: "Hasta cuándo se conserva la documentación: CFF (5 años) contra Código de Comercio (10 años)"
+    estado: NUEVA
+    fase: 3
+    parametros: [CFF_CONSERVACION_ANIOS, CCOM_CONSERVACION_ANIOS]
+    calculadora: conservacion_documentos
+    citas: [{ley: CFF, articulo: "30"}, {ley: CCOM, articulo: "38"}]
+    fuente: "CFF art. 30 y Código de Comercio art. 38 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Para el SAT la contabilidad y sus comprobantes se guardan cinco años desde la declaración con la que se relacionan; para el Código de Comercio, el comerciante guarda los comprobantes originales al menos diez años. Una empresa guarda lo más largo."
+    correcto_si: "Fiscal = fecha de la declaración + 5 años; mercantil = fecha de la operación + 10 años; conservar hasta la fecha más lejana."
+    hallazgo: "El art. 38 del Código de Comercio no dice desde cuándo corren los diez años: aquí desde la operación (criterio). En el CFF hay plazos especiales: actos con efectos que se prolongan (pérdidas, inversiones, capital), contabilidad de quien no presentó declaración, y la información de beneficiario controlador (6 años, CFF 30 párrafo final): no se calculan aquí. Sirve para la política de archivo de los clientes de Timbra."
+    casos:
+      - {nombre: "Factura del 15-mar-2026 en la anual 2026 (31-mar-2027): fiscal 2032, mercantil 2036", fecha: "2026-06-30", entradas: {fecha_operacion: "2026-03-15", fecha_declaracion: "2027-03-31"}, esperado: {fiscal_hasta: "2032-03-31", mercantil_hasta: "2036-03-15", conservar_hasta: "2036-03-15"}}
+      - {nombre: "Límite: operación del 29-feb-2024 (pago mensual del 17-mar) cae al 28-feb diez años después", fecha: "2026-06-30", entradas: {fecha_operacion: "2024-02-29", fecha_declaracion: "2024-03-17"}, esperado: {fiscal_hasta: "2029-03-17", mercantil_hasta: "2034-02-28", conservar_hasta: "2034-02-28"}}

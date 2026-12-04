@@ -1269,6 +1269,72 @@ def calc_efos_efectos_receptor(b, f, monto_sin_iva, iva_acreditado, acredito_mat
             "tramo_cff_108": calc_cff_defraudacion_pena(b, f, str(total))["tramo"]}
 
 
+# ---------- comercio exterior, sociedades y estados financieros (plan de 8 fases, fase 6) ----------
+def calc_contribuciones_importacion(b, f, valor_aduana, tasa_igi, regimen="definitiva", otras_contribuciones="0.00"):
+    """Importación: IGI (tasa de la LIGIE o de un tratado, la da quien captura), DTA (LFD 49 fr. I u II, con la cuota de la fr. III
+    como mínimo) e IVA (LIVA 27: valor en aduana + IGI + DTA + demás contribuciones, por la tasa general). Al centavo: el pedimento
+    redondea cada contribución con las reglas de su Anexo 22, que no se cargan aquí."""
+    v = D(valor_aduana)
+    igi = red(v * D(tasa_igi) / 100)
+    millar = {"definitiva": "DTA_TASA_GENERAL_MILLAR", "temporal_activo_fijo": "DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR"}
+    if regimen not in millar:
+        raise SinValor(f"régimen {regimen!r}: solo definitiva o temporal_activo_fijo (las cuotas fijas de la LFD 49 se actualizan por el Anexo 19)")
+    dta = red(v * b.valor(millar[regimen], f) / 1000)
+    minimo = b.valor("DTA_CUOTA_MINIMA", f)
+    if dta < minimo:
+        dta = minimo
+    base_iva = v + igi + dta + D(otras_contribuciones)
+    iva = red(base_iva * b.valor("IVA_TASA_GENERAL", f) / 100)
+    return {"igi": str(igi), "dta": str(dta), "base_iva": str(red(base_iva)), "iva": str(iva), "total": str(igi + dta + iva)}
+
+
+def calc_reserva_legal(b, f, utilidad_neta, capital_social, reserva_actual="0.00", tipo_sociedad="sa"):
+    """LGSM 20: separar al menos el 5 % de la utilidad neta del ejercicio hasta que la reserva llegue a la quinta parte del capital social.
+    La sociedad por acciones simplificada no está obligada."""
+    tope = red(D(capital_social) * b.valor("LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL", f) / 100)
+    if tipo_sociedad == "sas" or D(utilidad_neta) <= 0:
+        return {"separar_minimo": "0.00", "reserva_despues": str(red(D(reserva_actual))), "tope": str(tope)}
+    falta = max(D(0), tope - D(reserva_actual))
+    separar = min(red(D(utilidad_neta) * b.valor("LGSM_RESERVA_LEGAL_PCT", f) / 100), falta)
+    return {"separar_minimo": str(red(separar)), "reserva_despues": str(red(D(reserva_actual) + separar)), "tope": str(tope)}
+
+
+def calc_estados_financieros_obligatorios(b, f, tipo_sociedad, cierre_ejercicio):
+    """LGSM 172 (S.A.; el art. 86 no lo extiende a la S. de R.L.), 181 (asamblea ordinaria dentro de los 4 meses siguientes al cierre)
+    y 272 (S.A.S.: informe anual de situación financiera en el sistema electrónico de la Secretaría de Economía)."""
+    cierre = dt.date.fromisoformat(cierre_ejercicio)
+    meses = int(b.valor("LGSM_ASAMBLEA_ANUAL_MESES", f))
+    limite = _mas_meses(cierre, meses)
+    if tipo_sociedad == "sa":
+        return {"estados": "situacion_financiera;resultados;cambios_situacion_financiera;cambios_capital;notas;politicas_contables;informe_administradores;informe_comisarios",
+                "fundamento": "LGSM 172", "aprobar_a_mas_tardar": limite.isoformat()}
+    if tipo_sociedad == "sas":
+        return {"estados": "situacion_financiera_anual_publicada_en_sistema_se", "fundamento": "LGSM 272", "aprobar_a_mas_tardar": ""}
+    if tipo_sociedad == "srl":
+        return {"estados": "", "fundamento": "LGSM 86 (no remite al 172: lo fijan los estatutos)", "aprobar_a_mas_tardar": ""}
+    raise SinValor(f"tipo de sociedad {tipo_sociedad!r}: solo sa, srl o sas")
+
+
+# ---------- civil y mercantil (plan de 8 fases, fase 6) ----------
+def calc_interes_legal(b, f, monto, vencimiento, pago, materia="civil"):
+    """Interés legal cuando no se pactó: CCF 2395 (civil, 9 % anual) o CCom 362 (mora mercantil, 6 % anual, desde el día siguiente
+    al vencimiento). Interés simple sobre año de 365 días (criterio: ninguno de los dos códigos fija la base)."""
+    pid = {"civil": "CCF_INTERES_LEGAL_PCT", "mercantil": "CCOM_INTERES_MORATORIO_LEGAL_PCT"}
+    if materia not in pid:
+        raise SinValor(f"materia {materia!r}: solo civil o mercantil")
+    dias = max(0, (dt.date.fromisoformat(pago) - dt.date.fromisoformat(vencimiento)).days)
+    tasa = b.valor(pid[materia], f)
+    return {"dias": str(dias), "tasa_anual": str(tasa), "interes": str(red(D(monto) * tasa / 100 * dias / 365))}
+
+
+def calc_conservacion_documentos(b, f, fecha_operacion, fecha_declaracion):
+    """Hasta cuándo se guarda: CFF 30 (5 años desde la declaración relacionada) y CCom 38 (10 años como mínimo; se cuentan desde
+    la operación, criterio). Gana el plazo más largo."""
+    fiscal = _mas_meses(dt.date.fromisoformat(fecha_declaracion), 12 * int(b.valor("CFF_CONSERVACION_ANIOS", f)))
+    mercantil = _mas_meses(dt.date.fromisoformat(fecha_operacion), 12 * int(b.valor("CCOM_CONSERVACION_ANIOS", f)))
+    return {"fiscal_hasta": fiscal.isoformat(), "mercantil_hasta": mercantil.isoformat(), "conservar_hasta": max(fiscal, mercantil).isoformat()}
+
+
 CALC = {k[5:]: v for k, v in globals().items() if k.startswith("calc_")}
 
 

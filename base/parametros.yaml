@@ -4084,3 +4084,115 @@ parametros:
         estado: por_confirmar
         fuente: "RLIVA art. 41 (médico, médico veterinario o cirujano dentista, siempre que cumplan los requisitos de la Ley); texto de la Cámara, sin cotejar con el DOF"
         valor: ["medico", "medico_veterinario", "cirujano_dentista"]
+
+  # ───────────────────────── Comercio exterior (plan de 8 fases, fase 6) ─────────────────────────
+  DTA_TASA_GENERAL_MILLAR:
+    nombre: Derecho de trámite aduanero, tasa general (al millar sobre el valor para el IGI)
+    tipo: numero
+    unidad: al millar
+    valores:
+      - valor: "8"
+        desde: "2005-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. I (fracción reformada DOF 01-12-2004); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR:
+    nombre: Derecho de trámite aduanero, importación temporal de activo fijo de maquiladoras o programas de exportación (al millar)
+    tipo: numero
+    unidad: al millar
+    valores:
+      - valor: "1.76"
+        desde: "2005-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. II (fracción reformada DOF 01-12-2004); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  DTA_CUOTA_MINIMA:
+    nombre: Derecho de trámite aduanero, cuota de la fracción III que funciona como mínimo de las fracciones I y II
+    tipo: importe
+    unidad: MXN
+    valores:
+      - valor: "461.61"
+        desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. III y penúltimo párrafo de las fracciones («cuando la cantidad que resulte de aplicar las fracciones I y II sea inferior a la de la fracción III, se aplicará esta última»); texto de la Cámara de Diputados (última reforma DOF 07-11-2025), sin cotejar con el DOF ni con el Anexo 19 de la RMF, que actualiza las cuotas"
+
+  # ───────────────────────── Sociedades y estados financieros (plan de 8 fases, fase 6) ─────────────────────────
+  LGSM_RESERVA_LEGAL_PCT:
+    nombre: Reserva legal, porcentaje mínimo de la utilidad neta del ejercicio que se separa
+    tipo: porcentaje
+    valores:
+      - valor: "5"
+        desde: "1934-08-04"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LGSM art. 20 (la excepción de la sociedad por acciones simplificada la agregó el Decreto DOF 14-03-2016); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL:
+    nombre: Reserva legal, tope como porcentaje del capital social (la quinta parte)
+    tipo: porcentaje
+    valores:
+      - valor: "20"
+        desde: "1934-08-04"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LGSM art. 20 («hasta que importe la quinta parte del capital social»); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LGSM_ASAMBLEA_ANUAL_MESES:
+    nombre: Meses siguientes al cierre del ejercicio para la asamblea ordinaria que aprueba los estados financieros (S.A.)
+    tipo: numero
+    unidad: meses
+    valores:
+      - valor: "4"
+        desde: "1934-08-04"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LGSM art. 181 (dentro de los cuatro meses que sigan a la clausura del ejercicio social); texto de la Cámara de Diputados, sin cotejar con el DOF"
+
+  # ───────────────────────── Civil y mercantil (plan de 8 fases, fase 6) ─────────────────────────
+  CCF_INTERES_LEGAL_PCT:
+    nombre: Interés legal en materia civil federal (anual, cuando no se pactó)
+    tipo: porcentaje
+    valores:
+      - valor: "9"
+        desde: "1928-08-30"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Código Civil Federal art. 2395 («el interés legal es el nueve por ciento anual»); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  CCOM_INTERES_MORATORIO_LEGAL_PCT:
+    nombre: Interés por mora en deudas mercantiles cuando no se pactó (anual)
+    tipo: porcentaje
+    valores:
+      - valor: "6"
+        desde: "1889-09-15"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Código de Comercio art. 362 («o en su defecto el seis por ciento anual»); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  CCOM_CONSERVACION_ANIOS:
+    nombre: Años mínimos que el comerciante conserva los comprobantes originales de sus operaciones
+    tipo: numero
+    unidad: años
+    valores:
+      - valor: "10"
+        desde: "2000-05-30"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Código de Comercio art. 38 («por un plazo mínimo de diez años»; artículo reformado DOF 29-05-2000, la fecha de entrada en vigor está por confirmar); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  CFF_CONSERVACION_ANIOS:
+    nombre: Años que se conservan la contabilidad y su documentación, desde la declaración relacionada
+    tipo: numero
+    unidad: años
+    valores:
+      - valor: "5"
+        desde: "2004-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "CFF art. 30, tercer párrafo (cinco años desde que se presentaron o debieron presentarse las declaraciones; actos con efectos que se prolongan: desde la última declaración de ese ejercicio). Fecha de inicio del texto actual por confirmar; texto de la Cámara de Diputados, sin cotejar con el DOF"
