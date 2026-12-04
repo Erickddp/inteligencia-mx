@@ -615,6 +615,14 @@ def calc_isn(b, f, entidad, remuneraciones):
     return str(red(D(remuneraciones) * tabla[entidad] / 100))
 
 
+def calc_isn_con_adicional(b, f, entidad, remuneraciones):
+    """ISN de la entidad más los impuestos adicionales estatales que se calculan sobre él (p. ej. Chihuahua: 6 % universitario)."""
+    isn = D(calc_isn(b, f, entidad, remuneraciones))
+    adic = {e: D(p) for e, p, _c in b.valor("ISN_ADICIONAL_TABLA", f)}
+    extra = red(isn * adic.get(entidad, D(0)) / 100)
+    return {"isn": str(isn), "adicional": str(extra), "total": str(isn + extra)}
+
+
 def calc_rep_fecha_limite(b, f, fecha_pago):
     p = dt.date.fromisoformat(fecha_pago)
     y, m = (p.year + 1, 1) if p.month == 12 else (p.year, p.month + 1)

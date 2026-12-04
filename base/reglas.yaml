@@ -1874,3 +1874,19 @@ reglas:
       - {nombre: "Botanas de 275 kcal o más por 1,234.56: 98.76", fecha: "2026-06-30", entradas: {concepto: alimentos_no_basicos_275_kcal, valor: "1234.56"}, esperado: {tasa: "8", ieps: "98.76"}}
       - {nombre: "Límite: primer día de las tasas 2026", fecha: "2026-01-01", entradas: {concepto: juegos_con_apuestas_y_sorteos, valor: "1000.00"}, esperado: {tasa: "50", ieps: "500.00"}}
       - {nombre: "Antes de 2026 la base no trae las tasas: avisa", fecha: "2025-12-31", entradas: {concepto: cigarros, valor: "1000.00"}, espera_error: SinValor}
+
+  - id: R-210
+    nombre: "ISN de Chihuahua: 3 % más 6 % de impuesto adicional universitario sobre el impuesto"
+    estado: NUEVA
+    fase: 4
+    parametros: [ISN_TASA_TABLA, ISN_ADICIONAL_TABLA]
+    calculadora: isn_con_adicional
+    citas: [{ley: CHH-LH, articulo: "72"}, {ley: CHH-LH, articulo: "75"}, {ley: CHH-LH, articulo: "79"}, {ley: CHH-LH, articulo: "82"}]
+    fuente: "Ley de Hacienda del Estado de Chihuahua arts. 72, 75, 79 y 82 (texto del Congreso del Estado, última reforma POE 24-12-2025, sin cotejar con el Periódico Oficial)"
+    que_dice: "En Chihuahua el impuesto sobre nóminas es 3 % de las remuneraciones del mes; sobre ese impuesto se paga además 6 % de impuesto adicional universitario. En total, 3.18 % de la nómina."
+    correcto_si: "ISN = remuneraciones × 3 %; adicional = ISN × 6 %; total = ISN + adicional (cada uno redondeado al centavo)."
+    hallazgo: "La base decía 4 % «por confirmar, fuentes en conflicto»; la Ley de Hacienda dice 3 % (art. 75). El 4 % que circulaba probablemente sumaba el adicional anterior o confundía con otra tasa: por eso estaba en conflicto. El adicional universitario de 6 % sobre impuestos ordinarios es el del art. 82 tal como quedó en la reforma POE 24-12-2025 (antes de esa reforma la tasa no está en la biblioteca: POR CONFIRMAR si cambió). Exenciones y conceptos que no son base: arts. 73 y 77 (no se calculan)."
+    casos:
+      - {nombre: "Nómina de 100,000 en Chihuahua: 3,000 + 180 = 3,180", fecha: "2026-06-30", entradas: {entidad: CHH, remuneraciones: "100000.00"}, esperado: {isn: "3000.00", adicional: "180.00", total: "3180.00"}}
+      - {nombre: "Límite de redondeo: 12,345.67 da 370.37 + 22.22", fecha: "2026-06-30", entradas: {entidad: CHH, remuneraciones: "12345.67"}, esperado: {isn: "370.37", adicional: "22.22", total: "392.59"}}
+      - {nombre: "CDMX no tiene adicional cargado: solo el 4 %", fecha: "2026-06-30", entradas: {entidad: CMX, remuneraciones: "100000.00"}, esperado: {isn: "4000.00", adicional: "0.00", total: "4000.00"}}

@@ -104,6 +104,7 @@ R-207,Prima dominical (25 %) y su parte exenta de ISR (1 UMA por domingo),NUEVA,
 R-208,Multa por omisión de contribuciones según el momento en que se paga (CFF 76 y LFDC 17),NUEVA,3,multa_omision,6,CFF_MULTA_OMISION_MIN_PCT;CFF_MULTA_OMISION_MAX_PCT;CFF_MULTA_REDUCCION_45_DIAS_PCT;LFDC_MULTA_AUTOCORRECCION_PCT;LFDC_MULTA_DESPUES_ACTA_PCT,3,si,"CFF arts. 73 y 76; Ley Federal de los Derechos del Contribuyente art. 17 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
 R-209,"IEPS ad valorem por bien o servicio (LIEPS 2, tasas 2026)",NUEVA,2,ieps_ad_valorem,5,IEPS_TASAS_AD_VALOREM,1,si,"LIEPS art. 2 (Decreto DOF 07-11-2025, en vigor el 1-ene-2026); texto de la Cámara de Diputados, sin cotejar con el DOF"
 R-21,Provisional 606 arrendamiento,CORREGIR,3,,0,ARREND_DEDUCCION_CIEGA_PCT;ARREND_TRIMESTRAL_VECES_UMA;ISR_RET_ARRENDAMIENTO_PM;ISR_TARIFA_MENSUAL;UMA_MENSUAL,0,no,
+R-210,ISN de Chihuahua: 3 % más 6 % de impuesto adicional universitario sobre el impuesto,NUEVA,4,isn_con_adicional,3,ISN_TASA_TABLA;ISN_ADICIONAL_TABLA,4,si,"Ley de Hacienda del Estado de Chihuahua arts. 72, 75, 79 y 82 (texto del Congreso del Estado, última reforma POE 24-12-2025, sin cotejar con el Periódico Oficial)"
 R-22,RESICO PF pago mensual,OK,1,resico_pf_mensual,4,RESICO_PF_TABLA;RESICO_PF_TOPE_ANUAL;RESICO_PF_RETENCION_PM,2,si,
 R-23,RESICO PM provisional,REVISAR,3,,0,ISR_PM_TASA;RESICO_PM_TOPE_ANUAL,0,no,
 R-24,601 provisional con coeficiente de utilidad,REVISAR,3,,0,ISR_PM_TASA,0,no,

@@ -1471,10 +1471,24 @@ parametros:
           - ["OAX", "3",    "por_confirmar: fuente secundaria"]
           - ["JAL", "3",    "por_confirmar: asimilados posible 5%"]
           - ["BCN", "4.25", "por_confirmar: 1.80% + sobretasas"]
-          - ["CHH", "4",    "por_confirmar: fuentes en conflicto"]
+          - ["CHH", "3",    "por_confirmar: Ley de Hacienda del Estado de Chihuahua art. 75 (texto del Congreso, sin cotejar con el POE); más 6 % de impuesto adicional universitario sobre el impuesto (art. 82, ISN_ADICIONAL_TABLA)"]
           - ["NLE", "3",    "por_confirmar: fuentes en conflicto"]
     nota: "Faltan 24 entidades. Si la entidad no está en la tabla, NO calcular: avisar."
     firma: {validado: false, por: null, fecha: null}
+
+  ISN_ADICIONAL_TABLA:
+    nombre: Impuestos adicionales estatales que se calculan sobre el ISN (porcentaje del impuesto)
+    tipo: tabla
+    columnas: [entidad, pct_sobre_impuesto, concepto]
+    valores:
+      - desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Ley de Hacienda del Estado de Chihuahua arts. 79 a 82 (impuesto adicional universitario: 6 % sobre los impuestos ordinarios; art. 82 reformado por el Decreto LXVIII/RFLYC/0462/2025, POE 24-12-2025). Texto del Congreso del Estado, sin cotejar con el Periódico Oficial"
+        valor:
+          - ["CHH", "6", "impuesto_adicional_universitario"]
+    nota: "Solo entidades cuya ley se revisó; una entidad que no está aquí no tiene adicional CARGADO (no quiere decir que no lo tenga)."
 
   # ───────── Tipo de cambio ─────────
   BANXICO_SERIE_TC_CFF20:

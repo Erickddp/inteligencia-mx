@@ -85,6 +85,7 @@ IMSS_PD_PATRON,"Prestaciones en dinero, patrón",porcentaje,,1,vigente:1,1997-07
 IMSS_RETIRO_PATRON,"Retiro, patrón (bimestral)",porcentaje,,1,vigente:1,1997-07-01,,,vigente,2.00,,LSS art. 168 fr. I
 INFONAVIT_APORTACION_PATRON,Aportación patronal Infonavit (bimestral),porcentaje,,1,vigente:1,1972-05-01,,,vigente,5,,Ley del Infonavit art. 29 fr. II
 INTERESES_NETOS_LIMITE_PCT,"Límite de deducción de intereses netos, % de la utilidad fiscal ajustada",porcentaje,,2,vigente:2,2027-01-01,,2027-12-31,vigente,20,,"LISR art. 28 fr. XXXII, reformado por Decreto DOF 13-nov-2026, en vigor el 1-ene-2027 (https://dof.gob.mx/nota_detalle.php?codigo=5803758&fecha=13/11/2026)"
+ISN_ADICIONAL_TABLA,Impuestos adicionales estatales que se calculan sobre el ISN (porcentaje del impuesto),tabla,,1,por_confirmar:1,2026-01-01,,2026-12-31,por_confirmar,tabla: 1 renglones,,"Ley de Hacienda del Estado de Chihuahua arts. 79 a 82 (impuesto adicional universitario: 6 % sobre los impuestos ordinarios; art. 82 reformado por el Decreto LXVIII/RFLYC/0462/2025, POE 24-12-2025). Texto del Congreso del Estado, sin cotejar con el Periódico Oficial"
 ISN_TASA_TABLA,"Impuesto sobre nóminas, tasa por entidad",tabla,,1,vigente:1,2026-01-01,,2026-12-31,vigente,tabla: 8 renglones,,Códigos y leyes de hacienda estatales 2026 (ver confianza por renglón)
 ISR_PM_TASA,Tasa ISR personas morales,porcentaje,,1,vigente:1,2014-01-01,,,vigente,30,,LISR art. 9
 ISR_RET_ARRENDAMIENTO_PM,Retención ISR por arrendamiento pagado por una moral,porcentaje,,1,vigente:1,2014-01-01,,,vigente,10,,LISR art. 116
