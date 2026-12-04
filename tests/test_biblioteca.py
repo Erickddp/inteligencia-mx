@@ -84,7 +84,32 @@ def test_evidencia_conserva_sus_huellas():
             assert hashlib.sha256((d / nombre.strip().lstrip("*")).read_bytes()).hexdigest() == h, f"{d.name}/{nombre}"
 
 
-def test_la_ley_aduanera_lleva_su_advertencia_de_texto_desactualizado():
-    """El DOF reformó la Ley Aduanera el 23-oct-2026; el PDF de la Cámara no lo trae. Regenerar el texto no debe borrar la advertencia."""
+def test_la_ley_aduanera_ya_trae_la_reforma_del_23_oct_2026():
+    """El DOF reformó la Ley Aduanera el 23-oct-2026; el texto se regeneró el 4-dic-2026 y la advertencia pasó a resueltas."""
     man = json.loads((LEYES / "LA" / "manifiesto.json").read_text(encoding="utf-8"))
-    assert any("5802077" in a["fuente"] and "desactualizado" in a["texto"] for a in man["advertencias"])
+    assert man["ultima_reforma_segun_pdf"] >= "2026-10-23"
+    assert not any("5802077" in a["fuente"] for a in man["advertencias"])
+    assert any("5802077" in a["fuente"] for a in man["advertencias_resueltas"])
+
+
+def test_cada_ley_federal_del_catalogo_trae_su_materia():
+    """Fase 1 del plan de 8 fases: sin materia el sitio no puede agrupar por área (fiscal, aduanera, civil, contable)."""
+    import sys
+    sys.path.insert(0, str(LEYES.parent.parent / "scripts"))
+    import extraer_ley
+    import validar_aportacion as va
+    for clave, (_, _, materia) in extraer_ley.LEYES.items():
+        assert materia in va.MATERIAS, clave
+        man = json.loads((LEYES / clave / "manifiesto.json").read_text(encoding="utf-8"))
+        assert man.get("materia") == materia, clave
+
+
+def test_la_tarifa_de_la_ligie_se_lee_y_lo_dudoso_queda_aparte():
+    import csv
+    man = json.loads((LEYES / "LIGIE" / "manifiesto.json").read_text(encoding="utf-8"))
+    t = man["tarifa"]
+    assert t["capitulos"] >= 90 and t["fracciones_leidas"] > 5000
+    filas = list(csv.DictReader(open(LEYES / "LIGIE" / "tarifa.csv", encoding="utf-8")))
+    assert len(filas) == t["fracciones_leidas"]
+    assert all(len(f["fraccion"]) == 10 for f in filas)
+    assert {f["fraccion"]: f["importacion"] for f in filas}["0101.29.99"] == "20"

@@ -31,28 +31,49 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validar_aportacion as va  # noqa: E402  (dominios oficiales y entidades)
 BASE_URL = "https://www.diputados.gob.mx/LeyesBiblio/{ruta}"
-# clave del repo -> (archivo en diputados, nombre oficial)
+# clave del repo -> (archivo en diputados, nombre oficial, materia)
 LEYES = {
-    "LISR": ("pdf/LISR.pdf", "Ley del Impuesto sobre la Renta"),
-    "LIVA": ("pdf/LIVA.pdf", "Ley del Impuesto al Valor Agregado"),
-    "LFPIORPI": ("pdf/LFPIORPI.pdf", "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita"),
-    "LSS": ("pdf/LSS.pdf", "Ley del Seguro Social"),
-    "LINFONAVIT": ("pdf/LIFNVT.pdf", "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores"),
-    "LFT": ("pdf/LFT.pdf", "Ley Federal del Trabajo"),
-    "CFF": ("pdf/CFF.pdf", "Código Fiscal de la Federación"),
-    "RLISR": ("regley/Reg_LISR_060516.pdf", "Reglamento de la Ley del Impuesto sobre la Renta"),
-    "RLIVA": ("regley/Reg_LIVA_250914.pdf", "Reglamento de la Ley del Impuesto al Valor Agregado"),
-    "LIEPS": ("pdf/LIEPS.pdf", "Ley del Impuesto Especial sobre Producción y Servicios"),
-    "RLIEPS": ("regley/Reg_LIEPS.pdf", "Reglamento de la Ley del Impuesto Especial sobre Producción y Servicios"),
-    "RCFF": ("regley/Reg_CFF.pdf", "Reglamento del Código Fiscal de la Federación"),
-    "RLFPIORPI": ("regley/Reg_LFPIORPI.pdf", "Reglamento de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita"),
-    "LIF2026": ("pdf/LIF_2026.pdf", "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2026"),
-    "LA": ("pdf/LAdua.pdf", "Ley Aduanera"),
-    "LFD": ("pdf/LFD.pdf", "Ley Federal de Derechos"),
-    "LISH": ("pdf/LIH.pdf", "Ley de Ingresos sobre Hidrocarburos"),
-    "LFISAN": ("pdf/LFISAN.pdf", "Ley Federal del Impuesto sobre Automóviles Nuevos"),
-    "LCF": ("pdf/LCF.pdf", "Ley de Coordinación Fiscal"),
-    "LMV": ("pdf/LMV.pdf", "Ley del Mercado de Valores"),
+    "LISR": ("pdf/LISR.pdf", "Ley del Impuesto sobre la Renta", "fiscal"),
+    "LIVA": ("pdf/LIVA.pdf", "Ley del Impuesto al Valor Agregado", "fiscal"),
+    "LFPIORPI": ("pdf/LFPIORPI.pdf", "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita", "administrativo"),
+    "LSS": ("pdf/LSS.pdf", "Ley del Seguro Social", "seguridad_social"),
+    "LINFONAVIT": ("pdf/LIFNVT.pdf", "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores", "seguridad_social"),
+    "LFT": ("pdf/LFT.pdf", "Ley Federal del Trabajo", "laboral"),
+    "CFF": ("pdf/CFF.pdf", "Código Fiscal de la Federación", "fiscal"),
+    "RLISR": ("regley/Reg_LISR_060516.pdf", "Reglamento de la Ley del Impuesto sobre la Renta", "fiscal"),
+    "RLIVA": ("regley/Reg_LIVA_250914.pdf", "Reglamento de la Ley del Impuesto al Valor Agregado", "fiscal"),
+    "LIEPS": ("pdf/LIEPS.pdf", "Ley del Impuesto Especial sobre Producción y Servicios", "fiscal"),
+    "RLIEPS": ("regley/Reg_LIEPS.pdf", "Reglamento de la Ley del Impuesto Especial sobre Producción y Servicios", "fiscal"),
+    "RCFF": ("regley/Reg_CFF.pdf", "Reglamento del Código Fiscal de la Federación", "fiscal"),
+    "RLFPIORPI": ("regley/Reg_LFPIORPI.pdf", "Reglamento de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita", "administrativo"),
+    "LIF2026": ("pdf/LIF_2026.pdf", "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2026", "fiscal"),
+    "LA": ("pdf/LAdua.pdf", "Ley Aduanera", "comercio_exterior"),
+    "LFD": ("pdf/LFD.pdf", "Ley Federal de Derechos", "fiscal"),
+    "LISH": ("pdf/LIH.pdf", "Ley de Ingresos sobre Hidrocarburos", "fiscal"),
+    "LFISAN": ("pdf/LFISAN.pdf", "Ley Federal del Impuesto sobre Automóviles Nuevos", "fiscal"),
+    "LCF": ("pdf/LCF.pdf", "Ley de Coordinación Fiscal", "fiscal"),
+    "LMV": ("pdf/LMV.pdf", "Ley del Mercado de Valores", "mercantil"),
+    # fase 2 del plan de 8 fases: fiscal
+    "LIF2027": ("pdf/LIF_2027.pdf", "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027", "fiscal"),
+    "LFDC": ("pdf/LFDC.pdf", "Ley Federal de los Derechos del Contribuyente", "fiscal"),
+    "LFPCA": ("pdf/LFPCA.pdf", "Ley Federal de Procedimiento Contencioso Administrativo", "fiscal"),
+    "LSAT": ("pdf/93_041218.pdf", "Ley del Servicio de Administración Tributaria", "fiscal"),
+    "RLSS-ACERF": ("regley/Reg_LSS_MACERF.pdf", "Reglamento de la Ley del Seguro Social en materia de Afiliación, Clasificación de Empresas, Recaudación y Fiscalización", "seguridad_social"),
+    # fase 3: comercio exterior y aduanas
+    "RLA": ("regley/Reg_LAdua.pdf", "Reglamento de la Ley Aduanera", "comercio_exterior"),
+    "LCE": ("pdf/LCE.pdf", "Ley de Comercio Exterior", "comercio_exterior"),
+    "RLCE": ("regley/Reg_LCE.pdf", "Reglamento de la Ley de Comercio Exterior", "comercio_exterior"),
+    "LIGIE": ("pdf/LIGIE_2022.pdf", "Ley de los Impuestos Generales de Importación y de Exportación", "comercio_exterior"),
+    # fase 4: civil
+    "CCF": ("pdf/CCF.pdf", "Código Civil Federal", "civil"),
+    "CNPCF": ("pdf/CNPCF.pdf", "Código Nacional de Procedimientos Civiles y Familiares", "civil"),
+    "CFPC": ("pdf/CFPC.pdf", "Código Federal de Procedimientos Civiles", "civil"),
+    "LFPC": ("pdf/LFPC.pdf", "Ley Federal de Protección al Consumidor", "civil"),
+    # fase 5: contabilidad, sociedades y estados financieros
+    "CCOM": ("pdf/CCom.pdf", "Código de Comercio", "mercantil"),
+    "LGSM": ("pdf/LGSM.pdf", "Ley General de Sociedades Mercantiles", "mercantil"),
+    "LGTOC": ("pdf/LGTOC.pdf", "Ley General de Títulos y Operaciones de Crédito", "mercantil"),
+    "LGCG": ("pdf/LGCG.pdf", "Ley General de Contabilidad Gubernamental", "contable"),
 }
 
 SUFIJO = (r"(?:Bis|Ter|Qu[áa]ter|Quinquies|Sexies|Septies|Octies|Nonies|Decies|Quintus|Sextus|S[ée]ptimus|Octavus|Nonus|D[ée]cimus"
@@ -63,10 +84,12 @@ SUF_RE = [re.compile(r"\s*\(SIC\)\s*-?\s*([A-ZÑ])\b(?=\s*[.\-:])"),            
           re.compile(r"\s*\.?\s*-([A-ZÑ])\b(?!\s+[a-záéíóú])"),                                  # -A
           re.compile(rf"\s*\.?\s*-?\s*({SUFIJO})\b", re.I),                        # Bis, -Quáter, BIS
           re.compile(r"\s+([A-ZÑ])\b(?=\s*(?:[.\-:]|\(|$))"),                                   # «5 A.»
+          re.compile(r"\s+([a-zñ])(?=\s*\.-|\s+bis\b)"),                                     # «228 a.-», «228 a bis.-» (LGTOC)
           re.compile(r"\s+(\d{1,2})\b(?=\s*(?:[.\-:]|\(|$))")]                                # «18 Bis 1.»
 
 
-NO_ENCABEZADO = re.compile(r"^\s*ART[ÍI]CULOS?\s+\d+\S*?(?:\s+DE\s+LAS?\s+DISPOSICIONES\s+TRANSITORIAS|,\s+SE\s+RECOMIENDA\s+CONSULTAR)", re.I)
+NO_ENCABEZADO = re.compile(r"^\s*ART[ÍI]CULOS?\s+\d+\S*?(?:\s+DE\s+LAS?\s+DISPOSICIONES\s+TRANSITORIAS|,\s+SE\s+RECOMIENDA\s+CONSULTAR)"
+                           r"|^\s*Art[íi]culo\s+\d+,\s+[a-záéíóúñ]")  # «Artículo 94, cualquier parte…»: cita partida al inicio de línea (LCE), no encabezado
 
 
 def encabezado(linea: str) -> str | None:
@@ -286,7 +309,7 @@ def main():
         ap.error("indica una clave o --todas")
     for c in claves:
         if c in LEYES:
-            url, nombre, meta = BASE_URL.format(ruta=LEYES[c][0]), None, None
+            url, nombre, meta = BASE_URL.format(ruta=LEYES[c][0]), None, {"materia": LEYES[c][2]}
         else:  # ley estatal o municipal: se registra con su URL oficial y sus datos
             if not (a.url and a.nombre and a.ambito in ("estatal", "municipal") and a.entidad and a.materia and a.emisor):
                 ap.error(f"{c} no está en el catálogo federal: da --url, --nombre, --ambito (estatal o municipal), --entidad, --materia y --emisor")
