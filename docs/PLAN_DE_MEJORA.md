@@ -85,6 +85,7 @@ Después del [plan de 8 fases](PLAN_8_FASES.md) (v0.9.0):
 | **M-502** | Revisar las fracciones dudosas de la tarifa de la LIGIE | — |
 | **M-503** | Tratados de libre comercio (T-MEC) y reglas de origen | — |
 | **M-504** | Cuotas actualizadas de la LFD (Anexo 19 de la RMF) | — |
+| **M-505** | Regenerar el Código Fiscal de la CDMX con el extractor corregido | — |
 
 ## Cómo mejorar esto
 

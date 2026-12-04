@@ -35,6 +35,14 @@ Cada fase cierra con pruebas en verde (`pytest`, `validar_oro.py`, `validar_apor
 | Reglas | 134 | 139 |
 | Casos al centavo | 389 | 409 |
 
+## Segundo bloque (mismo día, después de las 8 fases)
+
+- **16 leyes más:** Constitución, Ley de Amparo, Ley Federal de Procedimiento Administrativo, Ley Orgánica del TFJA, Código Penal Federal, Código Nacional de Procedimientos Penales, Concursos Mercantiles, Sociedades Cooperativas, Instituciones de Crédito, Protección al Usuario de Servicios Financieros, Firma Electrónica Avanzada, Datos Personales, Sistemas de Ahorro para el Retiro, ISSSTE, Trabajadores al Servicio del Estado y Presupuesto y Responsabilidad Hacendaria.
+- **Extractor corregido:** la LFPCA tenía pegados a otro artículo la vía sumaria (58-1 a 58-16) y el juicio de resolución exclusiva de fondo (58-17 a 58-29).
+- **5 reglas más:** R-205 medios de defensa (revocación con vencimiento, nulidad sumaria u ordinaria, amparo), R-206 horas extra con el tope gradual de la reforma de 40 horas, R-207 prima dominical, R-208 multa por omisión según el momento del pago, R-209 IEPS ad valorem 2026.
+- **Total:** 60 leyes, 23,007 artículos, 168 cifras, 144 reglas, 436 casos.
+- **Pendiente:** el Código Fiscal de la CDMX tiene el mismo defecto (arts. 449-1 a 449-34, e-Revocación), pero su sitio oficial no está en la red permitida de esta sesión: hay que regenerarlo con el extractor corregido.
+
 ## Lo que sigue (después de estas 8 fases)
 
 - **Cotejo humano contra el DOF** de las leyes nuevas: ninguna trae firma; sus artículos son orientación.

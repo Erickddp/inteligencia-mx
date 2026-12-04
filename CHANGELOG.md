@@ -4,7 +4,7 @@ Generado por `scripts/release.py --changelog` al preparar cada versión. Cada en
 
 ## [v0.9.0] - 2026-12-04
 
-Pruebas: 409 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
+Pruebas: 436 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
 
 ### Parámetros nuevos
 
@@ -18,6 +18,10 @@ Pruebas: 409 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - LGSM_ASAMBLEA_ANUAL_MESES
 - LGSM_RESERVA_LEGAL_PCT
 - LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL
+- CFF_REVOCACION_PLAZO_DIAS, LFPCA_DEMANDA_PLAZO_DIAS, LFPCA_SUMARIA_VECES_UMA_ANUAL, LAMP_PLAZO_DIAS
+- LFT_HORAS_EXTRA_DOBLES_SEMANA, LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA, LISR_EXENTO_TIEMPO_EXTRA_PCT, LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA, LFT_PRIMA_DOMINICAL_PCT, EXENTO_PRIMA_DOMINICAL_VECES_UMA
+- CFF_MULTA_OMISION_MIN_PCT, CFF_MULTA_OMISION_MAX_PCT, CFF_MULTA_REDUCCION_45_DIAS_PCT, LFDC_MULTA_AUTOCORRECCION_PCT, LFDC_MULTA_DESPUES_ACTA_PCT
+- IEPS_TASAS_AD_VALOREM
 
 ### Reglas nuevas
 
@@ -26,6 +30,7 @@ Pruebas: 409 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - R-202
 - R-203
 - R-204
+- R-205 (medios de defensa), R-206 (horas extra), R-207 (prima dominical), R-208 (multa por omisión), R-209 (IEPS ad valorem)
 
 ### Biblioteca (plan de 8 fases, docs/PLAN_8_FASES.md)
 
@@ -34,7 +39,9 @@ Pruebas: 409 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - Comercio exterior: LA regenerada con la reforma DOF 23-10-2026, RLA, LCE, RLCE y LIGIE (tarifa por capítulo y `tarifa.csv`).
 - Civil: CCF, CNPCF, CFPC, LFPC.
 - Mercantil y contable: CCOM, LGSM, LGTOC, LGCG; las NIF de presentación apuntan (`obliga`) a los artículos que obligan.
-- De 27 a 44 leyes y de 10,830 a 19,428 artículos, todos sin cotejar con el DOF.
+- Segundo bloque: CPEUM, Ley de Amparo, LFPA, LOTFJA, CPF, CNPP, LCM, LGSC, LIC, LPDUSF, LFEA, LFPDPPP, LSAR, LISSSTE, LFTSE, LFPRH.
+- El extractor ya lee «58-1.» y «69 C Bis.-»: la LFPCA recupera la vía sumaria y el juicio de resolución exclusiva de fondo.
+- De 27 a 60 leyes y de 10,830 a 23,007 artículos, todos sin cotejar con el DOF.
 - Sitio: texto de cada artículo con búsqueda dentro de la ley y filtro por área.
 
 ## [v0.8.0] - 2026-11-24
