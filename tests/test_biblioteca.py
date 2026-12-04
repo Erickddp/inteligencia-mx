@@ -113,3 +113,15 @@ def test_la_tarifa_de_la_ligie_se_lee_y_lo_dudoso_queda_aparte():
     assert len(filas) == t["fracciones_leidas"]
     assert all(len(f["fraccion"]) == 10 for f in filas)
     assert {f["fraccion"]: f["importacion"] for f in filas}["0101.29.99"] == "20"
+
+
+def test_las_nif_apuntan_a_articulos_que_existen():
+    """`obliga` en fuentes/nif/indice.yaml liga la NIF con el artículo que obliga a presentarla: el artículo debe estar en la biblioteca."""
+    import yaml
+    nif = yaml.safe_load((LEYES.parent / "nif" / "indice.yaml").read_text(encoding="utf-8"))["nif"]
+    con = [n for n in nif if n.get("obliga")]
+    assert len(con) >= 5
+    for n in con:
+        for c in n["obliga"]:
+            idx = json.loads((LEYES / c["ley"] / "indice.json").read_text(encoding="utf-8"))
+            assert c["articulo"] in idx, (n["id"], c)

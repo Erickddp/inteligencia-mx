@@ -9,6 +9,8 @@
 #   la A-2 es otra norma desde 2026 (negocio en marcha) y la B-1 y la B-3 tienen versión nueva en el libro 2026.
 # - Las reglas las citan así: citas: [{nif: "C-3"}]. Una NIF nunca fija un número de ley: sirve para justificar el
 #   criterio contable (cómo se reconoce, se valúa o se presenta algo), no para producir cifras fiscales.
+# - `obliga`: los artículos de ley que obligan a lo que la NIF regula (llevar contabilidad, presentar estados financieros,
+#   separar la reserva legal). El texto de esos artículos está en fuentes/leyes/ (plan de 8 fases, fase 5).
 version: 2
 cotejo: "2026-11-13"
 fuente: "CINIF, Normas de Información Financiera (edición vigente); https://www.cinif.org.mx"
@@ -23,15 +25,15 @@ fuentes_cotejo:
   libro_2026: {titulo: "CINIF, Libro NIF 2026 (página del libro: NIF vigentes al 1-ene-2026, novedades B-1 y B-3)", url: "https://www.cinif.org.mx/info_libro2026.php", leido: "2026-11-13"}
 nif:
   # ── Serie A · Marco conceptual ──
-  - {id: "A-1", titulo: "Marco Conceptual de las Normas de Información Financiera", tema: "marco conceptual", uso: "postulados básicos (devengación contable: reconocer cuando ocurre la operación, no cuando se cobra), elementos de los estados financieros, reconocimiento y valuación", vigente_desde: "2023-01-01", sustituye: ["A-1 a A-8 anteriores"], cotejado: true, cotejo: mejoras_2023}
+  - {id: "A-1", titulo: "Marco Conceptual de las Normas de Información Financiera", tema: "marco conceptual", uso: "postulados básicos (devengación contable: reconocer cuando ocurre la operación, no cuando se cobra), elementos de los estados financieros, reconocimiento y valuación", vigente_desde: "2023-01-01", sustituye: ["A-1 a A-8 anteriores"], cotejado: true, cotejo: mejoras_2023, obliga: [{ley: CCOM, articulo: "33"}, {ley: CFF, articulo: "28"}]}
   - {id: "A-2", titulo: "Incertidumbres sobre negocio en marcha", tema: "marco conceptual", uso: "evaluar y revelar si la entidad puede seguir operando", vigente_desde: "2026-01-01", cotejado: true, cotejo: aclaracion_2025}
   # ── Serie B · Normas aplicables a los estados financieros en su conjunto ──
   - {id: "B-1", titulo: "Cambios contables y correcciones de errores", tema: "estados financieros", cotejado: true, cotejo: mejoras_2023, nota: "El libro NIF 2026 anuncia una NIF B-1 nueva, «Bases para la preparación de los estados financieros». POR CONFIRMAR: fecha de entrada en vigor (fuentes secundarias dicen 2028, con aplicación anticipada) y si sustituye a este título."}
-  - {id: "B-2", titulo: "Estado de flujos de efectivo", tema: "estados financieros", uso: "flujo directo e indirecto", cotejado: true, cotejo: mejoras_2019}
-  - {id: "B-3", titulo: "Estado de resultado integral", tema: "estados financieros", uso: "estado de resultados", cotejado: true, cotejo: libro_2026, nota: "El libro NIF 2026 trae una NIF B-3 nueva con el mismo título. POR CONFIRMAR: fecha de entrada en vigor de la versión nueva."}
-  - {id: "B-4", titulo: "Estado de cambios en el capital contable", tema: "estados financieros", cotejado: true, cotejo: mejoras_2026}
+  - {id: "B-2", titulo: "Estado de flujos de efectivo", tema: "estados financieros", uso: "flujo directo e indirecto", cotejado: true, cotejo: mejoras_2019, obliga: [{ley: LGSM, articulo: "172"}]}
+  - {id: "B-3", titulo: "Estado de resultado integral", tema: "estados financieros", uso: "estado de resultados", cotejado: true, cotejo: libro_2026, nota: "El libro NIF 2026 trae una NIF B-3 nueva con el mismo título. POR CONFIRMAR: fecha de entrada en vigor de la versión nueva.", obliga: [{ley: LGSM, articulo: "172"}]}
+  - {id: "B-4", titulo: "Estado de cambios en el capital contable", tema: "estados financieros", cotejado: true, cotejo: mejoras_2026, obliga: [{ley: LGSM, articulo: "172"}]}
   - {id: "B-5", titulo: "Información financiera por segmentos", tema: "estados financieros", cotejado: false}
-  - {id: "B-6", titulo: "Estado de situación financiera", tema: "estados financieros", uso: "balance general", cotejado: true, cotejo: mejoras_2026}
+  - {id: "B-6", titulo: "Estado de situación financiera", tema: "estados financieros", uso: "balance general", cotejado: true, cotejo: mejoras_2026, obliga: [{ley: LGSM, articulo: "172"}, {ley: LGSM, articulo: "272"}]}
   - {id: "B-7", titulo: "Adquisiciones de negocios", tema: "estados financieros", cotejado: true, cotejo: mejoras_2019}
   - {id: "B-8", titulo: "Estados financieros consolidados o combinados", tema: "estados financieros", cotejado: true, cotejo: mejoras_2020}
   - {id: "B-9", titulo: "Información financiera a fechas intermedias", tema: "estados financieros", cotejado: true, cotejo: mejoras_2019}
@@ -54,7 +56,7 @@ nif:
   - {id: "C-8", titulo: "Activos intangibles", tema: "activo", cotejado: true, cotejo: mejoras_2020}
   - {id: "C-9", titulo: "Provisiones, contingencias y compromisos", tema: "pasivo", uso: "provisión de impuestos", cotejado: true, cotejo: aclaracion_2025}
   - {id: "C-10", titulo: "Instrumentos financieros derivados y relaciones de cobertura", tema: "activo y pasivo", cotejado: true, cotejo: mejoras_2026}
-  - {id: "C-11", titulo: "Capital contable", tema: "capital", cotejado: true, cotejo: mejoras_2023}
+  - {id: "C-11", titulo: "Capital contable", tema: "capital", cotejado: true, cotejo: mejoras_2023, obliga: [{ley: LGSM, articulo: "20"}]}
   - {id: "C-12", titulo: "Instrumentos financieros con características de pasivo y de capital", tema: "capital", cotejado: false}
   - {id: "C-13", titulo: "Partes relacionadas", tema: "revelación", cotejado: false}
   - {id: "C-14", titulo: "Transferencia y baja de activos financieros", tema: "activo", cotejado: true, cotejo: mejoras_2019}
