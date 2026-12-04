@@ -4196,3 +4196,49 @@ parametros:
         confirmado_hasta: "2026-12-31"
         estado: por_confirmar
         fuente: "CFF art. 30, tercer párrafo (cinco años desde que se presentaron o debieron presentarse las declaraciones; actos con efectos que se prolongan: desde la última declaración de ese ejercicio). Fecha de inicio del texto actual por confirmar; texto de la Cámara de Diputados, sin cotejar con el DOF"
+
+  # ───────────────────────── Medios de defensa ─────────────────────────
+  CFF_REVOCACION_PLAZO_DIAS:
+    nombre: Días (hábiles, CFF 12) para presentar el recurso de revocación
+    tipo: numero
+    unidad: días hábiles
+    valores:
+      - valor: "30"
+        desde: "2020-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "CFF art. 121, primer párrafo (dentro de los treinta días siguientes a aquél en que haya surtido efectos su notificación). Fecha de inicio del texto actual por confirmar; texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LFPCA_DEMANDA_PLAZO_DIAS:
+    nombre: Días para presentar la demanda de nulidad ante el TFJA (vía ordinaria y sumaria)
+    tipo: numero
+    unidad: días hábiles
+    valores:
+      - valor: "30"
+        desde: "2016-06-14"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFPCA art. 13 fr. I y art. 58-2, penúltimo párrafo (párrafo reformado DOF 13-06-2016); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LFPCA_SUMARIA_VECES_UMA_ANUAL:
+    nombre: Veces la UMA anual hasta las que procede el juicio de nulidad en vía sumaria
+    tipo: numero
+    unidad: veces UMA anual
+    valores:
+      - valor: "30"
+        desde: "2026-06-10"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFPCA art. 58-2, primer párrafo (reformado DOF 09-06-2026; en vigor al día siguiente, Transitorio Primero; 58-2 no está en la lista de plazos del Transitorio Tercero). El texto anterior no está en la biblioteca. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LAMP_PLAZO_DIAS:
+    nombre: Días para presentar la demanda de amparo (regla general)
+    tipo: numero
+    unidad: días hábiles
+    valores:
+      - valor: "15"
+        desde: "2013-04-03"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Ley de Amparo art. 17 (regla general; las excepciones de sus fracciones no se calculan) y art. 18 (cómputo desde el día siguiente a que surta efectos la notificación); texto de la Cámara de Diputados, sin cotejar con el DOF"

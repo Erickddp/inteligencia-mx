@@ -1782,3 +1782,22 @@ reglas:
     casos:
       - {nombre: "Factura del 15-mar-2026 en la anual 2026 (31-mar-2027): fiscal 2032, mercantil 2036", fecha: "2026-06-30", entradas: {fecha_operacion: "2026-03-15", fecha_declaracion: "2027-03-31"}, esperado: {fiscal_hasta: "2032-03-31", mercantil_hasta: "2036-03-15", conservar_hasta: "2036-03-15"}}
       - {nombre: "Límite: operación del 29-feb-2024 (pago mensual del 17-mar) cae al 28-feb diez años después", fecha: "2026-06-30", entradas: {fecha_operacion: "2024-02-29", fecha_declaracion: "2024-03-17"}, esperado: {fiscal_hasta: "2029-03-17", mercantil_hasta: "2034-02-28", conservar_hasta: "2034-02-28"}}
+
+  - id: R-205
+    nombre: "Medios de defensa: plazo del recurso de revocación, del juicio de nulidad (vía sumaria u ordinaria) y del amparo"
+    estado: NUEVA
+    fase: 3
+    parametros: [CFF_REVOCACION_PLAZO_DIAS, LFPCA_DEMANDA_PLAZO_DIAS, LFPCA_SUMARIA_VECES_UMA_ANUAL, LAMP_PLAZO_DIAS, UMA_ANUAL, CFF_DIAS_INHABILES]
+    calculadora: medio_defensa
+    citas: [{ley: CFF, articulo: "121"}, {ley: CFF, articulo: "12"}, {ley: LFPCA, articulo: "13"}, {ley: LFPCA, articulo: "58-2"}, {ley: LAMP, articulo: "17"}, {ley: LAMP, articulo: "18"}]
+    fuente: "CFF arts. 12 y 121; LFPCA arts. 13 y 58-2 (reforma DOF 09-06-2026); Ley de Amparo arts. 17 y 18. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Contra una resolución del SAT hay 30 días hábiles para el recurso de revocación (por buzón tributario) o 30 días para demandar la nulidad ante el Tribunal Federal de Justicia Administrativa; si el importe no pasa de 30 UMA anuales, el juicio va por la vía sumaria. El amparo se pide en 15 días. Todos se cuentan desde el día siguiente a que surte efectos la notificación."
+    correcto_si: "Revocación: 30 días hábiles del CFF 12 (sin vacaciones del SAT) contados desde el día siguiente a `surte_efectos`; nulidad: 30 días y vía sumaria si importe ≤ 30 × UMA anual vigente cuando se emitió la resolución; amparo: 15 días."
+    hallazgo: "Sólo la revocación trae fecha de vencimiento: el TFJA y el Poder Judicial tienen sus propios días inhábiles, que no están cargados. La revocación es optativa antes del juicio de nulidad (CFF 120). La reforma a la LFPCA del 09-06-2026 cambia plazos del Tribunal que entran en vigor 240 días después (Transitorio Tercero, 4-feb-2027): no tocan el plazo de la demanda. Las excepciones del amparo (contra leyes autoaplicativas 30 días, penales, agrarios) no se calculan. `surte_efectos` es la fecha en que SURTE EFECTOS la notificación (CFF 135), no la de recepción."
+    casos:
+      - {nombre: "Revocación: surte efectos el 15-jul-2026, las vacaciones del SAT no corren → 9-sep", fecha: "2026-11-30", entradas: {medio: revocacion, surte_efectos: "2026-07-15"}, esperado: {plazo_dias_habiles: "30", via: "", vence: "2026-09-09", aviso: ""}}
+      - {nombre: "Revocación: surte efectos el 2-mar-2026, salta el 16-mar y jueves y viernes santo → 16-abr", fecha: "2026-11-30", entradas: {medio: revocacion, surte_efectos: "2026-03-02"}, esperado: {plazo_dias_habiles: "30", via: "", vence: "2026-04-16", aviso: ""}}
+      - {nombre: "Nulidad, límite: 1,283,839.20 (30 UMA anuales de 2026) va por la vía sumaria", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "1283839.20"}, esperado: {plazo_dias_habiles: "30", via: sumaria, vence: "", aviso: "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}}
+      - {nombre: "Nulidad: un centavo más va por la vía ordinaria", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "1283839.21"}, esperado: {plazo_dias_habiles: "30", via: ordinaria, vence: "", aviso: "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}}
+      - {nombre: "Amparo: 15 días", fecha: "2026-07-01", entradas: {medio: amparo, surte_efectos: "2026-07-01"}, esperado: {plazo_dias_habiles: "15", via: "", vence: "", aviso: "Días inhábiles de la Ley de Amparo (art. 19) no cargados."}}
+      - {nombre: "Resolución emitida antes de la reforma del 09-06-2026: el tope de la vía sumaria no está cargado, avisa", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "100000.00", fecha_emision: "2026-05-15"}, espera_error: SinValor}

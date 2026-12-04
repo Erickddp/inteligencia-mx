@@ -249,6 +249,12 @@ regla,R-203,CCF,,2395,si
 regla,R-203,CCOM,,362,si
 regla,R-204,CCOM,,38,si
 regla,R-204,CFF,,30,si
+regla,R-205,CFF,,12,si
+regla,R-205,CFF,,121,si
+regla,R-205,LAMP,,17,si
+regla,R-205,LAMP,,18,si
+regla,R-205,LFPCA,,13,si
+regla,R-205,LFPCA,,58-2,si
 regla,R-22,LISR,,113-e,si
 regla,R-22,LISR,,113-j,si
 regla,R-25,LISR,,151,si

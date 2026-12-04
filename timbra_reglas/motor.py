@@ -1335,6 +1335,29 @@ def calc_conservacion_documentos(b, f, fecha_operacion, fecha_declaracion):
     return {"fiscal_hasta": fiscal.isoformat(), "mercantil_hasta": mercantil.isoformat(), "conservar_hasta": max(fiscal, mercantil).isoformat()}
 
 
+# ---------- medios de defensa (después del plan de 8 fases) ----------
+def calc_medio_defensa(b, f, medio, surte_efectos, monto=None, fecha_emision=None):
+    """Plazo para impugnar: recurso de revocación (CFF 121, días hábiles del CFF 12: se calcula el vencimiento), juicio de nulidad
+    (LFPCA 13 y 58-2; vía sumaria si el importe no pasa de 30 UMA anuales a la emisión) y amparo (LAmp 17). En nulidad y amparo
+    cuentan los días hábiles del TFJA y del Poder Judicial, que no están cargados: se da el número de días, no la fecha."""
+    if medio == "revocacion":
+        dias = int(b.valor("CFF_REVOCACION_PLAZO_DIAS", f))
+        r = calc_plazo_dias_habiles(b, f, surte_efectos, dias)
+        return {"plazo_dias_habiles": str(dias), "via": "", "vence": r["vence"], "aviso": r["aviso"]}
+    if medio == "nulidad":
+        dias = int(b.valor("LFPCA_DEMANDA_PLAZO_DIAS", f))
+        via = ""
+        if monto is not None:
+            fe = fecha_emision or f
+            tope = b.valor("LFPCA_SUMARIA_VECES_UMA_ANUAL", fe) * b.valor("UMA_ANUAL", fe)
+            via = "sumaria" if D(monto) <= tope else "ordinaria"
+        return {"plazo_dias_habiles": str(dias), "via": via, "vence": "", "aviso": "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}
+    if medio == "amparo":
+        dias = int(b.valor("LAMP_PLAZO_DIAS", f))
+        return {"plazo_dias_habiles": str(dias), "via": "", "vence": "", "aviso": "Días inhábiles de la Ley de Amparo (art. 19) no cargados."}
+    raise SinValor(f"medio {medio!r}: solo revocacion, nulidad o amparo")
+
+
 CALC = {k[5:]: v for k, v in globals().items() if k.startswith("calc_")}
 
 
