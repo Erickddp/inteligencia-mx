@@ -1,0 +1,638 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "9913cb7386cd40d71bc8f0232757824d21c2247a2ea424896f638898c0f79c67",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "1-a": {
+  "archivo": "articulos/art-0001-a.md",
+  "sha256": "c04c194ab94526bdb6269626e40eb77e7f6dc46862dd434434be0e516e738477",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "fbe3b9d72bcba23905e9227fc07b02df4798cbff207410ff49dd8c61ac546534",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "45b03efd392806515f55589b2fb3a2824fe5a85496ffc8cb51fcdc0e02a68e7d",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "9a0a9fd291c4cd6a190a6daca83c043f470551066eb90d09094dc56fe729a52a",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "cbb8040d185b9acc6462c97c42db337c30c09d697787478e564205dd4898c93d",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "976b262ec6cb8f6bca6c7c526cf7b4af8a26446314c053cb435118a649f3576f",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "6-bis": {
+  "archivo": "articulos/art-0006-bis.md",
+  "sha256": "4a6d934d9960250273a8172e5dd3e6eeac288d0705a0c9c33f6a32bad7d388c6",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "49557c4c71f7c28bf6b9c6f36d1f4a5862896ac2b93df5cb7cf914d94e21bd33",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "7-bis": {
+  "archivo": "articulos/art-0007-bis.md",
+  "sha256": "0f1c46765f156061e8298167bc39bcc6fc10181bc1fe1300e1bc1d43b30f6f6f",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "2b308ec0c5e4602451227e885d4af0b4fe0f208cb1000faa2e1de8550367f2ab",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo II · De la Improcedencia y del Sobreseimiento",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "300d3454485af779ee0716e806b61200b03e5df86257a6c8881436251be02b2e",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo II · De la Improcedencia y del Sobreseimiento",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "b5aceca3e84f92de2ab831e27fdf9849b5e7f4235dff97ad9e9b6bf53ac50d32",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo III · De los Impedimentos y Excusas",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "7fd003127af4157cb5364148a61dda7589ad7a4a49aa8f9910489c49df127203",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo III · De los Impedimentos y Excusas",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "1d724debaeb3ba68ed5d6f0eaa6f4ef5e915193efbaeb9512d0d1512e0d6380d",
+  "ubicacion": "Título I · Del Juicio Contencioso Administrativo Federal / Capítulo III · De los Impedimentos y Excusas",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "b0464ab2b5ab3bb1305cf9a9eeaa2f4d33ef5b1e8848183947f48ec8fc9372a2",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "0e6a7fb60b4436a23a91b8a590bc59cdbf5c95849734a0735a835b845373c5c3",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "1ec12dc2d97cff8ad55e12d55c71d3f7f28f06777fe293f863f67ff1217d731d",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "dd482d5d3dc3c945cd4c968dfb6ef7e48471edc9e346e8cc7903ea1ee5b12767",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "41da2a75731a1a031b5af5da47a22112b86d06f1855e0fc536523b82c9eb448a",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "17-bis": {
+  "archivo": "articulos/art-0017-bis.md",
+  "sha256": "8f791393ffe1218b8c94a0de05cc6bd5d44f369e0b10a3cd8b628438d177f05d",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "7d383e786d470998c88562133ce4dd7c4cf3024b64e5bce0a9be892e855e726c",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo I · De la Demanda",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "231b79ffe8907354e9182e208462435224ccc5380c78b400b6d65a244cc8e0f0",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo II · De la Contestación",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "7e17dedc3d7458a9a0a21946356698be0fedbca93ae0eaa6fc23ea7380c8fa5a",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo II · De la Contestación",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "6b97928dd7a4725cb4010dd64a0789993e2754c651dc8a10c27cf6763b22ac9e",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo II · De la Contestación",
+  "derogado": false
+ },
+ "21-bis": {
+  "archivo": "articulos/art-0021-bis.md",
+  "sha256": "1fca2efbaa1d9cbbe9c1fda7e6cc0385062e78345a8d8324f5a03714e0b67378",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo II · De la Contestación",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "cd052fa2c0f56c7a8ffd9c40bafc963e1dc407d3e304406534be6c3352a02433",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo II · De la Contestación",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "8d3f7ee8483a4b354de4d18f6ec73a3473651ad5d01bb9cf460926450f5c268f",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo II · De la Contestación",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "def07f544f2cf93d835ec68eb1b69a6e2e2d37f8011e16739cb0d16f89f530d5",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": false
+ },
+ "24-bis": {
+  "archivo": "articulos/art-0024-bis.md",
+  "sha256": "b9c1603eff5dddc098112ca04165061bc973c1c4b2dcdb16f46b26aba9b22317",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "d88aa00cc99d5384d104fd4f0773610f9b5858a53a9cf69c51ae22f89cb58c0e",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "23e22d6413beae2d9b4bcba260ed44df033045f98ed695af026c7010d1d0fae5",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "01e066715c7f929d0fa571ab2e08b6e266b76660333605fe1267ecd77d3c8c77",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "07d6ee81df7c9ad99a9b8e8324cc11c711d20d51b769b2df0ec10c531a40bc52",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": true
+ },
+ "28-bis": {
+  "archivo": "articulos/art-0028-bis.md",
+  "sha256": "11f44a742d54d9eeed8a23634d9ac0677ecfa8c3b3d73cb0f2410e6777e78a7b",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo III · De las Medidas Cautelares",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "9ed8a1565d1abc773ad09febd73ff4c26522616a6fe664bc5bf5d9fb461c9ecd",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "c45f0b08a0e76210b7b0f2ab38200d7e950ba86cd7c8d874954bb0c7b651afa1",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "918245eee9393f926d2aaa13afc491491ace3dc9c7275424988db2a9d09fb919",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "b88e80d76d664f3707f8bf3263972ab12c7a98adc992439eb96c003b531d487d",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "26ba39f53cc3e6a1db31c6ec66fca1eb08e56f7dcb822961d244c37a9519058c",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "7004eecafdc37ba6eba818a8dd61ab507f43d7ef10be609176c209b70fb76e14",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "54a6f46683efffad4bc2371e242039c7f7bce84f79ab26ccef40159dbcef436e",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "1e542a7211264f775920f1c7c8f0a760c320695a6a15de0d3b79485821e198dc",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "40674a0d1e8ec55b8e8e93b893ae40cddfc56fede1f6b5f0799fb35085209577",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "c8e3089853c1800dd15267b9149bfd9b61c9668c610001e467f0085f350e53f5",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "5159a7593afa4987de2249ce013898151bed01278ba8bf068be2a919626266d3",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IV · De los Incidentes",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "f17466d2eb70de3c98bd8fa2c672fca072841d28c4c0595df5dd09e20b4249c0",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "40a15f7525efd6cf926a9614b54e85e7c4f98ded92b2e473c2580019635346d8",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "fa31fa1591e04c5bf6937ff5ade54d248dadabed0dafa50d43e44a0b64872ddd",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "7e01ffb0a96503f686380d325c271e4c28a35ad8a94941e746bb6cd3f78889de",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "f853706d908952887e7f8d44976b1cb0a4b72ec48266c51dce6c40089254f507",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "df4be4cfcb00d242d8095f216ebb0d333939150471044e26843240361c68d2d0",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "0f1f7736d7a0d661354144a3694a51e3f48d6041a9e8b6ac2dcc8e03ae43e8ee",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo V · De las Pruebas",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "5d33d0fbb93480943033796bdaa5a776e2f1b8b5dd88006aefa8ea129aa8ac15",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VI · Del Cierre de la Instrucción",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "5886cff01096b60321879d06aa63abc143b502d20443e63f112a76783628f388",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VII · Facultad de Atracción",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "944907e09441602fdae08c8a2b89d522d3b8db4af47ebd80649c2901d755b7e2",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "e050de06bacae751397c70ed60b1211772a4a2e9efc167b4d5cc67e9278a017f",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "50-a": {
+  "archivo": "articulos/art-0050-a.md",
+  "sha256": "bb10283a8eeee4a26c22e80e27e6faa6b3a0befdc5308d46efdfa4f5b37f4976",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "55bf2c3d0ca3784d1f8ebb0831a2a01b1e8c123c55ff4bb295b6f7ef84c5e787",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "334588cca33f1d4a358882a384ab662061835b48821e4cdfb0ada5af74737402",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": true
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "73eae545e06d686763f9a11a245653767dbc4bb9218c09a8c5777f8b7a23e14c",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "ab649f9b8b769a2d0df01329d696381a98e1f2adc0f24141a86eb554092ed523",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "36654109e723e49c0b176dc46bc14d42959fd800e961309c6b9325e73eddf312",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "0c7bceb955a8c97062f77f4d688326799185a7cba2be55faed101b356eb0ea49",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo VIII · De la Sentencia",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "72885ee4919c8addaf026bb8cc4dba121986e0b1c72213491b19f3106e7d1bc0",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IX · Del Cumplimiento de la Sentencia y de la Suspensión",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "a28c1d268b5edc440a92109794ad519000592a3cd0da379f02d01a776a112e97",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo IX · Del Cumplimiento de la Sentencia y de la Suspensión",
+  "derogado": false
+ },
+ "58-a": {
+  "archivo": "articulos/art-0058-a.md",
+  "sha256": "2daf2e7f237b05e931ffff07a24393da809f102b1cfc63e7a5dda1e445a07de6",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-b": {
+  "archivo": "articulos/art-0058-b.md",
+  "sha256": "7b103475e9b3904968a08c3e965ba2c824d323ebd847402f564058859c1bcefe",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-c": {
+  "archivo": "articulos/art-0058-c.md",
+  "sha256": "b95972ffc0ab66193417d5e72d629390119d4572857ea0f3293d1965d6c9817a",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-d": {
+  "archivo": "articulos/art-0058-d.md",
+  "sha256": "6fdc2c1f691485a5d3173bd9ac7934b59ba94a384027bfdc0cb0e1bb516d9e73",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-e": {
+  "archivo": "articulos/art-0058-e.md",
+  "sha256": "a4ce426df3ea44e6aa10c544506e2466edcc7deb006596ca75aa68a36dddd4a0",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-f": {
+  "archivo": "articulos/art-0058-f.md",
+  "sha256": "986c937f32cccd0499ab66bb257ddd35fdfd2ccf3c68408de651d2f6513fb280",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-g": {
+  "archivo": "articulos/art-0058-g.md",
+  "sha256": "fb2da82a60245c5e004f75236da546fb0f486204b8efbfcb256f5f16b054f198",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-h": {
+  "archivo": "articulos/art-0058-h.md",
+  "sha256": "0a442d848271d99798f2e0dfca632c012179ac3b00c1296a0cbde9550b57beba",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-i": {
+  "archivo": "articulos/art-0058-i.md",
+  "sha256": "5d1d25b31b1d233bb22a65684bab0ca55222519eed823760489e5e0df20eaa03",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-j": {
+  "archivo": "articulos/art-0058-j.md",
+  "sha256": "19badb46ca34bc5714566ca9d897c257105e8acdb5a67e606c6f9025189f3249",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-k": {
+  "archivo": "articulos/art-0058-k.md",
+  "sha256": "a4230ffd6293cee39b861dbb9f870beca4fc7e420eb162b03f723ff59463e62d",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-l": {
+  "archivo": "articulos/art-0058-l.md",
+  "sha256": "ffc9aa7d6ac987d3d7bcdf26aa469e43d4b8b8f018c280873c9de58e5c7aa3fe",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-m": {
+  "archivo": "articulos/art-0058-m.md",
+  "sha256": "a6a4e30a21872e50bb5c43682ea20a6efa27d76d71171e6337f836d3c479370f",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-n": {
+  "archivo": "articulos/art-0058-n.md",
+  "sha256": "8f6d16d25a52b0674b0bd8d61d462987732cf541b19aadcae6a285c2e36ac938",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-o": {
+  "archivo": "articulos/art-0058-o.md",
+  "sha256": "bb0e3e7b83200c6ea132a2e22c0cf928b09d100609bf93d34b408bf40dbc1a00",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-p": {
+  "archivo": "articulos/art-0058-p.md",
+  "sha256": "05c8cf35ca5d33de3a285063b251fd2adb7fc3bbb806d16c8c58ae38b539b140",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-q": {
+  "archivo": "articulos/art-0058-q.md",
+  "sha256": "c7458c6fc56a6955aa58018bb038a4dced6043432bcc98aa506a0e67a28ca853",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-r": {
+  "archivo": "articulos/art-0058-r.md",
+  "sha256": "1dd7a081a92591f4ecfcba4e40484476c30e5cebd971ce330ceb9ab622986674",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-s": {
+  "archivo": "articulos/art-0058-s.md",
+  "sha256": "c415fb23050190934e0d6844280639a553b0caaa931a392dababc78c878c8f8c",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "71f7a877cee7aa3bb0d88e3242a9634df227fe04d488a2be62be9478a3f008b0",
+  "ubicacion": "Título III · De los Recursos / Capítulo I · De la Reclamación",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "4007268178fc6a65249c3e8da9e9e35fbe702588dd78823ce42fc80512cdfbfa",
+  "ubicacion": "Título III · De los Recursos / Capítulo I · De la Reclamación",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "bc36633e960af332cb57edde2a592876691cb10c59c87bb0930f1d53e3576bca",
+  "ubicacion": "Título III · De los Recursos / Capítulo I · De la Reclamación",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "72aa3f30d56c7f6f9fbbcec194a25a8f59447a40f42f10b398026131df51014c",
+  "ubicacion": "Título III · De los Recursos / Capítulo I · De la Reclamación",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "60259509b188b3b94aa45c626484871f3cb4e931a3de371f19034ea8564a31b0",
+  "ubicacion": "Título III · De los Recursos / Capítulo II · De la Revisión",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "44e0e2aaf0074d44d4e180e4c8579238dac9a3e5b0086e2299c2aeaf918bbc19",
+  "ubicacion": "Título III · De los Recursos / Capítulo II · De la Revisión",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "3954daf9552756ed722a3d6263acd613baa9b39b358bdd5db6efd24580774c88",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "5e8d1523b760a719b38206aed4923410bdf28ad71ee841f47d6e77cfd4437ef1",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "ff9dda55a85f5dd9c61ff849a76b9719b2410b643dcde4ec6ccbdab4fb099af0",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "8f5dfe090bc0f4f1f8f8e1b05cfb0218947b4d343bf87e6aa33e12ed523d6414",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "52ace7dcabe8d22d08f5946e0ee8757a691d7eb0b7a12025137dd8dcefc7c039",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": true
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "b4e3a48c01405f3e67970c804542876542c5e64d4c59364dc0a34b703e759a5d",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "60f67c22fa2af0bb8749abe90f4dd02a0f583598d86862642887f38af9473230",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "fe7144dc3c49c55337db19b42252aea1ba69aef3771dc8553110fd52826911b5",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo I · De las Notificaciones",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "0a603616fd86c03f191d32847a147cfc0c9087da089be2b3e37146a0e9a9ebe8",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo II · De los Exhortos",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "87cde650b0eee417f27375ed1dfa578c9904783c3dfd034aea0fb3cd772a8e57",
+  "ubicacion": "Título IV · Disposiciones Finales / Capítulo III · Del Cómputo de los Términos",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "806e1d72403e9bd971e29a63700dca277cf939be428c89cae535b1e4e630ee1c",
+  "ubicacion": "Título V · De la Jurisprudencia / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "0b9374149a07deeff4fd839854a56be8a3e0f9fee1cee6bc7f02b2a2765de24a",
+  "ubicacion": "Título V · De la Jurisprudencia / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "b5fab4e718f961bc7cce145b4d37235222f56aef5ecc4a9147aeb12e53e30771",
+  "ubicacion": "Título V · De la Jurisprudencia / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "e0cd15a8fc643e82943bc6a6834bbdf928e984fa15774c521981ff9db6d04842",
+  "ubicacion": "Título V · De la Jurisprudencia / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "d2c9ba832dd847e478916234ece0931a1760081bad584de76056d6c2be9d21e0",
+  "ubicacion": "Título V · De la Jurisprudencia / Capítulo ÚNICO",
+  "derogado": false
+ }
+}

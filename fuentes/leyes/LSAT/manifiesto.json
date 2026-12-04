@@ -1,0 +1,19 @@
+{
+ "clave": "LSAT",
+ "nombre": "Ley del Servicio de Administración Tributaria",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/93_041218.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2018-12-04",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "ba54c4384528c6b47fbb3f641cb57dd089a9f1770306b45776ad1711eaca21d5",
+ "sha256_texto": "db9b418d10ff2cd6ee1495d58402a09f98d18fe59bd9c8714a713d964282934f",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 41,
+ "derogados": 0,
+ "materia": "fiscal"
+}

@@ -1,0 +1,248 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "4d16955165ea8c7ea8bc636c1c862539d73c064810c8db0aee7d5dac337c96e0",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo I · De la Naturaleza y Objeto",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "2ee1bf557666951b3d09b3ddf61c1fb6daa2c5d30cdbc812af0cc18dae0b3eb4",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo I · De la Naturaleza y Objeto",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "357b0be8bd190d95a245c1c2cd2caf60cfa48a52a13c6bf7524a49a7ba7559bf",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo I · De la Naturaleza y Objeto",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "c766f648b87869509c38f659ee31e2fc23b6d8b87c28ebc12ec01ffc7680f23e",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo I · De la Naturaleza y Objeto",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "d581bc516da7b0859b40e1f215db1cd5b8c9a911165fe3aff91502a884193913",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo I · De la Naturaleza y Objeto",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "b30b7128ecd5c5fcdefcafdf81cc89bec8c57c584454b92cf80604f1fca254a1",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo I · De la Naturaleza y Objeto",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "49d602f4d753ca8daa4e303d99d8339415979bda1ed20e721d4c6a6318562177",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo II · De las Atribuciones",
+  "derogado": false
+ },
+ "7-a": {
+  "archivo": "articulos/art-0007-a.md",
+  "sha256": "f27d0762c79533e163272e9f8b77d1bf30ed7df137172b4c282c46bc03c36f95",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo II · De las Atribuciones",
+  "derogado": false
+ },
+ "7-b": {
+  "archivo": "articulos/art-0007-b.md",
+  "sha256": "22fcdeb09fcb0cdce87fd5499de1271a26b60d20787c565668498eb456e7cc83",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo II · De las Atribuciones",
+  "derogado": false
+ },
+ "7-c": {
+  "archivo": "articulos/art-0007-c.md",
+  "sha256": "d2b0e72c79b048760dc2bc3ccd0a10658f71087234c673886fdc6b8ac07cf2d6",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo II · De las Atribuciones",
+  "derogado": false
+ },
+ "7-d": {
+  "archivo": "articulos/art-0007-d.md",
+  "sha256": "62f7aa007288dea0906654b44cd520640d35b032a165421294b8160d1e52210f",
+  "ubicacion": "Título Primero · De la Naturaleza, Objeto y Atribuciones / Capítulo II · De las Atribuciones",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "62aa6f36fa2d9c536023a66f11fb14d4446fa3ec0f3af69864664562e54241d9",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo I · De los Organos",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "9f454fd2286b073c1ad092971fb68b4016fc79057c1161c53e3f2fc5f0a69bd4",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo II · De la Junta de Gobierno",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "189b153d15e67da15fa5b428d4271e3180071cb18d00bf90bb9b7cf37349e436",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo II · De la Junta de Gobierno",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "a0efef010e30ce2e939592f5cf96fd11f28144cee3dc5e1f6610f5aa910ea972",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo II · De la Junta de Gobierno",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "b005adb274b99f6b790864b657bcb1be776a79a2232d7a4ecca7bb78e4260fa6",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo II · De la Junta de Gobierno",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "a200c91a34179b44b759489cab2d24bf7ae7521b5b8ce5998b1a5d1972120911",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo III · De la Presidencia",
+  "derogado": false
+ },
+ "13-a": {
+  "archivo": "articulos/art-0013-a.md",
+  "sha256": "2d8038b265d6c4e6e29889d489d0e94d721b4c904ebe6700d2bb3352adbc54fd",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo III · De la Presidencia",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "a180bac2410ba0e5734cc5b8f7a4455dc8210f50c11fec5ad708626639bfad08",
+  "ubicacion": "Título Segundo · De la Organización / Capítulo III · De la Presidencia",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "03ae8e64f8b2cf35bc501c1285c5f0a75319c51493ee3468078775cf68438299",
+  "ubicacion": "Título Tercero · Del Servicio Fiscal de Carrera / Capítulo Unico",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "503a8b1760c5aa0ac3e8290f9bd71ca452d603977fcb541bae0305f09f9d2984",
+  "ubicacion": "Título Tercero · Del Servicio Fiscal de Carrera / Capítulo Unico",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "fd8853abe05d6facbf08a8eddb9c7639317582e3ddc2a650fd542100a4dec49a",
+  "ubicacion": "Título Tercero · Del Servicio Fiscal de Carrera / Capítulo Unico",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "4b9bf6c9cfa86da1bf01bc51b67b41965447b57eff4389ffb15dc6837e752de6",
+  "ubicacion": "Título Tercero · Del Servicio Fiscal de Carrera / Capítulo Unico",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "b3342abde372d87c10fbe4650a11b659e5021b55c48a46aa1bdea0a1e7265d83",
+  "ubicacion": "Título Cuarto · De las Disposiciones Generales / Capítulo Unico",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "d52732fbfb772b97ca4f7b7d0f8f9808684dd4203e04834ab01af55324844f54",
+  "ubicacion": "Título Cuarto · De las Disposiciones Generales / Capítulo Unico",
+  "derogado": false
+ },
+ "20-a": {
+  "archivo": "articulos/art-0020-a.md",
+  "sha256": "88c8fd841366cd971d31f0f21be3288977705f16b5c6df6e3b9e864b54f02b16",
+  "ubicacion": "Título Cuarto · De las Disposiciones Generales / Capítulo Unico",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "a95fc1c6563676076d6d1293426a753e008594ef1fdd6e9d1efd875dd57a4b92",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "4ee2bb2d8b709cb46e8b8d3ae051931be6205f1dd213c88491392e6d11106fd1",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "874720ee285035cc74cf6ec2d0d27d10a33a1a30845d0d3510a7794cd7a2bd24",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "c2397270f59abd4efb722dc1dec8ca52b10748fa6ed1aa52324ab8c84fff4e76",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "46cb4e541cdb588d347c5af94c76a3958fc4e94559c111cfc973d3de26e3f823",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "45b2f68c44a3b1c68a0b8ac3ddb3eba57df7300018fa65e044d3735b8bfd211d",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "d0e2a165a37c2408261fa164a4f3cc21b4f4f771232716860b80685d6fb85bb5",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo I · \"De la Información y la Transparencia\" Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "f6264b964e87ab7a9931a4402e741f13cdeec38c1e26b0047451e0dae0edc792",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo II · De la Evaluación de la Eficiencia Recaudatoria y de Fiscalización Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "8c37dcc92465e9b0c27a405e9822e477830f58838075f4a2cd3aff6659a051db",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo II · De la Evaluación de la Eficiencia Recaudatoria y de Fiscalización Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "94d58bbe3db905dcbb06f09b12e9183b2510f3cf8e6027b2cd2dca9eaf0be972",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo II · De la Evaluación de la Eficiencia Recaudatoria y de Fiscalización Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "46cb290ed27fa30a7ea28ca1ff8b7fab4690a2a24c88baa06ff63737fbb49014",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo II · De la Evaluación de la Eficiencia Recaudatoria y de Fiscalización Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "e1d83960f2bce759f0a05186fab081d59add00fd0af5c0146e6583958c5440a4",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo II · De la Evaluación de la Eficiencia Recaudatoria y de Fiscalización Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "969f827d95d94afa615758a7db874007070442d8b05c00ca50247fdf69b875a3",
+  "ubicacion": "Título Quinto · \"De la Información, la Transparencia y la Evaluación de la Eficiencia Recaudatoria y de Fiscalización\" Título adicionado DOF 12-06-2003 / Capítulo II · De la Evaluación de la Eficiencia Recaudatoria y de Fiscalización Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "87c1a8f479b7d3fa02bb3e8d5d9421b02ad27e69528c9dbe9691b36d579ddaa6",
+  "ubicacion": "Título Sexto · De la Responsabilidad del Servicio de Administración Tributaria Título adicionado DOF 12-06-2003 / Capítulo Único · Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "eb65eb76eb3c5bea0a7435dbdf21a9bf10782e17849a6b11f46a02e13f7b8bde",
+  "ubicacion": "Título Sexto · De la Responsabilidad del Servicio de Administración Tributaria Título adicionado DOF 12-06-2003 / Capítulo Único · Capítulo adicionado DOF 12-06-2003",
+  "derogado": false
+ }
+}
