@@ -1,0 +1,656 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "fd693bdb03786de58ca6b5af73f73074e19f22a237819f65191e5913496e2908",
+  "ubicacion": "Titulo I · DISPOSICIONES GENERALES / Capitulo UNICO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "1e2ad79fb3697075c274709181da2b2198c07c3ef5a8247f9732db741f8b8805",
+  "ubicacion": "Titulo I · DISPOSICIONES GENERALES / Capitulo UNICO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "83a6b91ee4d2619be35810d2672d03e94168908d6134f0e5b25e65413a2633b1",
+  "ubicacion": "Titulo I · DISPOSICIONES GENERALES / Capitulo UNICO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "7ce2c454f1b71f84d56179af98086c4288b5ae04768c6e7e25eeaf4034a455b2",
+  "ubicacion": "Titulo SEGUNDO · Facultades del Ejecutivo Federal, de la Secretaría de Economía y de las Comisiones Auxiliares Denominación del Título reformada DOF 24-01-2006 / Capitulo I · Facultades del Ejecutivo Federal",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "b8e9f5ea61256a4466c85e49b7dfa778335e5f730a2a9816deed33196e5686f7",
+  "ubicacion": "Titulo SEGUNDO · Facultades del Ejecutivo Federal, de la Secretaría de Economía y de las Comisiones Auxiliares Denominación del Título reformada DOF 24-01-2006 / Capitulo II · Facultades de la Secretaría de Economía Denominación del Capítulo reformada DOF 24-01-2006",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "f02db5370c3a71c884c793403f718bf2066ac8c946d04b0622c0757336796fbc",
+  "ubicacion": "Titulo SEGUNDO · Facultades del Ejecutivo Federal, de la Secretaría de Economía y de las Comisiones Auxiliares Denominación del Título reformada DOF 24-01-2006 / Capitulo III · Comisiones auxiliares",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "4cdd7ee1d48428971fb2909f036a89fb32ea553a72b2d2e77079a65820563914",
+  "ubicacion": "Titulo SEGUNDO · Facultades del Ejecutivo Federal, de la Secretaría de Economía y de las Comisiones Auxiliares Denominación del Título reformada DOF 24-01-2006 / Capitulo III · Comisiones auxiliares",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "e94028d2762eafa3fe368cd1f43bd3d56ce265b94ea98c857b1594884ef9d8a0",
+  "ubicacion": "Titulo SEGUNDO · Facultades del Ejecutivo Federal, de la Secretaría de Economía y de las Comisiones Auxiliares Denominación del Título reformada DOF 24-01-2006 / Capitulo III · Comisiones auxiliares",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "103e16a93808c2acd64aa90ed1d63069230c8c0e8aa1be02cf72b51f93753ac4",
+  "ubicacion": "Titulo III · ORIGEN DE LAS MERCANCIAS / Capitulo UNICO",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "4863f6b9d859aff646436d32e460fd7f64729e54c0a9dae70e7ecb84a36cec92",
+  "ubicacion": "Titulo III · ORIGEN DE LAS MERCANCIAS / Capitulo UNICO",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "79ef16333671ad2776dc27e28b2a074a2e534257afff144f5a5cb52619107844",
+  "ubicacion": "Titulo III · ORIGEN DE LAS MERCANCIAS / Capitulo UNICO",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "8db321ca6639e9fafa05f73a02a0c6cd8e6ebd70958d391397e52397faaeab1a",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo I · Aranceles",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "91258a2d5fd6d4037e722f82704647fe852e94caa7a9087878f295311c567be0",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo I · Aranceles",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "69639948a070b595af7bd4f8b07b0d7d0a412484fee7d19238e6a74a3c562e68",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo I · Aranceles",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "b399a38504a8329a39af531c2a7203ece0a1c21684038a8cacf5488e55c9326e",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "77dfdd6b7412e318646f8aa7682fbbe14c648c6bb48d7a42fbbb369ac8a06cd9",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "79a30939a80eba195ec5650fee33ad358e5ccbc8db84a5fa5c3986f9395dbdf6",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "17-a": {
+  "archivo": "articulos/art-0017-a.md",
+  "sha256": "33f1a74e0262f912e2cea901eb86250ab892c46d11d483fad21bf0e744822e67",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "8fc7fa847bb6a1e5740bf98378449629d7b5ca31803ae8029b626567c717ffb9",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "0d6edef02c9bdde3684437db195419855ceb665a5fc22a0b024a532359f630aa",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "a87f12d23413cfde9d4199a2627ae309dbdb438c92a1dc1a3042b38dd4d03b18",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "20-a": {
+  "archivo": "articulos/art-0020-a.md",
+  "sha256": "e9d9d0222239c8d9421237e5016f6d8b7fdc8e91b308aeb3fdc5a9b0f225393d",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "57ee4a9051f0e644c2b9150bb9785b99b6b6562d5b8830ec6f7eaf8fd2ea9462",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "08414b51b93f77724c236aa669a66e3c32b0fc3e1509a1c4c5575e803af7507d",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "edc1e96b913a84fadd13769a14bfcdade314c676c22a50b8afcea4a9a31ae6b1",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "6b71440730120182b646caa89a827148c2d58202673af049f9510e88f5a9d4f8",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "df2bf4d37d5d525b5245c2d62cc429a52ef73334c439ebd2c2070973119e44fb",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "e0dbabca6470a2cdac41d6809679ef4dc474ba86f3e813ff4b8482a2aed8f1fa",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "0ce49e6abc2a01771ca1916198b81dac890819041d6558eae6d24501dd6f5b65",
+  "ubicacion": "Titulo IV · ARANCELES Y MEDIDAS DE REGULACION Y RESTRICCION NO ARANCELARIAS DEL COMERCIO EXTERIOR / Capitulo II · Medidas de regulación y restricción no arancelarias",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "437d023aefb9d2ebb8a46f2cd5359493447c6e73f166ee895be45386b6030ed4",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "85787333ba97124b706019679f0739f9937343766524ea4d5190ec6210307cdb",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "a439a9b5085c37fd8e9b5b9bbb344de87be88309d72b0765f0a96d1d039599d6",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "4fb895dd0b032a99c1ebfdc4138f8b2e46a9815b338ce7c70ca5b6729ad2265a",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "9c10cad4e0f3ec92ca383938ec923c8252ad1bff2e3077824bd9a453fc633187",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "d02ea9c84c10c66d593b67c2752e5290c4465cbdbcb3727dec6eacc5be22d5a4",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "f5936d7e11aeff691f150af3f96116adb44e3c9b57e974aa8faaa07b5c84bcec",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "8ec22d910498b4a242d3683ef48c68755c93ba3032bacce83dd262c4a9efd13b",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "008071347b1ab846d27902c3e84c157c69ed74a8050ce271aa4ac217eb788f55",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Discriminación de precios",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "f25056c05967ddd9109eb1fd1c74716e43cf5e1ec621f91713c2ba1ca8c19fc3",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo III · Subvenciones",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "2a883fb264a8e3df1df0df5f2a05dc27b844f2d322d3f47ab2479d8e3895a937",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo III · Subvenciones",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "c84f1c5ea95d6af96d62bd6482e6423bba90da078986b8b12e44cbbc89958be7",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · DAÑO A UNA RAMA DE PRODUCCION NACIONAL Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "5296543acb083436c587f0fc17e4ad3507b802fffd914ab4133cd762f1aa1342",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · DAÑO A UNA RAMA DE PRODUCCION NACIONAL Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "754fe7e89e6652d23efb3185154dfe112011f68ca16f980202e9109316ebe474",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · DAÑO A UNA RAMA DE PRODUCCION NACIONAL Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "d404af1389851395ad9b982e1d79a61881378279d7990a85ac7d820ded153291",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · DAÑO A UNA RAMA DE PRODUCCION NACIONAL Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "c1abc429b652985c350049e8d37d72f878bf364016ad07244ead7c7e7a3a8725",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · DAÑO A UNA RAMA DE PRODUCCION NACIONAL Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "14d68ed829a2048bb915e8818200832a9010cdf56543f5ee7685030cbd8f0d7a",
+  "ubicacion": "Titulo V · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · DAÑO A UNA RAMA DE PRODUCCION NACIONAL Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "4774c7d8910521f77984a435f8d74c2d6ee5ffc692b195c99b4757194108be4f",
+  "ubicacion": "Titulo VI · MEDIDAS DE SALVAGUARDA / Capitulo UNICO",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "a57ef7c513168ee1d3eaf77209d64481c10c44d3de2a4ab376c548a404d2be28",
+  "ubicacion": "Titulo VI · MEDIDAS DE SALVAGUARDA / Capitulo UNICO",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "a3666c3bdfe06eeeb856e94ff1e673458af53f8f4495fefc849e0d328840da38",
+  "ubicacion": "Titulo VI · MEDIDAS DE SALVAGUARDA / Capitulo UNICO",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "04c1b91dece7778ecbe20bbfef2ceab5ef28dfe813038e0f69a00a5677a0c0d7",
+  "ubicacion": "Titulo VI · MEDIDAS DE SALVAGUARDA / Capitulo UNICO",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "50cb4a4eac9bb6261ada0b72bdf16b6feb40a9ec82fda9435db52c0e4e7b2c74",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "4155a7c98eb42c5faa9b9cc50a15408781de7f7275e6e7a40644513ee79a56c7",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "7891bd287e9531d669d25fa069370c927c4b61b828146ab9e70af685db893bd8",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "bb4742894a519cae49f55cb62bcdf82d4fc83f17212d26ad8b95d75591440580",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "e89a2cc3087168db24fb855e4feaf4bf045d9c9809139ba74998718931a12b11",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "757e5a198235d8e4e1a9a3e61e180f78814068c9f639e3f93eb908ec3f3e8da6",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "8412c461031195bb7ca28d8d9eeb4161926bc32f1eb01e520b568bec01a96e01",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "4e24ce4ea2573854fff3515c184fb381d1920d18895961afe50361d5a8ac681d",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo I · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS Denominación del Capítulo reformada DOF 13-03-2003",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "cdd07cd9dc2aa30846448d6bcdae3b175ee141bffe0d107740f899691a362334",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "6dce82c3e36b1394a347ad295b2efffa0e92dc15a9561e8d9a4b804f37ecaf2a",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "009581bd256687c061b4d7a6b520cad4730373fa2d3c1b8ba485d1e3e36e9e7f",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "92d30f96d7fa0a4a3f82df85a5c735ac68f8089ea1a02fc23a9adc380171311e",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "56a86a066238388e607e3d19dcd415fbaeaa4c6b1c61143b93abd9740da605b7",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "9e2290b3cde063ad8a20a6c79ca0b76d127df49618cefa095a1055be8746243c",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "c1a25df0e5f22789a6fcea3844112fda85828d2e948b7662cbc972a15d9819d6",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "a932adf5d4ad4a0f77edd2d55a734d7b18902b2815bde39c597a8a3531166209",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "330a4ee61d15ffd90cdc4a59d776d6f98985a127587cda85012115f4009823dd",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "65-a": {
+  "archivo": "articulos/art-0065-a.md",
+  "sha256": "88198efd112c96f8f4c3219ffd2a55d878e839367a884b13667c633faece3abb",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "08c029f368d8e02d53db1fc53c1fb1b1dd97c9aa55c2e64f094d7d15d1eb6961",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "d880422da4e2ec27b581780b206f8f98b308844c0a2834c19271ef0af46c9734",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "b2d88bed3dd7517ceea0f35a0c7f318ea2f0d537d1b3187998d5acaab3cc3259",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "7737240e2a8941d6e6a18350b9441938c63ae610c1808d996aeb3d6e70e06375",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "a0d99adf2491fd538e4217b50889dc7797de6f823f5b16e9f7f9e9df7d454bb2",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "70-a": {
+  "archivo": "articulos/art-0070-a.md",
+  "sha256": "5129366bea5eb331a1f7ceb926d7bac5a092ecc26e35f6ef0d6d5264353fd57e",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "70-b": {
+  "archivo": "articulos/art-0070-b.md",
+  "sha256": "7d70aad8fa0e1215ed3bda61977091ae0574f7c807a5f1f6d8da0ae3c5610a5e",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "b9982657200aed9465dc351af656f9a2518199cd56c28ab4ddfbde464346dad4",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "44b484ee92277b79441a193ea001cd87cc45869246cc01568e22e2eb18635041",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "6aa18155b2978358415036335d1bcb8ac672cecc9a63222094f1e4300b3c2f78",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "78b01dd336ff15baf259290434a6b9781dc072e7ebe7e4970ebd9ed651066efc",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo II · Procedimiento en materia de prácticas desleales de comercio internacional",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "145ec5be8f6387e9ad66cc7ab163d6474bab5646c7997dce3a7dfe221a05a47a",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo III · Procedimiento en materia de medidas de salvaguarda Fe de erratas a la denominación del Capítulo DOF 25-08-1993",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "9919cd63e8642b6a1a021422eb0a2b7bcc2a36eb02f5eb2bc9fa83fccf9da115",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo III · Procedimiento en materia de medidas de salvaguarda Fe de erratas a la denominación del Capítulo DOF 25-08-1993",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "644fce81b33931a6101960ba024faee2bc7c0827f50eaf9dcc2e2324534ec0ec",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo III · Procedimiento en materia de medidas de salvaguarda Fe de erratas a la denominación del Capítulo DOF 25-08-1993",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "8f013cd7e853569d425e919ede6d0fa33177f65d8adfbd2c4ebf16fe80f6db26",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo III · Procedimiento en materia de medidas de salvaguarda Fe de erratas a la denominación del Capítulo DOF 25-08-1993",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "18c585bc3b397f97229c1ff4c4c29512f9a33682f0c253e6757f62723842a20a",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo III · Procedimiento en materia de medidas de salvaguarda Fe de erratas a la denominación del Capítulo DOF 25-08-1993",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "498cdd2013f322a8b3be3b2951fca745edc19991f2fd7ea055047a7838849af6",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "af7869be6351a2072edd124dfa9d7d6f7913d87400b61e18232f4be6af13360f",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "b3a907b7853344bcca0f79ce373e76e510367154cabf791f95760a9083207ecd",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "3e212da5153770a09bbc63c589440c52218e7b78f30e4361f248745bb4b18480",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "76091eedfa3834e0336b8379a35f1cdf673fa0f1cc655be51d4a032984702486",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "8f86943b09857d43797fdad17d511e8ceb13aacc0fe2f493f1e834e2b5bdeb49",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "bcf48bc68b061d147beabd321008ba47fb5d6814d26d471cd67b836ac1921a5f",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "e95b1fb9b28bfabc380d98d3d338d1ff7e5a4b8fcf182fb35fa7ed21ca98dcb0",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "18db5ff9ef8ec2bbc4d5c69d6dd11d5b44b34705b8db6d288c285cd64a2bd3b6",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "d7cad61500b51f0233d0e327f46effaa2c79fdd2ab5d3487fdf7a2b7bd1192ef",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo IV · Otras disposiciones comunes a los procedimientos",
+  "derogado": false
+ },
+ "89-a": {
+  "archivo": "articulos/art-0089-a.md",
+  "sha256": "bffc647e0caec9c57677d169db3460fca8ba524a39cef16a59848c21dce24ab2",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo V · PROCEDIMIENTOS ESPECIALES Capítulo adicionado DOF 13-03-2003",
+  "derogado": false
+ },
+ "89-b": {
+  "archivo": "articulos/art-0089-b.md",
+  "sha256": "ba516f93bbccfaf917e22a6c3b096384d3745476add4688de98258b71bb847b1",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo V · PROCEDIMIENTOS ESPECIALES Capítulo adicionado DOF 13-03-2003",
+  "derogado": false
+ },
+ "89-c": {
+  "archivo": "articulos/art-0089-c.md",
+  "sha256": "c46b1e216e10e72c68f722f2d0a762e2c2569a8cd2f6e16f07cccabc3b6d9d09",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo V · PROCEDIMIENTOS ESPECIALES Capítulo adicionado DOF 13-03-2003",
+  "derogado": false
+ },
+ "89-d": {
+  "archivo": "articulos/art-0089-d.md",
+  "sha256": "b0e2b6ff5718052fb5cd99de0a6641811cdc920812eaa64986fb3357ae27a0f3",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo V · PROCEDIMIENTOS ESPECIALES Capítulo adicionado DOF 13-03-2003",
+  "derogado": false
+ },
+ "89-e": {
+  "archivo": "articulos/art-0089-e.md",
+  "sha256": "9c36712d9621723a3faa163b5d31db9ceef67b36f2cc4815a649c6ae97ee13e6",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo V · PROCEDIMIENTOS ESPECIALES Capítulo adicionado DOF 13-03-2003",
+  "derogado": false
+ },
+ "89-f": {
+  "archivo": "articulos/art-0089-f.md",
+  "sha256": "57555eac666f378b5a8fd6f7ca8432a47cdcbbf3c15abd9edf7dc954baabcacc",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA Denominación del Título reformada DOF 13-03-2003 / Capitulo V · PROCEDIMIENTOS ESPECIALES Capítulo adicionado DOF 13-03-2003",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "131ecc91bca2079f9863042e44a8c0d2b1033237c2b2907e12f553c555a57414",
+  "ubicacion": "Titulo VIII · PROMOCION DE EXPORTACIONES / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "dcf9230a31429a8c17cf116cda381e4f71ae31c7e9704a2bebd49618683873d2",
+  "ubicacion": "Titulo VIII · PROMOCION DE EXPORTACIONES / Capitulo II · Instrumentos de promoción",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "dd812d879c5054dc6f52b12eef90788ca88e9e12a4f510b1c1f2c52004e7d2bd",
+  "ubicacion": "Titulo VIII · PROMOCION DE EXPORTACIONES / Capitulo II · Instrumentos de promoción",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "1644f4392b79ffac99efc39b371be76cd8325f2c9917f052608415748d7aeecb",
+  "ubicacion": "Titulo IX · INFRACCIONES, SANCIONES Y RECURSOS / Capitulo I · Infracciones y sanciones administrativas",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "6f0097a0deb8de25752822b2a60e42be24c924bb119ffdbfaa6c226894e64489",
+  "ubicacion": "Titulo IX · INFRACCIONES, SANCIONES Y RECURSOS / Capitulo II · Recurso de revocación",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "f85cb2df5f35c1f881efea0bb103cb880978d18be5c7446c97088a51066c6075",
+  "ubicacion": "Titulo IX · INFRACCIONES, SANCIONES Y RECURSOS / Capitulo II · Recurso de revocación",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "77621731a63a9593c8c2f993193423ca186e9f8ff4f961cedf738a0de62c4450",
+  "ubicacion": "Titulo IX · INFRACCIONES, SANCIONES Y RECURSOS / Capitulo II · Recurso de revocación",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "68a9598282588c3d6f6f1d16efb9b1a79d707aaa2ca9e953ed851c5fceae83f3",
+  "ubicacion": "Titulo IX · INFRACCIONES, SANCIONES Y RECURSOS / Capitulo II · Recurso de revocación",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "aa8a46b64dd0a664a18b162cfefdd9d9e10ce6acad9276447dae7a52df6aa45a",
+  "ubicacion": "Titulo IX · INFRACCIONES, SANCIONES Y RECURSOS / Capitulo II · Recurso de revocación",
+  "derogado": false
+ }
+}

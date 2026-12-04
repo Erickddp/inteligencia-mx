@@ -1,0 +1,14 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "8e01d8ed9477fa8fe8b5d62bc8503ca0dc3c0fb0525fae3a9b4d130b6dad468b",
+  "ubicacion": "Tarifa",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "efcdbb075795574ede2c1aab7ec6ed5b759cbee56a3cddf1eed3ac31b5bb21e5",
+  "ubicacion": "Reglas Generales y Complementarias",
+  "derogado": false
+ }
+}

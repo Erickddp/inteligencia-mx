@@ -1,0 +1,1340 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "4eb8a40f412c001ccfd20b4b5b6daaa171a96c6ea79cafc0e4ec9bfe5041363b",
+  "ubicacion": "Titulo I · DISPOSICIONES PRELIMINARES / Capitulo UNICO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "ed86c4bdbba1bc5430648f22026a3a6914add16837eb22b3ee156a9158328b71",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo I · Estructura",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "43df173ce59f674600e896b7857c2252c749d0b68f858f8bf29f73020f4af380",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo I · Estructura",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "c0a138935e7734cbadb22da52b5430d560ef2b8f6c3ff83e5fef6848f1dc284b",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo I · Estructura",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "1f5a81b5dc6e6051898da4e2ecfc40bee6d4f3d63a244c8cf697d3093dd1cdae",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo I · Estructura",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "4e63d332babca681b21fcdf8bfd1b64a02cd7ef705dfeae0c87fb1fb97d9dd57",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo II · Sesiones",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "161dc2a02914ca7a4851458bc945d576eb0c8ad9744418c14cd4317c5c435c76",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo II · Sesiones",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "e1fcc93205ee101a2175a54d0d402083c0dbc4d2cf439a9efc54175ab737236f",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo II · Sesiones",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "e5b879b00f0037574738b89443c498517e9c60509ef10597dcee5df85365bdcc",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo III · Funciones",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "4351ffaf11e660717e1d9a82dc3a2c7baee7617b06637511e90debb4d90297e1",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo III · Funciones",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "8e764cdc99d923b84c80fa1418dd744e9e90b0e4a805b4f1d96a3f6454e2c736",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo III · Funciones",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "11387eb753d6f2e88a9e1abd718b81af2253f2910e9d8bb80ff94ccee9ab85a3",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo III · Funciones",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "263440040e31fe1172d69eb91090222d2c34d0a0f906ce1d6f7c84e966d4015a",
+  "ubicacion": "Titulo II · COMISION DE COMERCIO EXTERIOR / Capitulo IV · Acuerdos de la Comisión",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "83a04e66972bd81ce7c032710f18b7b241170f633fa4d867327a0326c5f2d07a",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "834ec051cbf5298133854e63fc4d622656b8ee739b9f7b30999a4c2031acb5e1",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "967d35682ba69e8e027b454dd18de9942820982f189a9b1a53d987f90eb930a4",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "1fd7231b58b5f42c7b5906e502e7b1da3e6657866918be2204053fe29113a4e8",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "17-a": {
+  "archivo": "articulos/art-0017-a.md",
+  "sha256": "0fd2bcc9b4010669b1e0ac0335fdb6499fe4868e717fdc61a26e0af922425225",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "575d14d9f5d8c039e676479899ce128502a4024e017313b8de73308144fef1a9",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "a183d29395b5a2ab81f078b0334cf3ffd9dc0a44b0801a690903031ae094580f",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "69cfa92dd34573d14ad8b6df8c365d66ae45b0812d8293a2882879bc9465e946",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "753b75180ac444402166808f75b9ce18e6232c32fd42d429a79f9f8c1f2290f4",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "0a03a809fe63db9986951aa22bc2097777c96bdc75da6b813811f55d2d668c69",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "49fc1e05b8d76d6a46e72d381427d85657096c17e8c4d4a049583fcb522c2db3",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "d330dbb6133a087c4a8ba7b2ad0ab909e0b4cc81cfa66ea18c4d568409434cd3",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "d7888b83c215d99e6cc373392da0f8b0b67ce8e775d9860dd255e3912a080d2c",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo II · Permisos previos",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "7776fe4c34dd654d7dfafd77a46ad5f7b530915c6c671052381ac65c75c2bedf",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "972470bc3b275c19d7c90d0b1886153d23a8074dc2910530d9f159c2ba930320",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "fdd78f07debd06ed78f61076533190f8bc2af216fdc04bc1acac57e8e24a97eb",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "d8742d00c3cf4f4615da87d5b3fb06746ca9af87018b555651f801707e9c3946",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "219e8d647d71509267a81d0b6aa78223f8189bb8bbb1b7c48206e8ec9ee4c36a",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "cab802dc5d3b6ee415a7886b368a72626b3037576647cbe659921d5458dd8d68",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "39acf4c7b674c8d54dacd6cc246e2ac62dbd36067c695c4af5288057b4e16775",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "3729f4a2b02e64b784733fc1c6bda335e265772f34b2cd951293df17780ee39a",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "bf2e2fef44fe97d246379c8b1101943dd68040d37aba722a7f43bce28d525c34",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "f96368d1b2c6e740860dec4d05911ff2533b783b2959410e8bef64a8e750d753",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "b5e1ca773cefada31a40b212a91bc1c39dad4368edf80003027fc9a0330ef027",
+  "ubicacion": "Titulo III · PERMISOS PREVIOS Y CUPOS DE EXPORTACION E IMPORTACION / Capitulo III · Cupos",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "2f30d7c0d97ea40fec9946717c0da65278eb1f4222aa5ce61e1cbbca338f4dee",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales Capítulo reestructurado con denominación reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "3f593bf3bb38c0ed1bfabe85a29fafda851dfb394be4ea06298dbd742e032a10",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales Capítulo reestructurado con denominación reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "38-a": {
+  "archivo": "articulos/art-0038-a.md",
+  "sha256": "08447a4a1ac2bb5a4761d3bf4939efc7c2d5add5b14a157f6fdd442de42752fe",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales Capítulo reestructurado con denominación reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "5af8d3babc244782c49fa8494b3c9db6238f7aab829cca95e562a2ec270d8014",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "4b02df6d7a95d540dd86ac3933bc29bdb6ff7cc7831ecc7d9f9a10df774f1300",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "a7bb51e2e5b2853fbe6b74c624208cfd12f285568809d5e8d7c7c837b4313839",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "be9eb7020775245fc6cca22d336ebfb20389d7fe38cf96dcde05085d0f130f2a",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "2aeb43fc7bc1f040238ce2bf119b671f98f59b5154eacb6da5e4425620276d19",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "0123ae2bf9f348b7239e67859926128faf7f9f0d40835577547a72c5dd0866c2",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "7e5a692cd7aaee9153f3fd08af4ed199f0c88fdda9ce09f29ff1143bcbf4a5a6",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "370b4a33b781246bf527ce1ddb01390c0b5385501550dd18947f9b440506fa7c",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "cd3107421341a147a4f42af8f14bc266d168bb4199ae41ef3a60f8cbe50ad848",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "2a46d8f04c53a905c9c4a58b443860bbe718265c9d950bd3d8cd06259360d14d",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "e233ed754eeba3863db5b7d0a5f78748d5e37d7cb2274a53a1e69d3ee20af55e",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "ec7a1f31cbc3b67292ff95f17dd6297989d9e63c50786e783b7b102571af89c9",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "3876d7cfbb3b2a64b22ebe5033d8b060f298fda5bb7ecc81c48feabe69d80289",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "e2c703c498e4fdf7c71d10203d21b56a3f00098ff53aafa13f0d871d02e35e40",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "e18fdab3ba794e4dc48a4fb7182e0f82ebe12481a4c8853bbe34d46055aadf31",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "33641854d448b452fa68bf586bbcf3bdbb2e6add538d6baa3db3326238512585",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "6581fa3d886770fc701e72600d012087bb5731cb765dd51a5c69f9a30eaca5a0",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "2ae923febca15680836220ae320ef81fcfcc888c22ea7ebc75e9c942f752d4d1",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "ea15004ebf0f0bed1ba1bce606832c37cd7349049037637ec6507482c3d6499b",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "bf416c1472735b40a2005be9372b73e91433ca19ce68bda5469007bd43d9393e",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Importaciones en condiciones de discriminación de precios Capítulo reubicado DOF 22-05-2014",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "93f3c355af8d688683087dd7314cbbf19735b97e198783df7ef036d547405398",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "3fc2f655bbfdd89b50e68d259ce3d17bfcb292905747e61d0c8ada81b8a14d51",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "f44a033123d3e56a43400b5d5b64ab1d179a1878d8bf8ac8314a18f6927fbc12",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "ad3d90c8d263c010b303641b8385e43fd73965040c56af58dadf13a72dd10fe6",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "844535b80c70d5cb11c767cdc8ffca24eed7969ed21fe388b4ca2b36ea7e4f28",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "a3408ad4666460fc10b7d263b2480c03091744852ff2617456360c19ae0e1dba",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "41731cff54b4aee3fc93875e55ed76cdad1f648057e8277f542e6ca5280fcb1b",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "a0054fb03630fe10877fb9699e4728568088fe7ad0b1b9a5cfe8c26add3787e8",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "3596ed7db51eefa9d6c67ef7a7afc4d7fcf23116276606593e6bb710be6fd700",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "284609c612e4be5381fa2edbceca2573625b0740f46650bf0d83ae9b341ea3cf",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "099617423d6cac90406d1fda2f6278dc65daa817afbfd2329149c0532722ba45",
+  "ubicacion": "Titulo IV · PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capítulo III · Daño a una rama de producción nacional Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "c8d535f37d083d10e7423fea4ab581d6e24dfbfc43ec5381fe6a7da3fc93272e",
+  "ubicacion": "Titulo V · MEDIDAS DE SALVAGUARDA / Capitulo único",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "57f62acfb8eb9044d3ba4de076051a4cd05ef56a642b3735ccb1d74634c79d5d",
+  "ubicacion": "Titulo V · MEDIDAS DE SALVAGUARDA / Capitulo único",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "474fd0b732086bfb6e7013ca80c8f69db40e25d71cc721fd702fd95a1738a4b4",
+  "ubicacion": "Titulo V · MEDIDAS DE SALVAGUARDA / Capitulo único",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "36758b87c1aaeb6d9e4a9e822d80208d5f02d6e70a78c060b4b7f05c2ff952f0",
+  "ubicacion": "Titulo V · MEDIDAS DE SALVAGUARDA / Capitulo único",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "5494ba2344e6e20ea9ad0606e68cbfa20098976e779b72d10749d9b7d8ecbd31",
+  "ubicacion": "Titulo V · MEDIDAS DE SALVAGUARDA / Capitulo único",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "2da5a8eecbe70fb9fbe70b3403c1644282586b154017ad92a8ba139884053452",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "b3d2a4294a7782a4df3944411bf843885aff3746d1f607b807a5596e45dd16ef",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "778758de19fcb619aa3f54c962aaa06951c090777e4ae9f7ca9a0762b12df187",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "7248b9b1e51bfa0f2f33c3975d7a1346066cc101b906f7e80e85ea9e733ec8cd",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "7a5615caa4f4a232735da0902521cc2ae77f5f4f4b572accab1200d341923e48",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "acf8921bb7f8afb6a1ce69c7fe652161ac97bfbedd3a422d1d5b99dce60dfc1b",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "6df56dc4b4352bf510afbd692243297054f3f2185bb3b5e3ca56d2a5d7559c00",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo II · Resolución de inicio",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "33fcaa59db5f709b3329b8c219c7ff67d77c0313501a758d29b1044070f631ea",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo III · Resolución preliminar",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "e118533f6c143b5159b92044d2a86d5f0e1499f419ec9ade27dcc2860e6053d7",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IV · Resolución final",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "372250d144b5049369245e55990f8e898441fc0fd672cbef6903233138b0a3c3",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo V · Reuniones técnicas de información",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "e388629f39a6b65e90cb10436f4d3302897aeb4254f478f234276a5f38769f35",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo V · Reuniones técnicas de información",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "8edc706ad8811553d2beb9d7354d0e6818ea311de8d1b85610525e0d5269cdc4",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VI · Audiencias conciliatorias",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "7fbcc98b8db91d1f184ef63689085a47878ef5cac9f5e6b84a91b628162eeb8b",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VI · Audiencias conciliatorias",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "31d23138edba4e3ef35dfd2d0c3c28e8f9848b382134e35db46b78bcdfffda49",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VI · Audiencias conciliatorias",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "a5244b0c722b9b3c45e021ae47e31382b2224c668606be5c955fab8dff9df0c6",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "89-a": {
+  "archivo": "articulos/art-0089-a.md",
+  "sha256": "6fb2f2bdc1378c4f6c582ca4907aa26fb839418049d2714e09d37090f2cf0528",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "9252b1760eae6c7d9a3f3b2b8d6bf203dcbf8ea3516400630eadfe10cf2817f8",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "5fd1be12ed240a213258b0e00d272b9183678b70cca6a3af46564a4566736e43",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "bd8e257195cc6700927bde343599d9efa93fec4e399c559341f587496f3935e5",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "6888ff21bf66c058c45f455686c1a95bf195bf10c254b93588811b7aba5d7ca1",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "8d69f05430717354bb7ce0354b7865318dfb25d67a7ea8ebe66cfd11df7e4778",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "7883c2cbcdea22062d7796ea3559394d3d2fdae58216539e5708047dd107e22a",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "d11a0986fc5690ffcc58ed4d78c15f64b601f7b3f3e44bbc934bdc322833ca12",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "7e18e8a4332d6822d0aa9e81ccde6ca5e54ac16f33479fbc0bedf71f9215c35b",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "1447d774cc270901e8e377d2abb9ff8799116f4e23cb5b0438d8780160e85b70",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VII · Cuotas compensatorias",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "956e8bcc31bbaa1fab2907d7a444448d6a98ae406dbcde842f4697db360b491c",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "06e7e2a09da934c06db29f3d816fcdf7ff2886dc5138caca10b3a72eec1135ca",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "d7efe1e65bc6f15af4473b82f0cd6dc4568ffe0ac2126dd7c3702f04e3b6fda4",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "1bca7967b0b28b481041a0d615915d7d5ab345c1ad65ffa626ddb734b37c3820",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "237f6259ff5e7f034f7be98d28aae941193bcc9549263ecc490a2df9dd47d2f2",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "08d878e7c47955e30304d75861c122e8c1881c249b02c4632a7ef22c7f05b273",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "151a394d42d622cf7a24b90da211f3b592c769c1eadf9f73941488fae1a6771a",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "d5a71cf5ddce7309e5bf80778f652c99a098722be4aeecd1a91cc5be792d2796",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "de79075cbb05feb7b4a3e5c07c5d60b0c21ce92b3cc9400852c4b29bde4ac2fb",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "e521c094ecbed28e0bfbe0998dd1a9c39222227171ff4f2a9ab15ab3d4e1fa39",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "1f2ce11d907b97ebcb8b9b0d9b9018714f0526892038acba8b06f998aad51d9e",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo VIII · Revisión Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "55d908cea6398b77e2c17e5e9ed8f2d8fa85117e38eef7ce7f16dcabf950bc3e",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "7af2adb575c82933205dd8a3f22151f311c3e2cc316ad65f8d7d5b74719fbc88",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "82d94bf6e4343c587e54b43caae8c8a0b9dfde41e34f587d50706b26a846be3d",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "011d7772c25ac431fa4b54574cca9d6250780819e8d46f04533856053e851fb5",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "9d1d9018dca120db0f4f716d2d34abc6e605a4dd5e453c9b69a8c643dc54c287",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "bdb6ddf8b7fed9d6424ac4edcc792e256bcce4f7318633a9c515c2f31db6c000",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "d319008863f89fa66936bd9e3e6bb7bbf5825b9f02b80a29f24221e7db28d24e",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo IX · Compromisos de exportadores y gobiernos",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "97592c3d45e6c2e57d0e2f5de44214942385517a790d19efb7885c7f684e9d65",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo X · Mecanismos alternativos de solución de controversias",
+  "derogado": false
+ },
+ "117-a": {
+  "archivo": "articulos/art-0117-a.md",
+  "sha256": "662a17538841db8fa82fd1f3c4d33f58337695d16e7f58cedf0dc335785f8ea8",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo XI · Procedimientos especiales Capítulo adicionado DOF 22-05-2014",
+  "derogado": false
+ },
+ "117-b": {
+  "archivo": "articulos/art-0117-b.md",
+  "sha256": "5450f3ef409eb6b2383fa9ab3d7ad65283ffd9a313e83122c377de4a01081894",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo XI · Procedimientos especiales Capítulo adicionado DOF 22-05-2014",
+  "derogado": false
+ },
+ "117-c": {
+  "archivo": "articulos/art-0117-c.md",
+  "sha256": "4fc9a13bdb55cc03b1943d7b25734ef2401f0affb1f9fc313e8db80763e8f892",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo XI · Procedimientos especiales Capítulo adicionado DOF 22-05-2014",
+  "derogado": false
+ },
+ "117-d": {
+  "archivo": "articulos/art-0117-d.md",
+  "sha256": "8b877eab57b9feb2da19451193483e4f8d4e2dde611f703cbf2fdcd0631ae1b5",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo XI · Procedimientos especiales Capítulo adicionado DOF 22-05-2014",
+  "derogado": false
+ },
+ "117-e": {
+  "archivo": "articulos/art-0117-e.md",
+  "sha256": "5745f058e053d72fe4862c7873940ae081b213b3eec96825a3191d5d203e7a51",
+  "ubicacion": "Titulo VI · PROCEDIMIENTO EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL / Capitulo XI · Procedimientos especiales Capítulo adicionado DOF 22-05-2014",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "d9317083348b2df3e1348e5419b18d388bb99c6874badaa696c64b017104ba3d",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "d11e13b79cffc30e5e8928f493ea05c119fcf03cb88c5655fcb4a1d4e5d0ae2a",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "97b63a372692aa5da93aaef9d10ef3d93599ab03c7b0021694d6d96ec7fd1339",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "172904e0464fca270dfe13112773d23710a2b6aec26cdc0fc37fcb9423c5300e",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "fcdc93de066c7dbb4e11cbe435dea00d18c5938795db3b346298d5ac2366439b",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "1028774fb87a0af3e77fe4a130b28a3d391f5358ad9901055ed8fd107cc7ad65",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "901d57761ba5b549a5b9760b6628f975c5b4b228b0c783416218292a32b190d2",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "bef7368756c618422377e7d5aca488cd50287f1626c97377f19b93811df736ed",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo II · Resolución de inicio",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "d6524a34b64c04128d6e17ae87b1f2b482c009b2077a99e15cb0b5a1bc20dd78",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo III · Resolución final",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "42717dedf2a0bf55238174be02389e7e741148150240341905809ff4ab8232cd",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo III · Resolución final",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "5fe7af13554b51d203f434de6312f2817c440ef1cbd311785c029fcdbad177a3",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo IV · Medidas de salvaguarda provisionales ante circunstancias críticas",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "55383bf7abd22d5fe7eb98f602f6b58f3cb0a9ba810bb286bb6e904e64371869",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo IV · Medidas de salvaguarda provisionales ante circunstancias críticas",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "d089bbbf45d630c63f3ac208a1443986ce6b9d10fa638f10e85bf4e9be16e345",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo IV · Medidas de salvaguarda provisionales ante circunstancias críticas",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "9e1835c1996fce8aa2f93464d082abc4035d6b961771e647af86d774440de2b0",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo IV · Medidas de salvaguarda provisionales ante circunstancias críticas",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "ddf7b60748b6b33cfadd07d26e940c7cb8b61c2856cf2f2d15b2565d95709b82",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo V · Otras disposiciones",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "002c28f62e1845edaa333ea1e8f982c86151fa132344a27053a13eb481b5f2e7",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo V · Otras disposiciones",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "f996e5c9827effa9ef6d4e22f478ca771e52f3ea706e77646cdc3ca1c109e112",
+  "ubicacion": "Titulo VII · PROCEDIMIENTO EN MATERIA DE MEDIDAS DE SALVAGUARDA / Capitulo V · Otras disposiciones",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "8c3b04cf70b3f8a3797a9065e0f8b6ccbd420349339745a0a993a827e1248009",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "406adf9241ac6ce62335a5ba4a329121e4ecae69a0751e110decb305a231cce8",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "2088fbd12c3bb44b3ecc812e436bda64b45f4ea19f172990584d215c89850fdd",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "cde93a06516204497500c8aa6f7ebbfb2c9cb858482a22430af14b860adb462a",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "a24fc2543999bdf5bf35372246ab9b3cb5c9d3794ff742df2098239fe65ceae2",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "6170af61a65ebf7a52524198992f178fdb6002b1bb12390a8628daba92792c4c",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "2fca670d3a97393ed44e4041cf345bc89d0068545210e39aeac1c96fd76dc219",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo I · Disposiciones generales Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "f116a60aeafb05d38aa538aeca56c46328c64d48b0833b0cbfaf84b29aac339d",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo II · Notificaciones",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "991b5548d7d1d5ac5a14ba29bdfc0c1d0a8e0cd82e24d771665f5ea2bbcc1c6a",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo II · Notificaciones",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "0a2282f54892dc4b484a01143b44b4318f1144a983f1eb3bc495e4cc75dd2eaf",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo II · Notificaciones",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "69e2a3e21f2ed97edd1a8eb14ef7820b31e04e2303642b38feb6ffdbadb10167",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo II · Notificaciones",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "eaeb632df78ef6ac0063b5c4d7cbaf620c0881c8126fdff1e4a7e53fa8f54659",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo II · Notificaciones",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "d33d4576a90ecb8bc87bfdbb33c37c0549c6cfb4353e8e0d6b471fcc331501be",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "eaea6b46d04c82971925a054c315b4779c84061e85000d22a15386a95a785c37",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "11d4bb5b0bac4c031fc1bc80e6f6bc44ed6e78ed3d499b456633a55dac977a16",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "59c2c36fe33824cde11be563e19231062c32bf777cf56320be2b460fd6e6b700",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "76a969d7ee26f5c3ce7b5fe64fcb654ef2fa66a96bc1a5b9b1c1303b509cc4d4",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "24dd00c0e6aebedc7793d1a9589d28452ae1095815170afd12bbb256974caabb",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "eeeda8debe5d287b36d41fa6eb1ed4b59c287803688a11d26a196d4a60f65aea",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "8c371d95768e5528f9fcf8276f43d5569c2fe8b74fbb4d6849146f4f23629eed",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "07aedd8c24c5084dd103b11c06d77bebca3c75e4ad95b915332dcb6ded5d76ad",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "cf2f474519be07aad0b226ac9ddcd25032eb604a051a3dacedcf066b667ae819",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "337f79fe5c745b812fdc3f0cfac4276ed45f3bc8583799ecbf7ac91a57b0e68c",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo III · Información pública, confidencial, comercial reservada y gubernamental confidencial",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "af295b48b2bfb2a23834403e719a08dd2a76d26053c0709e93b54d71bbc969e4",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo IV · Solicitud de confidencialidad de la información",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "a3f4d18f64d8aad5cf34445bab0f351fd1d08bc499cdef3176d16ec290720d2d",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo IV · Solicitud de confidencialidad de la información",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "c61db12456fafd00f04bda57e35d46a06fb2b6263e7c6f67ecf8f218a0d7a0ba",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo IV · Solicitud de confidencialidad de la información",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "83e3673ae77acda510acad15dde1e72c35d6741b7d33f16f8984ef31c4a977b2",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo IV · Solicitud de confidencialidad de la información",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "4d30eb59d286e1dfb7f696e4995b86969bc713ebdb86687c781dfa29e960e4be",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "1171a7eee8c31d67622cf4a3c7d6a8277f3370dd1d50fa050104522ceeb3ba23",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "88f808067a8f7a814c6f136a5cc925cfb812f44c574ceebf7793b3e9693e9b51",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "e5b726aa7f2daab5211620d8745d5860fddda079b46a101efb81b1bcf563cde5",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "a547edeecc27d58ad123d18f24f11fd2e8753964adee7a97f5afec0fe784d8d3",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "888265eb56fa6831c1f630abf05fd716ee0fd44e99c1e09e19732405ad4f6e71",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "4059ded56966822d638b2625be53b9f3488531c4b939890168855113233896f6",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "b5365d0b1d1bf2abf38713fec15964b142997aafc04fcbded0c406a67d0efdc2",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "84a146936d789e553f47925da5841652896e5e32670f8f79a21c27e8fbb47dd9",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "63fc138ffe40d8ff6438140ec41105b800e96d6f56f567f3141821af8257adc9",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "b31b675ae1720dd6a6be5f771ebb35eb5bb6a9c35ae55f95c29db09c901f87a0",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo V · Pruebas y alegatos Denominación del Capítulo reformada DOF 22-05-2014",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "4219098ab44171efe647b5cbd4c648370d6aa320e27011b97e478a7ece35b6a4",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo VI · Visitas de verificación",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "9b06762a19f0956d15439dec17a83b43f53bad560086d1c282710633b3154c42",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo VI · Visitas de verificación",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "de9b0890ba97192bf43bf68844f12f9a2fedbd3c0bfb1f8feaa7cc03d9f7f86c",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo VI · Visitas de verificación",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "e1f5df690b6306453fb06b0d02eb94f1efcf24870103f03620ee472cc4a016fe",
+  "ubicacion": "Titulo VIII · DISPOSICIONES COMUNES A LOS PROCEDIMIENTOS EN MATERIA DE PRACTICAS DESLEALES DE COMERCIO INTERNACIONAL Y MEDIDAS DE SALVAGUARDA / Capitulo VI · Visitas de verificación",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "b7bc19d03badce6b4e2b871cd331fd1058cb66071ddbdc20e496b060eb8f329a",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo I · Disposición general",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "f94e0d9fb7a0008e75ef1f869f8d0917baf261589bc34998391f45eb556411e7",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo II · Estructura",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "ae2e00674102ebf9a47837df2310135a8a5f1d3afeed4c2f35899cd7c8fd96b2",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo II · Estructura",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "007ad45fb2ba2572e1bc0142b08df78d1619ef08746d91e8e290a7739f824408",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo III · Funciones de la Comisión Mixta",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "0ee7537d4d8f61bccc3a17993ac05dacb7c525097e189ee543162bcb46c7e6bb",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo IV · De sus niveles y modalidades",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "ab2694a3b26b788c8f0849ce4a7f2428dcc8021b3b108482098b5f321be86757",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo IV · De sus niveles y modalidades",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "3f719fa0cb3e3d5f01dba59ef6bc0634d23ef0cbf3e6a2921eee1477e12edcb4",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo IV · De sus niveles y modalidades",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "26abfa2f8cb664fc26f63de533af0501a2986a2cfe3066c2e9c838ed199a1eff",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo IV · De sus niveles y modalidades",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "721f72cae373ff26a6a00879ad6990ea018f74df511dc085dc707d869c9e3d74",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo IV · De sus niveles y modalidades",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "6b328c036dbecafa174c4a3d8562ca1921dd0b9235c0b48b3da84af44f7f2d98",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo IV · De sus niveles y modalidades",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "e188ccfcd358827363a0cb60e96cc688923f00133b60be03ee58b2c584a9ea27",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo V · De los procedimientos de la Comisión Mixta",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "6d71b57a99d5e8a9c31d00764e912b455971d77b78fd3b44370ca7d2dbb72ab6",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo VI · Funciones de los Presidentes de la Comisión Mixta",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "b39209777f51508a61cb08c588e4599f62a0055df399b3fc936510d33fe1256b",
+  "ubicacion": "Titulo IX · COMISION MIXTA PARA LA PROMOCION DE LAS EXPORTACIONES / Capitulo VII · Funciones de los Secretarios Técnicos",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "547c5d02a0cad46f8a18d530beaa5475aac69b3d0819d550cdfc9d6727dbf220",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "d0ed74f7f4aed28cdc95959e92fc3ba860f72cceffe394f204daca53228d55a4",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "31f0a70ebed4483be8f886d02fc8ab993b56297ee7df96524b805a5b2145388c",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "cbeac6b5952fcb16dcd0e711d653725ab65f38db84a52fe382ee7f014584c8cf",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "68048bdae1fc3be1433288eb86019be58fc031179da567354788bfe229e85200",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "c0b466de63a21c12b220eaf53fdcd0ddcdfea5f35f9f5bcd9bbb3a738bfcaa6e",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "7053a76b7e57eafbfd5920438ab76e5739c2eeb6a7b469a733bc9a29f9b384a7",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "be521fc602410ea39caffec5fc2ef9214d9f0e194969a80f4713b7a9d0735f94",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "52d332555dff6911f20cb5caa6e534b899ff9e34fc51c7b607de0d18218859c7",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "3de5fab3c8dda47d3aa1001b8f026b860d76a9e9fddd6bfd4f441b973eaa6f46",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "477be9e6c2c4366b49c77c08960c546a2d198f5836ef4d2fb576cfdf2d179903",
+  "ubicacion": "Titulo X · SISTEMA NACIONAL DE PROMOCION EXTERNA / Capitulo UNICO",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "9360e64264a93a1c7767883f777607b95d6f1300660c0b1910d0285c4d18e5a8",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "7746f67a5ba528bf480965bfd063d1dfd12c323ca448646cc314b26f7824c2de",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "5ed4fd8c94bda716342e9e62f39a9d67c40136e99757a9bcde6dd9c5c3ca33a7",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "16a887c2b7104fc3a7a885f54f2ca491a1499763d5d1a238762be649ba251afd",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "3a0d2082e50e87cb049a8e363ee014c4456de94c438b9f5da18f565df3dc7ffe",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "889dafdaeea0afcfb5d973df1b098e5e93a6543adac8388a2dd3357504aa9486",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "877cc61fb71c04bf524fa3707483853ca4e76225dd999d39bd36a96b0d0c9783",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "f1f0691eb37ff91dd3ba4e81095179467fcc422a8e63443e8a39bd3cb56ea27e",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "154c141bad97c2e5aa57947332d51f9561c7cc0b631c1672e9fc295ecd406318",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "ceb9703a36ec65bf231c111b5da9bc33d55cb6da2d8a15db6b6b09377331e2a1",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "bf5e6b43fd4941a01430748dd6c2ebdc7d5401ddcbda4135205510ac7b16c8ec",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "0084fdaf6c34c43915020db39dc8ebf12c8fe967cde35b30763ff5f91033b420",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "272d14c3b20870614cc02addfd3a98397facb2fee274715a66b27931a5f5a544",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "41a2b47ef6ec97f249b0c5e4029e37770f32972ea74bcb7491e2f8afbc357473",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "fb58a6cca53ecaa36493ce9786c032ee834f757ca920f5f347fb549532cee5de",
+  "ubicacion": "Titulo XI · PREMIO NACIONAL DE EXPORTACION / Capitulo UNICO",
+  "derogado": false
+ }
+}

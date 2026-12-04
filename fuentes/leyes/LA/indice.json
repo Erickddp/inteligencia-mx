@@ -31,7 +31,7 @@
  },
  "6": {
   "archivo": "articulos/art-0006.md",
-  "sha256": "c29e4fd71ad8250d4054a8161fee5348115bbb1c07afa39fca5e958f776c0538",
+  "sha256": "839b19f74ba23098282371b47e881a7ec3556b45560eddf60740f29efb2c8359",
   "ubicacion": "Título Primero · Disposiciones Generales / Capítulo I · Del ámbito de aplicación y principios generales Denominación del Capítulo reformada DOF 09-12-2013",
   "derogado": false
  },
@@ -49,7 +49,7 @@
  },
  "9": {
   "archivo": "articulos/art-0009.md",
-  "sha256": "2cd7765f6232d431e4acca92ce15e6cc4a8c80c998ec8f373cd5c8d6a4ef2e98",
+  "sha256": "c4d7033d0b4a228d38b727377757c1b905467d6b50129a685245548c4d222882",
   "ubicacion": "Título Primero · Disposiciones Generales / Capítulo I · Del ámbito de aplicación y principios generales Denominación del Capítulo reformada DOF 09-12-2013",
   "derogado": false
  },
@@ -115,7 +115,7 @@
  },
  "14-a": {
   "archivo": "articulos/art-0014-a.md",
-  "sha256": "66d44b66de612aaa48baf2acdb43059b1a701e196a5a8f546d8d698daab53b66",
+  "sha256": "07aee9221a6bee57ddfef7802c80af132da3ec99cf368814f532d9f8a09a4e30",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo I · Entrada, salida y control de mercancías",
   "derogado": false
  },
@@ -133,7 +133,7 @@
  },
  "14-d": {
   "archivo": "articulos/art-0014-d.md",
-  "sha256": "665ba9927163b9c7e6f1c5a031f28a28737fa49d36dc3b11a17a97277e723784",
+  "sha256": "d92ea6df5df228cb381164a0671d86e3659330204ac95534385bedfeecd0b1e2",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo I · Entrada, salida y control de mercancías",
   "derogado": false
  },
@@ -151,7 +151,7 @@
  },
  "16-a": {
   "archivo": "articulos/art-0016-a.md",
-  "sha256": "7ca91a4c605bb5fa40918651f4bf812ea73153b74d3ebe225866af911c41154f",
+  "sha256": "5bfca46e913ac3280902856802295282d0285b3d91d47ed83aa6ff5122a9776c",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo I · Entrada, salida y control de mercancías",
   "derogado": false
  },
@@ -223,7 +223,7 @@
  },
  "25": {
   "archivo": "articulos/art-0025.md",
-  "sha256": "680b700b8ea1894539a5a239b23cd0f809038cb2836031dfa4f1bd31869bf8db",
+  "sha256": "69b59f4fa0ae94d4aa61d54d90113583f4e40d4e2be98d3b1fd21ccd98f23013",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo II · Depósito ante la aduana",
   "derogado": false
  },
@@ -265,7 +265,7 @@
  },
  "32": {
   "archivo": "articulos/art-0032.md",
-  "sha256": "679ad58a2ad496d63b27e537de55835e5fede7e975e0b08bbd576d5c603a31b4",
+  "sha256": "c6edd66a65961a13a27c06459e99e28859b97c6ce1dfbddfdf631f15f8dec857",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo II · Depósito ante la aduana",
   "derogado": false
  },
@@ -283,7 +283,7 @@
  },
  "35": {
   "archivo": "articulos/art-0035.md",
-  "sha256": "4d2d9a870ccd8ff80d1e0fdd34dfe15704caed09bbdb806928dbd6cd8297e8f4",
+  "sha256": "a57e4266c9bb38332b34980603010a7d901c340ed35acb89a27f4a4e05301e34",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo III · Despacho de mercancías",
   "derogado": false
  },
@@ -295,7 +295,7 @@
  },
  "36-a": {
   "archivo": "articulos/art-0036-a.md",
-  "sha256": "9ad1563fa9345c8e8e5870836d79900437930e2272ea6bd2781797628a78ca16",
+  "sha256": "e0d8399d733bd5e71eeed11efe609903bfddb950298bdd28bbf363bbcbe1bd59",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo III · Despacho de mercancías",
   "derogado": false
  },
@@ -343,7 +343,7 @@
  },
  "43": {
   "archivo": "articulos/art-0043.md",
-  "sha256": "3be23fa853fa3e03619d84e56ee13fded7d33bf6cc1e4b38b8a673eedb29eb38",
+  "sha256": "eb78d4513a411361a24a5b260540c43426c64fed7225c3154a37a5ede5d5ac72",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo III · Despacho de mercancías",
   "derogado": false
  },
@@ -355,7 +355,7 @@
  },
  "45": {
   "archivo": "articulos/art-0045.md",
-  "sha256": "7c592bd39ea83451fd71e946bf643da1cd73d13cb3f337102342a7570ce65bae",
+  "sha256": "eafaadee4c2487b5271ae04cce56303bb1d89ffdf746290033a6ecb3b0a5727b",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo III · Despacho de mercancías",
   "derogado": false
  },
@@ -367,7 +367,7 @@
  },
  "47": {
   "archivo": "articulos/art-0047.md",
-  "sha256": "b18c2aa14b70445cd5e270c2d79325e4c632bd2390c23923a740e4835bb55d75",
+  "sha256": "de1d82a836d75dcc406de0bd6515daec23230513b4e20e2064bf1a0744cbefbc",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo III · Despacho de mercancías",
   "derogado": false
  },
@@ -391,7 +391,7 @@
  },
  "50": {
   "archivo": "articulos/art-0050.md",
-  "sha256": "c5d2685b54fd9ac2382e8d17e22640dc282deb0e2fdb7bf0653a07b833987e7d",
+  "sha256": "884073112ccc633405debbc757dcd0ee82ddca8c96ee11413712e7d88acbb136",
   "ubicacion": "Título Segundo · Control de aduana en el despacho / Capítulo III · Despacho de mercancías",
   "derogado": false
  },
@@ -1083,7 +1083,7 @@
   "archivo": "articulos/art-0137-bis-8.md",
   "sha256": "5bd6a228a0678b90891d530035bf9ebd9f5c214f0e2765e22f4ecdadfad1433b",
   "ubicacion": "Título Quinto · Franja y región fronteriza / Capítulo Unico",
-  "derogado": false
+  "derogado": true
  },
  "137-bis-9": {
   "archivo": "articulos/art-0137-bis-9.md",
@@ -1129,7 +1129,7 @@
  },
  "144": {
   "archivo": "articulos/art-0144.md",
-  "sha256": "7aafc46cdffae07f173ffe50c32dc7c1edaf7aee2e57ff915abe2da96484ba18",
+  "sha256": "1a7c24a3fdbf1cc67b1ea1622808ed866025b26b70fa37ba5ccfbf721a6bbcc9",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
@@ -1153,7 +1153,7 @@
  },
  "145": {
   "archivo": "articulos/art-0145.md",
-  "sha256": "406b42cbed8383fb03ffe5f942ee050cee1795f0e83e9d69bb7db54a4d295ddf",
+  "sha256": "61c537e826b16d4a81d41992d5e9cee262819c3e24e0e0d01a5cd2cb16e53e0f",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
@@ -1171,7 +1171,7 @@
  },
  "148": {
   "archivo": "articulos/art-0148.md",
-  "sha256": "882aefffd7b4e09dc6d6e62fc108914750230fd151646e026c0611fb084863c1",
+  "sha256": "862615f9ac4a8a826662b87b7d5228bb47a1ecb8794c42e622c50d88cf68f316",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
@@ -1183,25 +1183,25 @@
  },
  "150": {
   "archivo": "articulos/art-0150.md",
-  "sha256": "fa3cf11a437c6a5984071bfe7111f92c310bfa3c082b4925d8f2ef60ebf52b68",
+  "sha256": "4ab112b4dde0bc99d2ac1ee1e782aecd2c54aa7f192d33b475026389df8e9ca6",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
  "151": {
   "archivo": "articulos/art-0151.md",
-  "sha256": "24989cb959017af9536d88d730bb862585bef52d7e2932c728966498e4fd9a7c",
+  "sha256": "720b14e733e4d46c2cd63617b2dfa63ce7fa06f4d74712cf199de61b56356be6",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
  "152": {
   "archivo": "articulos/art-0152.md",
-  "sha256": "58ca3e4bdcb5f6cb2c2135a71946adfa658c59d3bb39e9ffde652a2a6f1ea157",
+  "sha256": "b0bc5aac14772f6fade4b37bff0967804642c6db2fe06bc4f3dab4c358eee20a",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
  "153": {
   "archivo": "articulos/art-0153.md",
-  "sha256": "9df57aaa7cabf79f2af9e9ead088e3f460b18c67427cc28b87c6b134acb91755",
+  "sha256": "3f927fec1055d4944460e598b5721fadc136f95d13fab4b5fba9a950b9d8502b",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
@@ -1213,7 +1213,7 @@
  },
  "154": {
   "archivo": "articulos/art-0154.md",
-  "sha256": "1b73dea9b5999e624367c6312eef30ea8fe5f01efb8f72e78d52b50beab9287a",
+  "sha256": "4f6aad423a16eb784188b24b4c5a53af58cd07c9c557862fd11004ff3805d9bc",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
@@ -1231,25 +1231,25 @@
  },
  "157": {
   "archivo": "articulos/art-0157.md",
-  "sha256": "befe1ea202e295203326b99386e39def4fe4452040ada4f468ba5004555d5d46",
+  "sha256": "e2c43385f6fb8228785aa07cc194ecd352c377298a39ccbf632e306deb38e879",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
  "158": {
   "archivo": "articulos/art-0158.md",
-  "sha256": "3480dfb5fcbaae8cf26a5ecaf14af475234307f94a73d0d8338c6ce13f20d456",
+  "sha256": "bd501b89c214abe7edbabc265680649644be9bf7dea130aed974ec80fc296a83",
   "ubicacion": "Título Sexto · Atribuciones del Poder Ejecutivo Federal y de las autoridades fiscales / Capítulo Unico",
   "derogado": false
  },
  "159": {
   "archivo": "articulos/art-0159.md",
-  "sha256": "b5e5e42d25f9884243b7712646cad3ec8f73bfb27b6bd316389768b73b44e8d5",
+  "sha256": "488c866b3ed420d6ee03fe14962d03aa8a55453f20dd84fa82121a5ee2d4c572",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": false
  },
  "159-bis": {
   "archivo": "articulos/art-0159-bis.md",
-  "sha256": "fad2d01366caed12b70f03f92fb4dedebbbb6cbc7c461b5b1fe7fa23a9515eb3",
+  "sha256": "bb7f1c425f5994abf00a2810974879f6363eaa116b836a82c8c2b9956d0cc704",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": false
  },
@@ -1261,7 +1261,7 @@
  },
  "161": {
   "archivo": "articulos/art-0161.md",
-  "sha256": "a4cbcf27dcdc4491b190186f96dd6b675f343f31c21804c426f7097626fe53ea",
+  "sha256": "81cc2e598caa966ea9f99cf882ebf6752587780bb7715d6050544fd731574bde",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": false
  },
@@ -1327,7 +1327,7 @@
  },
  "167-d": {
   "archivo": "articulos/art-0167-d.md",
-  "sha256": "6862b84d6a0a212004f1bc533065571d64590b09651ef87ea1c39921557d6e9d",
+  "sha256": "e8884c37b660043c7d3810679beea18d845ab551459f5aa592e03d8ecad13735",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": false
  },
@@ -1375,7 +1375,7 @@
  },
  "167-l": {
   "archivo": "articulos/art-0167-l.md",
-  "sha256": "1b04ee251254860d85eb1926e6f25b946c3830b6b1913a0400a4b4a4455cc0f6",
+  "sha256": "47e4a6efefc64132d60232f5fe0a15ac68b40b2f0baa34ec6364ac15176042f4",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": false
  },
@@ -1423,7 +1423,7 @@
  },
  "173": {
   "archivo": "articulos/art-0173.md",
-  "sha256": "dfb83aecc6e641c57a6e93adf25fcc810d487c5083b303e8ec268c21d94483b1",
+  "sha256": "815e11d4f510dc80c40634f0ae8f015bfd698aac721c81ed06c1130c7fd4dded",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": true
  },
@@ -1435,7 +1435,7 @@
  },
  "175": {
   "archivo": "articulos/art-0175.md",
-  "sha256": "c379b589141f5a401219a5a59aa9c47a413815fb4248e890d87e6fb38bd261ca",
+  "sha256": "bdb6188ebfa07d521b2db699673b544a4c1b27cd913d6243bb42da514958eac4",
   "ubicacion": "Título Séptimo · Agentes aduanales, agencias aduanales y dictaminadores aduaneros Denominación del Título reformada DOF 25-06-2018 / Capítulo Unico · Sección Primera Agentes aduanales y agencias aduanales Denominación de la Sección reformada DOF 25-06-2018",
   "derogado": false
  },
@@ -1453,13 +1453,13 @@
  },
  "177": {
   "archivo": "articulos/art-0177.md",
-  "sha256": "6bb90b4d036c0df5a1faa063dd240294b02e65741fbcb34352a7dfe9184662e1",
+  "sha256": "6a8be5b6e42735fee427dfd540d36491b0c44520d36c93ce7ec62d3ba2cac760",
   "ubicacion": "Título Octavo · Infracciones y sanciones / Capítulo Unico",
   "derogado": false
  },
  "178": {
   "archivo": "articulos/art-0178.md",
-  "sha256": "82cdfdcc05fe23e17f599fe5d0443af9ddca4b74a134f7d0cc625d92f03bf5b0",
+  "sha256": "1837365e15257a171dec1d1e1bf784e20c409028f8f742f6af75afb29ced7b4a",
   "ubicacion": "Título Octavo · Infracciones y sanciones / Capítulo Unico",
   "derogado": false
  },
@@ -1525,7 +1525,7 @@
  },
  "184-c": {
   "archivo": "articulos/art-0184-c.md",
-  "sha256": "1c173fc04070a9ee4038878d70ca6897e43152c24ac4d02a101d5fc4ed0e1ec7",
+  "sha256": "772ffd9d43b7ea46ffc36c81caf4cfb4f3fed57fc49c8d75981c384ad1f28a06",
   "ubicacion": "Título Octavo · Infracciones y sanciones / Capítulo Unico",
   "derogado": false
  },
@@ -1537,7 +1537,7 @@
  },
  "185": {
   "archivo": "articulos/art-0185.md",
-  "sha256": "c1768e850a9f7dc492e848a4041b289e04e9e7370e85b3aaa72c1f26c56d8d9b",
+  "sha256": "68cf1341f3f1578670580b55824ae5e56f0aa64032b50fe85ee5ee063f38e4d7",
   "ubicacion": "Título Octavo · Infracciones y sanciones / Capítulo Unico",
   "derogado": false
  },
@@ -1561,7 +1561,7 @@
  },
  "187": {
   "archivo": "articulos/art-0187.md",
-  "sha256": "daa97337aa9e56720b00f021d788c679e7a529e86fe922d713b6857c80041ed2",
+  "sha256": "d3b4b53daccafbeaa91477d930b323c17078e8c04b2588571a569452ef78db40",
   "ubicacion": "Título Octavo · Infracciones y sanciones / Capítulo Unico",
   "derogado": false
  },
@@ -1651,7 +1651,7 @@
  },
  "202": {
   "archivo": "articulos/art-0202.md",
-  "sha256": "9421b45a0aa8fc425bce623488003120e6550c9eb5f816228505525415a4e229",
+  "sha256": "18a2894cb3cb80a817b9e53b9b980de7b67f73f54ef62972e315aed6a7842d0f",
   "ubicacion": "Título Octavo · Infracciones y sanciones / Capítulo Unico",
   "derogado": false
  },
