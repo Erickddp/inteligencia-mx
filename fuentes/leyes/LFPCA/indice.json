@@ -505,8 +505,182 @@
  },
  "58-s": {
   "archivo": "articulos/art-0058-s.md",
-  "sha256": "c415fb23050190934e0d6844280639a553b0caaa931a392dababc78c878c8f8c",
+  "sha256": "6f49afd247945463a019bbd034f70ba377775896895b06c6adc544b24da6fab3",
   "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo X · Del Juicio en Línea Capítulo adicionado DOF 12-06-2009",
+  "derogado": false
+ },
+ "58-1": {
+  "archivo": "articulos/art-0058-1.md",
+  "sha256": "04ccd3d489b22fa0bb4c286100ccaf2f025be23ed429c2a3f5d35d043a80c4ad",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-2": {
+  "archivo": "articulos/art-0058-2.md",
+  "sha256": "546cdb8682c39c620d6685456b26d2184055e02f79d31337a003d66ece3266df",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-3": {
+  "archivo": "articulos/art-0058-3.md",
+  "sha256": "dcf72848f853bfeccf1580c7944a42b67df4ba54fefe43456f690c00becee7d4",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-4": {
+  "archivo": "articulos/art-0058-4.md",
+  "sha256": "5cf29cdfbe2e079ef2957c3838f7733d2ea5da1464bec0ef0c9405d777bca8a8",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-5": {
+  "archivo": "articulos/art-0058-5.md",
+  "sha256": "be3bea63216c6232bb3bcbf1dede67afcaddbb89bb25ef02002e9aba9e3e69ac",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-6": {
+  "archivo": "articulos/art-0058-6.md",
+  "sha256": "b55306a85ddd3ae574d44c7f0934d7638056967f47a98dd738c035f69ae6e368",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-7": {
+  "archivo": "articulos/art-0058-7.md",
+  "sha256": "fc28abfc51206a50a5ec7674d2bc642d6e86c3297c2535334596101276b6efde",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-8": {
+  "archivo": "articulos/art-0058-8.md",
+  "sha256": "09759557b05c7fb1a770ecaa471a995f3a91c9c1f42893741f04d34a69f2979f",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-9": {
+  "archivo": "articulos/art-0058-9.md",
+  "sha256": "a222a0b5a12c82a22537f4abf96e184c916a413a451b36d73da67c13be55c3b4",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-10": {
+  "archivo": "articulos/art-0058-10.md",
+  "sha256": "84783231c28766d91482ddf63119bf20f21361c4e8a8a8a0a7c63bb4b7e65e29",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-11": {
+  "archivo": "articulos/art-0058-11.md",
+  "sha256": "d15c639eda519a1df7e48cd0b90792ddde3205e44e713f5e1eafa5f9bd231abc",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-12": {
+  "archivo": "articulos/art-0058-12.md",
+  "sha256": "a98dff8177dce3db066421151a60455d2ba89c90265c5f0784e59272d27c2102",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-13": {
+  "archivo": "articulos/art-0058-13.md",
+  "sha256": "d7834a09c76441d99340bc5ea90f8ad655e4cba1a9306aaa4ad8fa4e1f747073",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-14": {
+  "archivo": "articulos/art-0058-14.md",
+  "sha256": "bc68385744e37c4f688647ef8479f90997af5912ea966ec593e902d2594e6c8b",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-15": {
+  "archivo": "articulos/art-0058-15.md",
+  "sha256": "460cfbdd36e9d04c92dc31c107c753a4c6ed04fcb5fc07337171bf21a1fbea6b",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XI · Del Juicio en la Vía Sumaria Capítulo adicionado DOF 10-12-2010",
+  "derogado": false
+ },
+ "58-16": {
+  "archivo": "articulos/art-0058-16.md",
+  "sha256": "7c875732911278b55cd7cb812ef0012278066782a3957fa60796fbd76c82d732",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-17": {
+  "archivo": "articulos/art-0058-17.md",
+  "sha256": "45dbe706f184a76fcf66907859f770bd748d81fa33b80a6c8254e67e4ff323fb",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-18": {
+  "archivo": "articulos/art-0058-18.md",
+  "sha256": "9dca021e0bfdb343ff53eb3f098085820832600d2edfa50764be11a74d27ef47",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-19": {
+  "archivo": "articulos/art-0058-19.md",
+  "sha256": "3db17bf1fc1ce80b33cce702ed1b9347abbd3ee8fce884e483086d490e9271e3",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-20": {
+  "archivo": "articulos/art-0058-20.md",
+  "sha256": "f0c004c99842cd43e9b489b7bcc8bcc78c5cd0eaf179c624f2944fde3d3c4912",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-21": {
+  "archivo": "articulos/art-0058-21.md",
+  "sha256": "3f46e7e4ea12be337355519e62f5df8882f364e5a2007f157859ff66077a75ec",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-22": {
+  "archivo": "articulos/art-0058-22.md",
+  "sha256": "8a7913a06358968022de8d20db52375a7913a8f5f8a28ad3a185ec363c3198b2",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-23": {
+  "archivo": "articulos/art-0058-23.md",
+  "sha256": "082b21537db5e02f883055a42eb4c0adff4c1078aab1b3b98ab4ebb24b40fc54",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-24": {
+  "archivo": "articulos/art-0058-24.md",
+  "sha256": "2f2122b528d8b79cb55df5e6636416ab8699c6dd0786d9a5332a2343825e5ce8",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-25": {
+  "archivo": "articulos/art-0058-25.md",
+  "sha256": "494dd43a41a58fd5130ceec0a03ed79e17887f38534fa3a6a3d11c3d99d1659f",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-26": {
+  "archivo": "articulos/art-0058-26.md",
+  "sha256": "9eaa37fe46eb44ffe73eed3274b4637478ff5b829ce39fe8fc228ff4a289792d",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-27": {
+  "archivo": "articulos/art-0058-27.md",
+  "sha256": "8118f63e33958fe8b6a6ced77c2e734f3b00c59608de3ec2e7662ef2b64df620",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-28": {
+  "archivo": "articulos/art-0058-28.md",
+  "sha256": "80a25aae5219f393465e226fd4f10fbd815883c89dc64da7a661b9a292294786",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
+  "derogado": false
+ },
+ "58-29": {
+  "archivo": "articulos/art-0058-29.md",
+  "sha256": "491b632695bf461155ad50559a74f4d19bdbb4d71d2d056e687f48f0eac9c407",
+  "ubicacion": "Título II · De la Substanciación y Resolución del Juicio / Capítulo XII · Del Juicio de Resolución Exclusiva de Fondo Capítulo adicionado DOF 27-01-2017",
   "derogado": false
  },
  "59": {

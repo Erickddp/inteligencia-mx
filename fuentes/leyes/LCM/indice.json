@@ -1,0 +1,2120 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "3e33e06b4f18a17c5cef34c5ac19759f48ce575461b66c7b4249720a175d4f56",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "7b3279916f4e74fd5e91342588473fbc2b684e77619d2a553dab165dfba68b6c",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "4fc9acd47ff28c752f913e0b2e953b51f102ffdea90232d559a16f24e232e224",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "47630305f205f30bf6c3af07616e666067595c01ebc71be42913e3d98e153bc1",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "161d76699e5384d4de6f43f2d627b9d98d1c2ef529655a74114e7aaf75797bf5",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "2b2a9d1220927fcecf79aab5ea6a4cf702aa07f56ddb3ed597ca951d27c3b18b",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "24bd00f926a697f7edad1bb2f3c21e5da096bfae4c52fa8e99062ad809243e0e",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "5746ca7dd46274376ed4b71eb504b982dc5b32c9c81f13515201145670ed37bc",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo I · Disposiciones preliminares",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "8e88913d9acf7aff732beebbeeb0d9e02515e54c3e3c19a4389e14f9b2669990",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "1777c52b6e45fb51d758b00e2669922c3a82e9c2f36e94c54b05fc498f317e2c",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "cd2b393b2c81fa76691ca41bd03c15c02df56608d1ae5dd44a448ffd97c9c807",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "0511d775cad8f8b0ce96f20f157a32273d55d55b57d129fdfbb906a166d2d5dd",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "9d8944caa58031eae43b3409f6aff2ad40a003ec98929f03e84ffc7862aed530",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "83f8fa1e24e10960f5b6054ac2beaad31d15ef2adae61b8fa257e57465d49367",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "0258d86c480e7b6ebb18aa7698f330079bda028b4229478756c575cff84b888b",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "15-bis": {
+  "archivo": "articulos/art-0015-bis.md",
+  "sha256": "f6f04a0093c0e734fb387be3c5b5d48f97c0efb3a5452d75121bdda4132f40f7",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "5e2f2b445e1275d4a64685ea8ec49dbe75114ab561b9befd3ddba51360e27d47",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo II · De los supuestos del concurso mercantil",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "a3ac17b8b0dfbc0ca875be69ae5de313b2e7812191fa02c98cae0ab5e54a7361",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "7a2a5bf6f021bac8f9c20f3563811068a6c916c3a5097f141f45cb3646e5d689",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "16801b4b753545b05b17d1705d8a0386a7b1c7b1a74f7352bb3885e086903057",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "caec07739944fd83e5dca3d7923521a6c11e281026cdf2364d7eafa2fd51799c",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "20-bis": {
+  "archivo": "articulos/art-0020-bis.md",
+  "sha256": "c00be979ffda013789d799aae1479665ee32676b93531ca9ddfe250b9d7bb46c",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "49c8d7a18cdbbdcfe038d332fe6c1b87225702d909519c91533bdec422dccdfc",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "782402f9f2bb1fbd760608a5157c36173e151df9d925cb1bbd24a93386b2487f",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "79efaa75de1272403782fc095f8c85b451a733b6c484a01be59774f24692c849",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "23-bis": {
+  "archivo": "articulos/art-0023-bis.md",
+  "sha256": "23b18497c42f2e6e836ad0c7025624bee906867936991b8cd4ca30f9a6b1c285",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "881122e92a8534b0a7e2b336ce60080070cf5ebe48066c2db2df683749237a46",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "14fd878323232b2d67c58b40f9778e60c0ccc5b0b3182bc7e7ef1023ad4d9644",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "ffa3daff854662dc26702743572bb3f1129d9890f00ddeea58291c5bb9eaf4c8",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "7b232c7dccdb3cd6b12e8dd1bf54ed018bfea590c8dbcffc69b51d31304bea42",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "a51fe4f5d0998cee00aa9e8d8d5d69fe32c89579b575353c9cdd1ac1c9a5e7b7",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo III · Del procedimiento para la declaración de concurso mercantil",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "fa1af7ba7491d85cc26e8560eff70045367d2ff04a8f2806bb6139609542ed67",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "9667ae7170d09e97d2f180d3c8836353f839cb4cc88a8545c26c9d20e7aebce5",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "3e1769bb6136a2e71f0f824262d678ec75e6919ee521a9a37306e5dc2857cd06",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "404779d4cafbb78d30f3ece307ec66bb966578fca690cc1a8d7300f81d63dae2",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "1c70709c20113100f6410bc3636a94e1cb2f0ed20afd0bf4eeccd2bb48ae99ca",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "04c48c141adfc54080a70e5c35fa8a062cded61ef14d6187ff49c8d3ac77fa0c",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "ed9aeb7e36afcdeb12e4ee07018ad901fb9a8780d25036398e5d52fbc99c9def",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "9fd0778eb067465a3073d0c9cc517209e39dc765780864d9a5cc6ba1c6bcffa7",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "0703d8f372c246a899902442c02d9fdd63b61595b9886aecb9752bb3a4c0f321",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "f64134f6399e75887b7eddfd62776d5c2192eca4ef08d1e26b1523297ebadd70",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "d397879aabc54d86a325246d87cf8c2a61258b99d00e5be525ece072834e5309",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "189b05da9d41a9a2a2ee3a8f32d55ab7852906c192580732e8d1cb23fe4f61c5",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "f44e6bfa4d4990827214e5ada6b1779f6bf68b79ceeb313318bd034066d695bd",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo IV · De la visita de verificación",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "60fdf95cc367db7be419157b86762129bf9672cd3e3b82ab34a00f5a7f2ee6a2",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "df5c3d2d3ad47c5bd4c8f564803af23f19518c84ca9b2d54a81aa299c5e87f64",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "dd715c14612ceec9a7ec97d1790897087e753e3043b03ea7338e6aed89f63593",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "ceed7f8f62a415d3e46d8e48c0bc864572086455a7dd937fec438f628aa3520f",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "10b9308c9c3f0990b71e41bd3ebb925dbe590e6e32dc8e4326de65fdffd289e7",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "f1b7e51fdfb3ef975e7194595b206e6c3bf48e864e0ea52db9056960a739e840",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "0576e1fe7f625508a1e4a2de4cb35e0283b6a155ca85d37a03a296eb6f8caa2a",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo V · De la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "4534373f32164aabf49fc8d7c35ce6f0d3fbbd817283313a7e3ca2b64e99b45d",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo VI · De la apelación de la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "885f65e7d6d11d57e13d18c7eba712cfb4fc0a133206e7d9a6c79be580d3fdea",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo VI · De la apelación de la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "30580bc8f987b32db1f564028dbac3a1a927c86a1f4c787783c5ec4900d572c5",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo VI · De la apelación de la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "5849409e5139af73220c27252f1cebcbb67ba8622efd98acf5aacc89e502b299",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo VI · De la apelación de la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "faf362b0c728cb3ae98d09016373f0e4dadae91fd84f22131bcd4f62feb2c3c9",
+  "ubicacion": "Título PRIMERO · Disposiciones generales y declaración de concurso mercantil / Capítulo VI · De la apelación de la sentencia de concurso mercantil",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "a2a65836c23d07bc24d4a8bbc7392185423ae7f583f907171617ae633863dcf7",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "30c4209e3de40db5f10ee6d72ada7c304a9fd803c1b450adf83a0f72499be6eb",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "d7a5c0f89e8e3c4c036377e65c366a10f2759870efa18e75866b37d7f69bb47b",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "1f8fc2b5671d86ba9e60d889318aedada799de5e82d1821d16169d35bf03d7fc",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "32ac41257921ab4abb5ca68f0748093db162fa33e2f88bdfdf85231d4ebe1d90",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "a0056afcf26fdd526c29958ecc3ae6a4501bfa2b03b066e802af22b129f8ee07",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "a4191397c5776b50e96b30a45c575227ade9b11b97df36d93eccccdfb22999fd",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "2eed7acee840220d76cbc34e41ac2b0cf6549828efd8e439877bc07ade18f20c",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo I · Del visitador, del conciliador y del síndico",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "e7615faf02b8e9ded80934ad8942412f07c20bbd110407b89ad3b65114b29c6e",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo II · De los interventores",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "ac5c7947855dad6533154a7a1e4ca8b3c6928fb44c3014494488e7727493b523",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo II · De los interventores",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "28dca61c6b74459481cddc48501aef6abac828e705408324174598931c80d199",
+  "ubicacion": "Título SEGUNDO · De los órganos del concurso mercantil / Capítulo II · De los interventores",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "d09c5df527e265702218171189ba2c1bfbd59e023a898339072d4972492c6e12",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo I · De la suspensión de los procedimientos de ejecución",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "30342b7977ece27cec174a1ce91d3646cd4ffdd5842afb1ed8bd6a23b358f37c",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo I · De la suspensión de los procedimientos de ejecución",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "34d11ec3053886c40cb9e415c68e54d1b7299941570e2a8b868c743c913369f3",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo I · De la suspensión de los procedimientos de ejecución",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "7bd7f45ccc0de876aea1d4589abf115df6a102da2ec69942eb9a44a36a76e302",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo I · De la suspensión de los procedimientos de ejecución",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "0fcf6b682ca5db1bc072d802b2c50c61f0c9bde779e9c47f47690ae84b0fab6b",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo I · De la suspensión de los procedimientos de ejecución",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "8bd823c513798618767eb2d1a70b200355f355e4960004d0c245e9de892e75fb",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo II · De la separación de bienes que se encuentren en posesión del Comerciante",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "7bda61bdfd907a282844d74ba1e8b27b6af5a808fe9a04f7ff51c3ef2b8c0525",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo II · De la separación de bienes que se encuentren en posesión del Comerciante",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "0490aca3a30239925161f9db76a3c12a4990074bbe3a41af860a03e7e9c46af2",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo II · De la separación de bienes que se encuentren en posesión del Comerciante",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "f92ff92ee2b8a14d32face7aa2b89b6e799393541503185773e09be7f977a5c1",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo II · De la separación de bienes que se encuentren en posesión del Comerciante",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "84725b72b449f687c1aa0b4d780ae5b626a15bc1915c3fd8d1889e08e2efee22",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "34ef9accaa9740c6d89062d7a003d9ec93ecd1493bd2cf94276973e29ba60864",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "1f92acba539b50a27a80b34228ef0775daca288bdf8392faa755f0e548672c49",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "e39193fc5810280a624c6c36c6ba6e6b9b41e60fbc52518d3da1e518b8efada5",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "bb4ebf39f1b1dda3034a6a23e0c0e7f4d51824b0d8e9e62fd6de799f706c7b8f",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "f80fb67c7990b8afbaf1cf98413a3b87ac0afe502f6f6af1a30234d3cc9fdcd2",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "7fe75837c4256e9ef7ff4778bc776f82573ac51134a2904c4c3fff993e232aad",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "7509a01a86fd1b42588bc18dafbc5a104091197ecb483b76d580689b18112682",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "c9068d17d96af98d395a18c674b03b53d5ea61c3eae2dcbc8b0e95779ca7f688",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "958231cdabcd34d5d70f3628d89e4066cb50f6910105daa66258ca511fda70f6",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo III · De la administración de la empresa del Comerciante",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "9e999732a765fe5035b3887be41d662780febc3c1ad8504cd92271ed5fe504c8",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo IV · De los efectos en cuanto a la actuación en otros juicios",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "65d8412f0ef0f89acceb4d32bdd02f27ebad6fbcf92214832b78c627aeb7c1d6",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo IV · De los efectos en cuanto a la actuación en otros juicios",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "b6114396ecc2deac255707f596984fd23de92721f662bf27b59f06842790ebc7",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección I · Regla general y vencimiento anticipado",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "abf9dd10b5e2c06cdf5d044dffedb77118d4302a75e989796a2eae4101a55202",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección I · Regla general y vencimiento anticipado",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "cf1569a52816a969a78daa4ca57de296eb9c1c8247575c7d925f857333c05c82",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección I · Regla general y vencimiento anticipado",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "3ef9e840bccf24f6f0b6b5b4dc42bd2e828cb23afee57404dfdd059c483f5601",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección I · Regla general y vencimiento anticipado",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "eb8c4e1bebc505572834a8da90a2311fb78011fc63a3fc7078dc942b2d468b3e",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección I · Regla general y vencimiento anticipado",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "93dd630cfdfad376c7fb3ead9c5a232ea5b2b5d515f3277fdd93c74f536de78f",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "18228aa143790362cffbb694e32a6babde5b1622300a80dd087034b2735177ca",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "5f09a3ed3c81945aa13f1d196d4115eabac1a214a5d334d40b11bfa0b90637fc",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "0c01560946d70d4ec520b91fca26b7efa97ad0ebd050ceeccac78311a845f60e",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "1996960f795c4c47752ff442087915930bebd13e1a7396feed5906b82de265c2",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "91a22be00b36eceebac16612516eab96e83400686a9094c88083e884c958212b",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "11e7aa149d8ad7517fa5dec8bc6d9ccb462f632ff24c669bf7013f19292e5a16",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "5fd8a30b97f1d3d23561d217a02baef1e7fb89d1d1d51a4a006c771f9c8cd262",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "a0e48a5bc272a6717aa3c0b447dfd84a1dabf071d191c4687a2b67680eebf075",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "28b1e15cf8285c9c50b10a52145290b65af43f1cdc66ae38043f8926e309cf96",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "b080096734999cf24060ba1aee71d4d80d20db0349546fea62def0d485593b8d",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "9796e67d826ab68b7e617d8b6334474675933e5209f89e58eb59d7c604bf79fb",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "d25d7b2259e6ee662b0499db295c12e16625194ad86e4634dd27a0f625601647",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "6a4c8dbc532dd1652574244b733de932e7a0ce0d4cd8f8fce74f7beb7e3d3aa5",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "03a3f457e33b08885a4249ccf475f9ef0748b8ee0c7359c127a2ef2a8ae30dd1",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "9909cb4ccb6e7fb1b12515fb005d7d34276b802703ea423b761ecf99dde7141f",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "efc55546f90637640c8d614c1363ec701833a0e49efe6393bc1d182ae4acebd6",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "7f2d2bf64ef46538ef31a0d3a8318e02de36cfb5406f379099b75af05a74c05e",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "302583ba573ffed074a06b4af5c2e260c1bfeaa23b85124853a6d2fb63fc7bf8",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "54d89cd189f93e7eb418af7aa88ca02b6f7a37cf0f7983cd86b42b2e6cfd94c8",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "74a32a4f5af5d0397330eacbfbabdf2ce0606b0fb91028e9dfb73d51ad53fd2b",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo V · De los efectos en relación con las obligaciones del Comerciante / Sección II · De los contratos pendientes",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "b42f081e34299f6c8f5a6e0f221b4ba40e7468f6b75554030aad78d9802c7f88",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "5ec838369b47289005ac98737136aa5ba130ecd37d745069b1ea2c64b4f8a76e",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "113-bis": {
+  "archivo": "articulos/art-0113-bis.md",
+  "sha256": "4d6fcc3ff1de06c1f404e0d3634653741c7b67c555b07af19a0c879e49ab115a",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "ac1bcdc793d022a43ba1add40f3a85e4cb6f3a14139688bd353adeed53a787c0",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "a8a5dded354f27064f4e72cff765f7ca6d84b4cafd95eaaf6dc24c17341bf2e6",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "77b9523ef1ab574540bb65aa49ef75d97b642217dc4102bf1e9034c9d204b53a",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "0bc02181e278e768b9dd1aca4a54e536a8402890c6ad5a901517803fc197c9b0",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "9746f7932e071f1954f48c4b92edcf64d7d4ada6db490bb72bb312266df9877e",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "bdf4f6d117575ccb442f69fb7ea15fd617961d2ef37c06ac36364e956983c51d",
+  "ubicacion": "Título TERCERO · De los efectos de la sentencia de concurso mercantil / Capítulo VI · De los actos en fraude de acreedores",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "44f093cfda96148d30991a977d33e62e1675d74f55545296ad81717529efe60a",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "d95ff420494d246c901a188da7b397e0b08e5eb90cf0ea830fab1e3a54feb946",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "01510aee2f766c6a99badd149aea61d22a268e2581fd8ecbea5bd385c61a9e08",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "8efe5f40c215f30eb8f7aa0cd1b057aef3504205c628c392a84228a6a933b91d",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "e55e5ae88cf0dcd5812131cbf7cfc09794fa24fd237eb8ee863ce8f4b03fb128",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "3f24ffb2724c32901940d4a049305b66be10c85ea0bac14ba19804d1a24a1c8e",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "fb51aa44bd07a614d77adcea10c8403c511db4e897d9f906c597c318e2db7589",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "07e9306aa1fbc7277a9f0cc0d796c448616fa0e8df7dbe5b21cddb1701739c3e",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "58705cad1b935725ccfa253d8c85ad32b1dea36c976d612e9e68d23467295373",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "d2c2fcb3c8251364af5a2fe12e6eaebcdda7e407f61c2d4f423ca20c97d27631",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "49705505cc617502b435af02ac0daf6973188dcd58cf2e1d54c255472f616469",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "09a3f6d99ad275044d02d9b13d60f0eb059d6aea224113d7e6a3e3fed1a502ca",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "760779e49c92871d532c39bd077543dcad11191a5fe41fb5a97cf28097dcde47",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "c82db0bf5bc0d5c97923495b52d261f430b281be741969feeaf4f8d30d063571",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "1112f6b1db38656ff4a3322c52bc51d225f5f78dca4c54d2b98d60b3e807a43e",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo I · De las operaciones para el reconocimiento",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "c058d9ead971616911c969bc8d53c3fda741280d1fb21ea567e3167c8d78ed0a",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "f1d0dc4a2150f0f1033716d353f19346d81ffb0b5db326b4aea82dfc71b3d60c",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "a9c1a46615b57b66c7d206a3d256ad338e92143056f9f0e1b794e5e9d081fe25",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "b4c360ba51c159dfbca0d66f91821fe578c5a271dccb8e600f0392529e5d18ac",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "c0f80e317d4ec013707b371c0046d2c48e9fe4f01d9d22aeb7db830cee522718",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "75febe893f147f0fbd9c06f2c77a01ecc36f1f3f3767fe4f4fe57ac16af5adc3",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "f4e752494fca8a63376eb0d2efc49617b458d2a796edb65d0d3613cd70dd040d",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "85360bda631cb51a50cf95062069f554d5cf17ab71f067b37eed01206f846a40",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "79003e405eec134521b9da12e644d2f6588973a2131737e3d7183fcfca3d3d44",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "8121e7d52c28c9ae003013e9f0b1b013fdcc38984faaac8ca90858b255f8ea8c",
+  "ubicacion": "Título CUARTO · Del reconocimiento de créditos / Capítulo II · De la apelación de la sentencia de reconocimiento, graduación y prelación de créditos",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "9f8a22a436a9eab571192a4e6d594cb6d5ea423e47284ab3d44eb791f54b50c8",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "7d1213b3a0b3fb39eab305043df33ebfc19ac2cd5aa95ff79999d59a4798e069",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "62b5ea67f0549c43bd0a20d8f69060840eee79cc7f84bf87573539068bfa2596",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "5ec176058a1acb11e60f90199d624166adf50f90542ab9a10c31498f6b8a0c4a",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "b4181adc216295b09b58fb6ff344c512d17689e342fc9a7916bd0c5ed31143a7",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "f37cdd504ddb643fa56c0d94721896a3f193b893965b13b10626c9f581fec3f7",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "c7eb1e16c074601d935c63719c4d3ddb97d665a4745006ccf2986f094d1eae1d",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "a51e6a7fabc45244caefc6e990750f5849ded8ed181fdaa10cd5c4e2c1a65920",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "fa545ecf5456443e2afe230af72d26e70dd6589f6fb1e0f29417ea370fb2f1e6",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "0b7d47c071761d53d92ebbd8e4d6529100464852f82bf058f1986f64d2a48a59",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "720b48cc1a0a55123a85ed8d830f4789c7de76ca4f31538a0f60442588afd417",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "ff74e7497633037333c578480af178673b971064f336dc26be6d7e34ef97f6bf",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "17a00739b983401c90fb644a82e775cb3c70e11128fbcbd10e18ee09e2d328ec",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "8134cf59c7897c07b152206611619f77b79af8389aee64da329894efd320959b",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "dfe784902811b6f7b52d799b5624b8215b85f6eea64dbbf8c3cad4cd7b3c1d1a",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "ee5e5fc1d424bb9dd2421b201bf1464ac1dca047f262d0a23a46bc019e6a3185",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "c8707cb42d879d8d0bdf246512757bfce8e1ad5853a9dedc7b494e5da153796d",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "161-bis": {
+  "archivo": "articulos/art-0161-bis.md",
+  "sha256": "635f7bf2660ce3c7bafd2fd313b3ec825d3211e4dee9444650ef5a6b1c359287",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "161-bis-1": {
+  "archivo": "articulos/art-0161-bis-1.md",
+  "sha256": "c2014b367fecdcff69808be03f7e5d4952d36ebf8b8a8f746b87e4198bdfe15f",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "c41c9e2a9c52a37006f5443c22070cdc2fcbba26d82cdd0db5016dba34de3831",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "e4aaa0a32976b05b35e12fe2c79e8d337ea604accaaa82686ff3e60a4ec8c4e8",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "f5a39445fc474ad0fcef47e7cee0d0e5aadf7cb6eb7279cc086b9b04f0eec0be",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "aaff8a89524499c3f752033c315151bf99f69387b5d9d8fa657628e339d72dff",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "f54f576499afca659c7bfc8cc2f7cacfac404a9998d4aa8d2cb32f16f80c6aa9",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "166-bis": {
+  "archivo": "articulos/art-0166-bis.md",
+  "sha256": "783f65ec08bbfb335e9192e3968ae78a1f740ab58355071f21b107dc40ff44c8",
+  "ubicacion": "Título QUINTO · De la conciliación / Capítulo Único · De la adopción del convenio",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "7f5f6780f3581f044e2c336711d6950d488b494da1cd5a8fe471a43b9b362435",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "268ba32ed2f2a6d3cd7778f6a898886266f731b63370e645523a44d88f6b393e",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "d5707bf5cd29cfa78a08711d53aff5ad7162c1d5b45c156fd556d80e9f4a9628",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "4d382696b74c0d4cc76135cd5613ad1e2202d2d48e162d4660a09af68934d163",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "c31e9e13d2a32525b5565b94d55a87c3f769496b5ccc1e5147d323f8ca015144",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "4981069adf40930b03042aab70b4ca70e132e5a44ee234729b77a32866f9d19a",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "11ccacff26254439dc12da219fd343e016955fcab398d9853f8fe0a30dfa9c33",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "899032ef122d68334a0dac81959dc3634b661cfa271d149dd3ac62ac6eee28b8",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "624c1250e882f87c5d66b1bbd1b0e1b877d77d82f9db4a2f1fa345f706a8988c",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo I · De la declaración de quiebra",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "48c116eea412646481e1c0298349ce71f96da4182ca76df6ea7ec7d4db571eb0",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "a643f822f311ed55bc2f1ace68baaf4f063bf8e627736ed873ba4b252453c36b",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "69a3386b690711aba09b91f5fa0de249a1427efc239d969137fbd6eb8646e356",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "13fd8925e2a9390b93c8e98c06ef2260f1a9257e0deb54348d4c10c9c5466459",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "dd54e3db0e353277cc1e3ed34c197c6b1e5a56f7df52beeef0f0f2078dac63f3",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "ff1e84860ae9a9b494d27a32a12e63a48454928552eed2a615b7b87e7f464fce",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "e628168430ad60a775863e8257c75107bedaa198e9c6c5dbe63589233b07d488",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "b9c769ec4c67d47daf00bb2ca50770353f7c213be5ed4d2dada835ffb8698a10",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "84c3800d72632f1ca93c25ab3d5f6f1f87403c4167677623cbeba65787d403ce",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "4d742d6ed543d94cb4ec644653ce8862cdcb27906984e9a42846549a170b69f0",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "64eea85f91740c511133176e5768b96b53f1bb6e3a4e7ee7055e2a6286a60381",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "f27eab5aa0442618d00497ac10c210ecfbf488466a6fd947177d0b6fb2b0df4b",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "83bbb36277413a4dedf263e339ca48c84e6110c1a00061de4d310c9afc035c8b",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "99262a334e48204e96e329db119ca70832defd7a0a52ccfd54701f9fdc8465e1",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "1ce5cb937c8b3916acef9f514601628a92e8d505bd882db8c9a6ebe42890f606",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "03c90c32423b67ff06d347f26ec6cf9b171ebb73f9ffae050da1a479b9ec94d3",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "e7a1c5e655f5918c71141f18b4e1f11ad31aa873a035ae7662781b54589c67ca",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "36459bba2a128298b56b63547c5a1551389952972b1ad6e6a1e2ba0bf5d25498",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "4c26c9551d5a72ed123e2a0bf9d6759efb12239c2c700e37a5f951071240cc03",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "1c751cafbc3ea4e4d87236944d89ec147cae0fd1597ab5990fc7d6f132d69ed9",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "af72566f99ffe2060f111950379e9fae51042646a482ed9793f0fd982abd3e03",
+  "ubicacion": "Título SEXTO · De la quiebra / Capítulo II · De los efectos particulares de la sentencia de quiebra",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "02793e50a697d0ebe508666a0978e76bcad6eb82f90f5e8abe8ad48644301e57",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "7f3a976da73e6c776b4a31aa60453997a71800df6bc537ef32987bf72e726a84",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "bfd4f9019c83ef96235177ab12c8acf15dda8e3bdd21ef8ef80ef1974dce5087",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "7bee322fd98eea00b5819018688b112adae94d5b3c1213785a64a1b973f5e44a",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "e7b2b6a5ccce690be154526cc962536819186c9ae5d4013fa49856a186637497",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "de2b13a40aafc44f1dd5d967281f4fc0470ffa7e3ef85a8dd43d379036fbc740",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "ae5f8334fe15ca4b398d23744446744ad91b3f0217a0a493267cff54bd7510f1",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "44483b918f66f4f941d37ee087b8acce23ae5d145b26b003ad8c71d59d44ac13",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "b85f713e2963ab0e0486fc7e3e07d07262fab6f002945ede4741ea779be81bd2",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "ea8dcc23da6df60d132f4224a826193d36f57dbbaf501af7be67361c1ff1040e",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "5b4105e87dce6286cf8b8828a86300a9b68ae18602074cd22c81cf788d159603",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "e7c9e1d4b10750151c849362af7ffc235cab6fc7dc61df195025bcdb5938922a",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "32d769467cbca6cb7bb56ae2c09bd81d5fc7fbad81778ab8d3a13457cbd09663",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "68d90a3a1235146caf9bb2328a296c66310ae76a61b2d5a479b647eb33d8aa9e",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "e43d9489ee0bf88bc095d5d0345fed49a95337eefb8af5c63a8ac0a2a298fbc3",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "264fde8ce2fa61db8d57a51098636916cb3221b7541204361bdc4f2de07ec7ac",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "594b8eec8be526a5bebb49d381b1e79ace6ef0e8b113933c5bd25f7f4b9268d4",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "e7c6b0af7116bd691d518b075e1bde8a2af62bdd14f1173446328ab9856381ff",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "0bab82e06470842f9d75bdb04ad98ed247ac6481ebcd024ca4a485c192ed4ec0",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "91ec967f24cc062eea240f444529de0f0c1555bd3c9d81ed349654187ab3e468",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo I · De la enajenación del activo",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "422cac87d0e99f08e2916df847b4ad7b12ce219a66ac2799afac8dbaf4cdf18e",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "e70694eb2a0e606d10468cb5c718cbe947ad644a25b8c91495a424178da6a5c8",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "3acdc4ca3a39dc059497db95c2f3625140b9ed5ed71e881bcbcf124e64b5981a",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "bd7b314a98f2bb993328abff0bb35e03ffee630ad1264d7c1b9344af3131b62e",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "571af9c4ed2d67ec29977abd140fc3a441d973eb870710efbf154ade651f8132",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "bd9fe20a100445fcc4df17e65666376c11ac60318c967fc0dc61dd0f6e0384bd",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "222-bis": {
+  "archivo": "articulos/art-0222-bis.md",
+  "sha256": "13c9016addca06d9b8256f19407a713f1095764ccd42ff2cbf070e6eb344c36d",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "47213564efaf33b4097ebaabbfa12402897a5548fb9a8df25d884a3908e70835",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "76b58fbc5124b0ee130e87b71cb6433ebcecc8afd4896ae23f10850b4fa50b92",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "6e88867d3a5ba65a4aec9358c73175869eec8046344399a086ecc6f2b8ff0387",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "fb69c79b933a31cac96fc2609703116a4d36f56d9d085306c8efecc0de0fc995",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "8c1ff26c67fd7ebe85d245238fe608289c9b322c7ce1ed7fa92f55cb92844320",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "c041709bb48f3d5589798936d8d6e286fc55bd77c00d9ff790ae321b13374f66",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo II · De la graduación de créditos",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "7c55add86ec4e91960b14509bab920ade62b850765eeca89bcb5086629c409c6",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "c23f4a510fc015abc64eda3687ba5ecdc3dd28ea3b6820f6148c94efb96bf780",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "4d0ea04834b628522790620c64e3e8dc22c39b0ac7ba62e7ecb0531a99173160",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "3d712e401131bc6e90981000b070a4d40a36cde2e1e438127f6b2ac9e632805f",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "167ee310567a3e260a5816bddebf0d48595c9c741a817468bc6260e522559dd4",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "9e55c345dacd04fb90550a860e57f4930c81a61d877b5137d6213e3c2ec76031",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "e317edf9de3f593f7587b232b51b5c8d4ec18c2cc9eeab5f364d0941f5095430",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "d6e53c26cac3723f42661783bee6f42d1d43c203441d48687613a080f95448ec",
+  "ubicacion": "Título SÉPTIMO · De la enajenación del activo, graduación de créditos y del pago a los Acreedores Reconocidos / Capítulo III · Del pago a los Acreedores Reconocidos",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "43d8ffe96547b52acf6118bdaf677713695422f0ac45a760708c7122f9659375",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "0bde8d1f36084364e5869440c3bf5861c2db238c1218624cf4ae4dbdaa0c3a8f",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "055d6cb168ecc8d32bafdb252b2b136f72672079577851dfd77a3e0ba78b3ab3",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "aca9b99dc7983ae5509e484b3132d7f87aef94bc8aed85eb88dfa924beb09697",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "ef4e5eb039a336667f9a28df83eb151873ad9c559511d3fa2be0004ae50caee6",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "2781ae1817d9041b799729f9a2bc15613506381eab83dbff0c1969c49849280b",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "e6b826bd1e5445d098410b03425cc3f3f337fbad84ebc2e06616f8118d7ecb43",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "f32a4b467c6cb59be7ca112d1421afe35feec2e1f0d07675acdb03bb15468818",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo I · De los concursos mercantiles de Comerciantes que prestan servicios públicos concesionados",
+  "derogado": false
+ },
+ "244-bis": {
+  "archivo": "articulos/art-0244-bis.md",
+  "sha256": "3535cff2226e8fcdd9516955b20253966a86761a4ae9a2dd9ac69555a0194355",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "1ffd7e409fdd512f1d9d05f0d37bba19a8aaf377ff67cf1960ba6506e2f56b88",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "c141db57fe40383ae5bb8ea0872ac7904c2b7b64b1db5812ef64baf2a9c0e4bd",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "f51aff2c2e73db0ef71238fe00cb439c8146f0eafc7bfc5edbea2814c5e55a5b",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "9396130b4708a166f90eebd6a479d3c1454aac96546d1da9789b95771b264485",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "92d0a09decaa9ec2936f79f7d7ab42619cf2c463213938962f4c9ada8b39155f",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "250": {
+  "archivo": "articulos/art-0250.md",
+  "sha256": "6363ac76d77fb1dc259e2024b611985dcb508699abcd465f7b2090a5a5ea0989",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "251": {
+  "archivo": "articulos/art-0251.md",
+  "sha256": "9cf1af8bc4b9f2d5527820136af7d031ca26d7983097b8ab526adb8c08237c86",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "252": {
+  "archivo": "articulos/art-0252.md",
+  "sha256": "b8613aed0bae3b9ef526831bfdb4e9d48dabeb629939f3394634172003206548",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": false
+ },
+ "253": {
+  "archivo": "articulos/art-0253.md",
+  "sha256": "f9f74a05934e54f10739271deaf2c38608a289919cd8b5decafa8cb908a114a5",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo II · Del concurso mercantil de las Instituciones Financieras Denominación del Capítulo reformada DOF 10-01-2014",
+  "derogado": true
+ },
+ "254": {
+  "archivo": "articulos/art-0254.md",
+  "sha256": "710c69372cb8931672915e0b083e9780ebfdfbec0a318cdeb599cf5d61d7b4e7",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "255": {
+  "archivo": "articulos/art-0255.md",
+  "sha256": "30bbee9bf7e72a11282f5f67c118b15dfdd26031b33c9a8459130063875f1aec",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "256": {
+  "archivo": "articulos/art-0256.md",
+  "sha256": "7ce0917239364ae47cff45948fa9f07357d641cbe52ac96b243f74c61a701b5f",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "257": {
+  "archivo": "articulos/art-0257.md",
+  "sha256": "17b476ff294784b529404e7a91b4c9e66dc447368cbfedb4c978bf854397b751",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "258": {
+  "archivo": "articulos/art-0258.md",
+  "sha256": "0fbad7bbbb0b7c6b78e043e3cc9944d2660103062ee23c3ff49b4416e591707c",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "259": {
+  "archivo": "articulos/art-0259.md",
+  "sha256": "d908ccacb23c0ffc08e00712476f1829c2c616453b5e4e0b45882a42f4b06795",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "260": {
+  "archivo": "articulos/art-0260.md",
+  "sha256": "c20fdaa8fa04170349c51e378b25cde38b2534c7acae5028ed34a81c9239d0e0",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "261": {
+  "archivo": "articulos/art-0261.md",
+  "sha256": "6d8125e4c1d8adb6adfac7b025b0a4d257740d22d8881bcd293f25d15997b249",
+  "ubicacion": "Título OCTAVO · De los concursos especiales / Capítulo III · Del concurso mercantil de las instituciones auxiliares del crédito",
+  "derogado": false
+ },
+ "262": {
+  "archivo": "articulos/art-0262.md",
+  "sha256": "5e2eb745c6c9e7de60d81587c5676758ee5bc5d973e729d4d739c62dd257f3ce",
+  "ubicacion": "Título NOVENO · De la terminación del concurso mercantil / Capítulo Único · De la terminación del concurso mercantil",
+  "derogado": false
+ },
+ "263": {
+  "archivo": "articulos/art-0263.md",
+  "sha256": "e10d659b33a7e09d62b94ef40a4198fcd640b4ebad4bb1476bf89c98538f0b11",
+  "ubicacion": "Título NOVENO · De la terminación del concurso mercantil / Capítulo Único · De la terminación del concurso mercantil",
+  "derogado": false
+ },
+ "264": {
+  "archivo": "articulos/art-0264.md",
+  "sha256": "7b2aa486c18a908989a3521cc75945e61b77056aaf01818d5accdb9fd63f4dc9",
+  "ubicacion": "Título NOVENO · De la terminación del concurso mercantil / Capítulo Único · De la terminación del concurso mercantil",
+  "derogado": false
+ },
+ "265": {
+  "archivo": "articulos/art-0265.md",
+  "sha256": "fb434c23756915ef7c1b7a87308ec000cad272047bc8f29557a01fa49d8ab128",
+  "ubicacion": "Título NOVENO · De la terminación del concurso mercantil / Capítulo Único · De la terminación del concurso mercantil",
+  "derogado": false
+ },
+ "266": {
+  "archivo": "articulos/art-0266.md",
+  "sha256": "eee375d60c9d9d72bcafe54785fff64570bfe5d0b81ab201ef162411aeb79934",
+  "ubicacion": "Título NOVENO · De la terminación del concurso mercantil / Capítulo Único · De la terminación del concurso mercantil",
+  "derogado": false
+ },
+ "267": {
+  "archivo": "articulos/art-0267.md",
+  "sha256": "844c4f2c82d1cafaf3a93a3fe2260fdf223a4a17c2db6cb40eaf402e8caa3755",
+  "ubicacion": "Título DÉCIMO · De los incidentes, recursos y medidas de apremio / Capítulo I · Incidentes y recursos",
+  "derogado": false
+ },
+ "268": {
+  "archivo": "articulos/art-0268.md",
+  "sha256": "046aa20626857dfa0f3c86ff0fe3b728e6947b7f564cc61ccc01990d4d8933b1",
+  "ubicacion": "Título DÉCIMO · De los incidentes, recursos y medidas de apremio / Capítulo I · Incidentes y recursos",
+  "derogado": false
+ },
+ "269": {
+  "archivo": "articulos/art-0269.md",
+  "sha256": "124de039fdcee2855f659c81ac25dc1580db9afcb5ed4564561fb3be61f675a2",
+  "ubicacion": "Título DÉCIMO · De los incidentes, recursos y medidas de apremio / Capítulo II · De las medidas de apremio",
+  "derogado": false
+ },
+ "270": {
+  "archivo": "articulos/art-0270.md",
+  "sha256": "72368c13dd92d759971bcb600731f8a5ef37b6c3e38c6df37122c188050d683f",
+  "ubicacion": "Título DÉCIMO · De los incidentes, recursos y medidas de apremio / Capítulo II · De las medidas de apremio",
+  "derogado": false
+ },
+ "270-bis": {
+  "archivo": "articulos/art-0270-bis.md",
+  "sha256": "57f53a139a1f54e6d6299be3898e7cd220a0cd3f774ed1e43711dd15fef52357",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014",
+  "derogado": false
+ },
+ "271": {
+  "archivo": "articulos/art-0271.md",
+  "sha256": "0b2eb23971d90caf72ecf4dda7ebb837d4d5094c0e078fcd246191358db29ef1",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "271-bis": {
+  "archivo": "articulos/art-0271-bis.md",
+  "sha256": "99b8f3738903c00718bc79e278cd6d3352677711616555ca0bc490c188a499e8",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "272": {
+  "archivo": "articulos/art-0272.md",
+  "sha256": "0bfee2a20957eafcec712ab83b878b7429bfcc1c1ecfd5970ec046d968134f4e",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "273": {
+  "archivo": "articulos/art-0273.md",
+  "sha256": "97dd19a144d131ab99913f49b2ddcf205a0c5c0fbd23b9093334658ad8203585",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "274": {
+  "archivo": "articulos/art-0274.md",
+  "sha256": "b5cf02fa5e4bbddd15c2924e77a3ef1055968c5f58321c0df2ae8af52364916d",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "275": {
+  "archivo": "articulos/art-0275.md",
+  "sha256": "df87ec573b881f6f8fc911b19a3d4626b7d2dfa5fa17affd18ce5d93cc521bad",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "276": {
+  "archivo": "articulos/art-0276.md",
+  "sha256": "821f8a3fa70044473ff904e3d60deb61c54b15c0165b121cfbd165ea3ac04491",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "277": {
+  "archivo": "articulos/art-0277.md",
+  "sha256": "41e98e0ecfb9e8daae75c985964ad6aa4e1abfe07e4e1b17afcc5fdd346d303f",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo Único · De los delitos en situación de concurso mercantil",
+  "derogado": false
+ },
+ "278": {
+  "archivo": "articulos/art-0278.md",
+  "sha256": "92ffa12c101c2d5abe37c8c9e40207105d18d896ccd7c38172b1b22450a58cc5",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "279": {
+  "archivo": "articulos/art-0279.md",
+  "sha256": "fd8cabe9c2ca8b1e5c4fab092c1e64bbc435b0c8fb0c30678c754abdc0c00f58",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "280": {
+  "archivo": "articulos/art-0280.md",
+  "sha256": "7a631f41f05b611d771635c2c79ef3893f0de6f8801fcc84a32c440fe6ed6cb6",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "281": {
+  "archivo": "articulos/art-0281.md",
+  "sha256": "68babe8974264a86e2977594cbc8c93325212fbc638614b073829060e4c93388",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "282": {
+  "archivo": "articulos/art-0282.md",
+  "sha256": "771953ae8ebbdc2024b5b4ee71c3bb848df8a4ef6cbab3d9d3e79d0aa049c0d2",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "283": {
+  "archivo": "articulos/art-0283.md",
+  "sha256": "853d67fbfb6c2ee3c11cd547f550c50ff54e9d016e5cf526d01afa71a2aa4618",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "284": {
+  "archivo": "articulos/art-0284.md",
+  "sha256": "c696a3f01441ec28b5c5c8c31d1b77419d000916e263a13efaae58ea2e8d2927",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "285": {
+  "archivo": "articulos/art-0285.md",
+  "sha256": "354dc3342c7920f47c2c752d72df261cd123f107f3c9b2be1d9265fe5bb39161",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "286": {
+  "archivo": "articulos/art-0286.md",
+  "sha256": "c4be9f0d1131afe7b4b6a9e2a43fa6c87d1e5fc0231e5f8168e0816d7436b31c",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · Del acceso de los representantes y acreedores extranjeros a los tribunales mexicanos",
+  "derogado": false
+ },
+ "287": {
+  "archivo": "articulos/art-0287.md",
+  "sha256": "72c44dede3d7db21fa0c7cdd51f6ee54b311e2f38eee3207a85c3c531628d5ff",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · Del acceso de los representantes y acreedores extranjeros a los tribunales mexicanos",
+  "derogado": false
+ },
+ "288": {
+  "archivo": "articulos/art-0288.md",
+  "sha256": "4f26d1aa827419c281f57a1a72bf92f0fec43101171e4a0e8732702c3aa9c20c",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · Del acceso de los representantes y acreedores extranjeros a los tribunales mexicanos",
+  "derogado": false
+ },
+ "289": {
+  "archivo": "articulos/art-0289.md",
+  "sha256": "e781db7ef74f1d6788b1df7fdd409926083cd696f448a12a645ae58384954fc2",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · Del acceso de los representantes y acreedores extranjeros a los tribunales mexicanos",
+  "derogado": false
+ },
+ "290": {
+  "archivo": "articulos/art-0290.md",
+  "sha256": "136f367c55579454da05adf78b9c5b66c73d9e2187f829d9049d9be3b7190da0",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · Del acceso de los representantes y acreedores extranjeros a los tribunales mexicanos",
+  "derogado": false
+ },
+ "291": {
+  "archivo": "articulos/art-0291.md",
+  "sha256": "fb6806a768c36f6344f811bcb977806331d5fb91dc8349c316e329f989e456b3",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · Del acceso de los representantes y acreedores extranjeros a los tribunales mexicanos",
+  "derogado": false
+ },
+ "292": {
+  "archivo": "articulos/art-0292.md",
+  "sha256": "4224c26ffedd8cc3e987534a1dcefe16c5b68eaaebb7539d69321c8138ce27f7",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "293": {
+  "archivo": "articulos/art-0293.md",
+  "sha256": "199dfc40fb2e6ef5dd8f12103de34c473b0783a3b1483a3d34449c40abde96f5",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "294": {
+  "archivo": "articulos/art-0294.md",
+  "sha256": "fbf39b833009be19b6d6fda0bd89a082b4ef903fc35b6c2e11db14fda671c313",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "295": {
+  "archivo": "articulos/art-0295.md",
+  "sha256": "948cb27887fe3e18d3f5a10a1ab607a5a90fc1d465c6c6a971b08aa3dd3fbdee",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "296": {
+  "archivo": "articulos/art-0296.md",
+  "sha256": "6c945cba98cf94082ce80fa0048078dd8895e26be3bedb2bce01cb4f8edd860f",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "297": {
+  "archivo": "articulos/art-0297.md",
+  "sha256": "32fe552f6c5d24c4802574c31f999ea653dbd9089aa9d9b3af6381e00f8074a1",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "298": {
+  "archivo": "articulos/art-0298.md",
+  "sha256": "c3b04ce912ccc097dd8ef43ad37cd13fb086cab776adea0e6eb371db44a2b787",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "299": {
+  "archivo": "articulos/art-0299.md",
+  "sha256": "f6446504861bf42872fdb1e78bef0946f25860301fb69b472e86ab32eb071d3f",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "300": {
+  "archivo": "articulos/art-0300.md",
+  "sha256": "f0bccbe012520e98f34ff99af00a5e2a5706a78b26036c412746fad11df3b32d",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "301": {
+  "archivo": "articulos/art-0301.md",
+  "sha256": "2b32008156785e397b8645259916a75f07a9266792c07026792bc4531388d0cf",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "302": {
+  "archivo": "articulos/art-0302.md",
+  "sha256": "bae0544bc3fd63be961d4775b43725d0322a0a4eb4cf421d34a8a4c348c939d6",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "303": {
+  "archivo": "articulos/art-0303.md",
+  "sha256": "85fa1ab893c2be08e57721e524c78701462647fbac772aa46a5fb2beb15d5ffb",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · Del reconocimiento de un procedimiento extranjero y medidas otorgables",
+  "derogado": false
+ },
+ "304": {
+  "archivo": "articulos/art-0304.md",
+  "sha256": "3c8524665b9d652b45d2c64b35f05c97c47b597a9a184d3da3f9ecf8af17a5d2",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · De la cooperación con tribunales y representantes extranjeros",
+  "derogado": false
+ },
+ "305": {
+  "archivo": "articulos/art-0305.md",
+  "sha256": "3905d735fb453c7db3858f43ef757afaef98fed3209c3166b43d72bec8bc63cf",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · De la cooperación con tribunales y representantes extranjeros",
+  "derogado": false
+ },
+ "306": {
+  "archivo": "articulos/art-0306.md",
+  "sha256": "187221a4d12486d5d395daa0f2e3d40b86cc8b73606986c55bd638ea423fc2d4",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo V · De los procedimientos paralelos",
+  "derogado": false
+ },
+ "307": {
+  "archivo": "articulos/art-0307.md",
+  "sha256": "735049e657e00b295a631914fc375070e12545e163dbf74c1c4b0ca2ad12aebb",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo V · De los procedimientos paralelos",
+  "derogado": false
+ },
+ "308": {
+  "archivo": "articulos/art-0308.md",
+  "sha256": "6e273ad38b37b011aa8b4aa818f54dc3e612871dcd73619f65cfb0c358d0b293",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo V · De los procedimientos paralelos",
+  "derogado": false
+ },
+ "309": {
+  "archivo": "articulos/art-0309.md",
+  "sha256": "408ec1146649c5437e14394a3d483855628cdebfae1ca3b8d2af92f4c35120e4",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo V · De los procedimientos paralelos",
+  "derogado": false
+ },
+ "310": {
+  "archivo": "articulos/art-0310.md",
+  "sha256": "4ae4bf1d7456ec7242bd97680eedf727a23a398af3730433034b6675adce84be",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo V · De los procedimientos paralelos",
+  "derogado": false
+ },
+ "311": {
+  "archivo": "articulos/art-0311.md",
+  "sha256": "ca96bc38e521d7bbf913b163ed50112dcf2c6cc987e231953c2bfb9a7f9dec9b",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · De la Naturaleza y Atribuciones",
+  "derogado": false
+ },
+ "312": {
+  "archivo": "articulos/art-0312.md",
+  "sha256": "1bd5c83f28975f97e5cf31f99826d1788cbfb4561f947a289d52cc40be427967",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo I · De la Naturaleza y Atribuciones",
+  "derogado": false
+ },
+ "313": {
+  "archivo": "articulos/art-0313.md",
+  "sha256": "92ed85f20220f2d512c6f01012e5bbc88bcecc71051378609a52cad40b9fcbec",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "314": {
+  "archivo": "articulos/art-0314.md",
+  "sha256": "4105eb4ff5b14c2c28054e921d7adc4dbb1c3db36d7e952ec1ec946059f327e0",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "315": {
+  "archivo": "articulos/art-0315.md",
+  "sha256": "460f50cb13cc3837113af9e2886213d73279ee996e084f4b74b26e498f61248a",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "316": {
+  "archivo": "articulos/art-0316.md",
+  "sha256": "825cb5876eecc593eff5e2c97aeffee91ba3a6637a1ac30a9e0be99f5ab752ff",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "317": {
+  "archivo": "articulos/art-0317.md",
+  "sha256": "5b8e4b41564c4438883e4138f86d75212dcc651b41f2f5d7b9e7429d4dadbb45",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "318": {
+  "archivo": "articulos/art-0318.md",
+  "sha256": "07eed5e1286af72d66a74ba7822d5bdd4622db4d019b00d0f04ad62090f94aa9",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "319": {
+  "archivo": "articulos/art-0319.md",
+  "sha256": "f6c9b3ace3fd4ab8638f8cdbd9acdeb0ee4bef89b89acf350fd315c9122d29f9",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "320": {
+  "archivo": "articulos/art-0320.md",
+  "sha256": "a3211063ff05815b99963a775556a3eec76155e3cfb674ef9cfef51f4d9af1a1",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "321": {
+  "archivo": "articulos/art-0321.md",
+  "sha256": "263a4d37ebec224d555e429ee4e4acb147714921b49f6ae427cb8f8d61240a3f",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "322": {
+  "archivo": "articulos/art-0322.md",
+  "sha256": "0298d2a0a42f5d8191c014d8c145a04536e0636222290c4da40d157f6f0686d0",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "323": {
+  "archivo": "articulos/art-0323.md",
+  "sha256": "d53ec5b727466830e6ef733f9f23f14cd0458217970b48918bc3cc4c37d05942",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "324": {
+  "archivo": "articulos/art-0324.md",
+  "sha256": "82a2902cd6d7fbd9d6500fe0f562df8d59ac5c7a052364b9cdfc85b547efa9ba",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo II · De la organización",
+  "derogado": false
+ },
+ "325": {
+  "archivo": "articulos/art-0325.md",
+  "sha256": "648566a18672bc36415afa22c240cb4745e6383587da4b447a3fe45e3e7d9058",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "326": {
+  "archivo": "articulos/art-0326.md",
+  "sha256": "13942ae4aabef93a925f8c4003ee18e33d63f9cd02c479b30bd6db6949781c2d",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "327": {
+  "archivo": "articulos/art-0327.md",
+  "sha256": "035d687bc9644c79df74d248b096ac13e75cca4816581c764c3b318f9684ea98",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "328": {
+  "archivo": "articulos/art-0328.md",
+  "sha256": "49a3ea83c509bb53594ccfe8cc915418880f336a885e03875bf0917c1728c20a",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "329": {
+  "archivo": "articulos/art-0329.md",
+  "sha256": "a8f2f935e22eefaab7309b1e65955aacc568f8fff9480011624be00993a43ef8",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "330": {
+  "archivo": "articulos/art-0330.md",
+  "sha256": "a7a982104d71fe9a92cdfcf0003e6ce03e5eac941c2a2d361fcbb95f6741f2c1",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "331": {
+  "archivo": "articulos/art-0331.md",
+  "sha256": "547a0503b4e551328b883be0f2c965ec818cb6fdf1666c9d85f949680b9a6aca",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "332": {
+  "archivo": "articulos/art-0332.md",
+  "sha256": "a270e3344c9c288bbcc3b0347eed4d893bad8a4d742bbb1433018778455e7b00",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "333": {
+  "archivo": "articulos/art-0333.md",
+  "sha256": "098715f7bc00f4f38b4bcd34095d9e21f52773cb1534f8e049615f33b74bf57f",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo III · De los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "334": {
+  "archivo": "articulos/art-0334.md",
+  "sha256": "d1968a474abf093f554bf8e8292b462f1de4d0c88f2729d85ad5139f983d112b",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "335": {
+  "archivo": "articulos/art-0335.md",
+  "sha256": "081e384710aea713c2c4b81d864b7e856f250a89ca35b0235370eddbc0ee0f83",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "336": {
+  "archivo": "articulos/art-0336.md",
+  "sha256": "afa0bf9385b3528ef2b0d6fe4012972287b15793f2b30cfc4272e3ee32ed0a1c",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "337": {
+  "archivo": "articulos/art-0337.md",
+  "sha256": "c6e2023d6797f51677acee82801f761aeb660fbbe1d1b44bd5f280d23cc0ac29",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "338": {
+  "archivo": "articulos/art-0338.md",
+  "sha256": "c666c013ff2c6ebeee300b826e405c40b8487bd78187be18220e42690195c7cc",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "339": {
+  "archivo": "articulos/art-0339.md",
+  "sha256": "f6bbade268390c0f01ce48661681b2954e62568da9fbdf3f1edf4bc3b089a4b9",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "340": {
+  "archivo": "articulos/art-0340.md",
+  "sha256": "15428c117268e25d7dc66cd7d0eab79a903f989c7c585bd67f5ff26369a175f2",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "341": {
+  "archivo": "articulos/art-0341.md",
+  "sha256": "6a5a3482f88cfa374e5c72f099b0593a41b918e2d98f0cae51be624d0aaa8a02",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ },
+ "342": {
+  "archivo": "articulos/art-0342.md",
+  "sha256": "ee3323d71b079eb5082163a4576abe2ff556a8fdddac04e7c06aa75bdaa379bb",
+  "ubicacion": "Título DÉCIMO BIS · Responsabilidad de los administradores Título adicionado DOF 10-01-2014 / Capítulo IV · Del registro de los visitadores, conciliadores y síndicos",
+  "derogado": false
+ }
+}

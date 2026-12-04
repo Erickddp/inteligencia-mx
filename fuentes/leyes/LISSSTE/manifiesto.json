@@ -1,0 +1,19 @@
+{
+ "clave": "LISSSTE",
+ "nombre": "Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSSTE.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2026-01-15",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "aa6e0e437331debd80d0086155e2d99885ea5e22cb13353c44eb0b1090f0b4d5",
+ "sha256_texto": "250b34c003693da090d62e6fa07878f4c1a74aa076c9c622e10a371dc5d749d3",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 259,
+ "derogados": 1,
+ "materia": "seguridad_social"
+}

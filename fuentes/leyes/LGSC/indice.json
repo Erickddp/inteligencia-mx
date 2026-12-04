@@ -1,0 +1,740 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "e64d5edef8a21187aff9f16d2a49ff83bced8883e511f4de446c9d59ac772981",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "45c250a33fb5137aeaea0ba3ce2ccbef6abc12407dedd2033f6aa3445cbb9ade",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "562cc7f6b2724a73485e0c413b7fa6a2f5019d397e566e29efdb96b3434906f0",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "d8cdb5760c0cdc83953312b1d3f214d5427d929ee956d87cc6830e55610d20c8",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "be0a109be5fc5c4229667c59e131cfbb54ef12ad5528c6c757673a71a0c11bbc",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "07084f7f1e2eefc1bfbea8c11eae502757de68e6f8a70f2ae607e256eb342f5f",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "0432c83ccc616e59008fd5f733b4a9e01f51ed45e96305c1d4f0c9488a3438e8",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "c8e50ffb3e557f7212440ed5cb3ae7a60a2fdb1119f6743732db00e5f2099204",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "89026621c6988d650fe24ad646836dff6ff0f02c5a2aa050626b1e41cc936bcb",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "7b60088718715d9117fd98563413a1bd8e2bd7385f34942ab35e572462cc7a5e",
+  "ubicacion": "Título I / Capítulo Unico · Disposiciones Generales",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "fafa5f4e178c42317e6527178a83164de4f2827e572189e43a57e7cd3893330f",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "ae5245933aa7920bbcbb772fefdc96aebcff8cf34436a4b86cecca443a1d79dd",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "6af0e0e1a672f0521ea9057d5528535366cfd1631baf2f1c8aa78276f1de8dda",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "957942afe2b06fcfe477ee48dc6420a0cc17dbef3296d59fbdde7afaeb9e80ed",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "ce4cd7345b0647bb899bfacf494587236cc4b71788f60a44494db2dff88e29fc",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "6dcc2f860959499693bea4b8a44ea8be5ecff4df96874583eb80a8e75a4ab6b2",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "4a11d1755a8f777c3a3ec50b140599f027aa59cea7cd06e671981fa9b3bf0149",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "17-bis": {
+  "archivo": "articulos/art-0017-bis.md",
+  "sha256": "68f3f38c57627f1aec38b3540e6a0b0fb2db3e7ef2f984375d657d0e59c0aac9",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "38da9cf2659c52f9031074f98b5d576dff95a46923b7a001d0f4ac6acc7f3a4b",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "e4f6ad9e3dda0a7d78db0d3aeb245233149f69418c8a6d7ba690e92e757b9adc",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "cb103f465d57abde4fd18d7e1353cdc9f2d8788c9a47fcb1beb491c269d149d1",
+  "ubicacion": "Título II / Capítulo I · De la constitución y registro",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "212ec59c38375f221e0fa1a93d131062c5c8628e444a6b2ba7ed66295af44cde",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "863e2324baea90a50974fae345e74cde3ed7346f48ef5760c415202a7e46ec47",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "4b617a4244181eba187fab79e24bddcc8a90c89c32edacfa566003a520494615",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "6dc366eb2fbfcf32a775f3b9cecd0fe111e4e619a1dfe7eb0eabbe1f69e82497",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "6551c0b4365121252e4e5bb37888ba634d54b29b46346b09165735a6b089055f",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "67cd1fd91c6cc01321907f37a3b563f071eb3e5998eff8716bfbecd94322d13a",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "fc2bcf87022f43a8dc3863637de56d6ce1656a586a54d9fe762d7f26f41e3d93",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "169411987c2f940e448c08be3df0201d20367d678d293e14b98d9b237f40e6ee",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "ac60ec7a2eb275022af8a3d5edf9da51792837d2edf2ae281acf6e2b6b44d161",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "c337dad283c987e5c67a1fca30452d26db187d29cc7fb737147905910b0c680a",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "a99dc7b2593924e7d199d09974bd38613afeec69d53d6a25db82d73606e81746",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "a7cbc5d7d455503d2a7ccad8fec53fb539ea45737d36a2114011a805791b988f",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "c7ecdcfc3c0bb674e7cbe226b8bc352d68957eb2b46937125125dcd98a33763c",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "33-bis": {
+  "archivo": "articulos/art-0033-bis.md",
+  "sha256": "a9f95644a9905379e3adfd1494a9213b514b1b1370bb1017a5a25bfebb37e9d3",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "33-bis-1": {
+  "archivo": "articulos/art-0033-bis-1.md",
+  "sha256": "beb730ac755d556558ff0512281a07294523694e0f71f4df9140b5f87fd4f19e",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "33-bis-2": {
+  "archivo": "articulos/art-0033-bis-2.md",
+  "sha256": "acd34ee7d2bf2aee5361b27c5bfd59d0de0c59340736af7c95f9a4dc01fd59fd",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "33-bis-3": {
+  "archivo": "articulos/art-0033-bis-3.md",
+  "sha256": "dd68da5402ed98e77ce3f5d774a56740014157378ffa4c1f2dd2a21fa7278239",
+  "ubicacion": "Título II / Capítulo II · De las distintas clases y categorías de sociedades cooperativas",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "e2a3aa3e029682b4e0f9d47adda9344b0cfb883279a76c6a3295009cb1525c07",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "677a7d204b37bc860c00c0dd50ae9d11252964572e253878c3feef4417137be1",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "89fcc254b2a7cca5615873d941df16536a045ae3b86d22b61f62160c95ce02ca",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "a35e5c76ac94b4303dcc87595d16bd604e5b0029ea95065a6841d820a2869ce6",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "e62465b9fab52f0a6ff216d89a25720733c31bf253d8a1d99af21f80472b26a8",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "204d71a8cd03bd95e2b0f865053f964fe56a44c6470680edd933a3ff23d1ac15",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "0ad49bd98877090ded047deb2763b6dabdf29d7ea0a35e2a2dc05db879d7dd4a",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "40-bis": {
+  "archivo": "articulos/art-0040-bis.md",
+  "sha256": "f1cb27d661fd42ca7544ffd1ab57bbebdac845dacba1b6714fee66f3a7bd46fb",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "2c98d79c0aff42fee29b1244a5fda7ed402b1bbee4f35faa21889ff84398ce44",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "b6df51437982fa8ed81fc035e58236255eda8fd56e5939bda98aefb11c5d157c",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "54682dc203a56d470254375f93f3290205319b74c564d9b5a3f9d514a4fb994d",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "43-bis": {
+  "archivo": "articulos/art-0043-bis.md",
+  "sha256": "d0e1814d76776a91a8b37810a3747dd7bcfaa676d21fe4bd5fcfdb3650fc9e5a",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "43-bis-1": {
+  "archivo": "articulos/art-0043-bis-1.md",
+  "sha256": "ee0db83528c46b71ac54dc639570015f934a04d9869fad8d87796bd340d084c7",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "18b2a9bfd65b6e07094de8750966d41caf43f2998b3af778ccf0f215afd8e189",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "c47a44200f5b7efbf6d3a63ad949b39169c072cc8cefb7d3c6f4e75ad663b2c7",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "45-bis": {
+  "archivo": "articulos/art-0045-bis.md",
+  "sha256": "242c34c223e6ae7b83cfa3e6f7bcf0ed3801879622d86baca1a02d9e6a0476ca",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "3241a66a13c472b61446e5bdd7401458e3cfa81ac4030fa5657ec2e3d9248451",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "46-bis": {
+  "archivo": "articulos/art-0046-bis.md",
+  "sha256": "7ca1b103175bfd88ae951985b4cf16c2961c264c3a4bc2c1647950c2bccbb4b7",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "46-bis-1": {
+  "archivo": "articulos/art-0046-bis-1.md",
+  "sha256": "336a15c2830d88136b8e0098ca10cecdcdbd112747937fb6116101450bc0d154",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "46-bis-2": {
+  "archivo": "articulos/art-0046-bis-2.md",
+  "sha256": "96e3cf6344f17b5f41ebbdb972012ea03c96b5adc5e0c48c0ecc2290d6360645",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "46-bis-3": {
+  "archivo": "articulos/art-0046-bis-3.md",
+  "sha256": "5f424c7129c6a8e83d19a4d871bffc58b372b321918eb95e4dffb78b061661b3",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "325233f38f12d4c1463e650f9404c1fd01a69974fdc3742130c86dc08b392e61",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "86a3be252ea86663572070655a623bd1f424c5f7f20da82bb5784a098b7a1b38",
+  "ubicacion": "Título II / Capítulo III · Del funcionamiento y la administración",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "931514943f57de8fdda9a250ddb88d28bdd2a46a0dc435b484b045918a8c712c",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "5824c064ab9d4e17ecf8f4b1852abdca56fabc9b06ad95087e93a682a34ccf7e",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "69147f014e05a6e2fdedc1768b106ac3361217f7f9314b61019e5712448e1b1d",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "14c40070d891b0f80c13a5d729d8fb47145e241634e8db481734882a8f339f51",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "fb113626ef4031003d94cfaf093eb08925d09713b1b833996585b30df9ccf743",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "c91650b190e792d795678c3768919e614e3e71bdf5a48ebaab3087cce6d0ff78",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "c44cdbb13e24327b6e349a1f090f0c0e5b0f41fe424686e0968f78ac985b29c2",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "55-bis": {
+  "archivo": "articulos/art-0055-bis.md",
+  "sha256": "218d7ce554471b01e52d1119e93ed7a215fea860b191ea698ecd7a332de80203",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "a0ef15613c5b3e1e6a458df433f167c4a65c4639757b1534c8c7cdb6f6fc9799",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "88b6d62e47a32f636138ae9bac148e642be292d3d18ab0c9288911252eb9a2d9",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "2da26f6a966afb4d647b448c8d79548ad5519b6708d9733fbf4aa171fdf1f065",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "c13b1695b717c89d952fe4619f572c74c82152231e57c7a68326057e0ac66fb2",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "4d4ae08a07bf6d82543dfc73f2f0e937f55ff8f4bbcadfa84f41838470c6ae71",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "4dcd3b5a7f6d4137cf8a46dbd4d324bb6e8148f118f83b05f9163f1ac9c8d777",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "8899540c39389be53be447b462e8bcdd54cdaeaf7c2273b4b59e8129d33bc5ae",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "1c0ef8a48d156b0dad45d1441914bb057b71ddb462a6f19a145c82e401368064",
+  "ubicacion": "Título II / Capítulo IV · Del Régimen Económico",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "13447421ad8ef66c1149686e4b02b7c549131e3f0a2db66fb7dbd5f1b5202eac",
+  "ubicacion": "Título II / Capítulo V · De los socios",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "47d74200283838d9e36d91d8c92ae7d352c7db24953cdfbdb7fbca55932c24a2",
+  "ubicacion": "Título II / Capítulo V · De los socios",
+  "derogado": false
+ },
+ "65-bis": {
+  "archivo": "articulos/art-0065-bis.md",
+  "sha256": "177eb297137170e1a1c75c4498fb54e6a96dbed24f22e218371d46c3a4aac696",
+  "ubicacion": "Título II / Capítulo V · De los socios",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "b771b35f79f26ee6e414b95a980fff6db46eea54d9c10c1232b4c1fe3414b6a2",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "72b8078f8fda21f0b1f40c98e514eb4cacb0ebba2b69ff0e13cc1ccb3791c4dd",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "37dc70c5cc293d13abb4c522ff8fd5641642ce0d92c0f87b5fa52499238ff414",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "7f25bd20ed1dd9f807708aeec843377e10d06644c113c4cfff91e67f73bff166",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "3df31a287493b59b54af6cc24cc934b13fcf2b176a00aaf7c6ae931c1b23dbe6",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "ee0b327afc02abda130d13a7f7ba3ce4f76a6c0d6fe98e8c607fbb519e0d7f37",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "4e824ddfd4b08a877f125b3ea79c9bfcc8d537814ad23c67158298af166a13a0",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "da03f3102aae6e0be712a61a600dc874423fab4d6891005dd5dfb63b2fb69a6e",
+  "ubicacion": "Título II / Capítulo VI · De la disolución y liquidación",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "351c61e8e616b2d47073b4ba05b9a4c69e6be049dd239851986a349079526bff",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección I · De los Organismos Cooperativos de las Sociedades Cooperativas de Producción y de Consumo Sección adicionada DOF 13-08-2009 (queda integrada con los existentes artículos 74 a 78)",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "6000fb7ce77a78ba49a754555807d265c760c3ea020fec16f3085fece37373b2",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección I · De los Organismos Cooperativos de las Sociedades Cooperativas de Producción y de Consumo Sección adicionada DOF 13-08-2009 (queda integrada con los existentes artículos 74 a 78)",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "7cd47de02165da6fe79769b74e66b0fdac742c8e8673359177d760cf114b176d",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección I · De los Organismos Cooperativos de las Sociedades Cooperativas de Producción y de Consumo Sección adicionada DOF 13-08-2009 (queda integrada con los existentes artículos 74 a 78)",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "1dbbc90a42f696eef897925a64fe0b86c9f84eaa3900a8e129fd80f819db3a03",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección I · De los Organismos Cooperativos de las Sociedades Cooperativas de Producción y de Consumo Sección adicionada DOF 13-08-2009 (queda integrada con los existentes artículos 74 a 78)",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "d8369d21005bb081974776bc3e1e5dec8850ddba4475d51c1382d4dc64c76937",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección I · De los Organismos Cooperativos de las Sociedades Cooperativas de Producción y de Consumo Sección adicionada DOF 13-08-2009 (queda integrada con los existentes artículos 74 a 78)",
+  "derogado": false
+ },
+ "78-bis": {
+  "archivo": "articulos/art-0078-bis.md",
+  "sha256": "58670b4e16515510ad66b2c20e3ef3db4dcf164533fdcef904222179e7347c81",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-1": {
+  "archivo": "articulos/art-0078-bis-1.md",
+  "sha256": "a0a54b55edef7475b05bdf5810a1f9ec277ca97534716a31f394ee3026ec818e",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-2": {
+  "archivo": "articulos/art-0078-bis-2.md",
+  "sha256": "6b05c46a1ede2c221e866c4c677d21eecb3d8ca568bdb7ab2cc75733c9bccb9b",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-3": {
+  "archivo": "articulos/art-0078-bis-3.md",
+  "sha256": "b4eeff29333728adb41d93524759855d975f342addbfd31ca8b38c4809b4540d",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-4": {
+  "archivo": "articulos/art-0078-bis-4.md",
+  "sha256": "13ed8c15ce8d4a501abaa6db678ba2cdc2fc683d2cd1b053470c0b710455ecf4",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-5": {
+  "archivo": "articulos/art-0078-bis-5.md",
+  "sha256": "e543d02e60e1a93a5fbcb00aff9c1d564a7d0140ad9435cd47424a607ffbfe5d",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-6": {
+  "archivo": "articulos/art-0078-bis-6.md",
+  "sha256": "987404d6457cd51ab9538b835187fa1d73f81a8c03ccb1e4baf301460d2a7c18",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-7": {
+  "archivo": "articulos/art-0078-bis-7.md",
+  "sha256": "807621a36e5f535cd9ede248c39dcd8233cbb9a65adaa3c66b0e5f68c21b7dce",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-8": {
+  "archivo": "articulos/art-0078-bis-8.md",
+  "sha256": "f505afcc4b66c039c7a661297a0806435c19635e76c574e24065b4325cbf86cf",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-9": {
+  "archivo": "articulos/art-0078-bis-9.md",
+  "sha256": "2f484081a8dc4a2b213fb5fe9af729a62793e0bfabc947c1becebd36a85b32fa",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-10": {
+  "archivo": "articulos/art-0078-bis-10.md",
+  "sha256": "b6849b50254dcbdaae003a2d230d6ea688410813b6226f463ba866e0fced4baf",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-11": {
+  "archivo": "articulos/art-0078-bis-11.md",
+  "sha256": "9b50267d409a7bdda44703e55bed5b82288a34a384e1123dbaadd13d70cedffa",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-12": {
+  "archivo": "articulos/art-0078-bis-12.md",
+  "sha256": "395903dd504dce131baaa8d9b2b9f619ecfc92922cf68c88e3bb65de85ed05bf",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "78-bis-13": {
+  "archivo": "articulos/art-0078-bis-13.md",
+  "sha256": "223e13bd96b72264d3cd2568f2e28f1d7199b6e566265a72a7306d31f6e9ee77",
+  "ubicacion": "Título III / Capítulo I · De los organismos cooperativos / Sección II · De los Organismos Cooperativos de las Sociedades Cooperativas de Ahorro y Préstamo Sección adicionada DOF 13-08-2009",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "fdfdaac44f149a00b4878eaca95cb28a6e2c8931e31c4a00fa32b625ec6d4656",
+  "ubicacion": "Título III / Capítulo II · De los organismos e instituciones de asistencia técnica al Movimiento Cooperativo Nacional",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "84abc0a0ac6d198d92da9322a01151c7f9fb9c3048b554290712fb152ac68620",
+  "ubicacion": "Título III / Capítulo II · De los organismos e instituciones de asistencia técnica al Movimiento Cooperativo Nacional",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "0472c0a8f049335a337ef8d7a72016c0a771ef05699b23c7d57188cfa0293c4b",
+  "ubicacion": "Título III / Capítulo II · De los organismos e instituciones de asistencia técnica al Movimiento Cooperativo Nacional",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "488d614bbf5d0ec2c2866693bebbda629096601ce8bf915cc65463e596290026",
+  "ubicacion": "Título III / Capítulo II · De los organismos e instituciones de asistencia técnica al Movimiento Cooperativo Nacional",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "59033210a8fc8097a1b6dd1730a17b4e995df17bcc42bfd5f72149364343c62c",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "a861ab2f3f0a16388b563c746e597ca984004539444d6b2edfbd34b9ac6c633e",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "473f9611e3dbd160a38b1066eafaa40a405731561be5050c2c295816e8c1bf2c",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "3d35c4f5193fa385561cd9f985eecc57365bba774f738f6cf2ac40e4d1d44e68",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "fa2e2ad2a591d09217ed36ad1ad68a8a9f3a36ad7cfaaea84ae36d7af5894268",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": true
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "e691a4bfe688a2ebaa3df8118160b0b662878e5ab35e4dff1cd10f1f80439d3b",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "466da6407d4af5b1818176e294c5a31b34de6497d48e2518a682c81d615c2edb",
+  "ubicacion": "Título III / Capítulo III · De la integración",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "2af4ce95db51d0ce44bb139eb7fbbf741b1d8a0c8d7f50042548f28741b15dc2",
+  "ubicacion": "Título IV / Capítulo Unico · Del apoyo a las sociedades cooperativas",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "857cca28ff9a22c856c397cc899dceea35164d1861d0fd47f97703201c25437a",
+  "ubicacion": "Título IV / Capítulo Unico · Del apoyo a las sociedades cooperativas",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "53fdf474cc12fbaa7ed284d0ab2f9fed2c184a102b07af89cb6072b679b1e8ba",
+  "ubicacion": "Título IV / Capítulo Unico · Del apoyo a las sociedades cooperativas",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "aef494d46042a302bd3830caeaa96c2e3587cf805a9b24bcb6834c615d946263",
+  "ubicacion": "Título IV / Capítulo Unico · Del apoyo a las sociedades cooperativas",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "d5234c390586c234112f780b8a21d6b94d9c16c01f7589c91e27547405905792",
+  "ubicacion": "Título IV / Capítulo Unico · Del apoyo a las sociedades cooperativas",
+  "derogado": false
+ }
+}

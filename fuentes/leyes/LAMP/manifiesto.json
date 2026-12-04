@@ -1,0 +1,19 @@
+{
+ "clave": "LAMP",
+ "nombre": "Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAmp.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-10-16",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "05560493ac2b17b9e77eeb9741843176ee0fde76f05e75f853465b13621be78d",
+ "sha256_texto": "c8e4b4b2efb75d070971ae80ae6653c897b7e29203f85e7c48f0575a92806903",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 272,
+ "derogados": 5,
+ "materia": "administrativo"
+}

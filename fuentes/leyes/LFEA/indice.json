@@ -1,0 +1,188 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "6d7b28760136bc6b383b3202db0088485e94c7eb41c16e897a74547a8f3555e4",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "c8b92f01499f559497e0ccc29c6e2f2c59739d9649e951e56df436fcbb3a5d7c",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "aed0b080c1b5ef809cf571433b8178cb3f15d6d5e4cbacc55856b5121407951c",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "f262f92e10cd0017e9c45bb73589aa8bdce6209c3f97e377fae2cbefd1310e7a",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "452e34a75af60bd346d5f9b4b63508fc8a0a3e0be781cce6b24839d1103c44ee",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "12c8f99a7c170bce95359f97e5f212fe75d97fb183ec18b7ef334da6d92628c6",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "e7c1cbe99e224e2387ce0e0d8b6edef7c076b6e6c22671532d568c911136d2bf",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo I · Del uso y validez de la firma electrónica avanzada",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "9567ddf2e85b301897a8efdf50e61b4c3107eb417dcd41fd6a8770a455287aab",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo I · Del uso y validez de la firma electrónica avanzada",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "679e4d127054286a054944c272a0039f42311ab29a02dfbb236a4e681ef16bf7",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo I · Del uso y validez de la firma electrónica avanzada",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "2288d84447b5ce9625adb1d29e46b748880ac265bebc631509a2230289f61740",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "c4fa749fa627edcc200c79568e8e3ba7ce150cbaa1015961363c9c9198057a84",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "8d2b23d087440aadac80c68da804069df9d0f70598f91be270b8dfc22adeb0cb",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "1a8398d0e91efcb9b8203dcff3f6a762e149eb9e5b347c92573c9186b7458a62",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "4c9c544faf9cab7530719154b52b92a68163bd8693e5391c32c4698dbcb1c320",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "b5a2f3e4db40b20f177701ca41b23e368518b9f2571a5fa7772f4a39f28d0e1a",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "8eba984b8692e92dd868006e620e767fbfd2f7d113af5f414213be73b0f7611c",
+  "ubicacion": "Título SEGUNDO · DE LA FIRMA ELECTRÓNICA AVANZADA / Capítulo II · De los documentos electrónicos y de los mensajes de datos",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "7585743c28b14099642fdae32508cf6d174ca7b287cc289f21db627788cfb000",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo I · De la estructura y procedimientos del certificado digital",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "13209f220aaaef282167ca1dfbb080e2a6dda447666ed6eb360657b14193be08",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo I · De la estructura y procedimientos del certificado digital",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "0bb826d48e1f4237bd1b5042c3f2c387532b20a3a0b55d2cca4b39a1dc489041",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo I · De la estructura y procedimientos del certificado digital",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "2058966f27e371ffd2ba99c6d1821417ba71dc98f0d071fdb21907ba338381a1",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo I · De la estructura y procedimientos del certificado digital",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "037262b218e2d95534bf2a307dac5a5dc40e3d7401e10cca522caf51b54b55a2",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo II · Derechos y obligaciones del titular del certificado digital",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "e5715111be9fe5999c16e23df45c43c5e9990b2068fe41f860570f8a4cae68da",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo II · Derechos y obligaciones del titular del certificado digital",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "170145bbfca07c6654b438ece99f35db76bef5b7a6d7e4f5e2646b86f2ee9e88",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo III · De las autoridades certificadoras",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "0c11be2dd8719bfdc7ce978c7a94befc679dfb0291bb19a009037f3ecb997f8c",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo III · De las autoridades certificadoras",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "314ad9ed6dfa680fb1ff67a0f84406d6926acd92f3b6c4cbbadac1ae2058e4b8",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo III · De las autoridades certificadoras",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "6126c3bc616d97b5a8683acba44501bb21b7d12c0a9913f0f826a14aade40426",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo III · De las autoridades certificadoras",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "52da40c9b361c3318d3f04402b028efda904b962ef085133c662690c1541b199",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo III · De las autoridades certificadoras",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "07b4fc23bd621d4b43c2dc5bf92d92659b91da05bf66aa20b78c3db3932ff79b",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo IV · Del reconocimiento de certificados digitales y de la celebración de bases de colaboración y convenios de colaboración o coordinación",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "b46bff4d99af00514193baefaf07237e9eea0ee0eaf5ec63a6e6162139cb318d",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo IV · Del reconocimiento de certificados digitales y de la celebración de bases de colaboración y convenios de colaboración o coordinación",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "511175ce790d03292572534891b06e15c69ecea54d64bc7fc9ded29b2e199105",
+  "ubicacion": "Título TERCERO · DEL CERTIFICADO DIGITAL / Capítulo IV · Del reconocimiento de certificados digitales y de la celebración de bases de colaboración y convenios de colaboración o coordinación",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "32fbdfb07cd1e159531b9872bce8d5d267e8adfa752d80f4e93cbf4d9be40d8e",
+  "ubicacion": "Título CUARTO · DE LAS RESPONSABILIDADES Y SANCIONES / Capítulo ÚNICO",
+  "derogado": false
+ }
+}

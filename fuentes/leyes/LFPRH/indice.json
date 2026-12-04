@@ -1,0 +1,746 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "3ab5cc4dc75b43defd7517d2ce8f117ddd14e8ce21ef918b9213fce4a0c2611e",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "21fc9ecb52132a1947e19eb15c8ff7a460f206e603cc6cae48fe160e78bf408a",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "79180153d8b5a61a51fd982d8297fb68046c85ebfb3b2b27be3803bd3d93e3f6",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "21bb29ffda799fe2fc778e105dc6b5656cfc897bef1d0c293cb8e7b29d8b32d7",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "4798d86739167eaa8da56632db6087a4d61146eb9b557897692e3c4c3437b15e",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "1241b6cc7a960e2186fe3876ba32a646ac0fd6a9b5d8c54cb472f54ba4162f87",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "ea66254a4b075e4f5dfd73d6276256bfac84f9020055e133b63d102d83f63d76",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "f6c767778de5a4ad41d5a91bc99f1175e928af24a430a112170f959905344090",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "f92c546175004b72616185822e9e93225ea862124c8bf9443adcab56cdd7302b",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "9-bis": {
+  "archivo": "articulos/art-0009-bis.md",
+  "sha256": "995ff87cb7d84b3544972c36fe452e42b733781231a4278099eb3b26519b91aa",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "b21299a43eff0309a5b7e2454a8593d20921ebd96505e0b9446830e5b621b4a9",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "9eb8dabd2a94ac0a2c20d3ccacca6d8eb145ad32b742317bf2a028914af2a8ac",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "6d1fe186d789f6d8a61b83611f37131388b42126bfb3c633ed6a72b98a8e4bad",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "a4cd1127067f124cc2116b4a7dd6c471da208d04a5d7eabd02ab2f2766c39493",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "be162cfc32e9bf59565b9e49208845d5237ad310617afe183832a69474762409",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "35c1d8f87a252826a9c1f68d2d4cc5cab1e82805cefdb297336058dbc061fa46",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo I · Objeto y Definiciones de la Ley, Reglas Generales y Ejecutores del Gasto",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "794d70341c9e149224a9a52b3e21f85dd39f520d033a652c47a56473ce4d907e",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "74f1c95d311a21b7543114a84472af0a09559c0d2b784da22d36f8afbab4a489",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "210e70addddea02afaeb9ac37b91d991adfb736b2931be6e1bd85cb113ce187b",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "e1efe02b4bcdfcb9ce5a585fb6ffecb126416dff4b8a37d9b29f38b32c455d5a",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "19-bis": {
+  "archivo": "articulos/art-0019-bis.md",
+  "sha256": "30c5d99143be1c854c019f16750a3239a398bbf6c02c884f88c869f4d43b565d",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "19-ter": {
+  "archivo": "articulos/art-0019-ter.md",
+  "sha256": "a72bcd833eb8f0f39ce8a28b650e578bf95db31cf2499eb7eb940f2a06516097",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "19-quater": {
+  "archivo": "articulos/art-0019-quater.md",
+  "sha256": "c4981a23421f55ca1075905fdaf2432a5d6e06d202094d0279534e4271dbda66",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "7627f9973cf2ac3dbea0aa560b08285dee9f22bd5667c9ee3d232670a56ef07e",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "9617882a98624dbe7a071887537721b06f875d0fd4f1e084708cfcb8f9825783",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "21-bis": {
+  "archivo": "articulos/art-0021-bis.md",
+  "sha256": "e2123bd1f0ad1b8b5bd591315d283bcdcce584bd5f4d640e0a500fe14083f781",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "f52d74b970ed058318804ba9b7e1c5d7ff3a641b4b03d8ddd80860d4c172bbe4",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "96e57e365eff650ca4e6712eedbd78537e89d9c7361a8ed44d52816b5e477e36",
+  "ubicacion": "Título PRIMERO · Disposiciones Generales / Capítulo II · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Hacendaria",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "f3d1bae342388b0b4a9089937c8cd982876d7b9d8f2a1b4ca5b8a7789d4aab97",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "c7a35900f6179c1966fbefe9153876e56e9ab66cb4c3c5703e706d7c8ee2664c",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "dd9148ae6bebf850eaf2c23b5053c492ac15c4c8d7d30fa63a7e1e9b2e6fde7b",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "85c3dbb97a45739fecb1fe76d8588967cce071136dff48e8848cfbb29e3df9f1",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "c062b9fcb361e4b4679e3aebb65b6c97c25e3eb29004f3fd8b21653570cfc82c",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "9bc98ae81c9ba77bbdfd7671f563e6d0a99ca08c448d83ffb2f5c7afb8bbc13f",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "0b5d60e2021281db7c02390c4656433582ffe0eb63a703366c82b54790f8a820",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "969c59decd62c9461f82c3c7c25a27d267a8c6fc9cd35a4447e1fa1e8bac4610",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "cd484e2f3ac687d94206536072647aa1a6198ecea94ac9e2c7d607869394e3d4",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "a65d547fc7a4b9ee0b435c0fb2d02d3cf6713a4ad548c096449b73025aea81ab",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "448e1111ea55e90fc7b68121c0296e1926918ebd184886439ddca7eb87b467e7",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "7cc3ca6cb61594b38a11c929c6fe03c007e6a0dc54be3583ab51a5d66fec0333",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "35-bis": {
+  "archivo": "articulos/art-0035-bis.md",
+  "sha256": "33405914453c505f29285fd76bf595c6ea93ab5bd4eb12465c591ff760f8a1cc",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "d9c6787361259d2df6fc4b09c2029e653f4209d6c175d7d793c2e1ba90918e4d",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "7eba211b76071e37bab9418b967ae25116fa9b014ee0ef688b563b022e82d3fd",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "3e512e1dc9ee0055d6a9e9e282b79a40bc596df4402167a7007f87b95825a40e",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo I · De la Programación y Presupuestación",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "98c39c266583f21193a031ba02e4c57d5bc1545faab37d2841e49370bb97ab63",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo II · De la Ley de Ingresos y el Presupuesto de Egresos",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "62e2cdf7e5e01583df2018fc3eeee3bdcd1c994fd5b2b1aa1936b964bd8dc25e",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo II · De la Ley de Ingresos y el Presupuesto de Egresos",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "2daecc6578d6bce7e354a2f9dc86b43c8670807412b3a475610f9429158a6c84",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo II · De la Ley de Ingresos y el Presupuesto de Egresos",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "bba0c19aaec5099766d57e720dc9e54ba3d53d91a4b01f7c43162501ca0a9c3d",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo III · De la Aprobación y los mecanismos de comunicación y coordinación entre Poderes",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "947163b17d7e5d899377ffa94a0554a9dfc27cd2c368b9e30f4228f642a5e8ca",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo III · De la Aprobación y los mecanismos de comunicación y coordinación entre Poderes",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "def0eda8e30e4d2a215b9ea91f8630e15166482680ac1e3b626b3196b9bb5a58",
+  "ubicacion": "Título SEGUNDO · De la Programación, Presupuestación y Aprobación / Capítulo III · De la Aprobación y los mecanismos de comunicación y coordinación entre Poderes",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "439381104887e48f8b99424062b9a6af7574ad466d6a9b552697b4ad3fec8545",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo I · Del Ejercicio",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "bd6b2207e95c175f85f81f7abeb383d806ac8f282727786a472c48fa49471458",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo I · Del Ejercicio",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "15918db54cc07f03807b5ec91cbe1a726c852510ffde2a119612acb5fb5cce4c",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo I · Del Ejercicio",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "b0aa575df3a01a259a2782aa16f8fe15a130a61921962f21743319a82c600f9c",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo I · Del Ejercicio",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "4af3bd9c9689abee4183c8ce786949ef47e258e1812867bf6f0eb51af4e62dc4",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo I · Del Ejercicio",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "0fe020b03d9c6281685731fb73d9e9ecad5993309d809610ef65dd5a371f673e",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo I · Del Ejercicio",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "dda04ec9768bb507ddd0a64adb9063a02440de733ee0a4584b66ab12d3dafdb7",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo II · De la Ministración, el Pago y la Concentración de Recursos",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "6b4bf8c8d15bdb388f64bb3eae4b422b864194500b1c7865ef4087eadd06ad99",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo II · De la Ministración, el Pago y la Concentración de Recursos",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "55b9b1d9cd76410561771794bc2e8a98dbbd94bf3a9d773f84f0ee2831f6dbd7",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo II · De la Ministración, el Pago y la Concentración de Recursos",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "6ac376572745e15546afe2fdf0d5540ae8492588b2c24dcb78e9320588b8e339",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo II · De la Ministración, el Pago y la Concentración de Recursos",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "9a52e11dc54d55cec184d6e4be399a97445e20c10420f5e3487bcb93fe6d3e7d",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo II · De la Ministración, el Pago y la Concentración de Recursos",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "e2790563e1a981b83fc9ea7e9e4684d414e1be4e1db438bc372b189e5b621c31",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo II · De la Ministración, el Pago y la Concentración de Recursos",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "d4b9447884ac32fca4783272cabf0429d0e83418ccd74db38fb2536ec05904ef",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo III · De las Adecuaciones Presupuestarias",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "a8738b9f214161ec54a41a9d51a20b7770546d99a331ec46c70050df18581b1b",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo III · De las Adecuaciones Presupuestarias",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "3467da83ddb9e0ecaacd4263810edbe84c307062e026f4f39a7d4b868454dc96",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo III · De las Adecuaciones Presupuestarias",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "7f55854d0b3b8847ace0e83633b0d8e197234da6c66c27fc4f95dcb4290587af",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo III · De las Adecuaciones Presupuestarias",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "1a6c1406808acf1e43ae0db60bc49d629dcaceca4f90ee3765185750a1098b05",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo IV · De la Austeridad y Disciplina Presupuestaria",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "96f479b8c3133e8f2d3fbae2ceb59876c4949df5f49daa5c8c64f4582f4eb5d3",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo IV · De la Austeridad y Disciplina Presupuestaria",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "847b9be34bfa27e20b52047f884f851e9e230e979d51ef1fc66b76abd5cbc330",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo IV · De la Austeridad y Disciplina Presupuestaria",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "bd8fb4c6035307bd5b3de64367400a2a90f188a889c5ee3fb431817652b54c8d",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "8c7acb4a13fb5c305b41f7b29fc61640d1437cbc7c426bad1d636833a61505f4",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "4518b7e7073d316927b708961f951ee61c1ff7bb60a79e5114811c9d04834998",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "bed3a240d01030b2c966f3290629d151cf657d10878d11f767415a3dafaa7cf3",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "ba40d3d2d957b4d6c1bfc24b2f906e1489529c57be2f3498c06af3d8c373e2cf",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "6017ca05b73ed0f9248aa2d3b5f882fc351b569aa7d254d302edc20ec6dc9c48",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "39e3a98ad1a192c0879f2eebe50c29698b191269f630b385130b4faa03e8f5a5",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "397c8e50686ee6bf9871e7486474ec18d9ffbb8d441df6256638ace54f59edac",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "7a0e28605a4483b9eb464d18020878b00fd420db73d4dc9296caa814b7d53f55",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "5056df7b43d551b754cb7b0de89828613d964f1ac8b412d59a89b4cfd85ccf2c",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo V · De los Servicios Personales",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "f68d7b353ee9fd6fb09dcce84154b9d1fc275f1616cfd80a07ef657830573088",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "8d605cb0714f2bd83599062749ed80bb6d9e24af38302f7775f0bac419fd4d09",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "39c8a8aa7f6781b2f023297d190b15c8887e61976a1767830db23f1d1137b6c9",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "20b663cdc7036c37bc96f78fa48e9af5b940191a1b35b31c56b088125576c085",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "6c48c94dc3392481d45543400c0832b0a0217d949a4572dcca47630060aedd18",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "c296c86fabe2fa1b645b6fc5198f1c111af1ab9e90885700f8f4ac6388fe0bf3",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "daa8512d546c853ca08508337941b37ebd6874693e23e732219d6294e1e44bd0",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "3c7e7bc65819dcf75e5a228099ec65d28d003d2d9450b4fee6157061bc8c7adc",
+  "ubicacion": "Título TERCERO · Del Ejercicio del Gasto Público Federal / Capítulo VI · De los Subsidios, Transferencias y Donativos",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "996c65edc9ad4b9400243c9707f7dead187c37a83450fe4db6e171f1c1076a2d",
+  "ubicacion": "Título CUARTO · Del Gasto Federal en las Entidades Federativas / Capítulo I · De los recursos transferidos a las entidades federativas",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "5a906efcaa72ffce94ed7f225d1c33f1f82e1ccf1f9d93bd489ded86d6670067",
+  "ubicacion": "Título CUARTO · Del Gasto Federal en las Entidades Federativas / Capítulo I · De los recursos transferidos a las entidades federativas",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "db10319d550d093b89eb49b56b74489d04f1971405aa77d9e1364a20ce3a8dc5",
+  "ubicacion": "Título CUARTO · Del Gasto Federal en las Entidades Federativas / Capítulo II · De la regionalización del gasto",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "69e4d557c81f716a5b4215dc1313dc903d0f9babaf588b7f30cea2974553f0b9",
+  "ubicacion": "Título CUARTO · Del Gasto Federal en las Entidades Federativas / Capítulo III · De la Transparencia e Información sobre el ejercicio del gasto federalizado Denominación del Capítulo reformada DOF 01-10-2007",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "fef1c7ae78e8b7c711a9fbe4353a0b45b4e8ff6563e40f22246ed0ed1aae2a9d",
+  "ubicacion": "Título CUARTO · Del Gasto Federal en las Entidades Federativas / Capítulo III · De la Transparencia e Información sobre el ejercicio del gasto federalizado Denominación del Capítulo reformada DOF 01-10-2007",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "e82f66d351dad7a9d47a8df378db02dc527926624ff1f796733fc7d2e2928067",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "32d390cf0dd343a6b779aca419bbf18bdb36778be6e5a8edb3dd6ee7d7597bcb",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "c9c1596c69a95f9be63908c6a56cd4a9e3a273bb1cc97500caeef0011c9da035",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "bf2e5cd728858935da017cae44cacc69af0a916205d36b923285ba3c8447fb65",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "06c98896dbb0d6eda8cfad21083e794085a25deb6103bc84846bbd56b4095964",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "9a22cd6a4ecd3d7499e240dd06673273a2d466f1a1dd0d576ccf3600641e91b2",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "b08095a477c52991db7c2adb856242c9cb99adb0d649d70b7dd1231b98c4538f",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo I · De las Transferencias Ordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "2d6b0fa928ec1173adf24383e3319a79fea05127addee19be634db39fa81f0d0",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "1a1273b0310b5fb148ffb33371c1703636b1aa37f8473827f35627512bd23f47",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "ff4642215ff2825677f70ba558d18a15e3beff79d785f3bc9fcdff0dbabc31be",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "2453a2978cb64e89a557a5c8eb9db5ab0463f9a30544b8f8414791bacdcb53c2",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "027baac06441657e8ed04715c35fa56b4acba647d0d4b1fc684b74aecefd53cd",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "c406d219c8a63ea6e07baf161537278cca2fb7ad4c6ff785fb473d7370800317",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "2e4bbf7a1012be799fb9981a2420a3b38be08818de769c6f1c49e4ee8e0d17ff",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "0cdc6d3a93f3b83349bf878b34de02dac1ed16814be869824add5fe0bc0d9cd5",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "0f222efd01f1a3da97f4058a835d58cfdfdf10835b76471edfdff2c64210e668",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "6d448a21ba38efff3380da12a40fc026f819744f7bc575a352d49e8eee6801c3",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "a9a68e92c18283b72b8d2b92cd32d027d92e6cb643e5ce1983fde30677821ce8",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "a60cc54506151034ca93bfd2e5f56d72cffc0ae7f440999417bf145abeaaf7cd",
+  "ubicacion": "Título QUINTO · De las Transferencias del Fondo Mexicano del Petróleo Título derogado DOF 31-12-2008. Adicionado con denominación reformada DOF 11-08-2014 / Capítulo II · De las Transferencias Extraordinarias del Fondo Mexicano del Petróleo Capítulo derogado DOF 31-12-2008. Adicionado y reubicado con denominación reformada DOF 11-08-2014",
+  "derogado": true
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "f20648fb2ebe3ea5f3b29e7b62675093d6adc2a5a59c0485c75a862c8d5048bf",
+  "ubicacion": "Título SEXTO · De la Información, Transparencia y Evaluación / Capítulo I · De la Información y Transparencia",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "6ccdf5e80b057d1cca15ec26ed5199432fc083ed1a3b60a21fcf54d2642b0f10",
+  "ubicacion": "Título SEXTO · De la Información, Transparencia y Evaluación / Capítulo I · De la Información y Transparencia",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "0a7a7d54e20581ff6a75042d1ba8ecd83b619f8c00308f99cf04fe7c942fd059",
+  "ubicacion": "Título SEXTO · De la Información, Transparencia y Evaluación / Capítulo I · De la Información y Transparencia",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "5960eff403132ac4016b4e089f6de96f2cde5537eb72c14c697c326f037c0352",
+  "ubicacion": "Título SEXTO · De la Información, Transparencia y Evaluación / Capítulo I · De la Información y Transparencia",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "2fa693bc770cdb395b4e547abb3eb6728c081250dc8992695bb0d5f4f3651dbe",
+  "ubicacion": "Título SEXTO · De la Información, Transparencia y Evaluación / Capítulo II · De la Evaluación",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "4b41acde67b1c451be6525c6a80630303bb1c6fa6cca5e15a98cee446ef70cea",
+  "ubicacion": "Título SEXTO · De la Información, Transparencia y Evaluación / Capítulo II · De la Evaluación",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "eeedcae2a0e14bfcda5b866c99129cda25aff43a7d1eb5e59d6b99fff78baa84",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "99d8ef9abe979c27732c378e5137375d0d7abfec960cf620448f7f7c9cdae5b3",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "74ed6225ae8d6a2092fa1749267d408572994df0f0126ae43672631fd3f5bb83",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "cef71158290407ac53a2cf6c654094a680f7dd50adbb549ad36732de604d76ee",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "e3a7e682ae500df2a31b49bc17884b58224048733b4704ab1d2c8e24592a57be",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "88830eddd3689eb91d0e151a095b6e4973df6441c675eabcffe4cb6bf97d8d79",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "a410c1ee74ac178478a86cfa4ebb92c6270d9d6cbad99bc99577b230c30b0a97",
+  "ubicacion": "Título SÉPTIMO · De las Sanciones e Indemnizaciones / Capítulo ÚNICO",
+  "derogado": false
+ }
+}

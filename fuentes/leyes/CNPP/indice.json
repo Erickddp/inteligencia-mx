@@ -1,0 +1,2942 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "b6e2130e4fc4810153df2a81892759ee67431d493881635627020d7fe3813124",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título I · DISPOSICIONES PRELIMINARES / Capítulo ÚNICO · ÁMBITO DE APLICACIÓN Y OBJETO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "606ab33a65ff5f132629df772509edff9c1e5590578bb12038fdd88bb5645250",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título I · DISPOSICIONES PRELIMINARES / Capítulo ÚNICO · ÁMBITO DE APLICACIÓN Y OBJETO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "10b47fcc838fe2ac5ca4875e069d640fe353fa05f34b5bcb692be707431904c0",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título I · DISPOSICIONES PRELIMINARES / Capítulo ÚNICO · ÁMBITO DE APLICACIÓN Y OBJETO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "f11aa6106d1152cf6f534ef3517dbd8ccc210032f18d00ad7d63b8e73719f24c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "3e1b6746cf19c9ac5416b54c5a558163cacb3485c372d0cc6dcf6ede6304673b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "9a87307ce5f22ca04479189a45e59283020aa217699e966999268b097c549415",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "48e20623167344acc3673e9a0c8f7fa1acaabe92e37af52867c45cd559320b42",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "d0f41c2b95b170b1acae2539ac102cb7b0c8fbd9b38733d2fb315f37ca9cc8fe",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "55ff5704e491cfb67e97de74e2410fab49b94f423957836f35b4910c6c684c7e",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "20f3095c72676d06f4e18eb48aed0afc7d8dc442fd8b4db2768b1f894c4e740b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "04b072f5dded18d2a2044244a29c6839adc27a7a752c36cff81b8a0039d6a7df",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "540415ea76114f75ecc93a8bff10effb12136a5bad4689cca7920d6cede245eb",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "6b0715fae3a7798ad5ad9a8e2b00e2dba5526b8c8ee3de7d5b023a3897b3f300",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "290d68fc25d2632192690728773184ddb7bef09a76ec6011487ecb386437a2db",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo I · PRINCIPIOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "cee393c3f091d9f166c598a44d705f11c937fc35401f038c65c0d45212727c78",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo II · DERECHOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "20b6619b4581a72e2612cd4eab3679eaf91651293bb89f246ead940b9e533bdf",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo II · DERECHOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "84d45f30e572fada8aa871465a5d612b74f0be8fdfe3372287dd578e1faf9d00",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo II · DERECHOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "c840adbe917a22db6f865dc7bc3e5f34d6a0c35eff300df6930fef54b96fe592",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo II · DERECHOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "2a6970976df07236201bb108df98eb3bb27f127e88388013187739c4aa7d0a4f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título II · PRINCIPIOS Y DERECHOS EN EL PROCEDIMIENTO / Capítulo II · DERECHOS EN EL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "f16133bdfce2dbaf102afabafe8c847e13144de9cb02f8792e02305e853b926d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo I · GENERALIDADES",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "ccc02a30d9dd0ae50e74a66c41a3748e0f80b8beaf290ec5309c071981e5fa9f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo I · GENERALIDADES",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "0befa955e62d8e05b2c742a05c60c72625e3294737aa704644dbc15f463fbcc0",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo I · GENERALIDADES",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "97381bc1101166cb42e2e0aa727f81648f4709ad5c2f32529f762b20e6ba57b2",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo I · GENERALIDADES",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "fdb200ba845854903fa5bce5759a2e4ecfd201104380c480fadebdc5f80b7424",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo I · GENERALIDADES",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "2e0803e608d844d8d59d955eaf9b1278e981ae9f7d44dbc0eba53b62bfb9ec73",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo II · INCOMPETENCIA",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "4609826c9466ab3e03a60dbf60b263c51b77c5d4775f9e48b3838f74582057da",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo II · INCOMPETENCIA",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "7f2231d7d7f6dccc269960795c40b789027ca55d5697fd81fbe24bf775378a70",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo II · INCOMPETENCIA",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "af4d80fc8eedf6e91f9644d955d1ca6d131795c16f86efa2bdf1f97d2d8990b1",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo II · INCOMPETENCIA",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "bbea83271e7df6e0d5030921faf7f0b3424375c8b6a7cdf5fec2d46c079e533b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo II · INCOMPETENCIA",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "11e1d6f079f27429d5b04e4d4896a698344d7ecedcc6aff5b131b6474d06e6c9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo III · ACUMULACIÓN Y SEPARACIÓN DE PROCESOS",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "20c4d4d4f21726dbe3e789b8f091b93d2f16f8360266dd86243017d1a7e4d8d7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo III · ACUMULACIÓN Y SEPARACIÓN DE PROCESOS",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "b164796c22e3bd89598ef436f4bf3495bbaee743f337fb703bd624ad0b3084d9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo III · ACUMULACIÓN Y SEPARACIÓN DE PROCESOS",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "ad6f7a5b583f7f6e14c36ded30507e35e71e722cf4a22a493f22e59930536f9f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo III · ACUMULACIÓN Y SEPARACIÓN DE PROCESOS",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "993dd801d2bf2b8403fa8d2f21dccc820613d171259f57ab47a816d03568f476",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo III · ACUMULACIÓN Y SEPARACIÓN DE PROCESOS",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "cdde1b10f6331cabade7d010b8fb2b9f2c98d59464cc9124c0acb12ff7a11883",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo III · ACUMULACIÓN Y SEPARACIÓN DE PROCESOS",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "432f60ae12c2a28ce9cdf6fb5562bfe9062beb410ac87bdc2a9ae329d59f98ec",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "f656c6c39afcc6e5d14b37c8e1831995822e7a5f9a0d0db25f4e7690d9d6d29a",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "9bf2ffed099ddfc67012d3271b9436cd1aeab01ae45eda4cdb279a50bcb36d64",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "d0013a3812b6623f1876c1e69c8e4d931ebeb1b7445ca8988038300d4370ff00",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "eb570c34c492de2fd9ba019173d5669f94894d0f8501772c751426e54f497019",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "b1e4ccfd6e501548412905187241e67e5e8fce1cb752debbc61153d6f80c8340",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "1ded12de88257fc2cb6727f19ac46c323de4525ff1402052ab70f78992754e07",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "a437c7e0632fd8e3e020c275055dfcf45cbdc2c25c54e2096e4b4063d62b72e7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título III · COMPETENCIA / Capítulo IV · EXCUSAS, RECUSACIONES E IMPEDIMENTOS",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "3d9fd1f79cb7514a42ee00869c5b0597ce61fd16ea01b5607f7976439c1e115f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "3bfde9f52b38fd2935d0834680111db441c4a4c82ea6c8f28fb14ba08618687c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "4928f069e7d9dcfa8fba05fa19c26750de6ca79d919716ebaf70faf8b28cdbbf",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "0c89df16be0ee698baab95c4080d281c583504e74fff453447606aef0e9f4055",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "09e32ca54fd3c3af40f10e39ee1236d498a70f87f315c62a074e4728d65deb33",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "063d6f30ab158aff234f24a4c21827741a830eca360c375582667f0571b338f9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "c69b8a4a20ec63c2b6a5e59f091dffcbe49808443cecdab7e734719b9aa669ed",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "3f138af8750c604d34e2bcc8d05bef683820fc3f95d611c6fb425eac282106dd",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo I · FORMALIDADES",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "cdc095540e55c13f259278fa271cfe3f3814add1efd33c12a194b75db424fd98",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "271fe53f146b8aef07a15106d711066c316191f38003990f0ff4a6dea6007db5",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "2b36fefce584f34614f746bb7dfd3387331dc4c1d8636850a66e045efafc5268",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "7ab28b743de6c88f80ff3c51b9e029e8c6d04b4fc5081df973da97fab5de7552",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "af39b8b32a69fd7411f315316197366da23b74826eb3581054eeaccab48a2594",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "ee2226515070da228df372c8469ee3df05c4e54acf8b86f79962e9b8008ff4ae",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "250517d21018d83d46729cccb1f37bf0abd1f85eab40d831f7a1a3164b344c35",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "978bb89ab58d469995d2fed5f5d4dd375bc7a112bf07e07166816c761e9bec40",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "94ebe9a49ddb4fddb812f47c5696c31386f6ce5f7cd0e9e49a5d480c25956c54",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "fe8e433fa8110f7d1985af0968264d616ee21d4dc0a146481743bdfc61305a29",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "bed6c4a3c1ffeeb6af858875e742d1173eefd0871f9d5040c11b9cd15ff075c5",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "c73babeb122854ab4c99e4e412efb31d0cbe070031a137ed7cb56b0a8783239c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "a274198f74113b99189055292ffb09b229eec94fbafa315096791d41951177a4",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "27bf68ecb1bbe48aceedcb9cf6fead145898f22518852339486ab5d016bd0481",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "66d31e46f6af62c9320bf870f8c6aa5d80e6e815117026294236e174c555df55",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo II · AUDIENCIAS",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "b4edc0774403d866f923d8eb390f975cfe456fe58ac289b58b6b85720bd32873",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo III · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "97e957572e3e4cdf28db69a394948a3d93eed5f94965598b960dbd84a59d56a7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo III · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "1206f20880dc83293ab4ea2e04c0cae5f0840956f922e9dbb6742f55f5bc3a21",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo III · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "3a6bc78b278e070c1363d00b030c4a5dc08d16ed1f981c434d864f17c527c2c7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo III · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "623b78c8c67db0c3bbbbf318115d266c213320b8ac3062feb7a18271e91ba0b7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo III · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "ac8445281627093496b8b95d78c4f0176e0048bd0edfd5439bafc093e7240db8",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo III · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "683ccccc8ab90864902a47567b92adabedf0662bb43461b6822b7eddbb08477a",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "204aab85077efa3efff30d0964f1585bbba297d6edcfe2f9d438a6b1896dd5a9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "78cbd84e71cbe8c44c0827f1c95054bcae727cd40b3c3ca9223d97c2cb8ff9c7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "58b2bdc0e370ecc54f82c998b91a636ec1243e2aa47a07815282196dd0a697b0",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "d1ee3c19b4522d35655cf38928c6d489d4699a0dc4af709b23db1ba7266518af",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "911cc3990c5c47b4e9e7f5880bbc7ca2fab0392ea9134ce5d3c71d6b6fdb9f92",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "528fcd7304a9abcfed14ff2730645f620e0663c80eb916bd9dad5f151c1657f7",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "a897ca29999a38b70dc267229bd1afdd68d98f1f1c8adfb2d29768af417c83a6",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "102d9f73c6c00da933518b11c9ddebc11515c1c5e9242d1b7da662797837cfab",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IV · COMUNICACIÓN ENTRE AUTORIDADES",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "b20bf8e072379c48a61b760424ef9749a28930a8a469c0af77286d3a828e5c87",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "9e9f4efe1fed98b17978f2f6c5cb4b66be41037fb065518ffe12a5e1a14d8f7d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "4c626be662e8f7f56d2285bddab69e0934adbe36731c5c5570066f5fc7987ff6",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "ef42fc532f0390c005d1b4eac6d17d9be61cadf4e3d723eed37efc1361e26d8f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "bea244add2fe83025496a86fac88d5f1247617f4ebb9b8653104d0dbce900d3c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "5f58e56a133d8fec5d998078341164e4335bffbdb20d3ccd5591bc156fdb9c46",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "d5c2649fa61a294c4b61e9b3fb5b09d374a081335a2ff60889c1d5a27de7683c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "edd0b7a032975d1b603b31edef7904246da6f23220d6c9d712f4eba9a51ba7d6",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "46c00e1e87a7cb3f03e7fa43cdcb3189e34671544041770e4e317940ab1d7d1d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "687990261954f41906d5d5dfc50adc9ca218d0af174ee6b09affedc00fba58e1",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "ab009d5662d8e51a6623c022bfc48f842491d4aefffaedee1eca811b7c6a4177",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "5953b4ac2c5e0efda4dc7306bf6c26d4525bd311637f1f1fc75355d21b93a868",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo V · NOTIFICACIONES Y CITACIONES",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "472ac58c73b66819d9cd0ff1a5c44168c4bc6c65b2089fb4fcc63d88e382262b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VI · PLAZOS",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "aaf8190b2234ce9823f4a676feb78844cbedd05d2966c0ccae481eed29e577ae",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VI · PLAZOS",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "1b8775bc0139aaf74ba241e85a6daba22f7bbb1fcdb6ab1a99b74f5e16bf5917",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VI · PLAZOS",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "b757901122bf28da7270b22224787c795bf690b5b257a755406e412fe1df7fa1",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VII · NULIDAD DE ACTOS PROCEDIMENTALES",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "44b798148dd199d06b036788d9ab42e0b7e909e0ac4462a8c963ba2cb279deb2",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VII · NULIDAD DE ACTOS PROCEDIMENTALES",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "d42f48034c9a3ef27a1ed193ce4d4c1375a8c487627df2370042b906c2e7322e",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VII · NULIDAD DE ACTOS PROCEDIMENTALES",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "9d272e3462662b969b5b756c6467a46919c1dad8d44eb4baa53f04bb96fb3b33",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VII · NULIDAD DE ACTOS PROCEDIMENTALES",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "6f7b6aa904651acb56fdb35b503b3cb943131451a313104e75d00009f548dac4",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VII · NULIDAD DE ACTOS PROCEDIMENTALES",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "2b903242e6972ad3b0243469e3b247ec7206a38178f93a30f84bbb2381802b5d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VII · NULIDAD DE ACTOS PROCEDIMENTALES",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "d16640fec26bd9464fd5627c6879cdf319f97b6035a3b5e701bfaedb3128a2aa",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo VIII · GASTOS DE PRODUCCIÓN DE PRUEBA",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "502dcd8ef3cdbb637066359c19add77ebc495fcdc5ff61745fbaae7c4d36c448",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título IV · ACTOS PROCEDIMENTALES / Capítulo IX · MEDIOS DE APREMIO",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "225e331fb146b5c55dbd23210f44963a754abed1034cb88281ea7dd35d5245ca",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "b0cd2f24967ef1f545cbd24ba300b40e0a34adbd62e5d197218ef37415a1919c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "37d1a1f406562727d43e4eb58b3863c51ebaa48d5ea5b932bf9686eaa6d1c6dc",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "8c0b2046605dc396bb578613bd1efc7b37e8d110d266fba66a1d8006a06f91ae",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo II · VÍCTIMA U OFENDIDO",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "8ee905401ddebc68155cbaa03f318f8409e3e4ebad83c421e8eff6337213fafd",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo II · VÍCTIMA U OFENDIDO",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "a59c1e97a465fd3af54c2501ff54717edbaeb381048b026f740e5db6e6050ec5",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo II · VÍCTIMA U OFENDIDO",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "9dbd9dc2408f62f234db673b9547de7d03cec027daceb6e488f59095f88240bf",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo II · VÍCTIMA U OFENDIDO",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "8457d337388f886516867aeeb3bbce18ecf932179ab0963aceec44f5e3335128",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo III · IMPUTADO",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "040011a8ad9bf90a1182d226ff50e896338ad5e5beffaae9a2ef1dfb9725b9cf",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo III · IMPUTADO",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "c5a4daaf034d0bc21c11b7a923681c2bd7ef0954a2fff3180a443303f44bc450",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo III · IMPUTADO",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "894818651bd8a96a541329cc14813a23e820e9240c98c6f140af155fb453841a",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "3216f3c001a1de82d290f0031e971a4d9e5abd9ac9df7574925995b3f53c55ef",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "a446679de2d73bb38b0f742e6d6fae85732a8e1002f88362296c3fa588fbebf9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "07e86ebec6434b4af6daa755a669926495d330bb0d9b110c959f6b405c6f3dcb",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "644057429c3c069f024c7cf1ee48451e41b7eb7fe41646c80dc0249cf75f6d5a",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "de6a9de104ff8110696ce4e32b17f5363377f4d38dc49cae75dac1ba4a4e007e",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "07d823462e6c863fca54b7609b58ab6ebe0c8cf2f47d8268fd688a3cc9ed84ef",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "0425aa874843f596919ccafb49f9bba3c3019772f47b7beb21f696660e7348b5",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "3dd9120756dd5bfa8f3ee1b38eb53159ba8a7913dadef18d6bb8f98c67909eac",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "bae7285472336145675d1562a03a3744d3bb6b4d9368920a41b7cd87e82a57a8",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "4ec6385b060221abdb1f5d6f3f4d66e7fa0af8e327de7fd2b8dcabdeae2bffe9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "72901cbff893abee4a26de86753e72dd957f7a1d0fa36ba99d14fcf7cfeea8be",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo IV · DEFENSOR",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "7195b60ac37b8999a27bc79375d117df8ca0a2884bbef96b2a79823e4c7fd9f8",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo V · MINISTERIO PÚBLICO",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "8424fe945df93580bc86814774841dd80ef875292dad052a3e47d49a5a7f841f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo V · MINISTERIO PÚBLICO",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "73686d7e0c24788b84b1e7b9baf7c577f4af09b6b5001e3af78b3c3b640aca9b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo V · MINISTERIO PÚBLICO",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "1f03ef7d5d8003c3f03f72710b9c5667cf713d210821459a391eea584885e135",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo V · MINISTERIO PÚBLICO",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "c7d9f6da91aaa1cecb43c4d6f041f8281badb5b3ac1f47fe9aa06ae097eb2e82",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo V · MINISTERIO PÚBLICO",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "5d1a78d525662d4aaf488e377dc0f5ebe2e2d61c66c1b4791f6862e0766ab903",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo VI · POLICÍA",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "be9250bdb15dec9bae706a20969ea4dc9c6c480ae79e4532f41b95baf0bbe13f",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo VII · JUECES Y MAGISTRADOS",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "e7ef9306cca0d0fa6a4ed270352512850022bb89d1c02897f51a4ceed770915e",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo VII · JUECES Y MAGISTRADOS",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "2bc3d38e99e6fe24b49231c4cd1b99bbd4caf70dd645dac7819fe2018028bb3d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo VII · JUECES Y MAGISTRADOS",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "51d2d878c1840f3be4116e3db18d9c493ebc8538245d68c31bee2edcebccf833",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título V · SUJETOS DEL PROCEDIMIENTO Y SUS AUXILIARES / Capítulo VIII · AUXILIARES DE LAS PARTES",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "a575d4c1e6d91ec4398ab11b7c13d61e12bbd0d17fb3d3b23926f4ccc556bfa1",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo I · MEDIDAS DE PROTECCIÓN Y PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "e2b0f005fa5274121b87416a5640cc8f130d6af83f63a8e65dc59ad185175850",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo I · MEDIDAS DE PROTECCIÓN Y PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "9491fbfe4dcdc8d146ac47b52f6f1aa1bbc635f76aad6c217841297ff925dc14",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo I · MEDIDAS DE PROTECCIÓN Y PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "9d6cda2a436177418276cb5a2728f3178e147007e339a90595e3c1c5eb2e0a28",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo II · LIBERTAD DURANTE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "9d2e8c05aa29ef4b69ced78ebf13fc198a7b83840aa030e8ed446a42eb653c6d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección I · Citatorio, órdenes de comparecencia y aprehensión",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "0680f68a3ef702f4c0fac26c54a322680a6938e14cada0d25b97a7b25f584596",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección I · Citatorio, órdenes de comparecencia y aprehensión",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "3ae26d331d08512f55a7ce0218bdfc6c6b3aeb2bf73431f0ddd0cb67429b8096",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección I · Citatorio, órdenes de comparecencia y aprehensión",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "6891fe9d74dc21a8bd70abf9276eaccf1a958491fde60b3f499b462b7e326afe",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección I · Citatorio, órdenes de comparecencia y aprehensión",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "321d0c53b16a9c14bf06cffc1dda3eb308f765af2f9bc0b597b5df09a81c0545",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección I · Citatorio, órdenes de comparecencia y aprehensión",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "eb3ffa49f036f8076ef244236c4a6c08e16d7c9810f911fc7f58710838a06919",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "c6cbe4f661a3e3c19c43bfa30c1503c2210d94aeebd30ca4f703132a1e9ef78d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "d4a86bedc1e080afe38fbc9b07377f8afc8c5330814d9c6b46354d8dc8fc9105",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "0b82ae578789af920379805e6942dce310733958f5106ca8d1c6fc04d4f0cbca",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "c13fbba1bd658c10c7b4548664d4a7d115e449446798438645658667a6c247a6",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "27e41d01e09d95eea229fa6dc54faaccbd5f2997b033529c0057ee493ecc36a0",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "0bc85f5bdfcfa252804d31a654f9da0324682699f70b7752fe33c4c715329521",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo III · FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO / Sección II · Flagrancia y caso urgente",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "2784d5daf38baa44f66e813114c883a031306fa8415ae22d96fd959a813b93b6",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "8acd3d4e1a552f6dff54d8e73c7198d9cd7451a23941a30ce51c9883deb8f6a3",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "fb0a5739f5fe803d73be372feac4466c0a5cfc2abe28ed5b2a0894459e07c7f0",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "0f9067ab9a2f7ab4efed857c41f765ee9b6ab33fc6b6c221ab9abac97c3737d9",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "fadf6ac73a4a7040759d258572f0cc3e1927e19b09c9df3e037db653c12e1d21",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "987947a80fd884be1af27983a7c1e4434bad84398a6a220b8208df6959f29b4e",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "a4dbc32d93e6d290b93ab6c35c6e9f6434fe1ebba197162bae623d5744ce28eb",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "74f0099e2b1c21a8fab9d12a9170c0b3e8a22b5aa1c5d5b1b8bc1df937954936",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "8cb664097a681f66b247eb0300ff9672a5cf6cd0dfb2bd3c319c45b418b1da5b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "75f099af40845d55d341c3f8984020e7fc730f17ee058f1479a13ccffc47cd0c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "9041138259f0b538158655d99f2594c27de8133d07def8b44c62cefdfd4512ca",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "afaf0567368434d724ab1067bf24609e84156fad6a51068a42f566e540516be3",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "1035723e4976483578cc4c63257424d4b959ecda8177b843acadd24128d5b1df",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "5c96aef51dd0793d0b4f7ef38401ededfbc613fce6156897a4d01cec065abede",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "fd55b09fd197e8568d47dc80b0e9d53dae32a62a980f5538484cf75f719bd779",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "6bbffb5609b027f8aa1738238e940c9bfae511a12cdf8c7d0162b4d3363f0d4d",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "5333ef059c207214ec0b80a1ff813c19c267e47dd60c4e67c00894bd659b6b47",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "3f801baa5d1af9409cf73a6f63fd4f163b9980fd1963c5bf885d0b94c273fa24",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "48bdbace35786ce9d12c665c21bee73d78e14c9e44c183cfc5efcb98d6c6e39b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "afe8429a9b28e914897aef10dbf6fe41ca77b5e64e31cd120fea005105a37983",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "095e0b143a9878fdd2efa32ba50c31b9bc0159ae8fe516fc8a874ae038d70dab",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "a3fc0a56ddd326542b1c34ce1bdec5dcd811b4af2ae6437862df59f90666deff",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "8c622d324daef8118d803dd52b46b5d460ae6f7af95b63cb03fb9acfd5c09f3c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo IV · MEDIDAS CAUTELARES / Sección I · Disposiciones generales",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "ffe277e27a25ceb6fe6b3e35bb263dbaee535908ab971a3731737280e5ae746c",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "119f5a872d907d19920e9fbf6513c858448872c8abeaf40296d824be89064ec2",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "558c2c23ff1106d9197ae5a68e956682eb9decee4b35d98297ef16a08d13902e",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "7832f6d9bdab305c1898a86a4d1fd31bcd456be962c06533b9f1127ed6e90d20",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "547700573dcabadf497f2a14e3c42487399afbae787476c4882ed34a94fae81b",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "76dc195575e367701878eaad31482308229d5c58c82b121569bbcf50b934a389",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "0fd79b7fc7be42dade9c65cdd3816378885bb2cb603970fac063013c41b776a4",
+  "ubicacion": "Libro PRIMERO · DISPOSICIONES GENERALES / Título VI · MEDIDAS DE PROTECCIÓN DURANTE LA INVESTIGACIÓN, FORMAS DE CONDUCCIÓN DEL IMPUTADO AL PROCESO Y MEDIDAS CAUTELARES / Capítulo V · DE LA SUPERVISIÓN DE LAS MEDIDAS CAUTELARES / Sección I · De la Autoridad de supervisión de medidas cautelares y de la suspensión condicional del proceso",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "467c5102e741e1d86da8939df715be24f9195ab976997ed073fd37289d61f2e4",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "5460f76415978d36e32050d5f730bef285e5a9c40bbdb09bae15817679efd50a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "e911027698e728ef1f813c840a67497b29748156d5fdf7ae132149d1dfd4e61e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "5be70d6311bfe27ec2dad802592541c61a930fb5aea452387465d7127b48b197",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo II · ACUERDOS REPARATORIOS",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "48bd9c375d3635073ccfccd276954a7e5fa48fee9e08dbad42e023cc682f889b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo II · ACUERDOS REPARATORIOS",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "11836cdc37adc69e4aa4b38deec9c81a713b60f6cc7d17df7e83f37087203d98",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo II · ACUERDOS REPARATORIOS",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "bdff35efdd58845c6e854295e1a9c9d89aeeb04e1441daee567a9035732e86aa",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo II · ACUERDOS REPARATORIOS",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "7cb71c6deeb0ac3a9971fe154028b1d464ba8816f65b8bdab0d2e55cf0cfa88a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo II · ACUERDOS REPARATORIOS",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "a5baa0192d0bf8302433c3fa5db7dd84da64a795ec14fe0c369eee73a9e0bc1b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "5e78b6632e13b71f0144b1a3ea8e6032362f3d0909c866a4c9a452bdf6bebb05",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "31fa63716cc0c816834aecb175fb388ec2c8720373deda607fa6c3bc526974ab",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "02d516992b4b6b5f56575a9bb5153497e0ef33f3655579160b70afb6a788ef33",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "ad8fa8f92b44e0b815d319ccaed0725c6ab956b04e889de2afb749179780e8d5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "b91036c8081afb8608beee6e533c5e51c6ae4801b5ce48419d91d957ea7592e6",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "560f32605497abc6afb0b84225a0cb7748230496e6716e9b20da82cabc7b5492",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "d4e84e60656055d38054c898c32f8546e778be55e54faf0ca802db4dca0fa658",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "8af632c22c0a261d1c63361a19552c9fb637603038d151a909e7f87d6cdd11ea",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "97d9f842b7f7e87c8924aecebe9dd2672a82bb25c06ca06d23c1e2c9343425f4",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo III · SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "a0f5d44e120ce611fe48acee25e51b21db5946d9102cd8325c2c2b535bb25949",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "c88b3de86c4c4eae3e22867956126510e4e656ca7f47e37e4b30f6352cc7105c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "6cc316fb599cec6de6b8d8d4d1a2ea62c133ef7e50e351a77ddedde97c6e98c2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "1587ba8f5551a275e6b1f89af5a21490d00e95f17ac62d5bbcf94b168a6e2f22",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "59f042c8fea7049dd75f18bd399884471e768205367e14ba54511ba72841a60b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "e596e3890d52913abe76f6e3f94880d415a1bc0348fda065541a8554314014dc",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "f69281c317e94425e285b63f3e48043ca86aab1f2f4ca2e49946c912e087cf97",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo IV · PROCEDIMIENTO ABREVIADO",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "4a49f38ee9ca54aedac7691aa28f5ef83bec0a73fdd899fe066d7d5e931eeb57",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo V · DE LA SUPERVISIÓN DE LAS CONDICIONES IMPUESTAS EN LA SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "124badb46c6538c4cbf0a86d11a1b0ac8e0b5aaa35ebb214027108326b6e2805",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo V · DE LA SUPERVISIÓN DE LAS CONDICIONES IMPUESTAS EN LA SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "30a49270e94741f043d06cf8c7557a33d0109e47d0cb52f5976ab7b1d07fd6d7",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título I · SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA / Capítulo V · DE LA SUPERVISIÓN DE LAS CONDICIONES IMPUESTAS EN LA SUSPENSIÓN CONDICIONAL DEL PROCESO",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "200a179d1a66c714a45aca1d255e7490dc47a49e4be33a94d01a41e7055b501b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título II · PROCEDIMIENTO ORDINARIO / Capítulo ÚNICO · ETAPAS DEL PROCEDIMIENTO",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "cbd64914a08deb9637b1bf09c283c1152db58fbacbef459a368ccb9cbc250119",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "c13b8037efd74ef97bf6c70fdd9f4fae0d7b1bdb92616cea846eada0394ad401",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "e591db679bcc20fd2607bf869566ec62ad69269f4a640a5ede5893e5dc05a1d1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "809bc635da80db864e3256a37246e0cd482b2c47bb604836b35feafde9bd053e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "338d1cd36b793d30acadd71de50932c33e630013f93358646dd392570d42faaa",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "dcd7d353989ad4e8a005443531a3c444b8c79ef09130d5de8e2a094ceb527f6a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "8d48542bc6a18b5272f43fafa2878d29886202e47370ccecb9d982e901c1e515",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "94c06f76f3e0abf7b03f50699ac4173e7e33a5c69dc70353914dae8c96163379",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "f268ad3bedd03a35347dfa22f481a67c1b56afe4f62866bb10621ef6ead761d5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES COMUNES A LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "b42529ca95a10240fdd29ca33366eeb0d00cdaf31c0d15c17236ba0a9c3e4ad5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo II · INICIO DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "eb8d69cc376c84068baf8fbfac247e3969342c4635e9d1c410967033c293fdbf",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo II · INICIO DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "1eabc296840463febe3e3a069c4e3b37761c86f58078bbe19a1b60c022fdbee4",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo II · INICIO DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "ff39f45e414f1c9bfe8ce95e2f163589d36ee8780c1790f85643eaa539025f3c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo II · INICIO DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "43ea926b9c0f424036593bd7801e2c85dcee89aec3c0e2913f35f21e22923038",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo II · INICIO DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "95dbd9fc490c73c760b863beb07d7b9446317c2ee3439d1859065c6e2e9ae37b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo II · INICIO DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "3a8192f4478da00c151ad5eb80ba6ebe9edb68695b09672a2172340e52a7ae73",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "207ab1f91e5464f7425ce2241d89d2c120ac9b2becb783d34369d10192175a7c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "f0cb8b42ecfb2796452043306df15bc9a603d82515bc02cb5eecbd4b4a1399ec",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "b437c0d57757526da79f50aee8c9f21bc447b7328a3adfd0bddfadad11a78ec2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "13a618c3eca6b7fef70aec3a0b941fc2faf3457ddb4eebd5f45a799670eb8ff6",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "372cf241ccffc45a6470e2bac1350f18a044724751f456812999b44855d51913",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "b7867632c572bc03dce8c64b84aa85bf43f670cb3443c6a89d8a2aa5932e8253",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "76e89f670b2cf281b863174fd8b7bb56802e41b4b6f8d245404ab191f7baf239",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "ea5a3a6958ded665079e93d6a6512c1105198e86cfdc4a70655b134ca6a3a572",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "3aa37ee48f78a3f25a2a93ed90ad86562445cdb4722914d8c94062318bebc700",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "bec1d98788a241f25e1395c2ab0db41298c4bce6b132272985c3302a3d9bc646",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "a1e3a184a0790e59d70b0e808245df137def9851cc06476001fec0381a3f3d5d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "9e9c54a5091f8f52d9ab2b063f1fc50d6c5cf6354bda6885afedb5bb5c9ed3f0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "d772b912f34294256cf0bf87796b674e655fcf658a31a3675e2bccce350cfacd",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "6aee38e626c02dc3d241347dffe194d717358a857a99ff0a8fa7cb65c80fd7d7",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "95972264cecdf16cb29051ce346bd617267ef829236f9ebded9ff37b3df12e11",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "c2e3e4eb70d130b81607fd8c26585b1d09d0862c24b83dc87d6c9c07f89e8acc",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "c8411240fc0cd5446c17135808a3b743d95d3e22abef76a8575611243dac5543",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "d1be5223c8a1915ad56958b484522a312746a1fa7b1c6eef211c6d7aff137313",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "e307d6ca636b30a27742d6a27c45bf5b570b4bbed7061e3b7ae4225c798d0164",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "47eba04fe715f505e070545aa56ce1ab5ce74d3fc013a68769964acfb88d7eb1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "34af250cd86e4ace81988dc8b70f8b17cdd01f31d6e2f076e6f77a108977e1e9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "b373e3450c8bd1041a1deb0b8b3abacbe0b62c02514acb660afef0ac42594236",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "250": {
+  "archivo": "articulos/art-0250.md",
+  "sha256": "1ac12f8a85a39a6d0df694437a4086a1e4a48940178b292d7fb6cf52a2dfe270",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "251": {
+  "archivo": "articulos/art-0251.md",
+  "sha256": "126142ad20f537483b8d2183a49c7581a338afe2a7fa01e113fe47ab0d821596",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "252": {
+  "archivo": "articulos/art-0252.md",
+  "sha256": "717d11548adf3e269f9fc28c4f84216403bfc9ca0d1c2b0260515bb623ac0bb9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo III · TÉCNICAS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "253": {
+  "archivo": "articulos/art-0253.md",
+  "sha256": "cef4451636257c652c54ec58a01126f08c8fd4bad473bf7efec7ffd9757d6db7",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo IV · FORMAS DE TERMINACIÓN DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "254": {
+  "archivo": "articulos/art-0254.md",
+  "sha256": "220637ffbddde523301e5f1877974bdffb1a355b8f57d8ab79f8f376cc79b79e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo IV · FORMAS DE TERMINACIÓN DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "255": {
+  "archivo": "articulos/art-0255.md",
+  "sha256": "8fabd31f02bfa35c53507cd5826ee5e0bfd05d42cc0e91c497514c0c58d6daf0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo IV · FORMAS DE TERMINACIÓN DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "256": {
+  "archivo": "articulos/art-0256.md",
+  "sha256": "35dbd6c80ad549338af59705c2b72378a0d64d27d509f4042643dcd63ff58a3f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo IV · FORMAS DE TERMINACIÓN DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "257": {
+  "archivo": "articulos/art-0257.md",
+  "sha256": "764bf81b8bbf4b57aac2ca236540241ca55f845187c2bc14197333b47fa2a981",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo IV · FORMAS DE TERMINACIÓN DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "258": {
+  "archivo": "articulos/art-0258.md",
+  "sha256": "c3a167e6525d60957d57f1cc824babf07e3fb64ba095f042c758b904728fab54",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título III · ETAPA DE INVESTIGACIÓN / Capítulo IV · FORMAS DE TERMINACIÓN DE LA INVESTIGACIÓN",
+  "derogado": false
+ },
+ "259": {
+  "archivo": "articulos/art-0259.md",
+  "sha256": "f074d999169fb055326bb2c5099fcdd1336ba7adaa857b8983665bd32b868201",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "260": {
+  "archivo": "articulos/art-0260.md",
+  "sha256": "a69a26bbb29a9fc92a0df518ae09450cb314bca4b86f1850801c0b8c67ffcbd1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "261": {
+  "archivo": "articulos/art-0261.md",
+  "sha256": "a1d2ffbcd5f046f019ab9e233976756f13fe47e3c1a1a6fe1ed884f974b253ec",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "262": {
+  "archivo": "articulos/art-0262.md",
+  "sha256": "f666076447e7b803b25aad4d44d65ddc741f3bc1755e8aca64d54e1a83203fee",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "263": {
+  "archivo": "articulos/art-0263.md",
+  "sha256": "fddc43530b3652bacd442bbbc1efa63cfd4ebd7e6cc85062a7f4237de4ed9483",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "264": {
+  "archivo": "articulos/art-0264.md",
+  "sha256": "24984c5855f902dedc9299c360ac622467848ae67c18c5d9eacac1eee3f5dbd1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "265": {
+  "archivo": "articulos/art-0265.md",
+  "sha256": "59fbdcfff011157171146898d987c8e12810f67cf77c12ec957e62c8e2da8d6b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IV · DE LOS DATOS DE PRUEBA, MEDIOS DE PRUEBA Y PRUEBAS / Capítulo ÚNICO · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "266": {
+  "archivo": "articulos/art-0266.md",
+  "sha256": "410eb9f76996b79cd47c18bc027243ae8b10d24234ca0e308197b3fca7b84c8d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo I · DISPOSICIONES GENERALES SOBRE ACTOS DE MOLESTIA",
+  "derogado": false
+ },
+ "267": {
+  "archivo": "articulos/art-0267.md",
+  "sha256": "16013f24314e0012a92a4cf25d1dbd713a77d74b6f0355fc0b688b1a9d590055",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "268": {
+  "archivo": "articulos/art-0268.md",
+  "sha256": "946503e3d7cb443e92b75240160679404a8df90f5a6f5eac2f5a3a39a82cdffd",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "269": {
+  "archivo": "articulos/art-0269.md",
+  "sha256": "dba10048de93ff2cccaf7a9e00c82b94b050c0177342821ac7b60ce6301d4d9e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "270": {
+  "archivo": "articulos/art-0270.md",
+  "sha256": "a83ffdec8d013ffd5c3f5d8d6e88b09efc14dd5b135f1ca5b9de23621b69a5c0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "271": {
+  "archivo": "articulos/art-0271.md",
+  "sha256": "87597906efe81d7ee8cf0f7815a7cf9d60daa14a9eebdf052d42e7a6ea1bfa93",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "272": {
+  "archivo": "articulos/art-0272.md",
+  "sha256": "354c2d86acc20283476d9288f393ef7e12c605e66b8e7f058ff47a02095d9fe0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "273": {
+  "archivo": "articulos/art-0273.md",
+  "sha256": "5965c8ac8a4ed5e795d7ffd2da9206d5e1e71f3c9fda8c7ec08f85044712a529",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "274": {
+  "archivo": "articulos/art-0274.md",
+  "sha256": "552df4529c5a4273e6265c5d8cfe8a27675f8220caad439f8a0610a5bb415dd9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "275": {
+  "archivo": "articulos/art-0275.md",
+  "sha256": "b454a1221efa5f03f75faa12a91f4f72a4b62a7842fefea3435d32e7e9d58df0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "276": {
+  "archivo": "articulos/art-0276.md",
+  "sha256": "d3c40e5378b5f757286c728dac1fa74a50e8568c6304cf729675305410e4eba4",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "277": {
+  "archivo": "articulos/art-0277.md",
+  "sha256": "d83d5777147bc36bde4d120ee7016b5a40435b7eeb16de7082c67e2307c03c6e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "278": {
+  "archivo": "articulos/art-0278.md",
+  "sha256": "98276da60e3c961bd7187382e8122638ee63d2859df359bd8d461054fca99773",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "279": {
+  "archivo": "articulos/art-0279.md",
+  "sha256": "3a10b3df48d375994204a274a61e4a932abc5fc25547a39cca8611f9de5cd70f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "280": {
+  "archivo": "articulos/art-0280.md",
+  "sha256": "efc0fb1f29d1339f802b6a353b8b99e360bddab70f55ed7f5205a56461d0cb72",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "281": {
+  "archivo": "articulos/art-0281.md",
+  "sha256": "cb70d93779d5ff9f884183187a85bc8cf5643b335aeb51fa67050b31e7324532",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "282": {
+  "archivo": "articulos/art-0282.md",
+  "sha256": "7b80304483065b14536acc1beeceb949a7dd36b566c9e061a9ea33894eae05ce",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "283": {
+  "archivo": "articulos/art-0283.md",
+  "sha256": "736c4a56aa03ef90289bcc64a063fba5ac5f803635cb5fdfbfdf14a499c931bc",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "284": {
+  "archivo": "articulos/art-0284.md",
+  "sha256": "8eac4d7f3c2b71b35305f201e57b3c82e38ea201ae72eadc3c8585602081bff1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "285": {
+  "archivo": "articulos/art-0285.md",
+  "sha256": "7a337be84105bfb4294262b73f590620015cfcfa6687e27686930dc1498ef906",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "286": {
+  "archivo": "articulos/art-0286.md",
+  "sha256": "d3debaf88c19ab0ab61e57412e3d7b18447b31cb88d739f58cbed18c1e9c0dc1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "287": {
+  "archivo": "articulos/art-0287.md",
+  "sha256": "aa836cf7aa7c727e0182af65b1ecbe370b5bf0529d00866ad7cb95354dd0a098",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "288": {
+  "archivo": "articulos/art-0288.md",
+  "sha256": "58cd9977d3777df6b9c531eab349c5caa9bd4772c6dabd919a61501b69480f04",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "289": {
+  "archivo": "articulos/art-0289.md",
+  "sha256": "e28a4dcfcfb0f58b60e270d7682c0fffbdab39b61b2807eee11cb03e05e534ac",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "290": {
+  "archivo": "articulos/art-0290.md",
+  "sha256": "869e82732a8380ceab90012f0fc80c31d02f6bf580117be42efb252e8776e13a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "291": {
+  "archivo": "articulos/art-0291.md",
+  "sha256": "324c0fb30d68786a5f2522df8d64fb74a6fb32cde639044b6127caf7f5ea1459",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "292": {
+  "archivo": "articulos/art-0292.md",
+  "sha256": "ed8842d8c5c5f8333c23706a6e9d71bdd2dc6701d8dd4294876edbcb0d889b89",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "293": {
+  "archivo": "articulos/art-0293.md",
+  "sha256": "47bf6d17b794236a0bf1142e6d1456c039fe9afc9f1824646121557d457da317",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "294": {
+  "archivo": "articulos/art-0294.md",
+  "sha256": "876cf9514f766841b60fdd3a4fe619c12365b58c25eb07523b4841c992b0c269",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "295": {
+  "archivo": "articulos/art-0295.md",
+  "sha256": "8595301e2c500a188493af86c13ba4923bba3cb135f1eb3ea38be5b175d64fd5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "296": {
+  "archivo": "articulos/art-0296.md",
+  "sha256": "7a1a4b6f7e55794452dccbc7931a935bb903589a68af236dbcad9dff3f66ef0d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "297": {
+  "archivo": "articulos/art-0297.md",
+  "sha256": "5d624a790622b69e86d1777108245170586a091c3d0704f852d2018e335ab435",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "298": {
+  "archivo": "articulos/art-0298.md",
+  "sha256": "244c15e817ffebab0e61dc1b3fd6414d47c7899e57a480ca87f55ea275b74f61",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "299": {
+  "archivo": "articulos/art-0299.md",
+  "sha256": "47a3962e980127fb16e542c932257db87adebaef91752b486b6894d1f1d93182",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "300": {
+  "archivo": "articulos/art-0300.md",
+  "sha256": "e543c89a2d6bc103f85a3d18241bc21523445586159e0d239f9c80ddebe3da39",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "301": {
+  "archivo": "articulos/art-0301.md",
+  "sha256": "64a7afc88be6711681d2a631555966cab500222941f78ceacff4967233064a71",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "302": {
+  "archivo": "articulos/art-0302.md",
+  "sha256": "15df905c611f3da6ba07fda9e4cf08c78147e744a36e58dab2e38e50c4adcad1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "303": {
+  "archivo": "articulos/art-0303.md",
+  "sha256": "a653222fdafcee6bcdbc1df24f7e3d4f18efb0e8b0ec05f173511cf035950e59",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo II · ACTOS DE INVESTIGACIÓN",
+  "derogado": false
+ },
+ "304": {
+  "archivo": "articulos/art-0304.md",
+  "sha256": "e032b72e9defa6e675d3ef6c3ffef8d02cf156b68b7d628d3ce7370dfc5a1511",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo III · PRUEBA ANTICIPADA",
+  "derogado": false
+ },
+ "305": {
+  "archivo": "articulos/art-0305.md",
+  "sha256": "1a0a62b9d20164e8052f0f7d457c12d9d1279a0cc1ccc5a170560d9c7252f14a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo III · PRUEBA ANTICIPADA",
+  "derogado": false
+ },
+ "306": {
+  "archivo": "articulos/art-0306.md",
+  "sha256": "c1d7bbf9e9856fbb7cf3259c1ecd8a308429fc4e809712d251cc510337d152b2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título V · ACTOS DE INVESTIGACIÓN / Capítulo III · PRUEBA ANTICIPADA",
+  "derogado": false
+ },
+ "307": {
+  "archivo": "articulos/art-0307.md",
+  "sha256": "3698d3431afdc6706954424b0c0ca3e04ffbd3af6bd5d151d51e925e5da7f476",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "308": {
+  "archivo": "articulos/art-0308.md",
+  "sha256": "d69394eab5de82114ec83f49700a90d1def67d8f0e043bd7ffdb5dfdf659e5e2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "309": {
+  "archivo": "articulos/art-0309.md",
+  "sha256": "403bdbeb2fe735cad523b4d7dab5e3855da74011bc202a439a16247167a00dea",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "310": {
+  "archivo": "articulos/art-0310.md",
+  "sha256": "4d24a53160367bda6730ed9de75ee6e92ff6821572a6cb36b9406ebec0b56c4c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "311": {
+  "archivo": "articulos/art-0311.md",
+  "sha256": "ec72b0f0f6f8d2a28ae956d6c03b618cb3cf921406b57f382304d22c78f03386",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "312": {
+  "archivo": "articulos/art-0312.md",
+  "sha256": "57058516ef3a4d8730f914bf12fe2994b46a5521eefdf6037e8d84cfc6a84090",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "313": {
+  "archivo": "articulos/art-0313.md",
+  "sha256": "b2a141176aaaaa9d4eb82602f1282577827c6436d8401ce47505c561c3154257",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "314": {
+  "archivo": "articulos/art-0314.md",
+  "sha256": "a872e7e3260d959c53a1296f517853542babb647b26eef1b6996f0e598382090",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "315": {
+  "archivo": "articulos/art-0315.md",
+  "sha256": "da8474f36be109012d707be5c54693f045e2862ae641c92d60b785150fc54cad",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "316": {
+  "archivo": "articulos/art-0316.md",
+  "sha256": "6fcbeeb722cabb04efb87da1c0dc0274e671a56e22de2880a8b6333e6a4e151b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "317": {
+  "archivo": "articulos/art-0317.md",
+  "sha256": "8b3f12fab996918dac925374316d0a9d5c483e4cc31cb0edb425615985300ca7",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "318": {
+  "archivo": "articulos/art-0318.md",
+  "sha256": "8fc0033b5dfd452df94c33ce9cc2b771a9ff7021b514ae87144de5bef36b883b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "319": {
+  "archivo": "articulos/art-0319.md",
+  "sha256": "2dc5b1cbb6a557e99c2adae38d51814241881520a906e4b9cef275800a1b5608",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "320": {
+  "archivo": "articulos/art-0320.md",
+  "sha256": "2fb6061951b0eb487f7ed55647642c396fa76908ec233e46cf5700eb40959e9c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "321": {
+  "archivo": "articulos/art-0321.md",
+  "sha256": "bb4d6fc2500ff7241920c26358c93c3ff01d31ac51c054a038f11bb3e325b7de",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "322": {
+  "archivo": "articulos/art-0322.md",
+  "sha256": "e2be164e74171ceca946dee6f67d3bf7a09f60a7342f18ab828bf516e8858d71",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "323": {
+  "archivo": "articulos/art-0323.md",
+  "sha256": "184c42dfe65ff3081862d6781d64442f93c991b4617a1f3fb143432f8d7a0699",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "324": {
+  "archivo": "articulos/art-0324.md",
+  "sha256": "90a12345cb58a0a632b783c7b979fe94817871f616065ee57bd145e4600af01e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "325": {
+  "archivo": "articulos/art-0325.md",
+  "sha256": "7a404d8cee7c835f03e74083a7889a340ac2a548afaeae7605b689a40343f9f9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "326": {
+  "archivo": "articulos/art-0326.md",
+  "sha256": "f2173704d199989e23b058decba336d4802e3d910b5789a35f2151401210d1f9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "327": {
+  "archivo": "articulos/art-0327.md",
+  "sha256": "224bb6406617da97f2c8c0c22910f744d3fb0cd8ce67d040732506b5528c02ee",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "328": {
+  "archivo": "articulos/art-0328.md",
+  "sha256": "806e6b2edd5221fe06c7578bc19e69fdcba062fec508fe526f75513abfdb16dc",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "329": {
+  "archivo": "articulos/art-0329.md",
+  "sha256": "5f7c04caa9f51351c2b442396c251888b69589c0b5a7f1eee0cd4083a5a5fa7b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "330": {
+  "archivo": "articulos/art-0330.md",
+  "sha256": "676bf3ec2bac569ceffa2c731df0ebc064ddba62e96f152fb12d4f52e957f4ac",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "331": {
+  "archivo": "articulos/art-0331.md",
+  "sha256": "047126fd6b27dcfac2d58775c9e1ce4f619a34b3ec91bf2c3e4a6359e1ed3d32",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "332": {
+  "archivo": "articulos/art-0332.md",
+  "sha256": "45f4da02b1a973bd102c8f56e5bb3f555b9c0722f4ecc412b15e949e5a2296d1",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "333": {
+  "archivo": "articulos/art-0333.md",
+  "sha256": "35d7f777276be7ac19692065cc43b345b9f514c157882e3dc62552c476d1cf29",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VI · AUDIENCIA INICIAL",
+  "derogado": false
+ },
+ "334": {
+  "archivo": "articulos/art-0334.md",
+  "sha256": "486accc4d30e11b738d7fb08120b07833099cb653305c433fad41c07eb187370",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "335": {
+  "archivo": "articulos/art-0335.md",
+  "sha256": "199ec6cc4b86731be72f78d29e731c02f64091cca3f5162be6304195b72d0f35",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "336": {
+  "archivo": "articulos/art-0336.md",
+  "sha256": "466dc4c80c7d70fc1a7010f3001938b4f6bd5dfc87cec66c06896797452d2d89",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "337": {
+  "archivo": "articulos/art-0337.md",
+  "sha256": "ed239d5aad530b391d0109b63a2b0dc0466a510cf96605b460082e105ca8fcaa",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "338": {
+  "archivo": "articulos/art-0338.md",
+  "sha256": "d454119061272e0e48f4434ff5a0d7eb675ec224ff21d4140896486d24fdc2d8",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "339": {
+  "archivo": "articulos/art-0339.md",
+  "sha256": "4e78c2f8d12fd3e2798903e115b27e508191506ba74003ab1a38126b8c9a658f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "340": {
+  "archivo": "articulos/art-0340.md",
+  "sha256": "bf6ceee8121ed0416fee4f5a72968d9893e04ee84d86b7a7718c8c22cf5112ac",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "341": {
+  "archivo": "articulos/art-0341.md",
+  "sha256": "67fb03783e41172bd5473aa6c62064d7a2978d6db4f8da9b560db1a3f1aa9410",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "342": {
+  "archivo": "articulos/art-0342.md",
+  "sha256": "97d6e8ad7b57da95ef6a5a403b1011326e8b12165f9307df642865072611e6b0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "343": {
+  "archivo": "articulos/art-0343.md",
+  "sha256": "d2cb12a4906e28812e625f3c67395be97085dcdc003ae8d09c619504a0e56280",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "344": {
+  "archivo": "articulos/art-0344.md",
+  "sha256": "9e2449c26f319d5b86a82ed05045062b3edd98212f76c59d0222f093a96a5a3c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "345": {
+  "archivo": "articulos/art-0345.md",
+  "sha256": "ce2704bbc12a8bc615d39a1a2bd7341e8af7ddf3f5ffa6a001be76493454485b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "346": {
+  "archivo": "articulos/art-0346.md",
+  "sha256": "959da981fba06806aeb221d0e47e1940389b77cc95aaf9d7733594d87e9580bf",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "347": {
+  "archivo": "articulos/art-0347.md",
+  "sha256": "44ee1a1b16eb886ef777dfb44f35f284ff256feffa4ef96c69b0ecb5fe32dd21",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VII · ETAPA INTERMEDIA / Capítulo I · OBJETO",
+  "derogado": false
+ },
+ "348": {
+  "archivo": "articulos/art-0348.md",
+  "sha256": "4e6f6782ad47ab90efa088d5a152ba5d581e8501a1b33930ebadfc7759fda383",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo I · DISPOSICIONES PREVIAS",
+  "derogado": false
+ },
+ "349": {
+  "archivo": "articulos/art-0349.md",
+  "sha256": "42d90cdfc7b7a5aa416f8d5521fab9fca7874f09d052160ca5501f390b4a4ff5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo I · DISPOSICIONES PREVIAS",
+  "derogado": false
+ },
+ "350": {
+  "archivo": "articulos/art-0350.md",
+  "sha256": "7843aaf633905d159baf3a8cd47ba8378725536e3306287b335001f3bf31b74f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo I · DISPOSICIONES PREVIAS",
+  "derogado": false
+ },
+ "351": {
+  "archivo": "articulos/art-0351.md",
+  "sha256": "3a1d1827159416c8fe8751ad8d8d6fcebaf95b2dc51ab25362f559daf313051c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo II · PRINCIPIOS",
+  "derogado": false
+ },
+ "352": {
+  "archivo": "articulos/art-0352.md",
+  "sha256": "ba3bc813ca84d7a53f7e648532dd02a959d8d1daa712b9e4f6b50ce1f31316c6",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo II · PRINCIPIOS",
+  "derogado": false
+ },
+ "353": {
+  "archivo": "articulos/art-0353.md",
+  "sha256": "0800c68303a79f88dd69a02fc89c4ecb20de8c37097d7325f5f0b8c64aacfdd9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo II · PRINCIPIOS",
+  "derogado": false
+ },
+ "354": {
+  "archivo": "articulos/art-0354.md",
+  "sha256": "7a651971e8b00e048941df32f3376c5c9030770aac50337381b3ef24662f99ea",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo III · DIRECCIÓN Y DISCIPLINA",
+  "derogado": false
+ },
+ "355": {
+  "archivo": "articulos/art-0355.md",
+  "sha256": "a925d1896ea6a96682298f06954d2f369d5cef62947c4a610c58859228683a1f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo III · DIRECCIÓN Y DISCIPLINA",
+  "derogado": false
+ },
+ "356": {
+  "archivo": "articulos/art-0356.md",
+  "sha256": "5fa88faf131d7dfdaa974a8a3d6f885259f9ab92f95820512cccd2af3c7b16de",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA",
+  "derogado": false
+ },
+ "357": {
+  "archivo": "articulos/art-0357.md",
+  "sha256": "db3ff3761552775abf79aa7835d3de9a00c77a3f26223167e1aa91e422e7327c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA",
+  "derogado": false
+ },
+ "358": {
+  "archivo": "articulos/art-0358.md",
+  "sha256": "ec6af1b70f3a8425b3560111852e78b28d064d5512adc3fbb638eb857af54503",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA",
+  "derogado": false
+ },
+ "359": {
+  "archivo": "articulos/art-0359.md",
+  "sha256": "0e5f310ec53b77d3a2c3f96515bd085c356fa699e4e5b0b7bce53dc72b54131c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA",
+  "derogado": false
+ },
+ "360": {
+  "archivo": "articulos/art-0360.md",
+  "sha256": "def2922106dcc74ebba02ef44bf91dae3670b320c3ebf707ba761baa01726cf5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "361": {
+  "archivo": "articulos/art-0361.md",
+  "sha256": "deed12673c19b1b407c52710eaf06d66e68326a56d7587c9c2b641c46dd1de93",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "362": {
+  "archivo": "articulos/art-0362.md",
+  "sha256": "a0962914b23c0bdd9c593a0fa73c3a6052e0a9046c067bc4967d1a5ce5cefc85",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "363": {
+  "archivo": "articulos/art-0363.md",
+  "sha256": "4be30852fb9458ccb95b9dfa5c57888a595a41a4bf70e0a56018577173d0c6dd",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "364": {
+  "archivo": "articulos/art-0364.md",
+  "sha256": "d9100f230e0bef24bd243654dbf086e75440a1d795910c455e5a1b9ee71c3061",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "365": {
+  "archivo": "articulos/art-0365.md",
+  "sha256": "012cd4b7818503f4a06afaf1d15e207867861fdef826cfb255aa1376a113dc59",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "366": {
+  "archivo": "articulos/art-0366.md",
+  "sha256": "45976ce9d330f1138d52952e8df176642b0bf05ddf878c6a3a5cadd9180d8c8f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "367": {
+  "archivo": "articulos/art-0367.md",
+  "sha256": "ee53b9ddf9b5ccb57ac51b0954e073eb26597af46257e0ce346218dcb390d2a2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección I · Prueba testimonial",
+  "derogado": false
+ },
+ "368": {
+  "archivo": "articulos/art-0368.md",
+  "sha256": "1645ca66580e0b5ce113b5cf172857779afa2ffc88a535e28cc246e5792af9b2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección II · Prueba pericial",
+  "derogado": false
+ },
+ "369": {
+  "archivo": "articulos/art-0369.md",
+  "sha256": "3b75e07d7bba3a771af966a9f7b157236cd121f95c22c2a3822ea959df985033",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección II · Prueba pericial",
+  "derogado": false
+ },
+ "370": {
+  "archivo": "articulos/art-0370.md",
+  "sha256": "01f86c6b1924a23bafdc65edd4101e56bd4034e13bc6aa66694e1a9fa3494335",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección II · Prueba pericial",
+  "derogado": false
+ },
+ "371": {
+  "archivo": "articulos/art-0371.md",
+  "sha256": "79de99faf6eefeeb7b1d76b95582ee4e6f3a94861decd0a9c4aff262e9d8fd6d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección III · Disposiciones generales del interrogatorio y contrainterrogatorio",
+  "derogado": false
+ },
+ "372": {
+  "archivo": "articulos/art-0372.md",
+  "sha256": "7d32bf8c5c286ca88f234b8b3371ed84197c46227918353a5511e79774d56c84",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección III · Disposiciones generales del interrogatorio y contrainterrogatorio",
+  "derogado": false
+ },
+ "373": {
+  "archivo": "articulos/art-0373.md",
+  "sha256": "91685c0ea1fd73260d48db2aad0ffea2c126819105ac26b893fe8a6ecf2d4847",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección III · Disposiciones generales del interrogatorio y contrainterrogatorio",
+  "derogado": false
+ },
+ "374": {
+  "archivo": "articulos/art-0374.md",
+  "sha256": "8614726204b36c2b0ce1321eb9a566dbce33db8f34299099ad692a9a372b972c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección III · Disposiciones generales del interrogatorio y contrainterrogatorio",
+  "derogado": false
+ },
+ "375": {
+  "archivo": "articulos/art-0375.md",
+  "sha256": "934587f5726ea374bc2a8113fad6c8eb79d5a7b41f95b862223d512b4fa86e2a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección III · Disposiciones generales del interrogatorio y contrainterrogatorio",
+  "derogado": false
+ },
+ "376": {
+  "archivo": "articulos/art-0376.md",
+  "sha256": "42fc45ef675af30eb725a9ff6a22af54a5d4f7181c8fef75e053f5aebbbcc406",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección III · Disposiciones generales del interrogatorio y contrainterrogatorio",
+  "derogado": false
+ },
+ "377": {
+  "archivo": "articulos/art-0377.md",
+  "sha256": "4fbcd2e472fb36fc282e78d9aa878586c5e9ac52f2e97bd4310dfacb3c978a8e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección IV · Declaración del acusado",
+  "derogado": false
+ },
+ "378": {
+  "archivo": "articulos/art-0378.md",
+  "sha256": "a52ad56cd83ed279759a337483e4ca3bcd78f58e8cc20d107409b6e3ac84bc65",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección IV · Declaración del acusado",
+  "derogado": false
+ },
+ "379": {
+  "archivo": "articulos/art-0379.md",
+  "sha256": "5d9c9f29f7a09d9aed74a1af041bab47cf8e3edfec7ff52c0c1f4efc9d8c526c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección IV · Declaración del acusado",
+  "derogado": false
+ },
+ "380": {
+  "archivo": "articulos/art-0380.md",
+  "sha256": "5ada7e16cd790112dca4c3628233c891998f909ca40f22d7f1ce88630e240da9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "381": {
+  "archivo": "articulos/art-0381.md",
+  "sha256": "2a481b1141863eec0a2218e463a9205d7a68aecfbaf6c68161f333e10159bcb7",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "382": {
+  "archivo": "articulos/art-0382.md",
+  "sha256": "14689e0f506067ffe81b3c434c49a7f1686ac99f936a6c45ecf6fe47ee1dec8f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "383": {
+  "archivo": "articulos/art-0383.md",
+  "sha256": "386ccd935521bd96aa2034726c01d3e783bf0fd83394de9dc629590bf155f2c5",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "384": {
+  "archivo": "articulos/art-0384.md",
+  "sha256": "c15b36dc6a59683cb1c92da551ebd17058c227ccd734de8ab65c827e328cc309",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "385": {
+  "archivo": "articulos/art-0385.md",
+  "sha256": "593d32525c9339e6660d08957955c3bbf4cbb9c9b3767aa18389a1afa2f0b02a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "386": {
+  "archivo": "articulos/art-0386.md",
+  "sha256": "f1c46026e344ab9bd3c7d265d53da9674d60905de2f6a3e4beb303048a1d77cb",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "387": {
+  "archivo": "articulos/art-0387.md",
+  "sha256": "8982d1e1a677319093e56898aab8ee5c0eff1084c3b6ecfc3cde0ab1ac337d77",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección V · Prueba documental y material",
+  "derogado": false
+ },
+ "388": {
+  "archivo": "articulos/art-0388.md",
+  "sha256": "a5faa7666ca27bc2c88183bc3209354f3be8bace1dbb1b05f56790662d9d9ad2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección VI · Otras pruebas",
+  "derogado": false
+ },
+ "389": {
+  "archivo": "articulos/art-0389.md",
+  "sha256": "3cbf0ecec004195f0fad7c0f2ee2d923783c7d45ea2bb055fb0cd0322d321f0d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección VI · Otras pruebas",
+  "derogado": false
+ },
+ "390": {
+  "archivo": "articulos/art-0390.md",
+  "sha256": "29c89c1c72a2236b9b560e7dcde21b126009b24769907832a2bb471d40549c72",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo IV · DISPOSICIONES GENERALES SOBRE LA PRUEBA / Sección VI · Otras pruebas",
+  "derogado": false
+ },
+ "391": {
+  "archivo": "articulos/art-0391.md",
+  "sha256": "6f0bd135e55f7542db9843c9874a36f766cb4d143fb239766db6bc1ce8bf27d0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "392": {
+  "archivo": "articulos/art-0392.md",
+  "sha256": "aa43ed38bd1257da9fc038fbec6b8ade9b89695ce5654718f29156a332657458",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "393": {
+  "archivo": "articulos/art-0393.md",
+  "sha256": "2825328f8e9a40b7e5e8f832b4731bc75d5ee4fd1b1fa3bee7394c8dcf926ac8",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "394": {
+  "archivo": "articulos/art-0394.md",
+  "sha256": "9fcef9fdf17cb8ec5be41dd0bd611eceff79805799fa4408150004996f7ab6d3",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "395": {
+  "archivo": "articulos/art-0395.md",
+  "sha256": "3113a00eee1a6fd25afed8ab88f777a185ee93a86aa111c7219e332335ac8b6b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "396": {
+  "archivo": "articulos/art-0396.md",
+  "sha256": "b29dab26069d3257cd14bf8ed0835b9a012925a57a4e2a45791f8f0f066ce22c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "397": {
+  "archivo": "articulos/art-0397.md",
+  "sha256": "3db25582c51a700d7303f2d6226dbe77a884f99d6f7e2aca385842323642668b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "398": {
+  "archivo": "articulos/art-0398.md",
+  "sha256": "55f883854cdf10edfd06407e35c3ff1f4ea9e7e641b7a564895a26ac37a3eb50",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "399": {
+  "archivo": "articulos/art-0399.md",
+  "sha256": "6c83b38758f962e73dd000f1db86af6c558c715721b635dd4fac374123da0447",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo V · DESARROLLO DE LA AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "400": {
+  "archivo": "articulos/art-0400.md",
+  "sha256": "753559318b03472b7f9f1e50134aad1b083cb13b6126d1b752b1b336c73bbec3",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "401": {
+  "archivo": "articulos/art-0401.md",
+  "sha256": "ab276cc2d993b6bd75f7e7e5a2ac43b8105cfeefc5a86114b3c7245c9bd41dcc",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "402": {
+  "archivo": "articulos/art-0402.md",
+  "sha256": "f11e0201a18a3c9ee7f2b1d4324062a8e1f044358b0dbb454e9683aa8d8547af",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "403": {
+  "archivo": "articulos/art-0403.md",
+  "sha256": "5d12459e567ec5fc7a8a707457b52b9a7fa09831624f911e4cd2db2990c52915",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "404": {
+  "archivo": "articulos/art-0404.md",
+  "sha256": "55cb237335d6f38e7c4ee85a1349cf74ce87aa3fc0e014e02ef10582988e4a16",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "405": {
+  "archivo": "articulos/art-0405.md",
+  "sha256": "d5c11001f4f5b8a43b272c80f087eee1ed977393fea5c45d9cf9a213a00e644b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "406": {
+  "archivo": "articulos/art-0406.md",
+  "sha256": "4e5f589056d5fb9107aba4714d941041e041bd0532f9836cd6c48b685e9dd430",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "407": {
+  "archivo": "articulos/art-0407.md",
+  "sha256": "5dfb7ac6f654ee21113ac82613fe52941e3b539ba2b581819816d390ae33422f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "408": {
+  "archivo": "articulos/art-0408.md",
+  "sha256": "803f5952f1cd0d17cacd2bb7fef0d26054eebb5837f788b8008ab1f60abe5841",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "409": {
+  "archivo": "articulos/art-0409.md",
+  "sha256": "b3d759ed13e3ea0d64fbb480d0dae0835de53614aaa057f7af1bec36a16b9ff0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "410": {
+  "archivo": "articulos/art-0410.md",
+  "sha256": "fb474adf9596fb104ee49f3a47bfb3eed5d73854bac739c0844b02c06dd6728a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "411": {
+  "archivo": "articulos/art-0411.md",
+  "sha256": "d4c3bc596861afbbc29483c4a498191b29b058ea5ad14243c77d68a0b7918e26",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "412": {
+  "archivo": "articulos/art-0412.md",
+  "sha256": "aa6741fdd871a339adffb077ae16cca86822cf74396ed7bdb00550ed08c94298",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "413": {
+  "archivo": "articulos/art-0413.md",
+  "sha256": "35b78dfbf8bb33f63d81b3099914d11b5c2aa3c92f6262137f5d4d686ba3d87c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título VIII · ETAPA DE JUICIO / Capítulo VI · DELIBERACIÓN, FALLO Y SENTENCIA",
+  "derogado": false
+ },
+ "414": {
+  "archivo": "articulos/art-0414.md",
+  "sha256": "dfadb5014ec92111e0b3a2173d8c8b80269552ec603a0747b8b2f922ec17a353",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IX · PERSONAS INIMPUTABLES / Capítulo ÚNICO · PROCEDIMIENTO PARA PERSONAS INIMPUTABLES",
+  "derogado": false
+ },
+ "415": {
+  "archivo": "articulos/art-0415.md",
+  "sha256": "ea0ed90874c0296d5550f6db1cb9b1b49cbfb8c46486311fb82401d66aa5786b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IX · PERSONAS INIMPUTABLES / Capítulo ÚNICO · PROCEDIMIENTO PARA PERSONAS INIMPUTABLES",
+  "derogado": false
+ },
+ "416": {
+  "archivo": "articulos/art-0416.md",
+  "sha256": "e543e0ebf76cf743c0bebed3869c074359f11896e01352b963ea5801f79d601c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IX · PERSONAS INIMPUTABLES / Capítulo ÚNICO · PROCEDIMIENTO PARA PERSONAS INIMPUTABLES",
+  "derogado": false
+ },
+ "417": {
+  "archivo": "articulos/art-0417.md",
+  "sha256": "d081968f1185ea1f22517e552492f395a22d07eb5d1cd5e102a5806016ab74a7",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IX · PERSONAS INIMPUTABLES / Capítulo ÚNICO · PROCEDIMIENTO PARA PERSONAS INIMPUTABLES",
+  "derogado": false
+ },
+ "418": {
+  "archivo": "articulos/art-0418.md",
+  "sha256": "579026224475bed3b06982a8d7efda7352972cca36822576c309b55d47b40a92",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IX · PERSONAS INIMPUTABLES / Capítulo ÚNICO · PROCEDIMIENTO PARA PERSONAS INIMPUTABLES",
+  "derogado": false
+ },
+ "419": {
+  "archivo": "articulos/art-0419.md",
+  "sha256": "592fc49165459172b129a4af2d3e48e5cc0b501eafa082924ca8b5fba7358c25",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título IX · PERSONAS INIMPUTABLES / Capítulo ÚNICO · PROCEDIMIENTO PARA PERSONAS INIMPUTABLES",
+  "derogado": false
+ },
+ "420": {
+  "archivo": "articulos/art-0420.md",
+  "sha256": "5f77ba7d021a61692abda81973b48cb09e07e73b3e82b5af3bc45ccefbf39185",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo I · PUEBLOS Y COMUNIDADES INDÍGENAS",
+  "derogado": false
+ },
+ "421": {
+  "archivo": "articulos/art-0421.md",
+  "sha256": "3a415e7b12c7bb36a3f7f47dd31227bbcca9d0c8256712e4761c1cc958355fed",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo II · PROCEDIMIENTO PARA PERSONAS JURÍDICAS",
+  "derogado": false
+ },
+ "422": {
+  "archivo": "articulos/art-0422.md",
+  "sha256": "77e02fd4c3086e05435646fbe1e51dc0641f2f638e7b787030334c5249310add",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo II · PROCEDIMIENTO PARA PERSONAS JURÍDICAS",
+  "derogado": false
+ },
+ "423": {
+  "archivo": "articulos/art-0423.md",
+  "sha256": "f5ab9da6d4a98efb9c809e4835be9ecf867ac6ebf89b21fe24db3b6781d29510",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo II · PROCEDIMIENTO PARA PERSONAS JURÍDICAS",
+  "derogado": false
+ },
+ "424": {
+  "archivo": "articulos/art-0424.md",
+  "sha256": "8a2891e61ca2246d2543d72559dc4ef600f5fab54e72214ed68c31bf1ca79ebe",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo II · PROCEDIMIENTO PARA PERSONAS JURÍDICAS",
+  "derogado": false
+ },
+ "425": {
+  "archivo": "articulos/art-0425.md",
+  "sha256": "87b616f614e65fa6de1d22f8e93671e171cf719db09ab396283e0432e90ad0b4",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo II · PROCEDIMIENTO PARA PERSONAS JURÍDICAS",
+  "derogado": false
+ },
+ "426": {
+  "archivo": "articulos/art-0426.md",
+  "sha256": "b48b32105a7ab0b7f87e65a5b149132384cb26ae449b68052bfb627a62dc5dc3",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "427": {
+  "archivo": "articulos/art-0427.md",
+  "sha256": "8d17631cc598a7d1759e2f873097fe70df73146d8518c59bd771bb054b544130",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "428": {
+  "archivo": "articulos/art-0428.md",
+  "sha256": "76d6226aab9c0170335e2abdc54dedcd03f9e152a08bcbf9220b89be8b58f690",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "429": {
+  "archivo": "articulos/art-0429.md",
+  "sha256": "d4e9d65e0936201a02144cecba1cd8be62a3660ee434c3bce513477478b823c8",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "430": {
+  "archivo": "articulos/art-0430.md",
+  "sha256": "4e407dedc34df03b6876fc9785c78ef31d0654ecf00bc1c6129f6d63460638ad",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "431": {
+  "archivo": "articulos/art-0431.md",
+  "sha256": "a04724e07bfee37bcd2d1e377da8b3973cd18e9a3332d941174bb4b7274fbac8",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "432": {
+  "archivo": "articulos/art-0432.md",
+  "sha256": "bcc9a9d7b2b40f93f7693b190fc4340dce887e1aad17a8e76fa38237657a9348",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título X · PROCEDIMIENTOS ESPECIALES / Capítulo III · ACCIÓN PENAL POR PARTICULAR",
+  "derogado": false
+ },
+ "433": {
+  "archivo": "articulos/art-0433.md",
+  "sha256": "ad48f8b8c0004bac9c46746f61f5b159a0d3900879ace721bca9a03f3484077d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "434": {
+  "archivo": "articulos/art-0434.md",
+  "sha256": "2fafad194ec5b4514ccdf9f05c9cff1b8eadd75f8e2ebc94dee0daa447a613b0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "435": {
+  "archivo": "articulos/art-0435.md",
+  "sha256": "1e1006b4b11ec898120f1aa6f55cf805ab702bd88e059bd6b57a31519a45f406",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "436": {
+  "archivo": "articulos/art-0436.md",
+  "sha256": "f37e4c68b58b2334d9f61c27db0e7f966030503b8e2b38a40961a2f806229085",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "437": {
+  "archivo": "articulos/art-0437.md",
+  "sha256": "b1e9f50f9c9bcd8b4f30e5de295c82219cf0dbe4ef799f6d0961a6d38a0cb44c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "438": {
+  "archivo": "articulos/art-0438.md",
+  "sha256": "068681ad465a7bc39fbe54bf189ec5cef40a432f84e8e654b90910a197fc4f10",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "439": {
+  "archivo": "articulos/art-0439.md",
+  "sha256": "c8af8cb9c074ad50d2916348ca1a9433dfb948d39f15482ed305e4411c4ac687",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "440": {
+  "archivo": "articulos/art-0440.md",
+  "sha256": "82a1828e312dba79d51ab5941017803fc01e5678e7fdbdf9693eb8e85710f92d",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "441": {
+  "archivo": "articulos/art-0441.md",
+  "sha256": "a0fe3a56d73b8222f352662e8177d120ba5e1eab47fa485030249bc585af38f2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "442": {
+  "archivo": "articulos/art-0442.md",
+  "sha256": "1f49b3b45901a8f1f4a1764334b5326f2f8218fc1a3e29867df9f4f5858f7d6a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "443": {
+  "archivo": "articulos/art-0443.md",
+  "sha256": "d664d68f66555895ad24391a55b5c62b628c7881eb62d2af0e9f7547cc41fb50",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "444": {
+  "archivo": "articulos/art-0444.md",
+  "sha256": "93700a6759e0282511054f605c0a26ea8de00d0f3ddef5cef6170506c4bb8b33",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "445": {
+  "archivo": "articulos/art-0445.md",
+  "sha256": "500e7cc0e9280c6c866d5d00e936b1e0d494fb15f7a748512de07f519fccf358",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "446": {
+  "archivo": "articulos/art-0446.md",
+  "sha256": "2a43cbb11157536032c2c7f88edeee9dd7a38e2510bf4dd88877b9bf6d3f221b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "447": {
+  "archivo": "articulos/art-0447.md",
+  "sha256": "b2996f1dd78229f75b776795fd8c17371e3fd0939a33ae39abe9ee397406a1b0",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "448": {
+  "archivo": "articulos/art-0448.md",
+  "sha256": "b4321a8d76b5d4dcdc9c09c5e366a2dec97a78df5dcc9c84ab3fbdc12d2b6d13",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "449": {
+  "archivo": "articulos/art-0449.md",
+  "sha256": "322d3727095038045e4088efc6c2d5b1006db150ad04777c81720d87831081a9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "450": {
+  "archivo": "articulos/art-0450.md",
+  "sha256": "16f67c1ae66fe6f34e0a7e9153ccc7348577e78fa49f74d33e684c845f4f1e00",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "451": {
+  "archivo": "articulos/art-0451.md",
+  "sha256": "7189de5b7a0bfc9f38c7f8e04ca1cd6c99abee5feeeebcc24b0a705ed7b08a0e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "452": {
+  "archivo": "articulos/art-0452.md",
+  "sha256": "fa1c15059b53b0f28156d2bc54b8d405194da961ae5604e9e2753620b47ee403",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "453": {
+  "archivo": "articulos/art-0453.md",
+  "sha256": "105507a0063d3c903b7649da97dbf1b96452c62f7f5a3505aeda2f97bec4054f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "454": {
+  "archivo": "articulos/art-0454.md",
+  "sha256": "a764b952d17dbde42ddedbd3efd430a7632c1527c4068cc37d9d0f61b92990cb",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo II · FORMAS ESPECÍFICAS DE ASISTENCIA",
+  "derogado": false
+ },
+ "455": {
+  "archivo": "articulos/art-0455.md",
+  "sha256": "cd8d37a1ef431cd990b78b23d16d630aada4014889be4f149dc09cf4acd9347e",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XI · ASISTENCIA JURÍDICA INTERNACIONAL EN MATERIA PENAL / Capítulo III · DE LA ASISTENCIA INFORMAL",
+  "derogado": false
+ },
+ "456": {
+  "archivo": "articulos/art-0456.md",
+  "sha256": "e1f124a664f210e7ebf42cb00710d90d8f7e441fca8f60b8adc3131f4969b6ce",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "457": {
+  "archivo": "articulos/art-0457.md",
+  "sha256": "e82dc887d7396f25b377a25ee536defaf332d3bc6cd20606ba35a9db16480a59",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "458": {
+  "archivo": "articulos/art-0458.md",
+  "sha256": "db24d180d34f9de1680b78e3783a18b1bc9961de71331c8568bb85872c7ea701",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "459": {
+  "archivo": "articulos/art-0459.md",
+  "sha256": "5228bd074d934bab094b96ce3882ad96033f9daa7c864a90d62294a8a8c52c4f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "460": {
+  "archivo": "articulos/art-0460.md",
+  "sha256": "436db70c2f14396fd4a836006c52505ddcd7116247c7ab58b26ca34cb5ebdebe",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "461": {
+  "archivo": "articulos/art-0461.md",
+  "sha256": "a3bd3e5cf0c1bccf0745fffc18fdf9bc1a0333d1560e138554dec139487fa8ad",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "462": {
+  "archivo": "articulos/art-0462.md",
+  "sha256": "aa1867c4cb18188ba958d043609b3183e3b284b180b6b6bbde39983ed7a8d5be",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "463": {
+  "archivo": "articulos/art-0463.md",
+  "sha256": "c7c64b181a2d3eadc8fb4a657eead4fcecd8a52fe87ec23fcccd708ba67faaf2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "464": {
+  "archivo": "articulos/art-0464.md",
+  "sha256": "a0fb8c2aba3f0b160d0ae67a100119eba481ed0b1ab769de0b08c18ea12786d8",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo I · DISPOSICIONES COMUNES",
+  "derogado": false
+ },
+ "465": {
+  "archivo": "articulos/art-0465.md",
+  "sha256": "0f5cdb3ee140986a6cafeb8da150ddef38b498216f01031215a0cf74b247845b",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección I · Revocación",
+  "derogado": false
+ },
+ "466": {
+  "archivo": "articulos/art-0466.md",
+  "sha256": "dcce11444eb450191e656347d4554b5e655f4e43f0021f89edca6edf2405df0f",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección I · Revocación",
+  "derogado": false
+ },
+ "467": {
+  "archivo": "articulos/art-0467.md",
+  "sha256": "8917926726cebec2d573d72c7200d31de63bdb237a1aac44645821f7e85e2a79",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "468": {
+  "archivo": "articulos/art-0468.md",
+  "sha256": "3377a140d7146a51e8d235e7297f5a3e8a606c5705c2958a443561ecefc4bcdd",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "469": {
+  "archivo": "articulos/art-0469.md",
+  "sha256": "f5f7b9b53d2ceb3350e1a92ded89409ac05acf79d8a2bec8856e231fe02f99c9",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "470": {
+  "archivo": "articulos/art-0470.md",
+  "sha256": "d493c7f72f5bdc04b824bc032abd982ed95192b5cd7fa0bccbc98f31fe23fbc4",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "471": {
+  "archivo": "articulos/art-0471.md",
+  "sha256": "ac8aa2204afb79a95f4d4f0d753e4a48d10f5091669ef133af37588792e36e0c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "472": {
+  "archivo": "articulos/art-0472.md",
+  "sha256": "71e89636988aa1868da55b5777c0265cf4e7aee1a9db26909988429e65717e55",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "473": {
+  "archivo": "articulos/art-0473.md",
+  "sha256": "7aaf11b29ecc9d8195ec9bf67b13f152dc740ff86e60f2b2e548f8cb26118e06",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "474": {
+  "archivo": "articulos/art-0474.md",
+  "sha256": "4befbaadd40fa8921c71b54b6dd5c7b3acf59a2814134d45554c0f83116e5c11",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "475": {
+  "archivo": "articulos/art-0475.md",
+  "sha256": "31c3ff6518aed930967ceee442a753d4f12e407f869a42f2c7852d1909a03728",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "476": {
+  "archivo": "articulos/art-0476.md",
+  "sha256": "3c29157270a902f5f3fc9ac1104969f242021c3d8bc7176105d867c808802f38",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "477": {
+  "archivo": "articulos/art-0477.md",
+  "sha256": "2ef7109ffaae2da5461622fb698570670862bd950ead391ad02ab7d763b42619",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "478": {
+  "archivo": "articulos/art-0478.md",
+  "sha256": "cba3cb97569395463fc0557b2bd83c0a0082f5fd8b4cdb730c3c17e73c2b0c15",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "479": {
+  "archivo": "articulos/art-0479.md",
+  "sha256": "cb559f4cdd09d1984b3973808972986ad557bc0d40e23bcb9b80774f0dce2574",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "480": {
+  "archivo": "articulos/art-0480.md",
+  "sha256": "d3e9c806f46cf5d2b811687a1c616b8249165d44132cea1f33380a4ae27afcce",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "481": {
+  "archivo": "articulos/art-0481.md",
+  "sha256": "3cece2e4b5277f706d4a682072444569a120a595a925e6a996c30151be4455dd",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "482": {
+  "archivo": "articulos/art-0482.md",
+  "sha256": "584a9dba464a1515b85d9204b099bb50306853550b3ed87886e7102bf5ac8a35",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "483": {
+  "archivo": "articulos/art-0483.md",
+  "sha256": "32a9482f64f9cc3409407dbfb20772dd0a0b65b9180290ad2fe2c32d25c69781",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "484": {
+  "archivo": "articulos/art-0484.md",
+  "sha256": "c93ebab9ab27127ad1bda7698f57228bc9799e8602444c8de904dc12ab6fec7a",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XII · RECURSOS / Capítulo II · RECURSOS EN PARTICULAR / Sección II · Apelación",
+  "derogado": false
+ },
+ "485": {
+  "archivo": "articulos/art-0485.md",
+  "sha256": "1d78bf255e8ce78b51e0033858495676964c0e74f0e78649ac4f99bc7728a83c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XIII · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO Y ANULACIÓN DE SENTENCIA / Capítulo ÚNICO · PROCEDENCIA",
+  "derogado": false
+ },
+ "486": {
+  "archivo": "articulos/art-0486.md",
+  "sha256": "e3bd6b1c639a76b009e42d4ea762ff8534ad7aa97cdd5e61253a99af5e5b5c8c",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XIII · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO Y ANULACIÓN DE SENTENCIA / Capítulo ÚNICO · PROCEDENCIA",
+  "derogado": false
+ },
+ "487": {
+  "archivo": "articulos/art-0487.md",
+  "sha256": "a6e316a5090a307ae5507d6acc3d05fb7f08873d4517648ef0918a31ec75e6e3",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XIII · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO Y ANULACIÓN DE SENTENCIA / Capítulo ÚNICO · PROCEDENCIA",
+  "derogado": false
+ },
+ "488": {
+  "archivo": "articulos/art-0488.md",
+  "sha256": "e7ad4fe78be56baf94ec8ea23b2b38e5996adefbc333b56a3e7bdd5029c1b970",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XIII · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO Y ANULACIÓN DE SENTENCIA / Capítulo ÚNICO · PROCEDENCIA",
+  "derogado": false
+ },
+ "489": {
+  "archivo": "articulos/art-0489.md",
+  "sha256": "53f5d201361d4c6a37cf6d36a6d04c10ebad288a5ef6a191602a3a5a92d09168",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XIII · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO Y ANULACIÓN DE SENTENCIA / Capítulo ÚNICO · PROCEDENCIA",
+  "derogado": false
+ },
+ "490": {
+  "archivo": "articulos/art-0490.md",
+  "sha256": "6e8ca50d68a11fc2b6d7b9a3a141c359a204cfcc22837594f5df64652a7ad9a2",
+  "ubicacion": "Libro SEGUNDO · DEL PROCEDIMIENTO / Título XIII · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO Y ANULACIÓN DE SENTENCIA / Capítulo ÚNICO · PROCEDENCIA",
+  "derogado": false
+ }
+}

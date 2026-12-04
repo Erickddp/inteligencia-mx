@@ -1,0 +1,19 @@
+{
+ "clave": "LIC",
+ "nombre": "Ley de Instituciones de Crédito",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIC.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-14",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "98225a423eaa3dc47c9ec4ddb49ef8b188ed7f8e7e9ef17323a1c33e47e4284d",
+ "sha256_texto": "60b9fea94f48ff69ee92b2050f2d5b77c9fc5e3faf111463b33ca7fe989d5847",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 492,
+ "derogados": 54,
+ "materia": "mercantil"
+}

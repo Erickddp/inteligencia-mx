@@ -1,0 +1,1064 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "28d815c600e8dfaa8a78a65bf45dfb9e3fa21231c2910ed7503eff0969e9f771",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "358ce8e78469031f50b38b1b5f994573f19e40a0cb6821ab768b5145b0525e3e",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "f1f7464a009d92f200f9823f750f94243ed4ee25ce91a61eea5ff7b473145190",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "266d901c9fae4b7b0ea5cfb8c9c32779ca7b0d8b861c16fc73f89ba38f587649",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "84342b04b00df65a1e356fe98f29a995e5d5d9f8bd49be9910f5e431406cde96",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "bf12e3233597cb822a30bd385f2032ef10ff149a1caee8d8d67109941e446dcc",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "9d8bbe0dee280b3f3776b92a2a9a348de5e47017b8de5abd441b394883801754",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "1e268c0a6851861f576c81624dba3b1492be9f0781cb8ae69b45bd4885128b7f",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "53b672e27f16b598894325dc57965e408be63ad692e6aca486bd508b053043db",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "2aacdf754e4bd7cc2222915c8accad7c66cd54b3dbb898c2729562d7dd5d6c3d",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "10-bis": {
+  "archivo": "articulos/art-0010-bis.md",
+  "sha256": "795c1f5e86f1160aff41f16005853dbb4cac8dd7d36d4701ca750f0f86a168e7",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "6bba1cca628ffb846e50b89b6d30e6461f8a5e398261c76610437ce9972aa406",
+  "ubicacion": "Titulo PRIMERO",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "31e1a3856269715d2bbb58fbd99ff429875cc1ac361808a7e63e3a4da59fc26b",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "e6e9f305f5bed7e1ff852942e27abc024863b4f4b07786242ce3d20f8b2f950f",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "21c57d8ea87c2d1aa0a6ecbb7c6d59b25de5254556f43f29aa326edc62ea0af2",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "05e181fe2fd823af02d6c7db1eabd1246fb7157366a821a62cd931f69e6d56ee",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "ad6bbe3fb65a1791f8fa246f7c2a7f62ce5d8cdb3260b6941f0de8bd3101f770",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "f55ef9a8ebac98df0ba88f737798cb47d741a3138b186e77e6ae93714a0b44eb",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "8ce52254a6f5e8fc7a9c672c426fc140ac898930c7f6e4d2d19eb054ef315511",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "5861f7b7f4f5ce10b0fe7ca66066c79e7a67637bc9843aa919a75b35cb3938b7",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "3b74b6446b5dec19bb62a9408ce95926812d85c508556f130864a64240a2c34a",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo I",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "85e8167d6ab8fa8838ddda1004a5d2478aee9a156d9e7db6f9a5f2436d26bc0d",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "1e1f4edbe2d924729915e0f9dc616441eaea6a90207fd98de327fca88143a4a7",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "b5372461cb3d6700956e1014b9425e40e792e346edcca63eb1433bcbfe552477",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "4b54f91c37b3d31b2cff4fe1f6123915c24b1528ca637b4af1233600d473037f",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "31a7b5e6ee9a23a8db2131bc3de364faabdcbe9423fd8c12a03bb86d464d57ad",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "8b0d401284d845899607f69a773c55eab4b38678caf0832b1df90584ed9ad605",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "6a42e1951a669638973320290912b37e77b075770e4a039b412b4e8445a443cb",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "2550d6f901194ea2bbfe5f2df79d8affd7a50c5fd1ddd6489de5c2dd562c3bd7",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "27db734a55b019e90e38db6954bfeab54c42b4216aa896128f6e18450a736776",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "181b9b918bac302012946b8b33dc91f6ce505a902381863956bcb2eedd3f10b5",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "e9884ed099e2123018a195efa4b48f86dcba518bbe949e776bb3e9bed6f1545a",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo II",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "c25cc8825345380566bddbc55a38895eaa1f8856ec53ac63cc16d52a3e147290",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "fdb41d40c385f1adccc57a6430f46dc4ecb2f3b0fe9338ba8bffefa6eb90fc01",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "51bee483f2fd88ab12127bdeddfe06d9605f6052dc718db7e30487fadcde15cc",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "a4017eb6bf46e677c9739f3537b3c997b2ec79758872db296b016d8ab7d7e1c9",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "794047c5ec36011dcb2aa79526975d8bf21c87883248dfb19b3936a1b18cfc4a",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": true
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "ba08c9b434ae5cffbf4d601b0876153afd08ad9f8ee0f5e73e22802080c39f12",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "ab4ccbf5a97a3c013436e6cc100ec99457b455fd2a3f29ad4f1a3234b4714295",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "927ae8b2a360668fe0ce0e746b07f9fd480536971e5a175f9ccedc4fb82c673a",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "217408110fe4e83b91d380dbf40e8f9220b9f53b7021682a07d2021130515542",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "a58cbf1063121ec7ea3d22c112d521b2c1c374e5d73d9a22739374b11876e818",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "9045fdc9e0462d2df18fa48b591a75065577b19719501ff4edd05e74b8d81593",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "42-bis": {
+  "archivo": "articulos/art-0042-bis.md",
+  "sha256": "1a37b21db6ad8ce74f1cf7ee981e9040be5cca7310362c812f5112490b9fcbaf",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo III",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "fe9ee9905d9632b8ec389642b252516553c885a40b6e354e491f699ea890f57e",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo IV",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "58fa785a387fd15ec23ab7909233765c2f728a1280cee9e90b4b388acf90fe25",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo V",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "bda77c78c373754e96e1565c107454cd11d1a4dea81776f2e8f3752bca08e551",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo VI",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "6487296513e284ba87cdd4721075fdbac517fdeb1c25d4fb2078cea7c003f669",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo VII",
+  "derogado": false
+ },
+ "46-bis": {
+  "archivo": "articulos/art-0046-bis.md",
+  "sha256": "09a37cb5ca64d6968bf42ee943ecf2593dc0e725ab731171ba190f0e99af3ccc",
+  "ubicacion": "Titulo SEGUNDO · Derechos y Obligaciones de los Trabajadores y de los Titulares / Capitulo VII",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "bd545df38912e345e3b228204462c7a7080d1b8f299d942443c9325cc0158e8e",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo I",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "2c090f11f0eb64a937020778cf4c9313a73dc29000313c46d3f0574804c3e1fd",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo I",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "394fde78529cc793b587a2fce8fabb76aa0c13fbb9916adf5501b3c504d2e7ab",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo I",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "6183ece727049a7859c9072bac5f2ffcd0fbb376b524f6fdfe698e92a990b9f8",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo I",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "f78bb9b2fd9a45b431fe5fc623da6384a6ab3c79e70892a0baafd544d8ead0b3",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo I",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "c8d7d8a89db15c435d2d6a762cdd7478864ef59b82751c9ebc43a9ee6a1b10db",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo I",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "f7b935627ee32a1fb423e9805c767cd25d0756bbb76ece5122117eaaff6c70a1",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo II",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "5954632cbc47fbd376587ba062ab7b474e078d9017f382229957b4e3650e3fb5",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo II",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "89685af4b739cc82e876210fad624be942bc4c16a90298b4023e554067d2b888",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo II",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "3f886cfacf02883403c7b4b077ccf2fa0d7d85ed257bab7cc67022813a710754",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo II",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "deecb77bfe13c03fee1bb180a55da79c3048d864ef5ad7463abfea1e50df765d",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "8cbcbd32116f0caf8d9c0bb4448a8247bca14dff14b52fcb07b4ceffb494a4fb",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "0397025fe0467ecb2810761579bb67ca3ca3ffa61c811b43b6d90b55cd25ee24",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "efa00f3deaff26be88fec4fe42aaf09029d86216ad948df5d058ea5c156c8ca6",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "e19b123e7d39ee9e7762143c1fc2a916f76561a23c3c10820598f25a4d53d3dd",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "ca1b308cbd6adfd07c3a92c727e347f469ec7b53aa54c7f6c26b7a67479d0d58",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "c8dec0d249f1cbb3e69abc84812135cc3704ad2073f71422fbf33d2a1b51e95c",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "8d579a196e3d058362f438ec9deea521758df00c64b8dc2fbbda7506e90edc51",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "b4456caa57c24b233b50f13642633acb77b3abe11df689bf930f030b1d40166e",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "59f1ff383e2c145bf82de79954232bd9789cd327b935365abd9cc201808a5e54",
+  "ubicacion": "Titulo TERCERO · Del Escalafón / Capitulo III",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "36c04144304e5f0ca3aa7eb6f557bb090612785f1af23d402b60bfa42d5da6dc",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "0c62c6338a562569bc0594dfdd68defed953e7c04f1197b2242cc8ffe6bda7d2",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": true
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "79f4d4d24ad1564f3a87f131a4ad0685b9eaaf4a03e0d4c63123ee9ad1613e0c",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "69-bis": {
+  "archivo": "articulos/art-0069-bis.md",
+  "sha256": "f15eeeeca131d4ea1391c3fb2fe9e188469d64d3119453c70a4929bc93c1d736",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "08ee70c25ad9f9ed2f5b3e5a93e4c33845edb4b310a4808ab67ae4661ceb28c3",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "2c0c8b45db2f0c1b3c03e2b8a83176b092939fc65094cbbae98108d6504920ea",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "d3c6bca271bc965c7bcfb6180750263aef93825d5b22cf176bf7b62290340be7",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "96ed01f88b22c89c2d898182867ca012031028db2ffee4115978a5adf73bbd72",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "f7dd6ca917456d0d61a7a446f2480a3bcaab9ba48f1928ab69f131f07b9deb38",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "0221cc372077aba34dca87aca40eeec028ca27b284e081203e6f6cc19a411819",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "ea3f4a261771b44e673dee7f7658ef7b2bdebf3bc8bacc735fc98d52f1f44c7d",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "151e9eab9a3a25f832800129532f7f1e077327b224f847398d4227016b7f157f",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "35d10fe75b85c7fcda23bcafab749d22d0fb5670aff666edbba7449aec1504d3",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "f4b0450967c535b24573eaef61633518a271abd6f2a9d85ad1f1acf4819ca4da",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": true
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "5718cb64971626836f0a4f212c045fb400de8f96ecbae613150bd79b0f404aa9",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "efed5fd5a671f80ea78d4d74e34e4b43715b9f4a0496463280c44df08f797363",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "5a8b30e5a38a353628d56b80122adfb210953f9adc31a08884f65d55e0e26271",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "fc1fd5d45e25bfb0db141da58641d65d5450737ddede86ecd0026fabcd088415",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "91428c5e951e2889beb258b502844fbc6b891d941794e171fe8e8bfed979687d",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "8914421d95a2e55ead9ff0333abaa2527faa7678dd129081a0f019b0f4f21761",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "2a1bf91ede0432229574c5e1ddd0d555dabc405942ab3af2f76966bd10caa2b7",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo I",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "a311db3688871ff27fd74cc5092ef19044e5b53776c74d58f5dc66c61b6bc009",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo II",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "de2ff0074910087c2b6d74d67dd7d1945854e3d3cbaaddb6e35e57cfa415ad98",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo II",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "dc5c21b8dddc3b2736210141ac9310a6f6ff53c41c287adb7d2ca4f43fe3e6d3",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo II",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "1afd5491b22492723c028bab0e64ae90de0b59de28e51340043b25e068b52ff5",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo II",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "83133a2a8de87e5af6a74fd432c0c2a48d395efeedc2407fdd2e75a3ab0cd866",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo II",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "b3c95ca03e5aeff46c1ef6161d26105cf0dea3cd1ca1fb03d81301b2c286b9db",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "7987c009a40b9f7e1647d5c1062f6f8b9fce2dd48cd9e72d5c6b2c6827167df1",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "20a8a1c55d7b296e4fd7609881d5d3a6cb1d85d7261c3bdfbe3adc7f71333d94",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "a7c2ab4e3c6e286281a797c6abbfce3076146c0dcf8f69b3355f60de054fc604",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "2efba246dc5eec0e53d0a5cca1cff478ee365d82af58fd9181664991430b438a",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "069a5a6127337ba4acbb1c07fb807e55edcea82ab9ccf1be2aa27f296dff4f92",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "1aa5c3f19aac8b4b9d6a870a4522da3173bc24633e4f5bb30b562757143f94fc",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo III",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "20bd0ffd777501278ac4d3602f6b3baffc4f2e8d5c60a468ae8c7b6ea7a613c2",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "696d1acb5c8422269f50647a423e6935f5806d71c61b87396cb012fa580af109",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "3ad13e523b9bbf6bb93b8d49e4b913a8c3b0d59959307f371fa854f42d727fc5",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "de32ff0e9f9cfe5f633fd8c8e5950c0e4c9ece8a49b4458ee718fafe907fabcd",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "005b65e5a0141195298a6bdabc3053239ec02d4829a27d355df752a334befc0b",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "a67159ba259b6cae9cd2ec9745d2e531141ac2394d6f9a5362586ab49dbc24ca",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "d009b43019f3216ce8ea953dbae0bc72bb3a92703a9c834b21e37570d78af8e6",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "4569377451e0eb640d2b12d0888bda7107afbf496769365bc6618b061701fdd1",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "90078e8aae6d8a4ec7e3d2736bb76159650f1f6269429641759dc6c869c55d50",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "6c5445d2d791695bf50481d6da73ac92a7fcf4ee5a4b77cb0815860369d9ed77",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "0a3c7e2ae80ed7d07f4831b8132b97fb72fd9da2098b3b297463276176459d2b",
+  "ubicacion": "Titulo CUARTO · De la Organización Colectiva de los Trabajadores y de las Condiciones Generales de Trabajo / Capitulo IV",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "28679f74118052d34d1be537be252e3b17af461745c1ce097a0ed6a2ad93a6db",
+  "ubicacion": "Titulo QUINTO · De los Riesgos Profesionales y de las Enfermedades no Profesionales / Capitulo I",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "3308fe909a219ef6dd0cb2159332de853800637ae8ade31b5a8630301c9b3aad",
+  "ubicacion": "Titulo QUINTO · De los Riesgos Profesionales y de las Enfermedades no Profesionales / Capitulo I",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "5a0773b4d8aba5cb1ef89f4914d53c262a0061e4dc6d7c672c69d9d07fef178d",
+  "ubicacion": "Titulo SEXTO · De las Prescripciones",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "99c915ad74fed6bdbd3fb45ec826945f5eefeb820065a6c91fb74b5f5e366451",
+  "ubicacion": "Titulo SEXTO · De las Prescripciones",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "3d76d17431234f48713a0ee059d30017b9e9e3a5a5149dd1cd99f1b3eadf2a8a",
+  "ubicacion": "Titulo SEXTO · De las Prescripciones",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "ba366dcb927f4be59b2111a486cfb642c567c977ed3eaddf028a3f4377deb268",
+  "ubicacion": "Titulo SEXTO · De las Prescripciones",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "a112ab3e43181229f541f1aaf763ec04176e1b3225144cbabd23e66fa0d6b592",
+  "ubicacion": "Titulo SEXTO · De las Prescripciones",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "21738cb65f8637e8cdff749dea62c9cd00bcb441b8beea2cd29db161107fb53d",
+  "ubicacion": "Titulo SEXTO · De las Prescripciones",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "72c45364932b74663f4d889995532501ceb0939b2f80feb7fd197c6496ad09ac",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "6f0428b33bc8fcec5971488b27cdda2ae46bd6037418f403701d61f3a32023ed",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "4b73bc533a16186b6714297b834029e64dda17ce0a1d447e02997e23fb6799e3",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "120-a": {
+  "archivo": "articulos/art-0120-a.md",
+  "sha256": "2441454ef2f1ec99676e1cf12ada73fa14b4db3e6ea56daf8345ecff9dad920a",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "120-b": {
+  "archivo": "articulos/art-0120-b.md",
+  "sha256": "0bab6739a7e77c2803a3c3441a407fcbd88379cb4e378d040b07802829b3ad73",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "120-c": {
+  "archivo": "articulos/art-0120-c.md",
+  "sha256": "81c98b731defbf76d4b62394892cd62cb5ad71b6a8d28c0dca2b991f0de330c6",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "2b4618ad6dbaab06661fd16a51e45f83160379190aa10f05387fe889debba6ea",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "121-a": {
+  "archivo": "articulos/art-0121-a.md",
+  "sha256": "98e46dbbd66a9da3bf72aaae02b5a6c54dd6c565ac427de9e4f81eaa66a72e1e",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "307c9c3026a5ead485e449bb2b9085f05517b1abf24477a385483b6107cebb75",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "cf1ac937aa1b1424ca7cdae27e6a7e3d64599730f4235231702ce47ad608a638",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo I",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "e44c896c3c279d5e37ad3fbf1c176e1db70d171e63ceec33bd5aa2d9632d6ae6",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo II",
+  "derogado": false
+ },
+ "124-a": {
+  "archivo": "articulos/art-0124-a.md",
+  "sha256": "76d7b501925e0502c67d99d04272d316cde2effea0ad44e236dc9df8b1aa9cea",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo II",
+  "derogado": false
+ },
+ "124-b": {
+  "archivo": "articulos/art-0124-b.md",
+  "sha256": "4689869a655ce7cfd06a519e47648fdb66d6af23130ad316dc8c3bb94ca498f0",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo II",
+  "derogado": false
+ },
+ "124-c": {
+  "archivo": "articulos/art-0124-c.md",
+  "sha256": "f22da27eca5d71ce0a571604f4b6642c1502368d5d0eb01c082098bf7724b677",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo II",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "5d40c3c8cd8fd17a8f6ff5fe5a311cc610adbe7f491e068cec8c16680b0b01ff",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "d25358ef8546570f62fde6808ecba8caf48d4683bc5ea753b54e2dcb12166303",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "99c9ba6311044bcc6696facd8a9ec459e24dd5f4e2b9ea474ae92a028caf7760",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "127-bis": {
+  "archivo": "articulos/art-0127-bis.md",
+  "sha256": "32e5442f1bf32596abf0edb2b0c366cadba45aa3e2293b88826c580dadcc15c4",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "a4cf19463748a0c9c29b5cd773c020b3b2871fcd4e6a0a7dd87c4cf0cbb4f29e",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "205d2c1e656fb1f4d3d8290883947892a864b96b1efd4aeee33c260753a7ee91",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "fb7c55363bea2357c6d2e1a00c2b1a53c94017ee975a7f4e19c32425be65105b",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "4a577f6c6d030b41e8b2a1e94c4205a8ac5a25e9dcaf0502a737d8c557f5f6fc",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "5295e4f837eb650034fc95ef92139d6800396627b5da7710aa144d6de16e4677",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "9abf384f40181f10376e0882f02b2a73d431604ecafe4aee6eebcc6bce92853a",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "13902e7b295f817253a128e2a3582619f4121e4825244a4269b27902c7ee2250",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "bd4e88cb78f775bb17b2b18b1caeee7e6ce2411ad9e180614687f26515abeb51",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "ab016bba5a740a013bbe49e867257d59c0342f4d1f6bdbdccbd813cb9714073b",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "ff6caf5f4c65c8de1fc169bdaca190d9febe6072f09eda43311a1f2c84945cc8",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "4b575d7a7ef8b10a43993b85e39ebf7d8999fa6278f3ebf3213501d0acfa9263",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "e8de839ff8139122be4d812e5c1d9aa58bbf921fe6d046ec21dce66412cbbed4",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "93e7289311e3062ecdcac5abbc6154ccb88cd7e318063ac228f17da2df54148e",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "7910fc1b1cdb0bb0cfffdf12a54bdcb51a85f133503c9b28ff5e3e6565f73925",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "02aaf85db640a57f06550bab06966ab779c709e41ce0b8c36d0a420435bcb4d3",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "67fb26bd52a68df1b692e1834759d93fa5b2ab31bc649fe863256dc833abbbf6",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "075bec057b30ef4e63ba9bfab565c5c57ddb357ae0a0d18b0c9929ca6febbdc2",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "fdc339e4eb2a397bc1a23c86b46512b5ebad69ba37bf95d4f734e8e37c04306c",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "712cfeb52bd7455e350790734ed98f28406215e14de1fc7393ba80a90f6957e0",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "d9e4715dfce0e90f362e65704be272a2670bcfee0c828797c156448c92f04a09",
+  "ubicacion": "Titulo SEPTIMO · Del Tribunal Federal de Conciliación y Arbitraje y del procedimiento ante el mismo / Capitulo III",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "33c9d67880a9d8961f9fa995d1529209614ab24863216e79e93fb1aaebaf1710",
+  "ubicacion": "Titulo OCTAVO · De los medios de Apremio y de la Ejecución de los Laudos / Capitulo I",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "47405d56a34a93f3c97fcfe803cfb562082d0ef32da0e669f3aa3e611cce449c",
+  "ubicacion": "Titulo OCTAVO · De los medios de Apremio y de la Ejecución de los Laudos / Capitulo I",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "840fd25ec0716ab92e1c6d45062b75f9926228a4276e96260da39a40c09ac387",
+  "ubicacion": "Titulo OCTAVO · De los medios de Apremio y de la Ejecución de los Laudos / Capitulo II",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "f14fdf4a59e1788ce42dfaf23ba31473e39e22e26c24a2ad823d134235f9dbd0",
+  "ubicacion": "Titulo OCTAVO · De los medios de Apremio y de la Ejecución de los Laudos / Capitulo II",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "c1c33798201b7efadaa40d841255774c0d300957dcf840b6c308b74359639196",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo I",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "94f824815eeace3899ca249cad77903f94c3e544439710391d4e429cd0476ca9",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo I",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "d95f402d59ef626d95dbb85b52cf7f61f03d3cb20e477dc7993e54808913887d",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo I",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "0a0adba48d1c7979d7c613650ec7548798e47703c886d8ae0cd109093a9578a8",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo I",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "c4330f891b06af9ae94d0c67b52e63649438db9b507bb6d463e29e7025e9dbff",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo I",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "8073c2893dc19696c6d6f9bfa380ed303e24184f47a2011a936b8d747397eb63",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo I",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "a5e60eddb61374466e7245e6207a6c4919b42d1d8f13d65d0c1049ec02bd6df9",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo II",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "e20728177874d3213b8731a0d8b4e61c87f223a74efd5ebbbde0f69fcd8faad0",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo II",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "ce6125c5e2e29d56d36a51c35b6914a87293919d955bc5630111a7eb80522e1f",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo II",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "6a17a9e8db7c9d57ddfa683d90f953d8e0ad0d204993e59b4bae4f964a05f623",
+  "ubicacion": "Titulo NOVENO · LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTADO B) DEL ARTÍCULO 123 CONSTITUCIONAL / Capitulo II",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "7318d8e902a8b3b1b1819fa843121e7bb9d26f362314686340f2e7fd5ac19297",
+  "ubicacion": "Titulo DECIMO · De las Correcciones Disciplinarias y de las Sanciones / Capitulo UNICO",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "31f343456623b8fffca2deb097db59b836bfc5e5de3b1a20be615dced0d01a7d",
+  "ubicacion": "Titulo DECIMO · De las Correcciones Disciplinarias y de las Sanciones / Capitulo UNICO",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "d38c71998073ea6f1a6f21fa26286fd430f593993e919c2ca2fce6c83c4fc755",
+  "ubicacion": "Titulo DECIMO · De las Correcciones Disciplinarias y de las Sanciones / Capitulo UNICO",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "4f73ff49c96f7572eb5b852dcf06a760755e463347d5abfd9a50759b41a7c487",
+  "ubicacion": "Titulo DECIMO · De las Correcciones Disciplinarias y de las Sanciones / Capitulo UNICO",
+  "derogado": false
+ }
+}

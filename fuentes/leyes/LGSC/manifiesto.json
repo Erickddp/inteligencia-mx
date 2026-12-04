@@ -1,0 +1,19 @@
+{
+ "clave": "LGSC",
+ "nombre": "Ley General de Sociedades Cooperativas",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSC.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-04-16",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "7bed7f706ac5003e5089abf84b9134fa97495a1d6c9570c0841e418d48d7565f",
+ "sha256_texto": "7be9c54b9fdf3ae084b0567149c4396a4bc40317f2903bce771fe1d179b7abb0",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 123,
+ "derogados": 1,
+ "materia": "mercantil"
+}

@@ -1,0 +1,776 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "3baf9d4626d4f1bf2d4ea8a7c9dfdf00d8df257ad692fe61b2093ac4ffc7c268",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "fe36e26972c275bf39706c653a54cb6a16829e880e351be61450010719e475ca",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "1a97465f3e2b79a1ea726b05fce16cfb916ccbca9bf7bab152eb1aca419f9944",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "9e9f94fdf3ad67738ccc069b7fe8051846b5eb897ca7cd5082f09c5dcfd2668e",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "0a5d7dee6cbc8ef65e3ac90e625d543dd9b05024c70c2f45ff0c17930cc05003",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "d563930b1343b9859900e186334ff0cc7e0758327935b16f977da80f68d1954b",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "802ba050e0ce723f5137114660209946bc63953b5009da1196b83d74b2d77c9b",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "15c2d5455ed3e97d8a0ee5c5cd1ac5609d200fbc76dd08906cb1b46a6ef6949e",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "8-bis": {
+  "archivo": "articulos/art-0008-bis.md",
+  "sha256": "b0673b9cfa0124e916976c7b2e47ee1b01f3e1370ef2bc9dadc4e5b65a9facd5",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "614e76344ed983d0c6bcd83b4e47b255c7181e8647c8da406cb1720f302eb7a2",
+  "ubicacion": "Título PRIMERO / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "c0c609ac1ea2d3683c7d3d8007ffb8186ac5d078ba68cad04a9080713c28eabe",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo I · DE LAS FACULTADES DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "37d28d0b0c493416e56bfb48b0b0b74bbbd98274698e84efee4a22bc4ad84dbb",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo I · DE LAS FACULTADES DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "6ea698c77e406b9954f959c1d5116f495345634411e5ebfde83e395220aa838f",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo I · DE LAS FACULTADES DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "c741ba39a4a004fd78dc8d2d8df252ef7f84f34cb0be0fb469f1be65dc9993ed",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo I · DE LAS FACULTADES DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "f732bfeebfc06d2c7ad30205cf88ca3ae86a1d3fb371d37b86e0b8662e581409",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo I · DE LAS FACULTADES DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "1b16b4ff201f436ecff743b5b6da18de0e7e81067cad0a4b62a0306a77222d83",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo I · DE LAS FACULTADES DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "a5e8f260f04855b3bc441934dde04bcf06dafb8208316847c4fe6c1ffbc3edc6",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "6115f97e4c899c04fb48f0b721e7c997b7ea69f6954072eb02ff2496f374a4d3",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "d0b9b003561d7e8dfe69b97313d0bceeb1aecc9ab96289b4bdad8faa9e5f1dfb",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "d3475a5a3acb5591a291e3edbc8ffc3e49b6ff8f9386b2c4819ead5b322211d8",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "8ead49b831cfc9f004a8fb256d347a9fef05b486f100375f78b81b4b065f559d",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "bd7ddfe125a6d9903dcb429ee513eb134413e5ee3abb66b642aad0562b7c9439",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "1a39d185fd931a4524a45c432116bae9214362204be2b62162cdecc6ac2a548e",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "22-bis": {
+  "archivo": "articulos/art-0022-bis.md",
+  "sha256": "ba7d5b344cb3c261f6970689d2bb680ac00cad034b2b00ac4e95a83bc5e73a90",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "22171e00cc7cd2d3d19db95140395676024b4e2bf6a0f85bbbffec227ede2a08",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "76a0c2905598685dbf9ea28ff50343cdd8511c76cf513ac84025c30f1948258c",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "48e6889d533470c07aabfc9ec31348247a017053d710c457c8cdca41913201f8",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "68896603331bf9ff89275df198607f7946c3ac5bad0e4aca72078d3c3df586b6",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "710edefff62c069418d23e0871729fd4b6b38c7a5de839c55fc1fed2c8fae5a8",
+  "ubicacion": "Título SEGUNDO · DE LAS FACULTADES, DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL / Capítulo II · DE LA DIRECCIÓN Y ADMINISTRACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "e700508b780de88bd93105d7b0ad39b08ba4d71bbfdff71e7a3dc2b5af4975a3",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo I · DE LA ORGANIZACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "1d020348abe4ed2d393851870a248d291fcc37132a593f24c86f963db815e6b2",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo I · DE LA ORGANIZACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "ec9ea30fa231a994d31aec298e41ca991a092c05dec90a7182c71b3f2e7c2c21",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo I · DE LA ORGANIZACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "4c9a33c39f9f34aab2429ff53264bdea0c2df828edbd89460cad9b206fb2fb23",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo I · DE LA ORGANIZACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "75a9799f20c756848449f064791114088c57b28a55784d7fc199454b0ba17b8d",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo I · DE LA ORGANIZACIÓN DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "2035ddc5fed256a5ef3a5f1f2e663b1e1b98b14ff5db88879bfa159747c9821b",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo II · DE LOS CONSEJOS CONSULTIVOS DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "dd852fa02236e0064aff5a91ccc77247dc5bf93b01d4e973aeac3a0e00a24772",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo II · DE LOS CONSEJOS CONSULTIVOS DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "da080ac8bfd61e2806666a3228b3e17349cfda127fc04c1b9d7f8092f8f33019",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo II · DE LOS CONSEJOS CONSULTIVOS DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "776e6a4e2304c4642b293bca2bf9fca02b34b9e32efd745085c70ba3b56f485a",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo II · DE LOS CONSEJOS CONSULTIVOS DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "c8c1261190c837c6bd284bb3d43ed63fdbd7102b33c1bb8f2fbc573ed0997367",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo II · DE LOS CONSEJOS CONSULTIVOS DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "3a3210a83b3014bf9af69523d00158cd7dcd90ecd5eb8bafd68c1469992f8cb0",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo II · DE LOS CONSEJOS CONSULTIVOS DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "c9bed12682944bd841e887a10aaeef56b3b504e28d742cf25ba1ce31a207756e",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo III · DE LA VIGILANCIA Y CONTROL DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "4d981f18d1363a8356a8b30525ead5f096ea3b1e5fc7d5c0adbea9d19f4f7f8d",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo III · DE LA VIGILANCIA Y CONTROL DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "99db36114af3eb8de9cb109912fe2743253ad13e583d083afc59f6936380e431",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo III · DE LA VIGILANCIA Y CONTROL DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "9ef925b2d6accc22da2bf035d1a914352414b465c0901e45150a04416c84c434",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo III · DE LA VIGILANCIA Y CONTROL DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "c01df3b13eb1e85b7933c93ad54347fd235bc7195154c703fda93d7784c76040",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo III · DE LA VIGILANCIA Y CONTROL DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "8fcce1b42519baf3097e1f3051217f7fa8d33c172436e01d00d7775362be0c08",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo IV · DEL PATRIMONIO DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "3e51acb87f9587d7050675ce6c799212ea4e504bf8d79be1af3c33f236d73f25",
+  "ubicacion": "Título TERCERO · DE LA ORGANIZACIÓN Y PATRIMONIO DE LA COMISIÓN NACIONAL / Capítulo IV · DEL PATRIMONIO DE LA COMISIÓN NACIONAL",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "08f1c962a994adbb76d1349e8cc883089366e85c7460498b5ef25798da2523aa",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "9196eaea0ed3655f73ef6a2fb16bd3b1ab97c98987a76155f72d8b326fe1307d",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "19e6985f655f9ff211e7cd91f6bbb73dc4acb65b209c76b94bfb952d192e7873",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "fffd189e8214741c3483f3418e81f1fb0ee40bc3a34c863f0a0e4efafc8e3c68",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "a6e3a067a77625437e5c1967e77f5c1f6f821d0e8fd704cae32fe8819c502eb3",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS",
+  "derogado": false
+ },
+ "50-bis": {
+  "archivo": "articulos/art-0050-bis.md",
+  "sha256": "718b68fecbe1929cb0e64530a9bf6ad90ca65ae919bf6b05ab15994aa9793103",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo I · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "6cf930bfbac4f3396a4fcf54820bc44b0453ce90375b0bf88f0a1face50f7fd6",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "6dd74ded365dba5edbe197480a5198da4c1922a4193ed531f0e22410a023814c",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "b600499a2572f5245e0429d36796e36c2230d017d7983222474835df5d9bfe68",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "5c599b06b3cfd858b022816e983e78e8b221d8241efd4aa747cddadd299da791",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "cc3654146db93d9cba76dce7f0214f287e3399d11d3908527e598e943e43c5fd",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "44598f7f5c046d8a349aea1fdc16ae4a9cf1068477ad3d3bb233bade8691741c",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "56-bis": {
+  "archivo": "articulos/art-0056-bis.md",
+  "sha256": "8e479e9841547d30202a04a60236cf93e775f22c3b393e7d9401cd96b7b30d1e",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "57691f5e9c0698d9c0c8f15d3b6bb362ffc062a7d915083bb0ba7004d3780ba2",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "d0346dbe58e4765364360df39e25664dd9f07f84c5ffefc613dead16e0ed2735",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "f29d17f281c47d71a32987a8d2f8af4e395d15a89db781c991a66fed85e5b0da",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "59-bis": {
+  "archivo": "articulos/art-0059-bis.md",
+  "sha256": "c5209de1384767c76f8f27a9277afe5a6b289c0e4f235983954ddb73b5a99c60",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "59-bis-1": {
+  "archivo": "articulos/art-0059-bis-1.md",
+  "sha256": "1c24f296e1471c20359e98759e3dabd6f5790fa61f4c41624ffae5f71fd984d8",
+  "ubicacion": "Título CUARTO · DEL REGISTRO DE PRESTADORES DE SERVICIOS FINANCIEROS Y DE LA INFORMACIÓN A LOS USUARIOS / Capítulo II · DE LA INFORMACIÓN A LOS USUARIOS",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "8f6a8f5ad49d1166f45b87ae860c10a83fbf7ff3391d137d65de42f9f56d4069",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "aa0e6b6554565e1f1389866fcdc9673271c879d50a74df411bbfad5eb6703d5d",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "69392465007e545e538b3ca001209031c6468bed5287afd018fcc8ee9cccb86d",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "4beebf0c4f8bb651fd1d4b4e6fc3ffc0735ca14521d4410ba4cafa924a93ad38",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "20ef0a2f4aee2f5d8bbfe537074bc9f21864b09b337cbfc0a8602f4483a1919a",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "0ed97807a1f661920c30d0876ca72a924007fe3ca110680bfd661ad1bed9fc33",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "6981cb6e6679a2b08ee4e92c2fce9e355879f48b8c32bae8d16a0c1d1251e671",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "9794ab26682455689f391d32995ee57231e46968c15726c97641937853720368",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "db43d45db1690aeb82f45fc4e9cf8d7c4d5fbf9109956cc5143e85fac729f361",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "68-bis": {
+  "archivo": "articulos/art-0068-bis.md",
+  "sha256": "5b4927e39487e904bcd36caa88512358f8fdba36bb174750ad7b275109b0d0e7",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "68-bis-1": {
+  "archivo": "articulos/art-0068-bis-1.md",
+  "sha256": "1c86c7f2c4a999a1c0804aebc09beb6f1c7e21ff5a1008ec0470d54a1d09c01f",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "4db6b7cc84a5b369d1e4326dd0411203a7476482ecb4fe75cdecbc85436ef536",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "96ef2713f7493a653404e52123bd7178d9756a95b06fe6af7054fcb5b1d44ffb",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "f5f5f0dedb2240a32cf8e484be0f542d31b0bfb3471208293fd0c70d55d0e3b3",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "6148f67e08e351536d2fc9b77c7d1837ee30fb5711c585acac478fa33fb9f048",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "72-bis": {
+  "archivo": "articulos/art-0072-bis.md",
+  "sha256": "9b1605aefeb9d5b2fa65797918da7a25a177ce854d3bf028fae3fa1fdbdf9e50",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": false
+ },
+ "72-ter": {
+  "archivo": "articulos/art-0072-ter.md",
+  "sha256": "0e65a6026c318b1457581e52f57db1fbe02eea0d2c8987c8956746ee70180b15",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo I · DEL PROCEDIMIENTO DE CONCILIACIÓN",
+  "derogado": true
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "b929d79452f5009068223b476dbb705b2a0979f6221d125d0e7b61b534fad4eb",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "8da1362ded82529b1a211bf5cf4370c866a034644ac923668a1dbb4ba4bded17",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "3ab9553c5ccd1743e4b812472613753e28c4cd322a163661672b485ee1e86735",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "1c51e5ed9bdc4c1421f674f759c5072c70d43f04a8a5c14f1a09793a5f3f3371",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "64af36016525da50dcd6529955efa44475039a71463393730611e094e43b8428",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "6957fe75140cd67c13f5943eb94fd1dfbe4bd900e0481ec4b53fe759d0ea7fff",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "5cda45d5f65552d49f39c90249c5fa0e659c28fb14a5ab654e44298b8f749337",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "339066ab0c43369841a361d8c526fe9deb8b01f0bca9ed6970715a500803fd46",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "018d98d2b0b93cf0f5396bcf57470f1d5ef0164c05ac35d64dbbcbd0c0f6c7a4",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "52629d0e1d8ae4e76b669dc6fb08bd903b8630323dc59aaa496bdd4cf76af255",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "7b2f0859dd6c51e8030481a859aa3fd4e2620b441aaf0d857efcb7fa83bc5f04",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "4cc07b83b683d9070c59b5f63a7c0006ca2d56c508c6f87ea57557bfc6bb3759",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO",
+  "derogado": false
+ },
+ "84-bis": {
+  "archivo": "articulos/art-0084-bis.md",
+  "sha256": "72c549e9caec39cd128566ab997f21fc1460890303d70d7e47a3c572a8ae2fd8",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo III · DEL SISTEMA ARBITRAL EN MATERIA FINANCIERA, DEL REGISTRO DE OFERTAS PÚBLICAS ARBITRAL Y DEL COMITÉ ARBITRAL ESPECIALIZADO Capítulo adicionado DOF 10-01-2014",
+  "derogado": false
+ },
+ "84-ter": {
+  "archivo": "articulos/art-0084-ter.md",
+  "sha256": "acbf3c45db80bbc95493c6e70836eee7041a6fc23ef3188e762f698ac1cceca3",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo III · DEL SISTEMA ARBITRAL EN MATERIA FINANCIERA, DEL REGISTRO DE OFERTAS PÚBLICAS ARBITRAL Y DEL COMITÉ ARBITRAL ESPECIALIZADO Capítulo adicionado DOF 10-01-2014",
+  "derogado": false
+ },
+ "84-quater": {
+  "archivo": "articulos/art-0084-quater.md",
+  "sha256": "588c5315d0b480e41485aec0b971ddc48225c887983e70ae6976ebc241b03bbb",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo III · DEL SISTEMA ARBITRAL EN MATERIA FINANCIERA, DEL REGISTRO DE OFERTAS PÚBLICAS ARBITRAL Y DEL COMITÉ ARBITRAL ESPECIALIZADO Capítulo adicionado DOF 10-01-2014",
+  "derogado": false
+ },
+ "84-quinquies": {
+  "archivo": "articulos/art-0084-quinquies.md",
+  "sha256": "3cd9d121ce366b9157d3c68f2b6b490f6ddf92994d67fc60232ebbfd9342f890",
+  "ubicacion": "Título QUINTO · DE LOS PROCEDIMIENTOS DE CONCILIACIÓN Y ARBITRAJE / Capítulo III · DEL SISTEMA ARBITRAL EN MATERIA FINANCIERA, DEL REGISTRO DE OFERTAS PÚBLICAS ARBITRAL Y DEL COMITÉ ARBITRAL ESPECIALIZADO Capítulo adicionado DOF 10-01-2014",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "7a06cd24c1cc6b858d9929055cda3be5f50a28d324b5a8bb448c8a1fbb29aad5",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "2b300069a74963f25f42e155b7b3a5368cc5554e61e603f30f00978a2709fcf7",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "fa23e462d943d13ae7dbb5a6bbbc160d6e7884b10d07d897fa0fcfb1514a1c86",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "2c5797e5552027823d7a897b2573c7df6d5142537bebed5f3496ad955a95bcd4",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "05881dd30154be15341f450a26fee90fe528623a99219c171373a83652bd203e",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "08093d5b6361275e119e863e9045cf7f775b35b67ed3f9229513f8cf383c084f",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "8be75d66a421b1209255365ff8193500bbc3f1d05d15ba57c5d13659e634230a",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "1156f498fae45cdb8ad50c1adaa52ca3671b942d7ac56215cb06d87dfbe433ff",
+  "ubicacion": "Título SEXTO · DE LA DEFENSA DE LOS USUARIOS / Capítulo ÚNICO · DE LA ORIENTACIÓN JURÍDICA Y DEFENSA LEGAL DE LOS USUARIOS",
+  "derogado": false
+ },
+ "92-bis": {
+  "archivo": "articulos/art-0092-bis.md",
+  "sha256": "d7213ce845fce43f9f69ccf5f8f0f6e06199536587abe1f116a7f14190deb590",
+  "ubicacion": "Título SÉPTIMO · DE LA SUPERVISIÓN Título adicionado DOF 25-06-2009",
+  "derogado": false
+ },
+ "92-bis-1": {
+  "archivo": "articulos/art-0092-bis-1.md",
+  "sha256": "ebd8842369c5c523712ebf3bd72187ec81f86df3753c7cbb34520ee2c9e52dce",
+  "ubicacion": "Título SÉPTIMO · DE LA SUPERVISIÓN Título adicionado DOF 25-06-2009",
+  "derogado": false
+ },
+ "92-bis-2": {
+  "archivo": "articulos/art-0092-bis-2.md",
+  "sha256": "86a55cb5d73f6fc38409f444cd71b8a1f3ffe2b4927ad985c7483910763d43e4",
+  "ubicacion": "Título SÉPTIMO · DE LA SUPERVISIÓN Título adicionado DOF 25-06-2009",
+  "derogado": false
+ },
+ "92-bis-3": {
+  "archivo": "articulos/art-0092-bis-3.md",
+  "sha256": "d87e2ad91ccdd15b85121e97303751f4be7e543f0193fb13c69285d9c12d3120",
+  "ubicacion": "Título SÉPTIMO · DE LA SUPERVISIÓN Título adicionado DOF 25-06-2009",
+  "derogado": false
+ },
+ "92-bis-4": {
+  "archivo": "articulos/art-0092-bis-4.md",
+  "sha256": "5c3d6cbbb42bd04a3fd87167413191383bda3d5747c2c7f4e2b42a53f89d6f48",
+  "ubicacion": "Título SÉPTIMO · DE LA SUPERVISIÓN Título adicionado DOF 25-06-2009",
+  "derogado": false
+ },
+ "92-bis-5": {
+  "archivo": "articulos/art-0092-bis-5.md",
+  "sha256": "d3db7a0950ea422e674077f2b85ce9acf9b615d34eac186ccdd690dc7337e45b",
+  "ubicacion": "Título SÉPTIMO · DE LA SUPERVISIÓN Título adicionado DOF 25-06-2009",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "32f39b5380e1f27bb37680a2a09808d9f8ac525bac94ce7bb2e934e881cccf2e",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "7bf5081a5757254ef05b5527ba4146b4dcc0cc5714a5188f32a05e470206e613",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "bf3d4cc5723f9d378d5999d533dc4f8f24869104f0142621fd3936bf53872918",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "d309c4ed296c6372bffbf6280c3d7bd90c4d3f0c9e3fb76fc2931ddd0b7805f1",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "cae3502c6b2314afe6fbffc7d20147b08d2e91f7accd2fae8f09f2b1dce8533b",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "97-bis": {
+  "archivo": "articulos/art-0097-bis.md",
+  "sha256": "6065aeb5312dcef4a773d3bbc4628a514ae2ccf347f04479827ef78de56134b0",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "de83fc896fd6a47e179516b1fad4a0438b8d3c1f4d60747291318ffcdb2f3856",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo I · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "5fcaa6cb91f457ccdab92cd52f8265f725432d7f146beda55990468e3c4fc6fc",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "95307c88ee422788430302764f225a515ddfe2f0999897b521a425ec3d5f35cb",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "826b7957a8f83f28b91c0884b49d9aeb9b415d88d138ea4f5a6c0e6f568c7edc",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "93ecaba22ebd8060dedd3b9565103e2fc050b156f3c0a408baf998ca0ca3825e",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": true
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "4a1ba3281cc4803b82c4650fd6a2a0b4be9e4510412a81c7628c01969369728a",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": true
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "2972c5ddc0b8a24097c61d1af1047b1c26b219fe36c473458e797a6a07d01962",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": true
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "f5696d02f12ef76a5515d245214b92df9489ea6332329a2e61b74dc3a4ef5e9d",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "a84cadc45114714dcb9f95469a37a8a40bda99565a7163821d4330b1411fbcc1",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "d883cf9b8b56c7fb0527615651da51e385f10188ec1942670c3033530ad794e3",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "a8b989bb43b86999e7ac2e8df9b9a33eb65baee01891de43aadb02b0bcff0230",
+  "ubicacion": "Título OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO Título reubicado DOF 25-06-2009 (antes Título Séptimo) / Capítulo II · DE LA SUBSTANCIACIÓN DEL RECURSO",
+  "derogado": false
+ }
+}

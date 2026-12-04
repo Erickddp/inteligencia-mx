@@ -1,0 +1,19 @@
+{
+ "clave": "LPDUSF",
+ "nombre": "Ley de Protección y Defensa al Usuario de Servicios Financieros",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPDUSF.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-14",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "cd194c7967f5d32d695f53432131497027fc3def08fe3dfb92c7330ab3f56cf7",
+ "sha256_texto": "a6a97cab1840b05407917612e814d47d85a9570b36839de303d6af871abecf07",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 129,
+ "derogados": 4,
+ "materia": "mercantil"
+}

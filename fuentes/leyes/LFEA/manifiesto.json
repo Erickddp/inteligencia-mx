@@ -1,0 +1,19 @@
+{
+ "clave": "LFEA",
+ "nombre": "Ley de Firma Electrónica Avanzada",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEA.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-14",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "102031c59185ac31397dbd722281bc02046fd4f5db4af7fb9348ffeddcbb2842",
+ "sha256_texto": "faa45b5a3ee377d8aa4cd9c1c6499db7d0d4798c4d781cdb6c89afc323cb93f9",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 31,
+ "derogados": 0,
+ "materia": "administrativo"
+}

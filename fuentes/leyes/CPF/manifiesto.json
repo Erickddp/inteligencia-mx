@@ -1,0 +1,19 @@
+{
+ "clave": "CPF",
+ "nombre": "Código Penal Federal",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2026-11-13",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025",
+ "sha256_texto": "a76ba380015e77c49c42af99aaf9be2d92ea5aa8f3834389c53f238129e71519",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 563,
+ "derogados": 80,
+ "materia": "penal"
+}

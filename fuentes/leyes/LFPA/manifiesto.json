@@ -1,0 +1,19 @@
+{
+ "clave": "LFPA",
+ "nombre": "Ley Federal de Procedimiento Administrativo",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPA.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-14",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "a8b8019ba04a815ff0b146856625b2342e4366067e763ae5140dee7245212861",
+ "sha256_texto": "e5fb3583a06a2df8f58dfb7e377ebe2a594eef289fb93c85b1aee572c0061cd7",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 119,
+ "derogados": 16,
+ "materia": "administrativo"
+}

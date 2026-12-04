@@ -74,6 +74,23 @@ LEYES = {
     "LGSM": ("pdf/LGSM.pdf", "Ley General de Sociedades Mercantiles", "mercantil"),
     "LGTOC": ("pdf/LGTOC.pdf", "Ley General de Títulos y Operaciones de Crédito", "mercantil"),
     "LGCG": ("pdf/LGCG.pdf", "Ley General de Contabilidad Gubernamental", "contable"),
+    # segundo bloque (después del plan de 8 fases): constitucional, defensa, penal, administrativo, financiero
+    "CPEUM": ("pdf/CPEUM.pdf", "Constitución Política de los Estados Unidos Mexicanos", "otra"),
+    "LAMP": ("pdf/LAmp.pdf", "Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos", "administrativo"),
+    "LFPA": ("pdf/LFPA.pdf", "Ley Federal de Procedimiento Administrativo", "administrativo"),
+    "LOTFJA": ("pdf/LOTFJA.pdf", "Ley Orgánica del Tribunal Federal de Justicia Administrativa", "administrativo"),
+    "CPF": ("pdf/CPF.pdf", "Código Penal Federal", "penal"),
+    "CNPP": ("pdf/CNPP.pdf", "Código Nacional de Procedimientos Penales", "penal"),
+    "LCM": ("pdf/LCM.pdf", "Ley de Concursos Mercantiles", "mercantil"),
+    "LGSC": ("pdf/LGSC.pdf", "Ley General de Sociedades Cooperativas", "mercantil"),
+    "LIC": ("pdf/LIC.pdf", "Ley de Instituciones de Crédito", "mercantil"),
+    "LPDUSF": ("pdf/LPDUSF.pdf", "Ley de Protección y Defensa al Usuario de Servicios Financieros", "mercantil"),
+    "LFEA": ("pdf/LFEA.pdf", "Ley de Firma Electrónica Avanzada", "administrativo"),
+    "LFPDPPP": ("pdf/LFPDPPP.pdf", "Ley Federal de Protección de Datos Personales en Posesión de los Particulares", "administrativo"),
+    "LSAR": ("pdf/LSAR.pdf", "Ley de los Sistemas de Ahorro para el Retiro", "seguridad_social"),
+    "LISSSTE": ("pdf/LISSSTE.pdf", "Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado", "seguridad_social"),
+    "LFTSE": ("pdf/LFTSE.pdf", "Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B del Artículo 123 Constitucional", "laboral"),
+    "LFPRH": ("pdf/LFPRH.pdf", "Ley Federal de Presupuesto y Responsabilidad Hacendaria", "fiscal"),
 }
 
 SUFIJO = (r"(?:Bis|Ter|Qu[áa]ter|Quinquies|Sexies|Septies|Octies|Nonies|Decies|Quintus|Sextus|S[ée]ptimus|Octavus|Nonus|D[ée]cimus"
@@ -83,13 +100,15 @@ INICIO = re.compile(r"^ {0,6}(?:Art[íi]culo|ART[ÍI]CULO)\s+(?=\d)")  # la Ley 
 SUF_RE = [re.compile(r"\s*\(SIC\)\s*-?\s*([A-ZÑ])\b(?=\s*[.\-:])"),                       # «2448 (SIC) E.-»
           re.compile(r"\s*\.?\s*-([A-ZÑ])\b(?!\s+[a-záéíóú])"),                                  # -A
           re.compile(rf"\s*\.?\s*-?\s*({SUFIJO})\b", re.I),                        # Bis, -Quáter, BIS
-          re.compile(r"\s+([A-ZÑ])\b(?=\s*(?:[.\-:]|\(|$))"),                                   # «5 A.»
+          re.compile(r"\s+([A-ZÑ])\b(?=\s*(?:[.\-:]|\(|$)|\s+Bis\b)"),                       # «5 A.», «69 C Bis.-» (LFPA)
           re.compile(r"\s+([a-zñ])(?=\s*\.-|\s+bis\b)"),                                     # «228 a.-», «228 a bis.-» (LGTOC)
-          re.compile(r"\s+(\d{1,2})\b(?=\s*(?:[.\-:]|\(|$))")]                                # «18 Bis 1.»
+          re.compile(r"\s+(\d{1,2})\b(?=\s*(?:[.\-:]|\(|$))"),                                # «18 Bis 1.»
+          re.compile(r"-(\d{1,2})(?=\.(?:\s*-|\s))")]                                     # «58-2.-», «58-1. El…» (LFPCA, vía sumaria)
 
 
 NO_ENCABEZADO = re.compile(r"^\s*ART[ÍI]CULOS?\s+\d+\S*?(?:\s+DE\s+LAS?\s+DISPOSICIONES\s+TRANSITORIAS|,\s+SE\s+RECOMIENDA\s+CONSULTAR)"
-                           r"|^\s*Art[íi]culo\s+\d+,\s+[a-záéíóúñ]")  # «Artículo 94, cualquier parte…»: cita partida al inicio de línea (LCE), no encabezado
+                           r"|^\s*Art[íi]culo\s+\d+,\s+[a-záéíóúñ]"
+                           r"|^\s*Art[íi]culo\s+\d+[A-Za-z0-9 ]{0,12}\s+de\s+(?:la\s+presente|esta)\s+Ley\b")  # «Artículo 43 Bis 1 de la presente Ley.» (LGSC): cita  # «Artículo 94, cualquier parte…»: cita partida al inicio de línea (LCE), no encabezado
 
 
 def encabezado(linea: str) -> str | None:

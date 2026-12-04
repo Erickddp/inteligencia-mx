@@ -1,0 +1,19 @@
+{
+ "clave": "CNPP",
+ "nombre": "Código Nacional de Procedimientos Penales",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPP.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-28",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "7ceb0682c948d7d945e7e68b8d8699ceb795fc9a491aa62325db91ccf2309904",
+ "sha256_texto": "3e036a28e2f0543cad80014c43bde70b2c2e653394c419c5f70e9bdbb5fbc78a",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 490,
+ "derogados": 0,
+ "materia": "penal"
+}

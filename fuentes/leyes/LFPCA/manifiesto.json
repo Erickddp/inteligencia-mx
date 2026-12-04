@@ -7,13 +7,13 @@
  "ultima_reforma_origen": "encabezado del PDF",
  "descargado": "2026-12-04",
  "sha256_pdf": "d2a25adcb45f622bbbf2a4e58f1139fb5236961fe86de3dd9ad9de2dfa21d54e",
- "sha256_texto": "251b4db1612e65ec4a8802ea29f38df954dccdebaeb12a8b05e6d4f7c17ca827",
+ "sha256_texto": "c8db17fd9a6003989d310d4623ac239d8461ab4522c416952301e5e89fd3580b",
  "cotejado_dof": {
   "ley_completa": null,
   "articulos": {}
  },
  "advertencias": [],
- "articulos": 106,
+ "articulos": 135,
  "derogados": 3,
  "materia": "fiscal"
 }

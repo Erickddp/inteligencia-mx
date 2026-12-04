@@ -1,0 +1,19 @@
+{
+ "clave": "LCM",
+ "nombre": "Ley de Concursos Mercantiles",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCM.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-14",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "8e270686b885035488bfe310b0b42bb40e7154431794227ebe212dd7dc12e46a",
+ "sha256_texto": "1d0752a410e35498f0d88798f1762ca88f779ec0113859df65bff2b61d31fefc",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 353,
+ "derogados": 1,
+ "materia": "mercantil"
+}

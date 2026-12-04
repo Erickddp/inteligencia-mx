@@ -1,0 +1,1634 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "8ee4710c192b1ead0f5c9a9b0909ededd176eacacf23c7b36ee9ebd00e1b2e31",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo I · Disposiciones Fundamentales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "917cf0a63459e9e77c221529d58339e1973fe3223d2cbbcfef934e709448764a",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo I · Disposiciones Fundamentales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "c3c23b7af4ef9c7ac67a6bed4b745d4400b631d144152f6726a36a5152b97ba7",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo I · Disposiciones Fundamentales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "1d84904ca918a082f0dc58cb9988bd5e30cb7480f965605c1c9865d082250122",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo I · Disposiciones Fundamentales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "fdca316ad8a89f73ac04c6f8559092849aa2e41bfbd03345f5c3c578180f6a72",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "a31ece1a2ea03f58fea91fbf6da77f281f3ce5243014d2582b0253d96d3a686f",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "8582619393145f6a99804e55aa27608250f407e511dceafb963c4c818ed56724",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "f12154b56b8cda0e0fcf5fccf9286a55660eadc7e29c5188a87c2fcdb4eceaad",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "436b577ba9ac4121db144d1735e63a78405da8c4e60bd0e59c9956b94e04a9d1",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "59ddb8a79de558df770286e2f2322c1c13034429995cc4c260a7bed273cbfd34",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "fd32da6095d99c93a053c7732dc649e45d2a56a7fd5220832eebcd6d61f7d209",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "397f28a7cd105ceb119c4c671f4f3239f4e5b7f3cf90d1749ba6850d54342fcd",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "ef883c0fe45bc0e23ec1869aa14abac7b8ec9a96f93b7d1c6d3ac78454ae0afa",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "d9a035ad3193e225586da3beb5dc029efdcdd1702b2fa144db5b135e7bca8a42",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "03db5df07a3486ba0d086092cdb686501995c24d2b2ff6c9906bac6f3695e627",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "4f0b70e37a1ec83bd6cc6483cbacf829cfc5175ed301cb0b9d33b3f47d8cc524",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo II · Capacidad y Personería",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "b6cf2c3c1e2ed8fcc77b74e1ec2e8b002be0b80de04f86239c2cc1aedc98d6a7",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "7366955b98b2fce7de8507e96d1c7efee5cda5ec53024d6df74e94cee5dc21c5",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "c720f9d767588922edb7e479ef2a0c9002e3a31a9d22070f1eb47c28e7d89317",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "e8a26d8bc34f916c7071b71d716a193aa31fff216fb9edaadf277a70f0f96da8",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "ba6847080aa55fe535c0fed745da7278b36478c6c198f10bd4829f82c404f5fb",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "9ac9e03de49f6647d288975cf5ed9b6740dd9c9acd01c799470b6abd2572d913",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "233d7b32f1687936b91344f94ba454d6442fa65021c97512e68b2b2521ee14c1",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo III · Plazos",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "bd12760881e0ba2d085f277b258926136d6bebaa21b728147a6c6f9572f1de7d",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "50b8371dec322e9b06868594a56fa125116739d8202a8e9466cf61377c604cc6",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "cbeef7429a3beb9713dd1791ef98a7ac954f03760dab8a286091899cf07363df",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "13a2d1bd54df87271d0c7aaae09bcf8c1ab574f9b8f27f40650cf16735e86a98",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "5c4bec9d20531c158ff95797abc3d72570ab2e8e0ec23a2153b5bb21430fe871",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "085281b50e56b24edbfdac6a0df18dc1097a4f87772763f7b35b3316ffeee33c",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "87d83f2e2bd8bd2d86b18d6381fd16973fa8190528447c4468ece877910c17bf",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "1fedb8ec6892f51be7cf0ed51c88a6e16ca868e6baf946539c8cda5ec9ffa824",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "6589b6c68a76382423327d4435fb4708ade0ba0191917621cc0792daa42186f5",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IV · Notificaciones",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "77711a33509197c0eb5fb5e3141ed04c57f6ea3d4208a70cad22b36b89655c61",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "ce1c7d43e73ea19ff9dcc08a2c810a34db88bfa8f36872aac91518259e9101c3",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "b64ff0a7ddc3d9e907f01aef1e2a182ab3e53e24988f17395e5a256bbfa0bcba",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "9e46c18c8c8d33f36eccff6c6c9447fbfd30562de3c5846a09fd02eac3207ac6",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "0496d80b9342c12aa364e6e2e7f7eba266cd50f4c4d284fed8fb3c89d59238e4",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "414dc7b26f2c583a01676fbec2cf10573569e8f88faafa74953cfdaafe40b88a",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "ce82ba1545b38b2f667395ab17569dbc40bc318b4a12f61eadb13bcf7cdcf7eb",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "f7e85dd02af4d9b2f7902679e9bf84d4c4e065315fb0a51f93a838b41f65efbf",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "b3c51ca0cee20437189cc651150474229fc8b746fbe05081432b4667e9844795",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "9a9abe4f0a9f4c8bb4d3c7e7d5154979640570d86aea4f11edcfffd4149f1482",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "42e99258ed941bb0699dbb38ef0150beeb2172442fcb349a27e2042f7ffcbf29",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": true
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "dd66f48f8bd18e602aae349f21b1dbede942942ce60042758b275dc367fd869b",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "2f5406377db89dc185cf2fdd27f7d2c63f355783c832cc627561f53c7bed04d2",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "7f4f6e01be9e70bcfa2a87b0f3836c8524fc46e91bdc2300711224d3a748c1c0",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "d312ae13f66c2340f38707961d05019ffc8faf3ae58ccbc381cc1eeb98ca648d",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "456c6bfbd4e48ef8954320ca94b689e2fd82b04074c8172763505e93788a296a",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "3e33797afdd24e259d319ff1c98aa4fd61abaa10569ae1adeaf17282b25fdf1c",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "431ad1d7696022b57af59d76f8feccd2e99dae2ecf692af7f14da92b8040ee81",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo V · Competencia",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "adacda7f1c85790c3ab77cd2add16bec858c076b4f0d0d9da14a6bacd07d2af9",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "15b28ab9f2f9a850fb4826adf5682ff59479a40104b88417af742e5b9a7436f7",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "05e088e6b6ab291fb0c052d15cdffa5763ecc8b4fd8376cfb12b11a2ad5b8006",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "c4547dec14b0a7bd7df9eab610bcc744da92e0161825825e712dcb72fb5b4fc2",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "fea7f83f2d25bce7b1dbf0cd036c23be535fdb9d62762f01966578473a507305",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "88b14f3f1c20ee60ef1487e76832af68e1d3d8cf123e1fcfa231075d1c50f284",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "982d0d36378d6ac8c436ead649ae08e0e77390a39f70ac1ce6b75d1538c4afa4",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "9b79de719f25e0783dea447dbb1b3978babd3860b0abc13fdd79ee5fd62de15a",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "b87f69ffe54fec777a7847741823690e433b0379719eb7884aa6f0f74ca3d33d",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "4ccdd71cf1df0304089adfafb46bafd09d51185a93fc7c9419de2c58219d3b6b",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VI · Impedimentos, Excusas y Recusaciones",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "741ffbb8e0a8ae050897382414e2ea8219fcda4ca7bc08e54fdcdcc61d0f2eb0",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VII · Improcedencia",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "687cefd239845c294b4681d2e792284fc8e0422c368cc80fd9f873df0feb70c1",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VII · Improcedencia",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "b69667462cde052310211b863dad5e74d09846abf3a5a368aea430f908c542fc",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VIII · Sobreseimiento",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "f74ee820f5617a98ed152e9b422653f1dc2cdddf7c5718044f31c6230d1349f6",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VIII · Sobreseimiento",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "c2c4495327635b67f468461aabcb66ea67d1ef4a9abdb05e9452990037c401da",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo VIII · Sobreseimiento",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "1f2a70260a50f3a5fc62cdb9c2be37d8c3da7c2ab6160f4894c785e8ee596bea",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "fc4c71d58cc2c8d6571273d8768b7dd2e3b29971d77376a660cfa2195e7350fc",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "e9e7b5af9219011d8821f19513ca6caf16735a94bb3c1c03e53b90c88383d969",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "596ae923ff787ca713a9ba73de0217e7823cf8a1613f3aad8e0c6c81a29ec433",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "fffc5822e552816b2106f8890c0ca34d571f117040d5329038ddbfccc400adb7",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "91c2b85fc4c720df35cd241ebd02d9628a9ad8b7f2ade8fd9cc179be6c246e25",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "3e9fc0939afa928303af839e697119d2f5f89c9e298fcd1a685d2ee44e6dafc7",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo IX · Incidentes",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "8d0e40166d42070dc205e5d024ed823aa76739cebb0fdad7a18c8d38eef0739b",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "3c813f6468725da8976bbe2a3ccff2a708f659952abf1ef292c652bf5c27945d",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "9f06097927ee35fda34776a0bf5f3d03d0df915a44bf96c8247af2fd1644a67d",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "d86a5116fcba14f7fc35a510043778166f6a3b6a4e77eaa501dbd1f77ab61264",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "91e33c59ad0995d22e0a298ef97e4b2ebc61663df83f11826904bf68d6019de6",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "42515f82e423af5714b0e6baa68b37cdee43bd332eb6e537b8f2fc79232d3226",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "991a8eb98549e5fab8dfdb4aca8b91d0128c34a9f883eea17d07673fad55a5e6",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo X · Sentencias",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "64101adf51e069c969c6799490c744f175a8b5cb418fd06ee3482ac90fb24c36",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "80-bis": {
+  "archivo": "articulos/art-0080-bis.md",
+  "sha256": "f941318cb206e9b7a8b0a31dedfa34fc1e6732a8c689d980d9a1ed1b22451549",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "1a57f184850081e693c14b54fccf81344e18e39e0f2bfc79b72235b259ca872d",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "91c9130382571a7aab85ffe897355d15b4569027bd5c64cf6de6ed3ac25566f9",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "25da644949ad4f5be22ecd7d9a635b181cc62e4549a2b5751bed23cf99b5cccd",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "cfc944119d8606468996607db2e2bc3913218452629fc5cc293332fb88e7c896",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "3f4960a5fa53eb31e2120edfea13de347cbcca9fc3dec482f5a2f4b0609ddc8e",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": true
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "d365dd2e1384e723fe2da56233a9b99cab8ce755365588dd8b11b5e6dab48185",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "01b636b1ad8e32ced7ff0c97e2712d336e73fb7a350e4f0995a4bdf1b1d465bc",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "b31599668cb85bb4bbc564c152414a68661454cdd090ea9715ea20829b33963f",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "715241970a947b1f02c0e7b5882e617abe7084615cc389a75dab0985ca471a77",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "0b3c2faabb1d5fd1e9aeada486bbf67402aa595a954bd6312ed5ed5c3a92c8b8",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "7f91f99d1499cf9dafb6b1db19d3bd1eff8d3634a53d69473c14ed612f5578d9",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "1c128bc483be82c6d6e4fa0590fd34862e7f774b8cd7066ae7c40dbb7a448d03",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "deb70fdf56a6e46c5182d6a8c4a0049c6c028fb042202a8f2f1d97b2616fbf6f",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "67195dbe49837c815fb1c11535a37b07b8e8f0ecd75988c2c757be6a9b8c8394",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "ae1237801feb735bebff60a427df8287aa65ac6f131634a84a44c54af31ba5c4",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "62c6ffb41c5fe37503febb759d1920fdcb36d7c3249ea69084f1d82ca0f96374",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "e86f8c10321f63c94f3f046373cd7a55fbe6574adbf63e343881361fd0a06bfc",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "03508e906737ea5ea84fc36d4f9d25d122ce9a194756d460e8c1d36b078b0ec5",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "b5d3865fd502fc5beab3547e6db5876ea1bbc740842412bf12920687485f5f5b",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "d968fa235e5f16486b2774bfe62e550c8168e5f966c4df2294362d698a1842ed",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "df3f0e60645bd4809cd5d4987167c4ab8b1a0e42a1c40c0b35f0d5231442dff4",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "401dcae574d24c6999e767db82c37917afd8fc824390afe351e22b378bfa5213",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "49983225b746dbf2fc2f4bfbd190b3062766ecfa5101b42674e2944724dbc335",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "0bbb1deafc40db4e358aa1803863eeae5baeb2e79b9acd81ab9c818858875bf1",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "e8a3e5ba26097f51b67c9ed1b22420da047844018dd9723f2ed7ed0bfba116fb",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "17f4f01cdcf27775f6b5730b9bb26443390b0fe50ffbdda53c368090cc8bc435",
+  "ubicacion": "Título PRIMERO · Reglas Generales / Capítulo XI · Medios de Impugnación",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "1fa22ca6a0af90dc6d8e83a8100be421c19dd1a0d1464b98b49aad60f606c5c3",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "9509072376d08431136135995887174dac7bce9f04892509aa1c7ab688bbafae",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "1a8d8fad17c04a2222c07e9ebcf2c9fb4013ed7eab6abc49ae3eac58c17a3587",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "70f85fffa85b4b83a2e83e63fbae88d7210e9335cb991338c92b071f786afcf3",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "867059ca4e4626b6ba781d913f705b56b736e3b6805c309ac9326db276d666f9",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "9555976b5caa676e2608558fbb9eea1f8517ec20c18a34b7c51e187f7db3c945",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "1b45aca0ebfc98eb8dd4a0e583ca2b9e58fcae7ab266d573d77961d30ffd0dfc",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "e3158123e02b816d77008ceff8888a8b61893cc4d8d92ef24dfd6cf84bed6dc1",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "25d62f9c7c8cae467edeff213340d99d9068ef81d9224c12735a69c916a679ac",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "169dc0934d389805a158bdb02c8ab4a93d8c2d1b7bb757c3ec79398b3ed2af2b",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "ee127c17de261c5d24e9d800766a869daf03abc8da60c90f42ba0b0bbc529bb1",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "f06afcd09b408401bb34e2910297bb6624355a93ed70a90c5e5922a1f00da01c",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "72843c533391fb4880be0112e785d8286b77b0e87b7626433e7fbe5c291e6c88",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "fa31f1f0a78251b1a223f00e902b3946f72288827d255ae24b2df2445eb60875",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "4d01e15d377b60fce4e6ccd3911f70e08ab1199ff8f01a27ac8364fd7cd2dbd0",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "5e9116b24bd45a0b3bee528b73be7c6e27e05a786bbe4bd09a44effa8326f147",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "ea3f0edc861c318e53e193e6957e3b77e8df9642d7b8ad0d801073ad47626b00",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "04be660cd7c769a07ebddee716fb5b6298942aeb0119155d6153bbffb44fee64",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "7e6425856a0651cee4cd54d475458561bfd0c007c8d49a37b7aadf01759d3f49",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "b06c24a1eefab8ffcd6c9d8fd8c0cc9178bff107b776cef7dc3500c2101a4fc5",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "10db4858c0d419ddc9ddc14577994733e85121fc92ff4625dbad9ca3ea94ae3d",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "2b44ee8b9c74cec78b6fa64e4d0199a433614652c6a2bc7f1278608eebf44bb9",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "1bf16d9e5c0eefb05f722c817e626b19440c7b1b188b0e3ccb535c302bee0590",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "77e6832a78c4ee1832da5304c517d0dca4423c4217c30c422189e23682fe1267",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "c3a7b9a90193f9b0485467083d8e8555ee6c1f967c7c604c30e1f53e8256fe3c",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "d233a6c17545b38311a3cf785de3cc0779bb784ef2660f2c06dd1bdb602434db",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "e8ac4c39edc5c64a77a2cc60fededa3b2589904ce03cd7355f5b61dc94f6d3b3",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "dba51da2d757edd741e227b58aa7123489fc15bfb7025630f96779c4ed3a3ea2",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "6c943a054fabe01f6cca7ac3ef9d1548bbfaf7afa5409c24f6b45f720a23bfad",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "50c6177bac71103477e158a2e5d26af9fc13a6acc8a0055c8ace8faa43047c34",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "df4928102f572ff0ae84910f79a59f0bd2b141a5862abe4d0a587af46a69365b",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "2c5e06d20892ea5402ada7bb4ff2b9e47fba19544bae58493de29275ec54aa40",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "62cbb94d9f8ee05eb46a9942848ece18e63b3066feb52dbf876e847980e3e42b",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "ab22d781b0764dd7e9d4595295473dea0577ab0ceab1684282efdea6e54dd813",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "cdc237574d67299b07ea051e52d45f40377d694d0e4b7ed354b2609c58ae0339",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "7ce139adabed05ce51964d9186649930b511ff6422d6231240212d895b3d9212",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "db857aefdbff51858c87e621050ba9aab4eb47a2fa1c2d5bdcf9c8ba60398db6",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "3ec99cac93899b9c2e72ebc5c76f4a42623212e7f2c754d719247a5779b7dbbb",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "2efe722228335e3137662edc0955932acfede284403c5184dff8269a71a76469",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "8357aced47f5a83e64373eb17642f3168fd66358a33e7a8f9b65794171f90da8",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "ec0c27463dab0e4fb7f9f18137ae0d3f6f532dcd724b8f2c78a26390539a289a",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "2b31abd8745c3f359a8f0944a145138dab83ae90f781d6678052ac0fb00bc1a6",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "8c18d9a8cb0bdde41b17335b38cba7531fa952f5263e7d9ed6c159d72708010d",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "d75e7fb3ded90d491e4d3098961f77f56dbd5eddff2b73f869e183ec950cb9fb",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "303b51dc9301bcdc7a5d842c853bdf4967417ae9c65b88553af43df735b33ad3",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "79040a83d69ff62068abb31d321a4e682b7a47b1ecdff924252a79b517f20e4f",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "ff7f0fd0c08a3232f6b71437acf4f4dcbd592f17b8236e3fe51fc904de1b534c",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "7949f5eb9e915600618291648b044ba2bf5e53f3e895ee79944ea46621ffaef9",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "3147a5fdbe16652ff66e20541ba7c74c17684a85dd67375715169240685c914f",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "9921741fd423cc5543997487c8be2f36e5490444fcb70cb68018282ef11b6d88",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "04a4896e1809928f3729ff87f26172493d642df1b0e366fab4d669abd6013d1d",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "31a3dab1e881a980bc8823176a3091bf30010b0b78d81fa4b762178c71c4a21e",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "7aedd18cdeed257340de08b5a8203da1a07041ef7a2381558f632d32ee59e6ed",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "03e54b64e8072f2b0fbe3eb4b834d077235e39e916d6b9c1710bc8901f4df211",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "556622776c49ea62d6c896146428d225d32d3bb4a81a01a85b48e5cc28de6423",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "d71ad2851b02a29c2f2e2cdcb2ef3f29bb8c398744d4f22a9a5b35b745d95490",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "46a2899a0d3019aa96cadf06c41dc773317f214bfbe7b497e1461594e4b0a283",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "410133996eae64bb289ee25f78372a7596ec3d69c9233410ce48dec04edb07cc",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "77ae146fcc0e41ca7eca1582a697333cc3321d792cba7cd278ba04419aa4e17b",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "0bfc97a66bba196f8440419880b70fd7423dd20f11e92a88172b39ab3099d8b5",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "6caff1eb54ad19fcbb567de1d92eea7b87a1e70eb6651762f4a7c9f23795172f",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "823c0d6bb6cd87898964c62868fb6121a5f5606c777554d69c8e4c877f050c3e",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "bf467f492c467513c99807b12f2830bf8d8c8ecfea25b6b3497610a7ca8ceecb",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo I · El Amparo Indirecto",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "60ed146505135a37b16b09378bb6c4f657b7c704c1c51043602fe46798fdd71e",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "9152df5d3fb3e69f0773f8ccc80ee17f2723211572dc298979ba111d846f93cf",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "419f2022fa6e441185288b18c284ef5f152ac646b6f79223b1f02aab02e6d32c",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "bf72a0b07be4943f17a665573f3efa37b66b5b6bedf8565c0197528486e06938",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "7f85861ebad1b52e367391eb7b2fad3f82c6c03e162275d88de6c7fa97fd73c3",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "83ac68ac899a44fdf036729f507d27ce08656ec2dfb62fd39e220c0cd60a196e",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "b9d6d7dcd3a51abe60e0a13eb6b52f2cdc8d5c9affd0d560a48f0a11f2de5988",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "954c66e4fae0f6e41dfd8ae72ed854a1b2966e35b9633029bb63f79f29c39eb5",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "10de07bb9f7b89822b58896ef6b15d5ec0a7536203567994db3df32fb747c47a",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "0db23dcec0a857c31c07853616dc17eac673f7db5c98abdd00f0d44e4acb53b7",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "f4b7fb6966c979c20a02bd6668da8ffc2bb93393038586178114626b4b5b9902",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "97671c8c42e1fa27ebec1e4c163aac9932c5d836ae5fe6953e35b23c08fdc28a",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "1b9ab423f84516fa88534b169b50179b697cb673bb053fec45b206169996655c",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "18403920f57e044c692b5f31973a64b7886691c382d8d9a704716c72a8aa14a5",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "fe8cee551618f033027b5c6a6ff71e4a9211350be62e17383f6d227d600f738a",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "724f86fc23f732dfb4290274955bd560563861c84da3c74c001f8b1a5fb45607",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "eca6587468136d4bf854b13bb30fd883f0095df292c9eadee907c89787fdd2b6",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "c0b3cf8a3c293c74f5d084074c085bea7ede12ecf9fb473fd159aed47aee575c",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "cd7535ea31e73d2335e65ac547c92f38c6ada6990c7021fcc99b1b9b8235db09",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "06355dc616962efad7cfb2a635a7b946a094db3a1ea73d5e7f99932db1e07b29",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "f67b8047d2efa8435c0f48ce811836a2c02c5d1cef58e2826aef272fde653375",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "3bfd66a7ce739c939628950dfbc4c65785b99dde8b1d94d1c284f24af23e39da",
+  "ubicacion": "Título SEGUNDO · De los Procedimientos de Amparo / Capítulo II · El Amparo Directo",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "8ae97db132ac85a34c2869e201ec461fa6360bbe3c847624cbde114e5defcbe6",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "2e5f2289b4c2888b61d91eb805185f81d714bb63a2ee4561c0a7314f09c89751",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "78bc05b5004b1a0ff2109019cf95cf45474400647d69d251b265e2852ec9a29f",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "6aba4d6a0e52a8cd5b10b1ca663eb98e471bafcda4ed04ef7d7fc4cd2d7dd234",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "66d9766c2761197f25c5c421a07db4d64e6fc45dbf983f0c8da80c0b5b2cc905",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "58b23dc209347a9e2732538aada87af103f776d2ce564fc86b20e91d6ef2c145",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "708c6bb21c605800ff96fe752f0c805a3137875c9233b001fcce91e8affe4e26",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo I · Cumplimiento e Inejecución",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "0b4071564f912adc7c2d6d4d031e57bcb9799bd51a8d5e8f89a6086f22820af4",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo II · Repetición del Acto Reclamado",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "47c1e28761a6e58f8bafc2b0fd004878f254318a49b583d9613d67420305dfa0",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo II · Repetición del Acto Reclamado",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "61163db39b755ae13f70cfa8e4c2e5767acae6448c7e7166f19fbdc2ab799aae",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo III · Recurso de Inconformidad",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "305d6a747b774aa8f5a8d103b9455030acc6d41f91ae33234ec29a549f092714",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo III · Recurso de Inconformidad",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "3611d6a29d44aea7e412ac8f37f6e98c0f9918f28601be31d9a47925cbc42427",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo III · Recurso de Inconformidad",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "557cf4fa407e1487d0919ee1a92c7f13f3afb398258b72533e86f12f080941e7",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo IV · Incidente de Cumplimiento Sustituto",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "eb793fa7990bba6fd7b66893af87f985801dcb2263186c23051826fcee79e5d5",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo IV · Incidente de Cumplimiento Sustituto",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "2f4ec9646eeddd1f51f5526a1c3494276389efd80d10d81383b47074f6f4921c",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo V · Incidente por Exceso o Defecto en el Cumplimiento de la Suspensión",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "c5e75512b47a34a5b18e992ff3c8c6f8983964797e004c37ad094363b35da663",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo V · Incidente por Exceso o Defecto en el Cumplimiento de la Suspensión",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "375f147325427bcf56b75e2ea902eaffbfc0c54eb90e251846849c130752df6b",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo V · Incidente por Exceso o Defecto en el Cumplimiento de la Suspensión",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "42ea70f5df223752b43baa8fd5cd67f044b1d86118d840a4186ec70df5039d07",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo V · Incidente por Exceso o Defecto en el Cumplimiento de la Suspensión",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "e97e54f71e4ea4f466ce0fdfcbb266d446b61873d67d993e0f6b189f939d58de",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo VI · Denuncia por Incumplimiento de la Declaratoria General de Inconstitucionalidad",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "36fd7bee0bf6633800f6d951a147d08f2a505a4fa6dbd9d4968acc025a9b074c",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo VII · Disposiciones Complementarias",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "988c7ef692b01d7af8327a242dd3918fe553f0029753896e3280b14a0156a74b",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo VII · Disposiciones Complementarias",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "55644548712a568b8099b50c7117b10f13949548caf1b3ea2f8ccf2e485caa67",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo VII · Disposiciones Complementarias",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "8b3a7162db41f4ab8baa35bbfe20b1bd64756ff2305224656bf93d662cc9b22c",
+  "ubicacion": "Título TERCERO · LEY DE AMPARO, REGLAMENTARIA DE LOS ARTÍCULOS 103 Y 107 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS / Capítulo VII · Disposiciones Complementarias",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "7461f46780d8fe7fefe4514676e1eaadb21e8c69430816b6f6360d3fd1bb75f5",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "4d877402f7660bcbda6900bc3dc5611b2176fd55df089c60d3dd4b5cf3bdbe7d",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "78939fb96f4f7e4fa583770ac1439ed397a04e2398254f121871edf0abae5979",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "ed5bcad5ecf22350f8c42aa9f80c93aa6a9e564ca4045653fbe28a85e2e7fcdd",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "db0ba9399065e2d3cff41079d58329bf816358a2a6dc78e610c821fdb26f3da0",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "ee536ff21ca7a976348b9d1c1fc73b33d79573b41fd5276edce889348c28a9aa",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "6dbfcd169aa80053581dc1dd23c8f9f30a6c8ea512c7cfe8216d4255f60ec6f1",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo I · Disposiciones Generales",
+  "derogado": true
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "9cdbe962f9b9d118a4e0452564c1fba5fbb19812f6352474734ce1947530c33f",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo II · Jurisprudencia por Precedentes Obligatorios Denominación del Capítulo reformada DOF 07-06-2021",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "49a5069189319a275bb927659a74cc04acdb01502f8b90074f108064f62aad7d",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo II · Jurisprudencia por Precedentes Obligatorios Denominación del Capítulo reformada DOF 07-06-2021",
+  "derogado": true
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "292d476350165253718259c153cf63875f3000988df5445ca667469a663a6223",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo III · Jurisprudencia por Reiteración Capítulo adicionado DOF 07-06-2021",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "e3a0c969f155f8829f088da380ba0f1ac8b386c36da3cb9d3d1585214048371a",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo IV · Jurisprudencia por Contradicción de Criterios Capítulo recorrido (antes Capítulo III) con denominación reformada DOF 07-06-2021",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "f534cc0c8a48ad07c172712aa5dc47769673ed1e8f78e94b4eb74acd13c71d2b",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo IV · Jurisprudencia por Contradicción de Criterios Capítulo recorrido (antes Capítulo III) con denominación reformada DOF 07-06-2021",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "21c44362b74c1853678672a35d2fea92586da34be3de44d1b5885c4306a5edf3",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo IV · Jurisprudencia por Contradicción de Criterios Capítulo recorrido (antes Capítulo III) con denominación reformada DOF 07-06-2021",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "36c4788abca7e537b299e01d063ae826b4724148af594c91454aa0978ce1ebd2",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo V · Interrupción de la Jurisprudencia",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "f0b798e550650b23860dbe248645c44f7504f86054e7ecccff233237ba1c732f",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo V · Interrupción de la Jurisprudencia",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "3e38bb35e969d1212a8652702a278d3928f9894812fa59a66e0acc1799d926cb",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo V · Interrupción de la Jurisprudencia",
+  "derogado": true
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "222e183fcf399362264df3c2d1f35de95dcbca4c0220034e561b54a93e265336",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo VI · Declaratoria General de Inconstitucionalidad",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "3f76670ec7fc9cd54d90f96ab91e3b7c2cc0e61ce89a71a810d5cc42ab93a3eb",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo VI · Declaratoria General de Inconstitucionalidad",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "8e26fad0e0ad3292122371d7761c4e4d76207b3fdabcd83f3aa5e3ecc7fa3093",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo VI · Declaratoria General de Inconstitucionalidad",
+  "derogado": false
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "44a024ce4712f750c3a2e1e3b38bce7a654ab2f9af707299d21c27dc9e8bab10",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo VI · Declaratoria General de Inconstitucionalidad",
+  "derogado": false
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "fc3744b7fbf7a57ec4763863bcd2e684ec23c34f17219f43c7adf94c2ca10398",
+  "ubicacion": "Título CUARTO · Jurisprudencia y Declaratoria General de Inconstitucionalidad / Capítulo VI · Declaratoria General de Inconstitucionalidad",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "e9224f8d1ef3cb019266c599cb8dd7f9dc4de6f6a6608535f69c24f280d6af15",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo I · Medidas Disciplinarias y de Apremio",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "beaaee0574ad27f5676fbd39e6ed9717e8170a1fc018df8aa716fb4564f2378c",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo I · Medidas Disciplinarias y de Apremio",
+  "derogado": false
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "dbea64d3a9db94a1362e4427a56f8f96de5dae1456e5d0db2df2a42f8d21e5b2",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "8d1c2f0117841a140f03a6435c884d376963817f9017b8f94d3903dd03f008b1",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "36791184cdfebec58bccc4cca994593e0264e45a0d768f868ca4c941c8adb5e3",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "29aaf3ecfc687f600fb960416a3c8ee2c28f9dc51a67d6a2a5223ef828db7a9d",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "b58e03c3be817fdf8219e671874decd4eab30a066c5e160d175be8c2e7129497",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "1b4f818c5f9c6737814b63331f490d54cf32ece41558ac352c67b86cd460e0b5",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "5a1e39b3ee3d2a6b036ae2853dd232e94e0b3d0f0421785510e31c4f02215db1",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "5e10ed2475b88c0efc99929bacc07cdf8bb0aebd275a171a8ef1d47e74432744",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "a747e1451e180d20446881d3d891568c8453d95581bc0004156412857d9a1a5e",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "67decd396cc2cad64d6108e86258c63bc81554419a817961243de7d6e6bb3f3b",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "39de8d3ef6cc64f98e60b5866514912d8e0fa12c7a7485ddb0068a94ebaa9913",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "7c07c48faea9eb73c5464824a267700d361e023825cd584221d793828dc5caa9",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "250": {
+  "archivo": "articulos/art-0250.md",
+  "sha256": "1f610136c7791f84062ad8a53e87455cd99ea5d579cb8b2c37ea25ea6f0b46be",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "251": {
+  "archivo": "articulos/art-0251.md",
+  "sha256": "b1ae3c27d756fbab97ab1ec87d03d482ec3909c461a4b2693cf505406ea55e45",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "252": {
+  "archivo": "articulos/art-0252.md",
+  "sha256": "1407831a53ebc460b451c76d9150f9a84cc073be388dbe7d18d2497f2dddf268",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "253": {
+  "archivo": "articulos/art-0253.md",
+  "sha256": "b269a56668a1d019865a543dab0bccb473f7631dbc89a4f72f0d7df748228fa7",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "254": {
+  "archivo": "articulos/art-0254.md",
+  "sha256": "7014fd5105fbb72863de3a30e4f41291e9b5dd8ca205abf49a43439e1072eb76",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "255": {
+  "archivo": "articulos/art-0255.md",
+  "sha256": "b34df04a8d683f52e0202de5a9a526a6d1cb3b911efe8383d3b767e0e90b8193",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "256": {
+  "archivo": "articulos/art-0256.md",
+  "sha256": "b5e76dd1ee9bce8fec10541aaf1a943068386afdf3c98c7dc20cc7a204f7ee54",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "257": {
+  "archivo": "articulos/art-0257.md",
+  "sha256": "452855c084a92c787cfc4cd84457c42a98a037c321b7e48e95e5fd25f69e4f4d",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "258": {
+  "archivo": "articulos/art-0258.md",
+  "sha256": "09a157c9f3280e2b810611cf7f73cc8b8bd4b4d279c5d9036966375d0bc4d08f",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "259": {
+  "archivo": "articulos/art-0259.md",
+  "sha256": "878a02a2c0d596687d9d2c01cad14d01068309e2b739f257e2672c0a0bba1127",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "260": {
+  "archivo": "articulos/art-0260.md",
+  "sha256": "d7918525fa2ec0d0cae52216939814d74774978719c813630f7a174ffe1b78cc",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo II · Responsabilidades y Sanciones",
+  "derogado": false
+ },
+ "261": {
+  "archivo": "articulos/art-0261.md",
+  "sha256": "40a7b2c3f1eeb01a39448f1484f90f2c4dd7abaea2ba91ac4bde491e400aa639",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "262": {
+  "archivo": "articulos/art-0262.md",
+  "sha256": "d4e9391ae2b17aed85e92462ce37575f4a5d19b20d8686e4a83556aad96846d6",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "263": {
+  "archivo": "articulos/art-0263.md",
+  "sha256": "e01860231f8f5c8b51e4f6e859ad30432ac2622b3678b666a68fe1696f4a5533",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "264": {
+  "archivo": "articulos/art-0264.md",
+  "sha256": "e9b707486e0b20af4cb722545ce833e7055b3b106f6cff06bdb723ff63ed3996",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "265": {
+  "archivo": "articulos/art-0265.md",
+  "sha256": "d5c080bfd23c83275b1aec6e50f3585209ae9faf763f71285b9b69bb271bf821",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "266": {
+  "archivo": "articulos/art-0266.md",
+  "sha256": "d951cd955657916c416655765947736c19fe953a9e4e873d25f03db758d11e69",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "267": {
+  "archivo": "articulos/art-0267.md",
+  "sha256": "dd0886d10debb330bff20d297f12a1847609e21dba623bda2a091a8feb1ef1ba",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "268": {
+  "archivo": "articulos/art-0268.md",
+  "sha256": "6a3016f015212da8f3660034b877bdad15d082e4533f72573811116b78ddbbd8",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "269": {
+  "archivo": "articulos/art-0269.md",
+  "sha256": "353c7a395afaf1bf37cc2c74d5b383f54dd3accc93359ffd3c07f183e5eefe51",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "270": {
+  "archivo": "articulos/art-0270.md",
+  "sha256": "ae59d212f0762231a8fc20d2a3bb568f32d8c1ff46d55df8b9818d97c855afdb",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ },
+ "271": {
+  "archivo": "articulos/art-0271.md",
+  "sha256": "6c50edb395956592e0139f2f50c57a4d3bb70fef188f89a8a0a2a76ae1db3366",
+  "ubicacion": "Título QUINTO · Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos / Capítulo III · Delitos",
+  "derogado": false
+ }
+}
