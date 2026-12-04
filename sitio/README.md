@@ -3,7 +3,7 @@
 La consola de consulta de Inteligencia MX: leyes, cifras de ley y reglas de cálculo, con buscador.
 
 - `plantilla.html`: diseño y lógica de la página. Los datos entran en `__DATOS__`.
-- `construir.py`: lee `datos_abiertos/` y escribe `_site/index.html`. No toca `base/`.
+- `construir.py`: lee `datos_abiertos/` y `fuentes/leyes/`, y escribe `_site/index.html` y `_site/leyes/<CLAVE>.json` (el texto de cada artículo, que la página carga al pulsar «Ver artículos»). No toca `base/`.
 - `.github/workflows/pages.yml`: arma y publica en GitHub Pages en cada push a `main`.
 
 Probar en local:
