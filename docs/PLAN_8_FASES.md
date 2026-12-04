@@ -20,7 +20,7 @@ Cada fase cierra con pruebas en verde (`pytest`, `validar_oro.py`, `validar_apor
 | 3 | **Comercio exterior y aduanas** | Ley Aduanera regenerada, Reglamento de la Ley Aduanera, Ley de Comercio Exterior y su Reglamento, LIGIE | Hecha |
 | 4 | **Área civil** | Código Civil Federal, Código Nacional de Procedimientos Civiles y Familiares, Código Federal de Procedimientos Civiles, Ley Federal de Protección al Consumidor | Hecha |
 | 5 | **Contabilidad y estados financieros** | Código de Comercio, LGSM, LGTOC, Ley General de Contabilidad Gubernamental; índice de presentación de estados financieros (NIF serie B) ligado a los artículos que obligan | Hecha |
-| 6 | **Reglas nuevas con casos** | Reserva legal (LGSM 20), DTA (LFD 49), IVA de importación (LIVA 27) y obligaciones de presentación de estados financieros (LGSM 172-177) con casos al centavo | Hecha |
+| 6 | **Reglas nuevas con casos** | Reserva legal (LGSM 20), DTA (LFD 49), IVA de importación (LIVA 27) y estados financieros ante la asamblea (LGSM 172, 181, 272), interés legal civil y mercantil (CCF 2395, CCom 362) y conservación de documentos (CFF 30, CCom 38): R-200 a R-204 | Hecha |
 | 7 | **Artículos en el sitio** | Cada ley con su texto artículo por artículo y búsqueda dentro del texto, cargado bajo demanda | Hecha |
 | 8 | **Calidad y release** | Cotejo pendiente actualizado, backlog (M-501 a M-504), CHANGELOG y versión 0.9.0 preparada | Hecha; el tag y el release los crea quien mantiene el repositorio |
 
