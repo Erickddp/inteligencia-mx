@@ -2,6 +2,41 @@
 
 Generado por `scripts/release.py --changelog` al preparar cada versión. Cada entrada sale de la comparación contra la versión anterior.
 
+## [v0.9.0] - 2026-12-04
+
+Pruebas: 409 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
+
+### Parámetros nuevos
+
+- CCF_INTERES_LEGAL_PCT
+- CCOM_CONSERVACION_ANIOS
+- CCOM_INTERES_MORATORIO_LEGAL_PCT
+- CFF_CONSERVACION_ANIOS
+- DTA_CUOTA_MINIMA
+- DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR
+- DTA_TASA_GENERAL_MILLAR
+- LGSM_ASAMBLEA_ANUAL_MESES
+- LGSM_RESERVA_LEGAL_PCT
+- LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL
+
+### Reglas nuevas
+
+- R-200
+- R-201
+- R-202
+- R-203
+- R-204
+
+### Biblioteca (plan de 8 fases, docs/PLAN_8_FASES.md)
+
+- Cada ley federal trae su materia; materia nueva `comercio_exterior`.
+- Fiscal: LIF2027, LFDC, LFPCA, LSAT, RLSS-ACERF.
+- Comercio exterior: LA regenerada con la reforma DOF 23-10-2026, RLA, LCE, RLCE y LIGIE (tarifa por capítulo y `tarifa.csv`).
+- Civil: CCF, CNPCF, CFPC, LFPC.
+- Mercantil y contable: CCOM, LGSM, LGTOC, LGCG; las NIF de presentación apuntan (`obliga`) a los artículos que obligan.
+- De 27 a 44 leyes y de 10,830 a 19,428 artículos, todos sin cotejar con el DOF.
+- Sitio: texto de cada artículo con búsqueda dentro de la ley y filtro por área.
+
 ## [v0.8.0] - 2026-11-24
 
 Pruebas: 389 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
@@ -21,6 +56,7 @@ Pruebas: 389 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - R-197
 - R-198
 - R-199
+
 
 ## [v0.7.0] - 2026-11-21
 
@@ -65,6 +101,7 @@ Pruebas: 358 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - R-192
 - R-193
 - R-194
+
 
 
 ## [v0.6.0] - 2026-11-14
@@ -139,6 +176,7 @@ Pedido 03 de Timbra, bloques 1 a 6. Cae UNA firma de valor (DEPRECIACION_TASAS_A
 
 
 
+
 ## [v0.5.0] - 2026-11-13
 
 Pruebas: 193 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
@@ -172,6 +210,7 @@ Para Timbra: toma lo que estaba en main sin publicar desde la v0.4.2 (pedido 02:
 - R-169
 - R-170
 - R-171
+
 
 
 
@@ -219,6 +258,7 @@ Sin cambios de valores: no cae ninguna firma. Se agregan reglas, calculadoras, p
 
 - R-138: CORREGIR -> OK
 - R-52: CORREGIR -> OK
+
 
 
 

@@ -22,7 +22,18 @@ Cada fase cierra con pruebas en verde (`pytest`, `validar_oro.py`, `validar_apor
 | 5 | **Contabilidad y estados financieros** | Código de Comercio, LGSM, LGTOC, Ley General de Contabilidad Gubernamental; índice de presentación de estados financieros (NIF serie B) ligado a los artículos que obligan | Hecha |
 | 6 | **Reglas nuevas con casos** | Reserva legal (LGSM 20), DTA (LFD 49), IVA de importación (LIVA 27) y obligaciones de presentación de estados financieros (LGSM 172-177) con casos al centavo | Hecha |
 | 7 | **Artículos en el sitio** | Cada ley con su texto artículo por artículo y búsqueda dentro del texto, cargado bajo demanda | Hecha |
-| 8 | **Calidad y release** | Cotejo pendiente actualizado, backlog, CHANGELOG y release v0.9.0 | Hecha (release lo firma quien mantiene el repo) |
+| 8 | **Calidad y release** | Cotejo pendiente actualizado, backlog (M-501 a M-504), CHANGELOG y versión 0.9.0 preparada | Hecha; el tag y el release los crea quien mantiene el repositorio |
+
+## Resultado (4-dic-2026)
+
+| | v0.8.0 | v0.9.0 |
+|---|---|---|
+| Leyes, códigos y reglamentos | 27 | 44 |
+| Artículos | 10,830 | 19,428 |
+| Fracciones arancelarias leídas (LIGIE) | 0 | 6,126 (más ~2,000 a revisar) |
+| Cifras de ley (parámetros) | 142 | 152 |
+| Reglas | 134 | 139 |
+| Casos al centavo | 389 | 409 |
 
 ## Lo que sigue (después de estas 8 fases)
 
