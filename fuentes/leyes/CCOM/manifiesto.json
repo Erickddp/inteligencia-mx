@@ -1,0 +1,19 @@
+{
+ "clave": "CCOM",
+ "nombre": "Código de Comercio",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-11-14",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "b99bbf981434011b6351ef308922fea90f6f0f8777b113183cf1737840c5bbef",
+ "sha256_texto": "3e0f474f8190a965cc43b55c347365f044cd1c3da3d6c2f0a4625f0d8ff953c5",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 1641,
+ "derogados": 859,
+ "materia": "mercantil"
+}

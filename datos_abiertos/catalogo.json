@@ -56,8 +56,8 @@
     "cotejo_humano",
     "sha256_pdf"
    ],
-   "filas": 27,
-   "sha256": "6db1c5f3faa2f63bba39344890ac4795f4e60f74228fd362bdc34790362a3823"
+   "filas": 44,
+   "sha256": "0160087c9dbdaf137c87a01ded280aba3b913b2d5648d4b5201e7088532640ab"
   },
   "citas.csv": {
    "descripcion": "Citas estructuradas de reglas y parámetros a artículos de la biblioteca.",

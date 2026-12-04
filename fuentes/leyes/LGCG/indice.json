@@ -1,0 +1,524 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "c5fdeda9436236f4d024c970c7aeb4c88c8393ffc0163028ecf7dff84b7f890a",
+  "ubicacion": "Título PRIMERO · Objeto y Definiciones de la Ley / Capítulo ÚNICO · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "c95cd3448bbfc3c02e204985b5485515c3c8879c17ac2cd5b5fad89ae90e133c",
+  "ubicacion": "Título PRIMERO · Objeto y Definiciones de la Ley / Capítulo ÚNICO · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "85e95a02265007446f5f1a4b6330a9bfde4c2faf1750e33d60010d4a2cbe0b65",
+  "ubicacion": "Título PRIMERO · Objeto y Definiciones de la Ley / Capítulo ÚNICO · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "f4769f65495283742cb0ff6398d44f800ae604b3f936c1a28c60cdbf63840fe6",
+  "ubicacion": "Título PRIMERO · Objeto y Definiciones de la Ley / Capítulo ÚNICO · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "3ec561d5df99fda67cc9b99bdba10b5b78bd47047ed90941e1d7adf70ce1f425",
+  "ubicacion": "Título PRIMERO · Objeto y Definiciones de la Ley / Capítulo ÚNICO · Disposiciones Generales",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "bb392682d93e0f5bf0e4962bf2dd4c00d9ece4af8a9e77372f47bdc461af339b",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo I · Del Consejo Nacional de Armonización Contable",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "bffc4d79f0563171bfca8083a4886f18931cd46f21242398b592a2b9497282ea",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo I · Del Consejo Nacional de Armonización Contable",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "42f56f82aa894854c9aa6e669d629353400d46916d8001441ec5322bd9db8bfe",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo I · Del Consejo Nacional de Armonización Contable",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "c7738093debeeb8da6b4cb8cda0335d29715a42b3a9e711d06c3c1f3bc1ee603",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo I · Del Consejo Nacional de Armonización Contable",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "b74b749ddbc544bc3e3b32432658dcc856a7a81cfd464919e2e49838660ded25",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo I · Del Consejo Nacional de Armonización Contable",
+  "derogado": false
+ },
+ "10-bis": {
+  "archivo": "articulos/art-0010-bis.md",
+  "sha256": "408959885d5415c41b47c0d41e523a1a021615e2b77f388b5cef1f151d9d3190",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo I · Del Consejo Nacional de Armonización Contable",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "901a5b2731aa19dbeb0556c86f72fdd0513384413c9fa05b2f7decc294d37f7a",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo II · Del Secretario Técnico",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "38b9d30ce9657ac1cfd8cf711fc0835193a03bc03e9b59bf4be539604cb2f2c7",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo III · Del Comité Consultivo",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "3c3e58d63e057af929f72b1327036e5b788468e34f41e4bafdc7def09909d740",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo III · Del Comité Consultivo",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "e61d7f939d5356e176088ed7f6334c787029d92ae26843432504e7b6b17bd93c",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo IV · Del Procedimiento para la Emisión de Disposiciones y para el Seguimiento de su Cumplimiento",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "2919a3a9f83d2a0bcfb4820f75af9f5a1290c1d772bd64d4f7de5349bf779ab3",
+  "ubicacion": "Título SEGUNDO · De la Rectoría de la Armonización Contable / Capítulo IV · Del Procedimiento para la Emisión de Disposiciones y para el Seguimiento de su Cumplimiento",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "7d958c7528be091e4e048b78ab28b96cb1f2afa3b26112110c87d55e12e3d6ca",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "903a8a99f57dfe3853d4884b2855c8a29bfca8efdf6c9a8e320fbc599c467400",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "a312679b2d883fc0a129f57453d6626720df2fe3a47d64d977d10e646c06ff81",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "3ec2139d98b984d80261078a1f1abf7072feaf88f57d0407aa21a7296ca0686c",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "1d18225c126d6e18efa0fa275aac51da64c1a9dfd4e97ec0e98784187343b8eb",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "834fc7beea54acbe69f833a4c37154367df668b6d6d0679e42ea5a4f6d99022c",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "7f82df323832fecdad6017e66611065f298b1d107fd14d71a514dd950b09ec6d",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo I · Del Sistema de Contabilidad Gubernamental",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "cce095329a915ad344bc7255d15fae0e97afdaf5264021b12ea11f37dd6f58f5",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "fc153bcf774a0997601e6388d680e0ade1cde2e2d31942aeaea205e8a5cec8de",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "298abd0a88c4d2fc15a3ab79f3f5bf8ab8807e033624ea15d69c58e7a480777c",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "8aecbb0cda734981db264ffa9e2617c154bf4559db4a9c106171008b2855b481",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "865b77c1699b3cdc0bcb53b18b72569d3362eef396475b66f1bbaedc09cd9bc5",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "1c35e6a3372b0153f7830b2ba08f991bf26ef2b3c302246b6a25572c5a612e42",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "a194110942c92b9470b701926ba003f9afbde0a22a1e276dff0d3bcd0041a848",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "1de1a63466b973a3b14755d3e9125b46d9cf15a4c15d28a90b3e7852c114d9a9",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "d7b84e7fd225619a6a0c15d1b674715c424d79186a0197a48f65d6695a0c0aee",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "cbc5976c329fa5902a66029ee0b0a765847c911a0ec3f20ab09e0920a5283559",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo II · Del Registro Patrimonial",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "a51905494fe5b6ba7f32003bc4b59b28056461e89653ca156b5019ded0d24040",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "8af98159f4cf44292adb17388917fb253ca246e3874c3b789d185de8f7ee6ac3",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "007475f893b6c3ad6f62e5233da52b03340b0f7f5d6d8f2b9cca494665eefa81",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "e3ddc20ec77f3eeb6692dcc70b2e09b81309666d0e66200e157a38ad6866dbf8",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "a488f4df6039e0a189e3a93c107b6e3075ba7926af52a8b9380ee380c654a588",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "1c23e4081b8a1a08d05a5427b2807f4596584eb45c3510afa760478b16610e88",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "bc1c2af4ed0d12df45fc91d4143a394c78ebaa523c1e83ff8d74cf153b7acf8f",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "1cb91ed735867eb116af54802663b00c3f613c8303d6641cac47fed1ebd645f1",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "1b025930f93e089c733f1031313416ae49917a5dcb625a0b10bb2c30e35621fa",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "a3bf8233f090318f57e06a36498952419b80c8d991cb4c47e8572a47cc29d415",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "81a931e899ba0fb3cac052a6189faa7592da7221721181dc08d718306401442a",
+  "ubicacion": "Título TERCERO · De la Contabilidad Gubernamental / Capítulo III · Del Registro Contable de las Operaciones",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "7ba56829ef3631a514db7b0b50a20f1a89c4b4bfae8cbe7f2bbb7169b22df04d",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "19b02b45033c170c18c759283637cc1d9d1585990fd4998b3c62da364ddc41db",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "b605ec5e5bba39f8b348fe7b416fa6a35bd4ce1245e463f754e2001ace87d36d",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "6aa2abbf117c875a9ae25110df2c7376549c73016a4f9c01b1f86f8b95c8e115",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "05938578a48c58bc9401f58e773362b52536c8c0577e38aa7a493fbcea2889c8",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "a63befdba7dab48135f2f3dc2d47b0612336a638d52e86187baaba975423cd22",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "5db62680590dbd74e3f096b6725d7a3fc4df41148ebe70b44ee0e861afda50fe",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "a6caa52f94bf5aae7f3293e69783e275b1e475fdea51e029ad690457bc301322",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo I · De la Información Financiera Gubernamental",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "3702c34bf55bfb89c2790759a00f5304fa313690fcbeb77cd96a2947f85f554a",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo II · Del Contenido de la Cuenta Pública",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "0a871bbbb22ddbc0df0ec3ae260356c5e44db042d09bbf238b0435643cb4cd0c",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo II · Del Contenido de la Cuenta Pública",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "83c88d1ab143ab1713057fdae571b505cfb22327375963737b58d2fce463eea3",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo II · Del Contenido de la Cuenta Pública",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "5a13499610aa24408118ea7bd95d8e40dba5bd2af04babf132973449930c7453",
+  "ubicacion": "Título CUARTO · De la Información Financiera Gubernamental y la Cuenta Pública / Capítulo II · Del Contenido de la Cuenta Pública",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "a25e59a60640dabfd7b60b0bd901a41c7976f454d9c7550994114779c27b33f6",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo I · Disposiciones Generales Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "5037a3c1895c3d8c058586537d3d9b4eae40c1a69852dc2bd9b41fba66abe788",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo I · Disposiciones Generales Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "875802d1d9d7f7442ebb594c2a2044dcf5e0969cdb63fa5b5b34de4fa2b7db3e",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo I · Disposiciones Generales Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "aa0889abdb5f870850dc55dc0b24f9cd254ce7082426f2430ad68800af0a3829",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo I · Disposiciones Generales Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "c415b6fa1bd08dea84c96490500bc12ddb9c19e11cd36542f9af907ad9a55ead",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo II · De la Información Financiera Relativa a la Elaboración de las Iniciativas de Ley de Ingresos y los Proyectos de Presupuesto de Egresos Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "ac34c788a48a05c4c3d1de138a895706cad7321ac0dfb1f7c82be39e975f5f73",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo II · De la Información Financiera Relativa a la Elaboración de las Iniciativas de Ley de Ingresos y los Proyectos de Presupuesto de Egresos Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "df55808944c999a31c4ead89ba473a7f72b7dbb4074ff78773b8e360395ab9c3",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo II · De la Información Financiera Relativa a la Elaboración de las Iniciativas de Ley de Ingresos y los Proyectos de Presupuesto de Egresos Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "11108ddcacc1db5dfbce49bff4a090d2348f243cb10d0a7d347369b8bb17e233",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo III · De la Información Financiera Relativa a la Aprobación de las Leyes de Ingresos y de los Presupuestos de Egresos Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "131ebf9b591f5d0ea04065809c6f6d98bded77a22a2dcea1e7f0f9baa5620006",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo III · De la Información Financiera Relativa a la Aprobación de las Leyes de Ingresos y de los Presupuestos de Egresos Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "f675701851521d1e24c21ec37dc2177c6a8f70562d35ec08d38beb2c2d7c8978",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo III · De la Información Financiera Relativa a la Aprobación de las Leyes de Ingresos y de los Presupuestos de Egresos Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "cad6badacdce94f8f37e2103a500441109bff896acfd14c22fb70d5fe63c6e1b",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "b38b724174e2f7f496d49fe2d42ab79f7f93441adaa9f5addce32f014928803e",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "3b95529aa04c7e2fdfebc64d0ddf380cac11035acf044449f1e81b202e7407db",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "c0c5d0a6821a6fba7f1d4a964a4203cb1df012295640d80cb383f394b9d64567",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "88bfb46464552e07f0c35aadfd00a53944ee528ed5f61f57c664fc71aff8752b",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "532b9200d552e845e7256ebf25feb22e6eb21cbfe3fa315247c7a2603fb09c35",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "9881d331bc1e6485dea3e6a957ee2c2fe45d2da139216f3abf4db51d3512685e",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "8c63a9bc992522c8d8b0e8b7da517dd23cfd558e987af52798b32ed93b40f81e",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "423c3f51423908bf7993eeaffaa0860eabb66d7d7f624064b5de24250738ec65",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "928a9f732b7028aed96266f479bd4e75937c8ac204273339f1f01ae7c32979ce",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "cd1c012416c490ce276b7e481deebc17f4e28463d4f19b189d31e259e1339269",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "c3258c8bb6c56e0b6fe38775cde4dd584d6e758bc5446dd41584f7c9d7af0623",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "ee07dc3ddf114c739e5bdeb1a95af870a91d915aed7edd2c8fc287ff0aa6e672",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo IV · De la Información Relativa al Ejercicio Presupuestario Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "0087fbfd05cecb958d94ee3d0fc329a7139d6e67238aa613a3f5cf376752c11a",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo V · De la Información Financiera Relativa a la Evaluación y Rendición de Cuentas Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "f5c7d352f0d2bbb3193ec037c79983fdb8492fe12903aa2245e78c31de5d64b8",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo V · De la Información Financiera Relativa a la Evaluación y Rendición de Cuentas Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "0bb9a0e8055f1a354e96026e72fdee1a1e287c1c0e410d3579a01f55f0aecb9b",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo V · De la Información Financiera Relativa a la Evaluación y Rendición de Cuentas Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "eea38f76453b0884d21366554d082fb917aef2e4266ed6a9ce0bc6ce25cc64fc",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo V · De la Información Financiera Relativa a la Evaluación y Rendición de Cuentas Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "50a9524073994ac2693d97d71ce8ce6c9548be7e93a5580aaeafe611060327d0",
+  "ubicacion": "Título QUINTO · De la Transparencia y Difusión de la Información Financiera Título adicionado DOF 12-11-2012 / Capítulo V · De la Información Financiera Relativa a la Evaluación y Rendición de Cuentas Capítulo adicionado DOF 12-11-2012",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "82573097053661d6bc3978e7f4990c6c043298ed1f6b7fa33d0f761f98833f03",
+  "ubicacion": "Título SEXTO · De las Sanciones Título recorrido (antes Título Quinto) DOF 12-11-2012 / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "f2649db12e5917968f15242fdad80b70758521cc28179dbe013d40dcd8cef56a",
+  "ubicacion": "Título SEXTO · De las Sanciones Título recorrido (antes Título Quinto) DOF 12-11-2012 / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "4aafc17db83afac86d0dc702431c04f6df0d315d999d1e42c2a99c515fbc0306",
+  "ubicacion": "Título SEXTO · De las Sanciones Título recorrido (antes Título Quinto) DOF 12-11-2012 / Capítulo ÚNICO",
+  "derogado": false
+ }
+}

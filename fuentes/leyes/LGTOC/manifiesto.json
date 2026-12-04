@@ -1,0 +1,19 @@
+{
+ "clave": "LGTOC",
+ "nombre": "Ley General de Títulos y Operaciones de Crédito",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2024-03-26",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "cf8a5d05500ddbe21885db4a8f1128cf95b3aaab95b7982a47aa33baea652361",
+ "sha256_texto": "98e139c7a195cb44db64d5211c66a3435b19ed32fe8e6e4bb2ae2c9829a36271",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 463,
+ "derogados": 9,
+ "materia": "mercantil"
+}

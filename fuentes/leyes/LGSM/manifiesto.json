@@ -1,0 +1,19 @@
+{
+ "clave": "LGSM",
+ "nombre": "Ley General de Sociedades Mercantiles",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSM.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2023-10-20",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "72b051296792cad896ac90e814ff8949e4ac140bf5ca5cc08f2f03e5e95aeac3",
+ "sha256_texto": "056acd74cd781a7c6a7e64a8ee7635351ce8380aca7c19a4b9cf85fa18945aaf",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 277,
+ "derogados": 3,
+ "materia": "mercantil"
+}
