@@ -1,0 +1,1178 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "86d636a44d5ffd2300b0297fba7431d21abef59dc271fc4c389af07b8c689187",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "c27b406dbfb34ce632d3df961327cebaa27c87e1168c839d78155a24af810610",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "91fdc0da5e1f25d13a85875b2114aa315be0cdb853a1266a76eb5a8bff3e374d",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "92ba56d0b8250abd4a91012d6a98cd60460163ecf344b7ce0fbf9b121e780123",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "269b64e4c096e9aa595c99b9d6126392699349eab9b04191ac96cad427c88809",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "bed1b15725c17f4958bc3fae728185ee7ecc36e58f7ea3f51a077eee4037d795",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "da86e8a000534470a46465ddd1fbf4f560a7f924965a827d3b219b55b8ed4a8f",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "9e2b8f6408fb4b7c371dfcaaf49c135dbf6f9aa20f447b00bacfa7e9d13eb5f5",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "a71478023254db95381ac319d7433dc44443310360aa1ee6086b460101acf273",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "66f8838aea0dedc50e593924ad20568c9b5353099c3ffa5de9b187f1d25419db",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "1984fb8934ca94b623a0996f4b58efc4f6666971e1db45f71c8931b1b455de96",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "c0e4f1e050a84eacdb895803e09bc0f9291f93bafc24dffae0555496f03c1fb1",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo I · DEL REGISTRO DE LOS PATRONES",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "4f158314714a5c4efac1cae594d04f9e87f4a8c8af42023fd0d51644be1e536e",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo I · DEL REGISTRO DE LOS PATRONES",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "a3647dbe745d44602c8af969a8fcdd28186f982af89d83a6329d7b15cad52ca3",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo I · DEL REGISTRO DE LOS PATRONES",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "e9779b865c106b8a85cd6317b2157301165af0223203630efc0ac4d06d40619f",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo I · DEL REGISTRO DE LOS PATRONES",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "6f668d0345408a1bf9c1573900d680ae875ea60f5d3167510596b196b58a7cee",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo I · DEL REGISTRO DE LOS PATRONES",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "dff896a8a97ff8689f1d390b52523751cb69b2f18a3bd339d547b282ebae9792",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo I · DEL REGISTRO DE LOS PATRONES",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "a0560bc64f69f5b461001d54855624051d391a64477841093cd91d2387de219b",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "7b023214321544698993e8a26f1e005b96ca8dcb3d6ecba3fe008478e5fc0fd2",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "818cf838182c0c94c37032da10507fe2b9613469722da6d254ed0e45a7e60f1d",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "ebc64ec6e21079eaf5c63d35a246fe9a3389d60bc418d0ca072147de35b15963",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "cea6b310f7cbe188a398d6ee75d394636439d1fac4dc57cfd281c52fbc8eba6f",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "5577238550ac03b69379e2308697eacd72615bdd0cf3f7fc77f54bfd40159f8f",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "780959a6fba36a16559c45bef10c26e57f28ffe5e9bdde596190cc2ad4d65d7d",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "06a37c447b653a66d881cb868087d3422d279cb05f4c220899bda3d39e2fa1b4",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "884fa800c096de8dcae5c896dd6ce5770c1a074376122f755ba67b228339bdfe",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "a65ee5666856b8eba4552b5004ec885aa916701feb8dea0d9bd06123344ffb20",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "981b5db7fcab9fc62212f3d00a1f1bb8b76e9b24e9732351b545dcdcd227fc5e",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "075f735d14fbf00d8260b6efd28bd1aa88dda47b4a67b3c81b8276653957d9fb",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "71af85bb8fd97aa61463be3944eba96855dcd2315740646a6035b2983cb96a5d",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "85d2fcf7771b65ce4facf84256c744b8651457b5394d28003f15317bd0805d7d",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "761a730287598a6d28daccd43e6280afb49e754c1c299a13054799d21b5414de",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "a7b8e68fd44c8ecafdef230f0dcf767d220bbcafbb14bb7b59331abfdba7e5b8",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "7dbd5936c1ca048358523199b86e9ed5665458025b301a0c79f4b6598760ac75",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "5354b5bee87fe8ba49caa9263405651b0f680c3e872f967d97d204ff868d3e95",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "c47cd6e44bbada9a18f1db641aa8706a69c8b1743ab4a252f01b894a6a2e6a6b",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "531593c5f3bb7349d0f5a1761c20ea874868488debc9febf01178f0f4b4ddfb6",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "bf7d7974dd0c3144d7e07666c055425046f6e96db2a74d8a32e185bafce20c61",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "39839bc1595d1496299b706dbc201e937669c59067c41ea5645432c7be838b11",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "ba756ede99db96f6b1a651e7e4d2f80d4b12cfa9d863e6f9933db01ed624f80a",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "402e9986c1df94580216d8d218dd5a7d20d9e12442f1f6ff6f69e8fe41197746",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "d72c8f1bca59797b49824e6b5b26d6e4b915f3bf6a0acbd4b7f77ebe347d5f22",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "ded2e0d14eb24856c081ba111d335300b75c37c2db9f7b38c645b89880746302",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "f7af44f7f7923ea79f1911c841846fc892277aee4223985f99cd5d7fb3ece7d8",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo II · DE LA CLASIFICACIÓN DE LAS EMPRESAS Y DETERMINACIÓN DE LA PRIMA EN EL SEGURO DE RIESGOS DE TRABAJO",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "3f92051a969a0041939f4fd98bad7e89566f6be548e6ce12203448cb86fa2785",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "37e18cd0bf32c962979f15209a2a09fd097604f8344ca8745ce5913f0e28392e",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "3a567157c8c94ce9bd22347f00f0ac437d23214e14646e793744bbd004233b7b",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "3c1991c8e0bbd824c361ec7197f4f0f36968f932fa44e0dd37a5b47bfa29064c",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "3bcb6bfc8ce7ed18850775a08df6c3850971a6525e36af2ccd710a6061419289",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "f72f3fbc29d3e127e4df24e3695e3f6401e8dc5160786fdb8462a08525376fa2",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "38c776fcf1fe0f0991306cd901c0c24129993701ef8b0651ca3c9ae6000ba6c6",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "e0271ccf0bb037b9909121541acf5303fd8518a308f8237fdae09392728e5be8",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo III · DE LA INSCRIPCIÓN DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "5fc43d02e9b9c608013588a4af97b66b460ec178e839c83959f5db55a1fcc0ee",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo IV · DE LAS MODIFICACIONES SALARIALES DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "6e4fc77a682ff525427d55bf490449592f4c870dea6d845be761cb052f6059eb",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo IV · DE LAS MODIFICACIONES SALARIALES DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "4132049494c47db927a15d07131cb8328d2d881ad8fc41fd0ab909b7e83371b1",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo IV · DE LAS MODIFICACIONES SALARIALES DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "8e0d426c48c46a9395f62d050818aa1f7e4847faa65d135437341a8f1fe5d70a",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo IV · DE LAS MODIFICACIONES SALARIALES DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "6130b131a3eecafaa796a612d758856bd57ccea9cfded6a1897b7f073f9a903b",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo V · DE LAS BAJAS DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "d7b160f6a5fcb42c1134f83dd5ba570abdc239ee9fc64e7d491064204789ddfa",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo V · DE LAS BAJAS DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "20c2f3cfeb2197badf36a090f8d66b98787700f13d04417026b70b929e42db7b",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo V · DE LAS BAJAS DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "25992fb6a9994224e351ecb833ec5edc918ac25c488179068e342ec985acce5a",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo V · DE LAS BAJAS DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "59f92a1083172f8c0894833b0e81e70773051cf2fe90c71960fc73abcd7c96ef",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo V · DE LAS BAJAS DE LOS TRABAJADORES",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "0be638fdc1513d1808543d2fa4a95f8f30816765070fc0c28cd9a4e214c57f88",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VI · DE LA JORNADA Y SEMANA REDUCIDAS",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "c378d968a5c1b505002b456e7106973a5fb3b8071709fa2fe6b325fe66b307b2",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VI · DE LA JORNADA Y SEMANA REDUCIDAS",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "f098637581b1b478498afa327075a71c2de9603b466bc31e446d5447cda82d29",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VII · DE LA CONTINUACIÓN VOLUNTARIA EN EL RÉGIMEN OBLIGATORIO",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "abf86ce8a33a3af38180ee16eafc7384afbe9bb3c0f7f59777bb6f6f7baf3869",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VII · DE LA CONTINUACIÓN VOLUNTARIA EN EL RÉGIMEN OBLIGATORIO",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "0d250fd58afd3289bf2a012826c8498d314f46cdd6b3b2b40b9fc0cb67e415ef",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VII · DE LA CONTINUACIÓN VOLUNTARIA EN EL RÉGIMEN OBLIGATORIO",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "296eb024242bde7b904e8f77ff54704fe1c00a1654ff5f1e6de71550f9b6300f",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "2e7c6f7e0398b33ce036972d4110612a569ce276cc298dc3a8a1d5a17fa8c01f",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "a9ba2bd2ddef81d4673e9f8003087ebf5eb4d4476a29a50783c6cde84535c9e9",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "6c5057039ade6de7f91d3019586108c6362347ecd9da07fe5e44a409c78b2a2e",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "ff570000f0bfa51c1be9d5460d9874911ba77224c28d5e73184c8a8339cfc68e",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "17aa4fa4267db07a1cfaee7e02ba919bf0289e1d9569fe00414ad106f1ea5a22",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "b1a615b15b7c0c58b82e79f7d5e4a43dc9f4bed2fc2a6c75b27a84acb09c96c8",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "43b023736b897e7a8504d86cfc265e3cd3f78493dab7c8d3f83b64c21036fc80",
+  "ubicacion": "Título SEGUNDO · AFILIACIÓN / Capítulo VIII · DE LA VIGENCIA DE DERECHOS",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "8901ab9ca744f7a390d6cdc045d77463d167e488c1464f9a6c949869f93b6ba4",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "a3b442c495a401377931be9a7cd9ed889bfbe268d3f6a7b169640dba0e090767",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "a410a851b773c6ebc8cb69acdc6c0228e8e35ddbc2627acea430ece839b4eba1",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "3219001395128919d6454f3422275bd4e5a5eca0ae2bfe9616e0798e094ce43e",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "b7ed955c890cf7909d0675e4c1af698e8445dc55b13e3c5bce9ef377f392a79d",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "dcf35ec4e314cb471624df5a48997eaa2c873f923e7224dac8228d6704226c2a",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "cdc3554f3e492c18f525fc52e80e31d4b163e48ba7fceda311a474a467057769",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "06acd104d072416f9eac007c46d8947ec3c6b9e43062de08752edda879b98f7e",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "c98b0a627d8eb83e6c62f7fc03486e93e8cc1f031e69f4ea4c31d0cfb74f2730",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "080ca9a2ce33213d0223fdcffda948b540566444df69b3cb0fb5e1a9c7cbd8bd",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "1952cc7b3c918ffd1870b4dd87732a763b37f209952b7c0f66ff7828eafe7363",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "6d54c71b04dadd76eff048692b17212f64bc952b2fc3e13f196ede0a5089f563",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "e2a372740e10d3c0f9de3aaf5e1a8ae788080f746266aab0f44431f34093a27c",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "f3e5968a6b79dd5f5cc7e9a28adebc61d5a604aca31e1a07a716df7a37d68027",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "8eec583f44a46eb4d04a232fae53380e53b17f0b8fdf484fb7358a378ff11d8f",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "36dc736a0208aaeb32a2694f21fd7f9039a0c47c4683648f27fb50c4ed19adc7",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo II · DE LOS TRABAJADORES AL SERVICIO DE LAS DEPENDENCIAS Y ENTIDADES DE LAS ADMINISTRACIONES PÚBLICAS DE LA FEDERACIÓN, ENTIDADES FEDERATIVAS Y MUNICIPIOS QUE ESTÉN EXCLUIDOS O NO COMPRENDIDOS EN OTRAS LEYES O DECRETOS COMO SUJETOS DE SEGURIDAD SOCIAL",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "c64f4589d630ec0f310d90a03fe1acc168f312236c7a3a4214943963b392c152",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo II · DE LOS TRABAJADORES AL SERVICIO DE LAS DEPENDENCIAS Y ENTIDADES DE LAS ADMINISTRACIONES PÚBLICAS DE LA FEDERACIÓN, ENTIDADES FEDERATIVAS Y MUNICIPIOS QUE ESTÉN EXCLUIDOS O NO COMPRENDIDOS EN OTRAS LEYES O DECRETOS COMO SUJETOS DE SEGURIDAD SOCIAL",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "7036a14779f6430df5660cb8717892fa495ffe76d38a3b9626bd1a41cffbc6ce",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo II · DE LOS TRABAJADORES AL SERVICIO DE LAS DEPENDENCIAS Y ENTIDADES DE LAS ADMINISTRACIONES PÚBLICAS DE LA FEDERACIÓN, ENTIDADES FEDERATIVAS Y MUNICIPIOS QUE ESTÉN EXCLUIDOS O NO COMPRENDIDOS EN OTRAS LEYES O DECRETOS COMO SUJETOS DE SEGURIDAD SOCIAL",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "a5e23b1e950a897fbaa1d4326ecac188de3fd1b068a7b1da830cd27ca883fa95",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo III · DE LOS EJIDATARIOS, COMUNEROS, COLONOS Y PEQUEÑOS PROPIETARIOS",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "58ab1f33f40b528d41d18379cc37aeb149b9f3ab70803b39521b6efff36e11f6",
+  "ubicacion": "Título TERCERO · INCORPORACIÓN VOLUNTARIA AL RÉGIMEN OBLIGATORIO / Capítulo III · DE LOS EJIDATARIOS, COMUNEROS, COLONOS Y PEQUEÑOS PROPIETARIOS",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "8b4f5c300007ab5346d6fe5098cfd6f24ad91e6f36ea8be9da1f417e23b2859c",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "d424902bade96ae911524a75f6f6e39d4da86ea0e929ddcb919fc6baa1ae2962",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "7d933c2ffe1767cfdda9939eb4b8132328e6c4994ddb3a4c48bb4f6e507f932c",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "a60355f4785c478d1cd7b60b312575a8ddd6ea9b3da9daeade5d963771edd3d6",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "c9a017e66808672eb57a75012424e2a8cf54bd4aa453bea8aa9b6c967a4abce0",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "dd0b80df3c1276f6a62b3870485a3a8de64943375fda425228bc4822b64ae288",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "1bf94624136acdb4cf03ac80779fa2c0fad857a32dff85e8a77da4cdbfe01f19",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "f380f24ae1f54a8f03ba4017121f7697c4c8d906d00704d9156cb289f2282601",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "b242e0a24f17b646786b33c34017f338f183abed138543f17796ed84c15ec09d",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "07975b2a322d7dac02f53f1a7783ce1e6b6075c77ddbce077afb40ca88d91ebf",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "3e306b462b0ae49a927ca4c6ea7562fc7ff7fa770da15c84f4fcad507b2d258a",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "3e40a53d97f926d3401126c009031347f7d42cbc62537f18762109edf8fa5945",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "c92e18426ab94885d91c9a1714ab75f51245112f8e1f18f0c88d3925846f5077",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo II · DE LA INCORPORACIÓN E INICIO DE SERVICIOS",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "10d05f9da382a9abe87e4bf849fbfa304bab97b1149dbfb0aa531020bb23107e",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo III · DE LA TERMINACIÓN DEL ASEGURAMIENTO",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "02ce90799007ba98e6d30c83d91525d0d2fb7b10fe402568d5685b2c518b7620",
+  "ubicacion": "Título CUARTO · SEGURO DE SALUD PARA LA FAMILIA / Capítulo III · DE LA TERMINACIÓN DEL ASEGURAMIENTO",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "840af359a8c3e31fcd5ff322cbb7756d88abf2de9fd44efc614d3f68fa6d8cce",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "015c0461a0ee72020f023c8f6f4a201aa15871c878f61378eb46bb855234dcfe",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "d7ef3fa35ea9af79f3015537020d8d5c2bf4a2fd27d27ae9eaa296a50f40033f",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "2cd5170ddf14c63baa661e8c42a6b97a7dd338e80f29e9f0155e67c44d35c8c2",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "4753eafbf608af8d7da987c449a4dfa34429048723ce4ea5d59ca73d504ce0fb",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "8cc42274e7b5c7e19d32d9478cca4c4403e46cfea2fec86caf82c8bb9b1fe172",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "0eebb2188fac68fce32a0b68cb76efe42b0dd7dc378aba10c544c8c5aa0b3d61",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "52cc43e33a30f2448d295e9acfd5454c046d2903d45b1832b372d64c0a596f5a",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "f452c2c435a3c96862827ed1559b514a16eabd23fd52e8479b1c31adb58f2cb5",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "5f0e140c8842b9964a03ea39dd95628105eeb25d55029bbdfd9138a3b7164ef4",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo II · DE LA DETERMINACIÓN DE CRÉDITOS",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "139a9877b9a62c52b50a4ce26c9e67e25702435577124b0ce78428d31ebb2277",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo III · DEL PAGO",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "47af979724f8de5d4b27e387d3937b14e8f9c94ba55c1e91ddd08c7eb8b16afc",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo III · DEL PAGO",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "a9abe40e53023ca2c38706563600ac3628a5a3b1cc896cd43fabad597cc16314",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo III · DEL PAGO",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "15bdc7fe17f7c7e0c6f4d59a2f8ba25c91254a3c86773832d39617a162208a24",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo III · DEL PAGO",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "29b9a262285c946f40f7a0a97f56ff2c76bb41dd0989db921202b54848a66856",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo III · DEL PAGO",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "e7f034beac6583258efdedf9d5eacf4202b59c3096dc0684b281970c78d8d3e3",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo IV · DE LOS PLAZOS PARA EL PAGO",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "1e4a5acf2598c19612bb3a7ba1c2ba68c8a182858bdd7098c12a02983eae3595",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo IV · DE LOS PLAZOS PARA EL PAGO",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "36ca658cf1c311958e01d048c11bfc764e470a150f371dc0dd934473c9785b6d",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo IV · DE LOS PLAZOS PARA EL PAGO",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "3b4b35f2fc5ea9ab13a466258ed759b5874b9d13e8c7e9ad0f1a317e62577828",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo IV · DE LOS PLAZOS PARA EL PAGO",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "70f7d86312d77b9569ceff525526bbd302baa81501da85fe1455437eb5e1abd3",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo IV · DE LOS PLAZOS PARA EL PAGO",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "59e6f5956f74fe4eb37b4798fda4eb1950aeafa2c831a68fb0952e21ae7620aa",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo IV · DE LOS PLAZOS PARA EL PAGO",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "99c32f51a9f0c7549683dcc492622f57a6189712f2b64ab9278da52068377673",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo V · DE LOS PAGOS EFECTUADOS SIN JUSTIFICACIÓN LEGAL",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "77dbeeae8560ba42c79145027c676cc2fc90c8c29452ee6ba55bf31c67f716b9",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo V · DE LOS PAGOS EFECTUADOS SIN JUSTIFICACIÓN LEGAL",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "77340285a41f073bd2991a65f94bd2fa5bf8769952cf3ecb5320bac7ccdac766",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "2580cd69366335114dfa6cf123819e7658253c14330c38b0471d7c84d77d714f",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "fe1f5d7d3252da43b3896fd62168b127c7ef8c372600271bbfcae35e5f3f1b6c",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "b602735817383389b44c46aa6fae97b3125305a2bf948b179b8c67d7cbb17517",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "f9df0bc354136d54faaec929fa01f8322cb79caee5dbe8feaf5671781a47b7ae",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "c48024fc2f9b7938e74ba550f89f6a9e0eacc282f737bc915cc4edd69f34541b",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "68d2871cfa3de00b4fc8e2a114ec68b078cd56ff227f746d6e4674b13dd621f2",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "6cad6a1885e345a83d49eb14932c9de9752e45e99bbbcacad1b5f9be8b2a3090",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "bf8df6a9808858ec6cde0445fc77407a27de2e07953901494a8d0a954316e4c6",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "3c955b9a7dfd2750db16d0c97f0b442755c5032aea55bbc64f893fb98b84e1ca",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "ec291f39d7766beaa68e9ef47982e0872c9fa8178a43634e53d8625c5f945d1d",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "a81fd0d3b357bab37f641738dcf61da80a45caf63e1beaad2d0da006d28cc8ae",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "9e4e68fa28070358c9df0b103366fc1dc67973be24015ee47ab539e2302418f2",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "e1e66a0d6fbfd9df8168a0aed90fa52f4be8e96db52184a77acdfa97c06ff18d",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "194477fcce81087d60711a45dea2388c78e635cf2a29c952fa61cf74c574a500",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "98943af0eb62ac47c8f269d77bafc56475d0db93ee5d9609d484ce032850b4a4",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "1d1f450d7007d56daef6aff7c005502d52f0ebf14131e29a53ddec67b6846ee7",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VI · DEL PAGO DIFERIDO O EN PARCIALIDADES",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "a21e0e21df37058a9e307195f416591dc2781e688de92afad8b4f54707b16bae",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VII · DE LA NOTIFICACIÓN Y EXIGIBILIDAD DE LOS CRÉDITOS",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "6a1ff73bf60c50c65704e9a5ff2ef7344d1ca0b03b1d6bc4b9a48bbb6b1eee3d",
+  "ubicacion": "Título QUINTO · DETERMINACIÓN Y PAGO DE CUOTAS / Capítulo VII · DE LA NOTIFICACIÓN Y EXIGIBILIDAD DE LOS CRÉDITOS",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "244664e7ce6d0a59573905020cfe09fdd6a1c1f261cb1de2a571bce2e65e6c85",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "2b632609836bba788acec3fbc961bc6bc05a9890b143a44ad3f72dc67068d689",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo II · DE LOS REQUISITOS PARA DICTAMINAR",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "c87c1ea2d65173fcbd620b6822ce4c6f7b958f54aad163453b974cb73fd73b30",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo II · DE LOS REQUISITOS PARA DICTAMINAR",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "3824653cc0ec58bb4260513a2f1b28eda68619fd356285847eba38cfdae2e221",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo II · DE LOS REQUISITOS PARA DICTAMINAR",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "29baebd38833c4511b5e0d3f0d4ec6609220f4e7c7d0ffc57985732fd1e37d5a",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo III · DEL AVISO PARA DICTAMINAR",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "0a748b1a2f17c6c477e606657730a29a38543b4f96deb39783cd95885d91438d",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo III · DEL AVISO PARA DICTAMINAR",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "30a8b7e89e6fbddae2ea79cfaa9b252f5db0e0486528f286daf97c9513972535",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo III · DEL AVISO PARA DICTAMINAR",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "265a4b058994441ba8b934a8b13c9c1d3e98032143371484dab0ea93f02750cd",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo III · DEL AVISO PARA DICTAMINAR",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "84c8698b3b4d02ebe02f9b5383957e618b93083b6615aadb863810dbc3b603c1",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo III · DEL AVISO PARA DICTAMINAR",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "d31d5df99f5beca014555f77d796d4b3ebd4f3742ac44164934f3b1b8d4544b7",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "aa243c984aa3ec37ee97b427b65662653519049fbabc79abef3d6ee4abeaab7b",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "46fc204aec4931a9b13c54f7c04efdfec353fde8c912a2271d079f66d6be1e02",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "aa43617235ea8f0575b9c4f4c26b6c81e0055ab707cec9f904dd0bdc75d8ef98",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "12fcfa722b2a786a58eafbb781dcb5933032a8d70a4c85f2b13d77514db7acd7",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "cde97503aebecd05b6467e47c3e6244a9d2c8bebc4f60b301788334cee9e35c5",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "e35ba4582addc7fd177dfbfc74c1d14a91d701b18ea79b7fe3b67be0bb78def1",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "0d68dace936a104c7aeb46de699d605a401643a21851fb9fc1944283e1808805",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "69e1b9d91111afc39fe585f99d7c29efd5ab0bd5fd17ceede407fb3fe5d081d9",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo IV · DEL DICTAMEN",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "344d196302b4c921729fd6d6269eeb5e24507878259b0863ce50c11c430909dd",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo V · DE LAS RESOLUCIONES",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "fdbe5bd3bbe9164deaafb6222ae71bfb51dfeea8984432daf98ed2692aeb9182",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo V · DE LAS RESOLUCIONES",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "b0cd0b828c4d3db2a3d97a0bc24bb8023ae5a19160a10dcfb348181310d90765",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo V · DE LAS RESOLUCIONES",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "2e51fc7cc86ca97d68bfcd1b9cce0f42098fe4a95fa3133cba857a5c18ae405f",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo V · DE LAS RESOLUCIONES",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "4fdf101cd89c6d17bf3ad670e0ce9b2a18cc50b9ca08eec8455971e687b5464d",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo V · DE LAS RESOLUCIONES",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "f8d376d2c3d1acea13344ea4517432538f6d5b9cf5c83bd2aa9446708c44d3eb",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo V · DE LAS RESOLUCIONES",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "35c994b5631111504e11ca4a94a4bf80113d783dc54097bf6361e4da0f79d4c0",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VI · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "a07aa5dc9a71601b1194ca347df4c324325cb63ad60fbab447e191147f3083f8",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VI · DE LAS SANCIONES",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "e0b8bb2dbbbfdbb8846ba8fdd16db8466abdca860c1607ecd3dab8e2404eeda0",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VII · DE LA CORRECCIÓN",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "489594cc388082d4dc3f73d73956210eedd0ac030c64df2fbc00107b15b39221",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VII · DE LA CORRECCIÓN",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "d7708fd5dd7375c4c4b0367923162267a31f1990b37ad6596592802e8fe19fe4",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VII · DE LA CORRECCIÓN",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "f3613782e91214382f8509c4fd852e96aae39ef888cc3e78e2221bdd3cd1c334",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VII · DE LA CORRECCIÓN",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "293341e4108e9cc8dfc47791bc1c4ccbece2bc30f3ffae453171195cdded283e",
+  "ubicacion": "Título SEXTO · DEL DICTAMEN Y CORRECCIÓN DE LAS OBLIGACIONES PATRONALES / Capítulo VII · DE LA CORRECCIÓN",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "a7540b284acd3cdd0b9c8b7dd507af989ad14f8b1171367ad4f47853ba49d212",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "84fa90f1cf824de68db9e9da1985e5c55c98f236f4049261cd74226689eac464",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "87b99903b9ab45e509c5773865a75bc518fd6aac8f0d6437a9f1ceca1bfa385d",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "06b4d6cfb5b8de775826206e0d21f5da892b2c3a88a3559a57278732bf5a525d",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "f848fb7ee8d0c2172ab0fc1294df618d310fb8fb65f0b499455850d8dfe53b7c",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "183889060594702d05bdd314b4c656176c339d9f1ba59571daf14be2cf598320",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "f632c712ac331cf76bea7762c08c5a8ab1ea1df31340c49be74d4071b3334ae0",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "77f9efe71d1c1ae0a5879a7958830945620136fb8ec9c2fa296133e1e94477e4",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "e09331e8b37d0fcb0231b7da551fe00e2558d9674bf38051a7283e011920a915",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "796e6e2f4fcfe04896ab0c0e265794300e1c967b1b73a0a5ef9d2d901e14fae3",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "68ae72bff1aa3d4b68109d1e5d39245217bf3ff70f541303e2566a889af05457",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "5c6b9daed7c77075e8479174c7445bdd66c58a22aa3b664954c2736e124405c4",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "f9be2d7cc3aaf6cda2b2d467688b1cab2f93e6b8cd8e8178c133cbe3482becb3",
+  "ubicacion": "Título SÉPTIMO · IMPOSICIÓN DE MULTAS / Capítulo ÚNICO · DE LAS MULTAS",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "8b4c04902f52d069c6aaefd17ef4fdea3e8baf67c732badf17f50482e7c009b7",
+  "ubicacion": "Título OCTAVO · REGLAMENTO DE LA LEY DEL SEGURO SOCIAL EN MATERIA DE AFILIACIÓN, CLASIFICACIÓN DE EMPRESAS, RECAUD ACIÓN Y FISCALIZACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ }
+}

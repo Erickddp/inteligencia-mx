@@ -1,0 +1,19 @@
+{
+ "clave": "LFPRH",
+ "nombre": "Ley Federal de Presupuesto y Responsabilidad Hacendaria",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPRH.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2026-04-09",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "ce45c7c0c4e9099691e6e24bd2456d0b6f71f91ab27eedd5c4f2190b66d47741",
+ "sha256_texto": "0e806960bf630a128ec69cbda0008a54c6789e03f0a239c719dc01bbd3f5493b",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 124,
+ "derogados": 8,
+ "materia": "fiscal"
+}

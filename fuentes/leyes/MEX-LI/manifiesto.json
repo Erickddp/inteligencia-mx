@@ -1,0 +1,25 @@
+{
+ "clave": "MEX-LI",
+ "nombre": "Ley de Ingresos del Estado de México para el Ejercicio Fiscal 2026",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=IVz8F8DP9/gEfO8lsq6Ruvy+8GlJn8KLJFIuzmeVBpbY1ymturii3XShnESmz5w3",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Gaceta del Gobierno del Estado de México",
+ "ultima_reforma_segun_pdf": "2025-12-17",
+ "ultima_reforma_origen": "ficha del ordenamiento («Última actualización» del buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "6a50d80218e04b105e60b5e2ce0addebe734f14dc7fb8de232313252a3bf2e1f",
+ "sha256_texto": "cd8c9f105128ce4bd83ee3423c94e620fd45afb3dd528337da086c8eae3d78dd",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 22,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "MEX",
+ "materia": "fiscal",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Gaceta del Gobierno del Estado de México",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LOTEJA",
+ "nombre": "Ley Orgánica del Tribunal Estatal de Justicia Administrativa",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/1512.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2026-04-15",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "310ecd42f903e571d6be97c1e08e0c052c332ac4655203ff2571ae4b11ac0bb7",
+ "sha256_texto": "57b5aa9027d38efeb3e33bb49d43664e4042c04062194f5853b107b635bfa714",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 38,
+ "derogados": 2,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "administrativo",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

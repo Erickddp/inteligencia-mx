@@ -1,0 +1,25 @@
+{
+ "clave": "QUE-CPC",
+ "nombre": "Código de Procedimientos Civiles del Estado de Querétaro",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=7i5lK9rRYqoysrw79EZFjVBFxl3FmcUIBqKHLNoqxTLLAkIsYNu43bQU4S9eGMH4",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "ultima_reforma_segun_pdf": "2024-09-20",
+ "ultima_reforma_origen": "encabezado del texto (buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "1b0191b730288296b5a96f903c7b51093be9fee0770ed4d934f9a8348896c86b",
+ "sha256_texto": "4e2794e0e8dba05a87564c0716c3c415c50e647445d06a49106aeff046b87efa",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 1032,
+ "derogados": 6,
+ "ambito": "estatal",
+ "entidad": "QUE",
+ "materia": "civil",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

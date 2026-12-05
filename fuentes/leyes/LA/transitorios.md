@@ -1277,3 +1277,25 @@ Artículo 200. $90,820.00 a $121,100.00
 Atentamente.
 
 Ciudad de México, a 17 de diciembre de 2025.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica.
+
+DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera.
+
+Publicado en el Diario Oficial de la Federación el 23 de octubre de 2026
+
+Artículo Único.- Se reforman los artículos 151, párrafo primero, fracción VII; 153, párrafo segundo; 154, párrafo segundo, y 177, fracción XII, y se adicionan a los artículos 144, fracción XII, un párrafo segundo, y al 185, fracciones I, un párrafo segundo, II, un párrafo segundo y III, un párrafo segundo, de la Ley Aduanera, para quedar como sigue:
+
+……..
+
+_Transitorios_
+
+Primero.- El presente Decreto entrará en vigor el 1 de enero de 2027.
+
+Segundo.- Lo dispuesto en el artículo 151, fracción VII del presente Decreto, será aplicable a las mercancías y conforme al procedimiento que se determinen en las disposiciones que para tal efecto emitan las autoridades aduaneras competentes.
+
+Tratándose de mercancías distintas a las señaladas en el párrafo anterior, las autoridades aduaneras competentes, mediante las disposiciones que para tal efecto emitan, podrán determinar el porcentaje del valor declarado en el pedimento respecto del valor de transacción de mercancías idénticas o similares determinado conforme los artículos 72 y 73 de esta Ley, que deberá considerarse para llevar a cabo el embargo precautorio de dichas mercancías.
+
+Las disposiciones a que se refiere el presente artículo deberán publicarse en el Diario Oficial de la Federación a más tardar el 31 de diciembre de 2026.
+
+Ciudad de México, a 13 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. Alejandra Berenice Arias Trevilla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de octubre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.

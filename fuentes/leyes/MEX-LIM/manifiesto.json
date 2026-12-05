@@ -1,0 +1,25 @@
+{
+ "clave": "MEX-LIM",
+ "nombre": "Ley de Ingresos de los Municipios del Estado de México para el Ejercicio Fiscal 2026",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=IVz8F8DP9/gEfO8lsq6RuiGB5/CzqQ3dc/CwPsJrvI2UW2PmVrZjC0x13KSXixvr",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Gaceta del Gobierno del Estado de México",
+ "ultima_reforma_segun_pdf": "2025-12-17",
+ "ultima_reforma_origen": "ficha del ordenamiento («Última actualización» del buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "a82c7aa497654370846d7a597088edaeebcac0768cdd8f0151a25b75346d8f68",
+ "sha256_texto": "31a731d4b1421c42139cbf3ce9d17aefa8396b8992aca15f595dfd480b7d9c6e",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 27,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "MEX",
+ "materia": "fiscal",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Gaceta del Gobierno del Estado de México",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

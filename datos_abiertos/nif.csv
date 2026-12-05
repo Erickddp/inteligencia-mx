@@ -2,11 +2,11 @@ id,titulo,tema,estado,cotejado,fuente_cotejo,citada_por
 A-1,Marco Conceptual de las Normas de Información Financiera,marco conceptual,vigente,si,mejoras_2023,R-152
 A-2,Incertidumbres sobre negocio en marcha,marco conceptual,vigente,si,aclaracion_2025,
 B-1,Cambios contables y correcciones de errores,estados financieros,vigente,si,mejoras_2023,
-B-2,Estado de flujos de efectivo,estados financieros,vigente,si,mejoras_2019,
-B-3,Estado de resultado integral,estados financieros,vigente,si,libro_2026,R-154 R-171
-B-4,Estado de cambios en el capital contable,estados financieros,vigente,si,mejoras_2026,
+B-2,Estado de flujos de efectivo,estados financieros,vigente,si,mejoras_2019,R-202
+B-3,Estado de resultado integral,estados financieros,vigente,si,libro_2026,R-154 R-171 R-202
+B-4,Estado de cambios en el capital contable,estados financieros,vigente,si,mejoras_2026,R-202
 B-5,Información financiera por segmentos,estados financieros,vigente,no,,
-B-6,Estado de situación financiera,estados financieros,vigente,si,mejoras_2026,
+B-6,Estado de situación financiera,estados financieros,vigente,si,mejoras_2026,R-202
 B-7,Adquisiciones de negocios,estados financieros,vigente,si,mejoras_2019,
 B-8,Estados financieros consolidados o combinados,estados financieros,vigente,si,mejoras_2020,
 B-9,Información financiera a fechas intermedias,estados financieros,vigente,si,mejoras_2019,
@@ -28,7 +28,7 @@ C-7,"Inversiones en asociadas, negocios conjuntos y otras inversiones permanente
 C-8,Activos intangibles,activo,vigente,si,mejoras_2020,
 C-9,"Provisiones, contingencias y compromisos",pasivo,vigente,si,aclaracion_2025,
 C-10,Instrumentos financieros derivados y relaciones de cobertura,activo y pasivo,vigente,si,mejoras_2026,
-C-11,Capital contable,capital,vigente,si,mejoras_2023,
+C-11,Capital contable,capital,vigente,si,mejoras_2023,R-201
 C-12,Instrumentos financieros con características de pasivo y de capital,capital,vigente,no,,
 C-13,Partes relacionadas,revelación,vigente,no,,
 C-14,Transferencia y baja de activos financieros,activo,vigente,si,mejoras_2019,

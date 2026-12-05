@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LJA",
+ "nombre": "Ley de Justicia Administrativa del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/1513.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": null,
+ "ultima_reforma_origen": "sin dato",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "a5f78545764be5533698875382b506b9ee31c7eb9b4da2837c933190ac87e685",
+ "sha256_texto": "ecb468a61aef8fec75de30f32c9627abfb6ea880c67edbba4577281428021bb9",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 83,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "administrativo",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

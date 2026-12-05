@@ -1,0 +1,25 @@
+{
+ "clave": "QUE-CF",
+ "nombre": "Código Fiscal del Estado de Querétaro",
+ "url": "https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=pwUhdNvCSySjs8D73SRJEFudPyblPzoKTM0YiyDHcXKIPusIvuvpwF/MR0uKb4rC",
+ "fuente": "Suprema Corte de Justicia de la Nación (buscador de legislación) (texto vigente); cotejar contra Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "ultima_reforma_segun_pdf": "2025-12-23",
+ "ultima_reforma_origen": "encabezado del texto (buscador de legislación de la SCJN)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "bb6adca9529ae6e625ff34b15616ab5ea711df3e71cd8079a8f4c1ca601dac89",
+ "sha256_texto": "0fae5754237eefd3d9cee7806080a592c626b51b2ba1a6e37465fb2c58757ab1",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 228,
+ "derogados": 3,
+ "ambito": "estatal",
+ "entidad": "QUE",
+ "materia": "fiscal",
+ "emisor": "Suprema Corte de Justicia de la Nación (buscador de legislación)",
+ "diario": "Periódico Oficial del Gobierno del Estado de Querétaro «La Sombra de Arteaga»",
+ "formato_original": "docx",
+ "nota_huella": "El buscador de la SCJN genera el Word en cada descarga: sha256_pdf (huella del Word) cambia aunque el texto no cambie. La huella que cuenta para saber si la ley cambió es sha256_texto."
+}

@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LCAT",
+ "nombre": "Ley de Catastro para el Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/72.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2017-02-22",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "bee82c5639113e8d5373d59007b77b7fd4a42bd33463918f19e001502a3f39e7",
+ "sha256_texto": "79e6869a8c45bfbab4a24a4d074c10c97816dd9b5f1f44e0e148956e226c494e",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 32,
+ "derogados": 1,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "fiscal",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

@@ -1,11 +1,17 @@
 # CMX-CF · Artículo 449-BIS
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro SEGUNDO · DE LOS SERVICIOS DE TESORERÍA / Título TERCERO · DE LOS RECURSOS ADMINISTRATIVOS / Capítulo V · Del Recurso de Revocación en Línea.
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro TERCERO / Titulo TERCERO · DE LOS RECURSOS ADMINISTRATIVOS / Capitulo V · Del Recurso de Revocación en Línea.
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
 
-ARTÍCULO 449-BIS.- El recurso de revocación se tramitará y resolverá en línea, a través del Sistema en Línea que establezca y desarrolle la Secretaría, en términos de lo dispuesto por el presente Capítulo. En todo lo no previsto, se aplicarán las demás disposiciones que resulten aplicables de este ordenamiento.
+_(ADICIONADO, G.O. 31 DE DICIEMBRE DE 2013)_
+
+ARTICULO 449 BIS.- El recurso de revocación se tramitará y resolverá en línea, a través del Sistema en Línea que establezca y desarrolle la Secretaría, en términos
+
+de lo dispuesto por el presente Capítulo. En todo lo no previsto, se aplicarán las demás disposiciones que resulten aplicables de este ordenamiento.
+
+_(REFORMADO, G.O. 22 DICIEMBRE 2014)_
 
 El recurso de revocación en línea podrá ser tramitado de manera opcional cuando el recurrente así lo manifieste y ejerza su derecho a presentarlo por esa vía, debiendo la Procuraduría Fiscal tramitar dicho recurso.
 
@@ -13,11 +19,7 @@ Si el recurrente no señala expresamente su dirección de correo electrónico, s
 
 En el Sistema en Línea, se integrará el expediente electrónico, mismo que incluirá todas las promociones y pruebas de conformidad con lo señalado en el artículo 449 de este Código, garantizando su seguridad, inalterabilidad, autenticidad, integridad y durabilidad, conforme a los lineamientos que expida la Secretaría.
 
-La Clave de Acceso y Contraseña se proporcionarán, a través del Sistema en Línea, previa obtención del registro y autorización correspondientes. El registro de la Firma Electrónica Avanzada, Clave de Acceso y
-
-CONSEJERÍA JURÍDICA Y DE SERVICIOS LEGALES
-
-Contraseña, implica el consentimiento expreso de que dicho Sistema registrará la fecha y hora en la que se abran los archivos electrónicos, que contengan las constancias que integran el expediente electrónico, para los efectos legales establecidos en este Código.
+La Clave de Acceso y Contraseña se proporcionarán, a través del Sistema en Línea, previa obtención del registro y autorización correspondientes. El registro de la Firma Electrónica Avanzada, Clave de Acceso y Contraseña, implica el consentimiento expreso de que dicho Sistema registrará la fecha y hora en la que se abran los archivos electrónicos, que contengan las constancias que integran el expediente electrónico, para los efectos legales establecidos en este Código.
 
 Para hacer uso del Sistema en Línea los recurrentes deberán observar los lineamientos que para tal efecto emita la Secretaría.
 

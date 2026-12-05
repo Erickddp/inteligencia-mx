@@ -1,13 +1,13 @@
 # CMX-CF · Artículo 461-BIS-4
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro CUARTO · DE LAS INFRACCIONES Y SANCIONES, RESPONSABILIDADES RESARCITORIAS Y DELITOS EN / Título SEGUNDO · DE LAS RESPONSABILIDADES / Capítulo II · Del Procedimiento Resarcitorio en Línea
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro CUARTO · DE LAS INFRACCIONES Y SANCIONES, RESPONSABILIDADES RESARCITORIAS Y DELITOS EN MATERIA DE HACIENDA PUBLICA / Titulo SEGUNDO · DE LAS RESPONSABILIDADES RESARCITORIAS / Capitulo II · Del Procedimiento Resarcitorio en Línea
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
 
-ARTÍCULO 461 BIS 4.- En la promoción y substanciación del procedimiento resarcitorio en Línea, la Firma Electrónica Avanzada vinculará y responsabilizará al promovente con el contenido del documento electrónico, de la misma forma en que la firma autógrafa lo hace del documento que la contiene en el procedimiento resarcitorio tramitado por la vía tradicional.
+_(ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020)_
 
-CONSEJERÍA JURÍDICA Y DE SERVICIOS LEGALES
+ARTICULO 461 BIS 4.- En la promoción y substanciación del procedimiento resarcitorio en Línea, la Firma Electrónica Avanzada vinculará y responsabilizará al promovente con el contenido del documento electrónico, de la misma forma en que la firma autógrafa lo hace del documento que la contiene en el procedimiento resarcitorio tramitado por la vía tradicional.
 
 El uso de la Firma Electrónica Avanzada implica:
 
@@ -43,8 +43,6 @@ f) Desatender cualquier requisito, procedimiento, política o regulación del Si
 
 g) Acceder a los servicios del portal de la Secretaría para realizar actividades contrarias a este artículo;
 
-CONSEJERÍA JURÍDICA Y DE SERVICIOS LEGALES
-
 h) Condicionar el uso total o parcial del portal de la Secretaría, así como del Sistema en Línea al pago de contraprestaciones por servicios profesionales o empresariales, e
 
 i) Incumplir con los demás requisitos previstos en este artículo.
@@ -61,6 +59,4 @@ En caso de que no exista coincidencia entre la información registrada por el us
 
 Cualquier documento digital que obre en el expediente electrónico deberá cumplir con las características de accesibilidad, fácil manejo, inalterabilidad y sin restricciones de copiado del texto o de cualquier contenido, impresión o consulta.
 
-DE LAS INFRACCIONES Y SANCIONES
-
-_FISCALES_
+DE LAS INFRACCIONES Y SANCIONES FISCALES

@@ -1,0 +1,230 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "fb17292c8bed44ae9dac79368057db78eb3c76c2040fd3ac9a230f034af5f1bd",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · DEL TRIBUNAL ESTATAL DE JUSTICIA ADMINISTRATIVA",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "f793b48cb308a795d728295924cae9a9f1a27c40c0d09d9b3829cd360c8e5935",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · DEL TRIBUNAL ESTATAL DE JUSTICIA ADMINISTRATIVA",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "b9041732a95079b3c3096dbcc93cc62bec01a640ecd580d1af3b135a95e162ff",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · DE LA COMPETENCIA DEL TRIBUNAL Y LOS CONFLICTOS DE INTERESES",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "8e5aa0003a664d3f334c48ed5ab6f29a0ca0cdabead6dfe67febe114846960f5",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · DE LA COMPETENCIA DEL TRIBUNAL Y LOS CONFLICTOS DE INTERESES",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "7b1a011e0582faf8b250afe3787c0f00d4aeab44f18100734d8342864654ae92",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · DE LA COMPETENCIA DEL TRIBUNAL Y LOS CONFLICTOS DE INTERESES",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "222996ca81dce484843541c928e388bb43e6673ca079bdba968c5e563dc8fad2",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo I · DE LA ESTRUCTURA",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "0197df0dc84a66fd8abb9ba79dc2d57a92614719401e77e5689f7375ebf8544b",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo I · DE LA ESTRUCTURA",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "49d2c826fe84391eb59552b95b1031d48bb2b282ac71114e05d79988df5fa7f5",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo I · DE LA ESTRUCTURA",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "1284b7d95cdc8d61a7cd8224a9d5bce6672cda3c7983000421713c4e2123c34c",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo II · DEL PLENO Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "024332f9409117cbddb8189bfda0e32d7f1a2cc1e7be8275ce7825615fd12975",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · DE LA PRESIDENCIA Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "19c07e4a5b7411e4cdc2f052844240b5b52c2e474b26ce527e2aedc57b4318bc",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · DE LA PRESIDENCIA Y SUS ATRIBUCIONES",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "554309336b90e5ab642e8e79548db795ea9b0423d47d07d9d3b851f5ff271603",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IV · DE LAS MAGISTRATURAS DE LAS SALAS UNITARIAS Y SUS ATRIBUCIONES [Denominación reformada mediante Decreto No. LXVII/RFLEY/0886/2024 XIII P.E. publicado en el P.O.E. No. 55 del 10 de julio de 2024]",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "a5e67747e18ae3dc96f79f479705a5460391fa918b8540848b91f1dba9b847d3",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IV · DE LAS MAGISTRATURAS DE LAS SALAS UNITARIAS Y SUS ATRIBUCIONES [Denominación reformada mediante Decreto No. LXVII/RFLEY/0886/2024 XIII P.E. publicado en el P.O.E. No. 55 del 10 de julio de 2024]",
+  "derogado": false
+ },
+ "13-bis": {
+  "archivo": "articulos/art-0013-bis.md",
+  "sha256": "6d380374116d8c073c75231c85c24819070b79c163c7da587ae42186e9901247",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo V · DE LA SECRETARÍA GENERAL DEL TRIBUNAL [Capítulo adicionado y los artículos 13 bis, 13 bis A y 13 bis B mediante Decreto No. - LXVI/RFLEY/1044/2021 XIII P.E. publicado en el P.O.E. No. 71 del 4 de septiembre de 2021]",
+  "derogado": false
+ },
+ "13-bis-a": {
+  "archivo": "articulos/art-0013-bis-a.md",
+  "sha256": "f8e85efb7826bc81f8fb2e1357099105454775f3709c9974e4a5b5f75b1ba1d0",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo V · DE LA SECRETARÍA GENERAL DEL TRIBUNAL [Capítulo adicionado y los artículos 13 bis, 13 bis A y 13 bis B mediante Decreto No. - LXVI/RFLEY/1044/2021 XIII P.E. publicado en el P.O.E. No. 71 del 4 de septiembre de 2021]",
+  "derogado": false
+ },
+ "13-bis-b": {
+  "archivo": "articulos/art-0013-bis-b.md",
+  "sha256": "2510931c4820d4185387085a1f92e55d0e85f149da4f082bcb83e6984cd8cb59",
+  "ubicacion": "Título SEGUNDO · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo V · DE LA SECRETARÍA GENERAL DEL TRIBUNAL [Capítulo adicionado y los artículos 13 bis, 13 bis A y 13 bis B mediante Decreto No. - LXVI/RFLEY/1044/2021 XIII P.E. publicado en el P.O.E. No. 71 del 4 de septiembre de 2021]",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "a7ed8de1e9b576199551a248aa3d2df036e87f6ab624c081f341237a7b516ee3",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "da3e7fb8fd24f4c75171118831d3b6f25c5a2f956bc478c7f9901fa6b3ebd350",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": true
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "d7182011b317e37b45a58f8f599c0de96b87ab400d3c7ec960095ad285873781",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "712c4f5985479ce5a082df5f480d397cc18e3abc45fae23fad99cc62163802d5",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "d524aac73c9b2cc5b95b51b76c4391463e913ec80019cf5c33829247bc081147",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "065361791b225451025fed8a62bf496ad2d726b29326067e289d3b2cb98a3596",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": true
+ },
+ "19-bis": {
+  "archivo": "articulos/art-0019-bis.md",
+  "sha256": "b8f5f57de27938902b679c04270e489bd3de57603f78a4c661e3d8f78b60d814",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "06cf2432c69b8003fdfc5eb495ddd4d46b025f92ccfffdd5049497fa30393f3b",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "e04d6f26787c56b6d930b3da75aa33c4adee89aa00330f44449406b0a1084e84",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "74ce41c9a9014d660c246134f12738cce365ad9dc2fbdb95ef2f8010b88c4c8f",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "aca022fe191243b7170f63e5a3d241a5cfb58788d75aa851feb3aa9da17036fd",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "dd7651c6991b80227af5dccf52e1f5e7ccf4ea0487be7c622a31aeab0f8f8f90",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "6179df585e820ff5671cc296842caae8c6332ea5c0e35d40e3cf20cf06dc652e",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo I · DEL PERSONAL DEL TRIBUNAL",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "29a5f6b0d0eef1129f5e69273f2f778e4ff59e6cbcf85ed046e20641e674107d",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "8372a6feffcf35730bb3965a485677809b7db13675c28d8f89d64d0e6fa2bf6f",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "efb002a92d33384fec7901c5ccf1e93dd8fba042855e5831d978a3b690a11427",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "a70e7382117a619970fdd5094e6c987f404b62ce9ffd5534ecbc950de951c0bb",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "66f8d7105befc7c432db9778309cbbdfd3f11e3e8987fe496857b908b3d58c8f",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "242c3c094a8b5aa5bb7c0d115ef446d7b0e23891065ee091a82c6adac7598b58",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "92334011d41e8df587e561d222021b1fa11fe04da928a8699f3a9d21884f5b49",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "0fb9847f19b817cec0921122ec4adb3489e555f7823f3b6e8e5acf5880d85649",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "8bc1ae4c018489400be0be7e19c330b0b87c4d2df3e8a30545413a328a7a111e",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL Y DEL ÓRGANO INTERNO DE CONTROL / Capítulo II · DEL ÓRGANO INTERNO DE CONTROL",
+  "derogado": false
+ }
+}

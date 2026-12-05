@@ -203,3 +203,55 @@ mejoras:
     rama: null
     datos: []
     como_aportar: "Solo quien administra el repositorio; borrar una rama mezclada no pierde nada."
+  # ───────── Después del plan de 8 fases (docs/PLAN_8_FASES.md) ─────────
+  - id: M-501
+    fase: 1
+    titulo: Cotejar con el DOF las 17 leyes nuevas de la v0.9.0
+    que_es: "Comercio exterior, civil, mercantil y contable entraron con el texto de la Cámara de Diputados. Empezar por los artículos que citan R-200 a R-204 (datos_abiertos/cotejo_pendiente.csv)."
+    criterio_de_aceptacion: "LFD 49, LIVA 27, LGSM 20/172/181/272, CCF 2395, CCom 38/362 y CFF 30 con cotejado_dof en su manifiesto; los parámetros DTA_*, LGSM_*, CCF_* y CCOM_* pasan a vigente."
+    estado: abierta
+    quien: abierto
+    rama: null
+    datos: [datos_abiertos/cotejo_pendiente.csv, fuentes/leyes]
+    como_aportar: "Abre el DOF de la reforma, compara el artículo y llena cotejado_dof.articulos en el manifiesto de la ley."
+  - id: M-502
+    fase: 1
+    titulo: Revisar las fracciones dudosas de la tarifa de la LIGIE
+    que_es: "fuentes/leyes/LIGIE/tarifa_revisar.csv trae ~2,000 fracciones cuya lectura automática no es segura (notas de decretos, celdas vacías)."
+    criterio_de_aceptacion: "Cada fracción dudosa queda leída a mano en tarifa.csv o con su motivo; las tasas temporales por decreto llevan su vigencia."
+    estado: abierta
+    quien: abierto
+    rama: null
+    datos: [fuentes/leyes/LIGIE/tarifa_revisar.csv, scripts/extraer_ligie.py]
+    como_aportar: "Mejora scripts/extraer_ligie.py con una prueba por patrón de fila; nunca corrijas la tarifa a mano sin el PDF al lado."
+  - id: M-503
+    fase: futuro
+    titulo: Tratados de libre comercio (T-MEC) y reglas de origen
+    que_es: "Las tasas preferenciales y las reglas de origen viven en el DOF y en los decretos de la Secretaría de Economía, no en Diputados: hace falta un extractor por anexos."
+    criterio_de_aceptacion: "R-200 recibe la tasa preferencial del tratado por fracción, con su fuente."
+    estado: abierta
+    quien: abierto
+    rama: null
+    datos: [fuentes/leyes/LIGIE]
+    como_aportar: "Propón primero el formato (un tratado = una carpeta con anexos) en un issue."
+  - id: M-504
+    fase: futuro
+    titulo: Cuotas actualizadas de la LFD (Anexo 19 de la RMF)
+    que_es: "Las cuotas fijas de la LFD (como el DTA mínimo de 461.61) se actualizan con el Anexo 19; sin él, DTA_CUOTA_MINIMA queda por confirmar."
+    criterio_de_aceptacion: "DTA_CUOTA_MINIMA con un tramo citado al Anexo 19 vigente y R-200 en verde."
+    estado: abierta
+    quien: abierto
+    rama: null
+    datos: [base/parametros.yaml]
+    como_aportar: "Con /aportar-inteligencia-mx y el PDF del Anexo 19 del SAT."
+  - id: M-505
+    fase: 1
+    titulo: Regenerar el Código Fiscal de la CDMX con el extractor corregido
+    que_es: "Los arts. 449-1 a 449-34 (procedimiento de e-Revocación) quedaron pegados a otro artículo porque el extractor no leía «449-1.-». Ya lo lee; falta bajar de nuevo el PDF de data.consejeria.cdmx.gob.mx."
+    criterio_de_aceptacion: "fuentes/leyes/CMX-CF/articulos/ trae art-0449-1.md a art-0449-34.md y validar_aportacion.py sale en verde."
+    estado: hecha
+    resultado: "4-dic-2026: el sitio de la Consejería no responde desde la red de la sesión; se regeneró del buscador de legislación de la SCJN (texto con reforma G.O. 08-10-2026): 624 artículos, del 449-1 al 449-34 cada uno en su archivo."
+    quien: abierto
+    rama: null
+    datos: [fuentes/leyes/CMX-CF, scripts/extraer_ley.py]
+    como_aportar: "python scripts/extraer_ley.py CMX-CF --url <URL del manifiesto> con los datos de su manifiesto (ámbito, entidad, materia, emisor)."

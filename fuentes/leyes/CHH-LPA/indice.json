@@ -1,0 +1,836 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "590499c68587b8b8c0f6f9fdbdc5bf36cd7abbe03c996d4e43103c97b14cffcb",
+  "ubicacion": "Título PRIMERO · DEL ÁMBITO DE APLICACIÓN / Capítulo ÚNICO · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "c8154ab765c0c72a31619e63d603d143b23fa7ace0ce4c85d7d9646b34ca64fc",
+  "ubicacion": "Título PRIMERO · DEL ÁMBITO DE APLICACIÓN / Capítulo ÚNICO · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "968069ce5a9265f54a4aa4d486a9ea29c32c1e38f27bd42ba80a3fb26bad18c2",
+  "ubicacion": "Título PRIMERO · DEL ÁMBITO DE APLICACIÓN / Capítulo ÚNICO · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "529d45e74d4ffa98df3ac673d12b393264901f0165b40c2af9227821d92efba3",
+  "ubicacion": "Título PRIMERO · DEL ÁMBITO DE APLICACIÓN / Capítulo ÚNICO · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "fb2c3d18cf74aace0097371c15ee9b204cdd863a2966bc9875c2ddd03cefb015",
+  "ubicacion": "Título PRIMERO · DEL ÁMBITO DE APLICACIÓN / Capítulo ÚNICO · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "7cf9ec97381cf92ed8fedeb387d6d0a6795b952caf5d5be9bfdef97b3c96c4f8",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo I · DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "81fd9881e7929fda74001d835742bd043edff173f04be88c366a0d0aa99c7f18",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo I · DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "581bfecc6b3f12eb624a44c5d2dc4c69723a3f0564d395867569f9c52766bace",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo I · DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "a9f5e2eb9c5f0876fd24b8c338e2d31adb4fb1cfbb7f0de2a412383b5ea19f1e",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo II · DE LA VALIDEZ, EFICACIA Y EXIGIBILIDAD DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "dacc6bc2241a8f2e26596e68468284672e4a34d46fc3717091797fbe863cc826",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo II · DE LA VALIDEZ, EFICACIA Y EXIGIBILIDAD DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "b9012f3c07e83a60f6c0c94ebd962658b809d2b7f462f698c18c51da77a1eac7",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo II · DE LA VALIDEZ, EFICACIA Y EXIGIBILIDAD DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "37e86a0932d95a867b6a836d64845a52d3899708d3e8c0172aeb6e3247907d8a",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo III · DE LA EJECUCIÓN FORZOSA DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "29bf7529d5c260ffa2ee9a679f4d040d2ca03c3f1212473a1985c7dc0e053d6c",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo III · DE LA EJECUCIÓN FORZOSA DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "72a22a54a070d5d00040c0b729f343d60c6a6b3a4798c9bb84ee86da8424dab0",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo III · DE LA EJECUCIÓN FORZOSA DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "495df4139f248a0abe0ddbb26303ad77a5f85daccf492315547b24ff99131155",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo III · DE LA EJECUCIÓN FORZOSA DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "803c7c71b1bd9996018859ffade8526ce9ab9df9a559b4117a5aac51554a271b",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo III · DE LA EJECUCIÓN FORZOSA DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "d2252707b5eb418f8a19b5912e9ff90152b0f0166cdc7ea09195072b7a6f79ab",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo III · DE LA EJECUCIÓN FORZOSA DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "c0b92394196207d7533d96dea939ccd425af30f7b6e21fed65b84db1c24193af",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo IV · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "b972403f43c6f18c1c83c29be1b09fe9e1e2a14f98acd376d1c77178bdb9537e",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo IV · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "21d59dce6fc10cd8e3e12f765b1f759262e434007a70f9e1155b6f6ff2b61ab0",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo IV · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "cdd07a7bbdbfde955831a7e2b6c8307bf57a0ca0c23fad18c815e6bc821f8691",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo IV · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "4726b9850443d1e0ba4d6950f30d68c67792dfac1c25024f30c64c42bfa6ad8b",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo IV · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "ec1815f7a1411bcd72576b574ca45dbd016ee70be6afac4dd3248b81e8a3b2d8",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo IV · DE LA NULIDAD, ANULABILIDAD Y REVOCACIÓN DE LOS ACTOS ADMINISTRATIVOS",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "b53c9a0bc6f6e0048a075d442726872cea4044e917fc7d49e6cad8dcd1c95838",
+  "ubicacion": "Título SEGUNDO · DEL RÉGIMEN JURÍDICO DE LOS ACTOS ADMINISTRATIVOS / Capítulo V · DE LA EXTINCIÓN DEL ACTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "62e373a1997f98837f038fe9efd448b5ee0b4591079608f0394f9ff4477db7bc",
+  "ubicacion": "Título TERCERO · DE LA INACTIVIDAD ADMINISTRATIVA / Capítulo ÚNICO · DEL SILENCIO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "6dd366659203e354261809c48c79d2b579280bd6383d963e6e959e8cbcb911fa",
+  "ubicacion": "Título TERCERO · DE LA INACTIVIDAD ADMINISTRATIVA / Capítulo ÚNICO · DEL SILENCIO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "4a7eb6b5bfb4d51d032e4f0859bd6b4e1f3ab684450430e74f150d061d709f6a",
+  "ubicacion": "Título TERCERO · DE LA INACTIVIDAD ADMINISTRATIVA / Capítulo ÚNICO · DEL SILENCIO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "35c3a6b27f7c850d5d4a0ecedfa2646da1b6ac34d4131c131e460315c54a0cd3",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "60f643cf4fd45acd177a85ebdc39c4e7854a4da82ee87916446ce83095b21ad9",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "73883e4b2dc0cf31182f7cd99b79173a8103ff80d7e7ba66f06fe9e0db407876",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "cfa8630c97f903bfbce718d63a9fb85e0e4f0474b7d69c03e790fc4e48dfa005",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "9c70ead660d64f0cc3a0d19fa60c3dcf837d529c82808d98194b6319d4431a6d",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "14d20ee8f8047baa7d2d85e8996d7ea98020a7a8f6aae186263af54b9d23a24b",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "8e5a0654a7f5c32a84045c199658150b7006dc6a99d30986d281fab8e3dbc3dd",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "6f00117e43a44a23e55e5c4f170a471786d90a30352f52bc9ec09cb7e32e8b8f",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo I · DE LAS DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "08fec83bbca957394967f4e07b9eb400dc70f048b926680634beafeb6b36ff56",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo II · DE LAS PERSONAS INTERESADAS",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "cd334c9d20f4a2d5374cb26dd97a96360ac8f5f60eee10a5d8aaf28e37589861",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo II · DE LAS PERSONAS INTERESADAS",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "d4907d1bf098a0e9af5805a7cb5f173b77e20579388d84891700763d869fffb7",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo II · DE LAS PERSONAS INTERESADAS",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "ba01546657d6e3486b7a4203a6a3e801849afd611dac1ef39cbd4c6e524cec8d",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo II · DE LAS PERSONAS INTERESADAS",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "7c56160a45e248cbd0318511ec2f02ce5941f06cf765f732273a8caba2b7d55a",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo III · DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "4e83e70dd4d2acbde061ce752f5462758f6494bd6ea06c29094c3d10717b3392",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo III · DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "15bc2b84d321c3049f7934512261de29060ad3230d1d4163e2f48b127ca6130a",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo III · DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "efd76485196377bd74a19b9e077d0a137d7d6cf2e0f6edab0b1dea300efce2f7",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo III · DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "6b4ca91fec443fcef42043dec18a85837b8f2986fd6fa7a110c9bcd0a953dacf",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "b3fe080e579a24dc3131b3b45518a116aadf94188ed3e739e5575aaf16c36f94",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "90d26e72c5e772d3245c808ebc61892b58d9edf8aa24677a9b7793bf458d8963",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "57da9184d90bda88d1cd44d31ac91130b739d9e71c37dc0ed8e01c071e025a9f",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "67d1175e47075edee0608042f14870ac130458bd19339694d3201b9ae169b56a",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "f8b01bea2fa20d3670f632c78fd46cb9d892931cdbbbdc97789629d03bf5e1e1",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "85deecf065bbbe32b38355260bd8108567b2d0b680097f7a88cb655169296d7e",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "ce1c8094974eecb789aa2988f950c541f6b0779741f51ce44abe4769a2853dc6",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "f926cbd757bde563516dd55347ddaa1ce541b46dccaa9c7878f4705ea554e079",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "2794935454190c004c73f9fdc06bc36f28f1ddb2ee23783fee3fc5a7c515cb16",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "4dd2b0959bd79449164a40ae2cc6461922e73249187d135f070c3af5943855fa",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IV · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "63389d12ed3cb8278c506888f1745af5a97b4a6cce0ae903a04121e098e472b2",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "b8e950ce8a6e1dc88b930aa5a29913a699172e7930fea9d933377a48576af65a",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "1fd91fb17db55cd2b9d27899ea54d109480be9deea4875ebe4fe0dc5400eb595",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "4be6f4c84e920509a8d531e98fa13920c81876ca97a91b40a19fc3d8a5f4b3eb",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "f1cde44221fb19d94a9a608ecfe81ac5e49ae2c7c5cf6564d2a01af0ed14a9bc",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "1b58aabf664832f98c192772fadf7c55860dd57bee6439af0c7ac65231e05fa5",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "562d921ebb4afbf59503fd34cd2438fda3e500077bca91623e744acd299bc8cc",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "44175589699705c64eabb89ce407bdd511df64971df05a4d2492207fac3510a0",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo V · DE LAS ACTUACIONES Y LOS PLAZOS",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "42bf601f48607c2c2f462e29582c3f8458ef8328d1a800917f1ab29cd9a4c3d8",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VI · DE LAS NOTIFICACIONES",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "d7ab9887077a58a209aa5e3dfe6a47c6cd953509f2abfcaffb30e9d4bd8483ca",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VI · DE LAS NOTIFICACIONES",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "f03375fd4d5c46d312d445818569ab135f66590feea3389484b9c80472fe4e67",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VI · DE LAS NOTIFICACIONES",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "3c22fcd9f7b0f250022dcfca3ac797f1cc58aea3e3bea9be08a406541b5ecb41",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VI · DE LAS NOTIFICACIONES",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "9f525af2fd30b7ce059faebb02c16e683a7962f0383fa3102c922dd50fc201ad",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VII · DE LA IMPUGNACIÓN DE NOTIFICACIONES",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "c9dd7ec0791f77aa31b477dc55ea1c7d7d4d3906b8ddabd8be965a7ac01eeb51",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VII · DE LA IMPUGNACIÓN DE NOTIFICACIONES",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "c5c2a517ec1d19e1cce7822a0531b19dd578717ce8ae00de9809ddf02ff848a6",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "544101fe6e5591f283297766e5d2972d11566a5e69287a4dc293ae80c7ee2adf",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "85e88ddd81b64e4758c249f466d4642c386236e2f78502f4d8c1a22ef104f390",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "fc59ef3f0216fa71e2aabccc3867d82d42e44b8b55805c0c8cdcff6933dd334b",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "650451c06c6272fe63dadba42f7d31039236281135312956daf9d71e23606a36",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "4d56f6635dc2b57caffac79c22a4ba78342fc11a53ed522fbb1c20b1d4e34c1b",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "99c06b891f6434bed0effc618f1a7018b4f137e05910823a941296079b46792c",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "99ba0efe42af4050564af9a3d8ad08577e34ae57ddcea91bb79646d445ce6386",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "c2cc615b770bcd86e7a917d9cb129830c688ff80507e0b18ac23d983a96d790a",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo VIII · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "04d2903c2763695c39017e7c466e6492c7054646fec3e136581f4cca5ac6f73c",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "bd64b12298d6a290fa1fe54f6c9834ab08b4c2b6e641bae9c1c0be612ccd28a5",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "7c2b03ec965c8c3d52bcb79d4c8de302957e49a312f5d326e4abcb35ed0ef794",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "8cb0a41d124813145fecd9c42003566c7b3602daa5f5576a01254b23b08804ad",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "9607ed145b6e1862ed2724f3143b5c97cbc88c921a264195600f0904fab80c19",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "4701b00e63a641252734334c7eb072de7a321eaf10bf542a1111f21c1e83ad8f",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "4ef9dba9c4166b73d5229a9f207373abaa2f6481a42a2a1ac52f3437c6211676",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "a339dfd6f890477e818470844c72f670312632eb32051d7b6154600ab7be1e9a",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "679a76507a13b62fa961a4d4cb4ef88226bb819f10fbdc3ea93319fb5088be29",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "c3f4e8b90d9825d5cee26b7c09bd2c6bfb0bffa7138fd1c157ff09099fec82ef",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "85f2bde8b8bd54b9163db9e965298a9409d444f98634208cea30ef18ee8f5bd1",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "702d32a77ab9eba8ae925702dbdd94145b2dea519bc5d57dde94852de58ad2cc",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo IX · DE LA TRAMITACIÓN",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "243b102376903efdfbf07e6c9224c23e9d5cba240658deb062ec04936129c14f",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "c8b08ef85f8fe6102927fa426c6e2ceb85a82951ebdf5e6a6db2266e2a44e6b6",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "ed1e026b9bcde1919f93fc16511df76ab957628359c12da072379a2bd6b5554d",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "e797afc54aca81623a29cb79f87fe641d2f230fa37c0825e3a37a5e6e840e41e",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "69155e65157745c89479eb64bea3dd3c6c3d5d07bcd187c8f0d210daf1786ba4",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "ffe7353ff6695e3353ee85d1ac4d24dce687cd5f33594efaf075fc7bc8b76692",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "5330e0b085c54c4483c9e281677b8ba54327b46998f5c5c0ed87f912c2f9b84b",
+  "ubicacion": "Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO / Capítulo X · DE LA TERMINACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "5ee0638bf1e855b5f5c6e38e5e440e9aa42b8b36da9a000b8a82a6565d020320",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "42c7ab4e94c42f6366e7c9ff8cdc5e770133f5dba6fca2e6ba80d47b481745ff",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "836af5db0b0fd016f33c13fcb92fe93668aa4acbb56039888395ffb38b1e7698",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "a18294478a56c8b579371f61ca698dec6079f33f9e8b1daab0adbbde9cc3c7af",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "97d91026b3380bfab2c4ea6cccb16935dc7065ee2db6dd505face5d202e42bb1",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "0480c24e4b10e47a0af55ccf643e541cff0383cb20ba99da7b1dc43ca7ef60a9",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "28c88c204906251ffe43325c56139cc20bfb921147688eaa9a678dc6c7fb9df6",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "9577c07a309ca4c94f81db28af9533a7b3dd5db64b67ae0043257d80dab38995",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "073937ce80111b063a508f916b1b2ce7b44206f4c0c22088f057bcd1344e5aeb",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo I · DE LAS VISITAS DE INSPECCIÓN Y VERIFICACIÓN",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "d14403f33972ed8d522d25bb7b864694527e90531d7f5413f2c3ee95424e5233",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo II · DE LAS MEDIDAS DE SEGURIDAD",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "2c3c07e41802fc2982230ea7e21e8db2c66b0b5a6e22580e4faa63feeb0a27e2",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo II · DE LAS MEDIDAS DE SEGURIDAD",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "d43a8986cc48c83a0cea53d070c7e148f9b4f44ecdacde8477dc770a0b67343d",
+  "ubicacion": "Título QUINTO · DE LAS VISITAS Y LAS MEDIDAS DE SEGURIDAD / Capítulo II · DE LAS MEDIDAS DE SEGURIDAD",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "abe80be8846c8e641a02c8f4af9d02ee8738b4b0df2c89bef885613ad40f74c5",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "bd4cafd5a77a2cb8199f76e5af7ad061ee330c690d0fb449ce19a1d8ac48e701",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "3dd7ea12400a54bf268485c481f08e313a7b5563a2ea9f5bc376aacef1113896",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "1419b137dc7ebd818afc289f758cd18297d457ee70da281f76dc09aa8a8d5e6a",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "6b78d1c0f9f725b0d6813203d3ca0bde1d7dbead7aa06ecd8c67fcf55c345619",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "766d052a2acf883959b87f93f8902bea697f03c912b401aca47b3c97ffa41c06",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "8b2604161126d09c7578c7f9760960b4c791249c7d8005581a4ba71da2f44a18",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "59e916854d36f6ae90a24ccf85db6169a7ff7f237f6c1703d7d702dde395ba29",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "349e407869f4146b2d3c3b0a91c10d840491f749366949fa2a5b665a259143ec",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "3ea379a76e6215020f9886ddc76b1cb70b523632bdea7652dcb53f7388f8e45c",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "979163f41aae82a10d810e02dc5f0fb4f1e2a40a55507410796e0a7f8196b745",
+  "ubicacion": "Título SEXTO · DE LAS INFRACCIONES Y SANCIONES / Capítulo ÚNICO · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "0c8e27b023fec699e1e06c851f9014c498fcb26a9af78129038a876c1f9f774a",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "88ff79edbed81e2eaf8ddf49a80ab20b3a9a626aa5bbe8609e01d793ab12609a",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "c2996b312e38e1e8a5cb3bfbf05c76b9cdc70fc8dd5b4e2cfcddbc34090299f9",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "af6e8fa6cd65979127179f131ee462ca956d5645c614a10c0eea9f402bc6d3cf",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "636425b0236222ae543676f27da2764041e31443086cf12e08a79ff663d3d793",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "5101c15e614304f6592cfea371cdb05567212bc46776363dd6e45270bb9899f9",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "9b75850cacd70b2a79c44badd7faa523a539340da3877d4b794c0fe97069b285",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo II · DE LA SUSTANCIACIÓN",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "40eea6c5c11454e926f12af0661c5ba2eabb364dff561a4ee8646983c964d628",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo II · DE LA SUSTANCIACIÓN",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "613b9bea913d5b53669f9ac3ba5f2fb4ec4f4867009dce944c2b0e15435de829",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo III · DE LA SUSPENSIÓN",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "2ef03938302caa18b4cf6a60e13a87332f3d3bc98e02d2096aa074c16bb11f3a",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo III · DE LA SUSPENSIÓN",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "232d0d9defac65101bc76b08169dbfba081c8b6ce3c81569565a8789627d3481",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo III · DE LA SUSPENSIÓN",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "8510482401ee29d7ee67f430953dce08a9e8468852e5563f77dd62600bc7d636",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo III · DE LA SUSPENSIÓN",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "459428e2f902bac96aac78b9a40c866f5f475531d1ca44c03273f4025e7ad1a5",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo III · DE LA SUSPENSIÓN",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "b35bf872374533a0237a1339734bca30666f22267819e50839684d04d5394091",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "2e6dd2f51b54de8e6cb189f54cc85b096c533955518bd646ac650589b050107f",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "22a74eee95b03a8cd2fae7b4f33607342ac1998ddd84dd878c7bd484f58d3a45",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "4202194d343092eca7636648f998e997e9cf0e74e9bf1af99c48fb3e63cc9762",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "f25627bb4d971e1992c2a9cf916256667e2f5c99fbdb39885811d253010a6a84",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "607bbafe7f18491ef947b884c52903db6c99ae58c1097c61f4991ad3d429920e",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "9829f3e6e100f2f3de35605b4eeda13fe6cc67c806ec16ed51ad00cce47ce60d",
+  "ubicacion": "Título SÉPTIMO · DEL RECURSO DE REVISIÓN / Capítulo IV · DE LA TERMINACIÓN",
+  "derogado": false
+ }
+}

@@ -1,0 +1,2780 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "c8d7f0df4401f0e06095fd38d4d68002dd77ef84814aa0b2d4543db54b45df5b",
+  "ubicacion": "Capitulo UNICO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "04cbc1b9c4220a6741236b4e9022854b3783f4b31cba773578d1d128a4e09810",
+  "ubicacion": "Capitulo UNICO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "2f867fe131fc87995ec8723cfe2ac9213d4ca8b587f6a1177233cffe96869a7d",
+  "ubicacion": "Capitulo UNICO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "ef1747c480cbbf9a5ae6e32500ebc405905e59dfcb9e0d2d2333313d93673786",
+  "ubicacion": "Capitulo UNICO",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "52fcda81d30bb528b00f9a746ed785adae998f5df4748b3c89238f37aca07f23",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "5-bis": {
+  "archivo": "articulos/art-0005-bis.md",
+  "sha256": "0c70d6be125cfea98e06c6498c1fd71e91f9b9952393a5148786e0d3f2f1365d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "f0551c478849d543cac9fc7bfdc55d521acbb7cceec6d6569b8576c6531c698c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "c0b922e1f0f7b8dec101f8d71a717db7c468e85c8f7b25c7dddf8a65716c47b9",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "b649a92d36548902995121ad9c565ded4a0ede95996fd51c09724b74edc9f146",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "49a449c260b336ba5dc68981aad960ddaf70a5c368412643da1a9e49b2a1ea44",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "1262847b914f86b3449b6b217d0dbd927358d8c7005a972cb4ff051e7ddb6f3a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "3a4998705d0a29c3b04c83108c7dda69fc508ad736f0db39d2b6328edd4c2290",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "94cebd9a54767432a1d95c4740a74bc4235347fbdfac3bbc99ec4657b72dbd7b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "093c69e7dfe297ca918954b9a773bd8fa0b18b3ffb03aed30f5dbb273ea4cae3",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "a1f9de914c5fa4faf6c8b52b3b0906fe8be159480ff3ee4d5c6c572638019691",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "94218df3801129efc636884ca19d6dfe469700be118f4e5277af4a8f4a1fcb44",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "65ecdd068a948f1223c4dc200bb973790465f8f5f665c4baa8ef07e31c8890f7",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "01bbf639b5325146ee632cbe4c876780820e21eaceabe59086f7c70c93baf8f1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "9583d90b030c91c55e31a58acca29595bfffada22fd1fb6c8b4c26e66919ecfb",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "36dac66035f78a9fa895d18f78be8b4cecf6d2c18dbf14e54ec77529a7b586d6",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "ecc779e6eb50f706a919c5113ed31749b95d117933db884fecff0fa18876ef59",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "930a0ee76e25c099b91ea6ce96481919c487f42dbef82a1a000e1128b034b65c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "a502ac8d77b73369abe17070f8c119510fe8ca9528bd572d0d20cd9df26c035f",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "024de3fe54ebc6ad9346a4c64ffc388e82d2728f3024c5540a1e175c8e49ed56",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "1dfdb3f0be4862d72a129d4a69a55240d2f71ba15fd311070801f149649138a5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "d3565d2c17100df451bbea246a875a9e4a2daba9baef8e580c6c50f91fade4b2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "74295c523e18d92d34005bccc6a485c145d83a0fac85c2e02e4f7c326acd7bca",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "3200f6dbd25745914eb4ed5cf35d1500b874fdcbc7da257106e30b16f028703b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "6d51c9264b96badcd7283fff9f98890b2d142585782ec3e2d5b9e956374adf4b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "8063442328986db406988c61ca689187863b234ccef6f2b58b386e550ded53c1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "80bd50c96293f447d65425270abe847f5fdd08efc8467fe2d5693fad491dae2b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "380a4f156933db31e1595771a655f2fbdc3a3c62417eeac3d75f223a1abfb25a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "7b00d028bc9db1ef323ee08816339910f3e358963dd6b28121f953336fdd04be",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "3e06c4d83409efc1e92fb0743905f0e42c80cc660e17e8bc56a99d07f3488b16",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "cb3a77d73d4d4386050ec0561a460b8db9c865213fcaa0fb5f77880b53c91067",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "88732f0dd10ea0c77fed000aeae68aa6515d51e10409bbc02e83132f33586705",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "b0c609ac1a364dbba75248ce43b03dbeb04c68b1a6c729b9dfcd85130b392d7a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "d65885546caebb7782b58a5d27dbb3311812627f3ae0d6fea8d582089ce82f2a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "a60fa92c638bc349d7e46ab08a827d684f1f2b496f80c543a14c0a6ec8820fea",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "281da12c5c9a84ec774b6602ace993b912aa4f3e6c8613dc4ca5d357b59e2ee7",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "2fa6436ac490b37132efba075a303cc9475c99b3c44dcc1459cd0ed56ded8b47",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "4b4f250411a73ff0280f4d865eaa1a62bc2fc9b49f413eb042a041e4ae3efb58",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "8c7d0276a37f099c255b484565b0e76998d2c71586dd6ef1d057d0d9a8e84ad1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "ad2dde2ac2f257d357675a7ce91510e5c2d93165a3f433e0dedc40b86274e16a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "0e6788bf68e337d89ceb421ac3fc2d29c3dc5e46e2aeb2652e29eaa3a07d6d57",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "f1f2491e9bae80aec71e59968a48b97adf21f6fd516a40f169bb5398ac8d671c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "6a3a565684bed201cf164806425dfdda30c39a73ee739753653f35a4256c6bd1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "191ca77ee8773b7f66aa25c8692ab0bc4c8e52deab0b67ce35598b00d2d10fef",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "4b9e0203b95975452f227048d6079931c2699eb48a46ba395a949a109bd12576",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "2b8b919fd2fb851be6ee6d65d34dbc80ac11b0d6793dfa2f5cbb2d81803d31f2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "64261511e595024bc2d980feb3455b927f493bef2ff3a48b43ac116c0e9f0676",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "9f24ae46fc9059c2d55edb166af9f9c1713fcb3741db44166b912fcc6a496b1d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "73087203102921ee5cc0b15cbbde51627002a80b710f567d9ce89277c3c14833",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "0571591c5151ac248478d021eac47b1685ef68da7206b392b82fe8b98d60d3fd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "429a4a2d0302d84909fee622ebcc6b306e62e803664ad1884890b587cfe1a97d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "2f7adf990d571408941ac44e307cb080905db1b5312f2b51b6012e2c72f05193",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "05bf4ae926740563e85a0e34149ec681e32dd94a7836f173eb2a2a3d0433495b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "ee22d232d774264ea8f9e4795027aba84595777ea589b4886e39ecaa743b814a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "bf46177dbf4e9cc756e18228dfab416fd93d3d9f8f90ac3d88950f32c8650f0e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "a46b175c3119ac423d79487264149f14e5ca2e54cfb9c9c0fe934523a2cf8ee2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "649e9ed7611f5880f0c37b9b0842a39dbd3fc042cb129523733e2df1c941f3c4",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "751a6811877f2321cf1ee43ea2ac723f107cb78fb558559dab6bb92a89fb5aca",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "18c98cb5e6a50bef4a39156e3fcd8b68a4eca1b3252817992eef6d38c48b5fa9",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "0def521a63474225cc2691b8574f23daf0d4f47df0201be287b772672963e9b2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "7eed39ec298044f9fa8688e4f261f612600530b23be115c043f4ea14b8d757dd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "92ae6d77a56f2f7c60c87a825b6275c5e92c88e55bf39fd10fd1b6c9c3b86cbf",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "eeee6350855f6188cc3a34d4c6fc3fa106074c080d5a75f96da41a6108134501",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "2bc3ef0d44d048bd418bde2bf2733ce456b6f400e617df3acdf6a9b9d0397112",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "9fbd023046eb3615a6c0e724dfb4bb14dfc2eae63a314eb3fbdc4d1204d6d97a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "c36e0ec3d0eb53cdf9805eb61a4e73eb5440f8dddcd838b4e50fefea4530d07a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "f99db8fcf5ea7f127d99d9484f83788c57729ad8ff8c6950314213256832f875",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "d6e51cfcf2941241c9a0154e95a6a032803d2c56a06f61a2c25d6a2b1af5a027",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "1ddf14eabe41ee14399e66646e7609a92a1f1e8b6efa78049b57662bbcab74ff",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "dc52923b5114b187f6a157fda82e7728f73aa3c414fa028d04c1fa272e269098",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "2ed536bada81fa9b38dee17ee7442a0e929f1f9d63172fb779a783cc039bd2d8",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "488a6c2d4e939aee228f61e31f86767cca289c5e0a4b292ea8259ff74d17917b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo I · De las diversas clases de títulos de crédito",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "c38e244dfba1c36c147b85dc97497480c1b5c04d8a268bb7a79385cfb985f2b0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "98ed72b51597caee85a7ff49b2e2c1a3c0db0a6523884e97b1ccadb855dc078e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "20856398f0b67929115b7e32b352edf3f2b6f8ffb848cb83aa2e3da08855ccb3",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "eb1631adebe1cc6c199ab7767075ffee330455deea5438a58aca229cb00a27cd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "91352ea011afcbc535cbb9325a3810b77b900943727c74617febee641c00eae8",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "9f0d9e22b7c15cb7af786e847441ac917ced251a8fad74fbb84e9100406fda03",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "8f5d32c4526144485deec8a824be726d19763b4f3f70f182d68c60e3b22e98a8",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "15ceedc30323419ba5d2962375c7c7615e4d9d486cdc9c2bc26501136209819b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "6e473d67eaf98195324375065798d416fdff9ef4f4bbe09718ff9327eac4ccf1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "2211513fb056df6c7a73948a3b79621ccf1b1847bb533d7e316471cd6ecb7a4e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "41888ee3e89d30284106c1bc7a1fd62583ea63edfa32a446080a03dbf7fca6f3",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "96e3853c593d71cc0a50733efd903601ffbadc8597ffa5ea361ade0ea5b079f5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "99c213df35f37cb191db5a56ae1e1182e474d240f395cffe8131e273dc800b6c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "db784145dd4bc13558a10984397adc3d47104faac9036bed68222b3a4d1b2035",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "680c814726490123a8f92d27d0ef6c76dd9d589982d9824c46bdf98e1d9a1f83",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "eaeb5164daca51d5ae1b4ec7c6af869d720969d5bbf64383f10fc6cb5888946d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "95f41c14e0646f56e21781b29f885389ce8c870a2ce5599cb3bbb25b22759ac0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "450e7b6b0e72152ff4496efc84680ca74218c881270f111765f872f911a5f4c9",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "519f2f575ab981f586fcd9d917b63a17677a535843a867b2e74a86af8a67c957",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "969bfb2af1a01eddb4a0db5dca1dcfa0ef54082e144b5f7dd23face8bdbffaaf",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "4d62fed47a797c0b01e57b70120506f3406c7e506ce29fbefad7f9dd14b84ca9",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "3c0064471085cfedd202c12052c25cdc2e9b96c6cf66db8799d4c3f98ab10482",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "3c358feeb3aafcc11988c3e531b76c116fa194776eee6d3cfaef73a1ef7acda3",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "cc8843732a8f1f109a49ee05b8129ef9eaae4d5da8bfc829095b4d9be46b2054",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "efd0826d55b52a6ea8196ba8b92b73c4992c0d0ea75b9c4df482eb111b1dca01",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "b7e4ba81663874392a713dbfd34d532b27e1cf4ca9d8664a27ca0d951670177f",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "fdfe3802ae81d693de16ba7a7f696378847eb5c2d0d0066e38d0300d74678114",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "84a00b5d6a15bf750c742004433f515ab6bc1cdff7ef37f387ba5c7052b1141b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "7ef8e86833b731c933e0efd4c2198d2ea838b780f407c09ac86bd5d7032f2d0f",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "dd59593e05c9f50ddaa468189444f45e5cb1cad8a1e0ba979f41ff0acf694262",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "a3249951dcff59c9494794e5bf87eb6a2884d00ada3b6024a632397b89e5b9c5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "87136aa8de29847dcc58f0842d54e3a13904473a7bb54f78c2826caf28eee6e7",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "3ce064cc9ac734512bb1ba8b2162a4618bd972dfc4d01c0450dadd60fe8a1df4",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "b361e920c5cd72dcd88980950f9f8da56eeb316d0efb881804d26bc0d1d836df",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "7357857ba0ac4414bdee76e7d8184e4c5160f3a974849359d0a2e203a5b20964",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "1fe2d094850a4ba0493445877a17dd86d60eb42125bd68fd75f068ba2a38f9c8",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "1ca6efdfae1bad59269fb4080d7e578d8547d0ae76eeab39d6621c11b9fb401f",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "485360ec87bf9a96a524c98533653555efb70dd709a4fd7b0942ea3d53ea5eef",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "9e5498713232656b35baf0ee39e938a3771588f43c1089d05b818b22346c4138",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "9467c370d7a38c891d4cd20474bc95c9aa7be04cb72db2979fffdf46c4480f84",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "f80b748a1f6399643d581de5184118dc992bbba63216dc69b489f5d545d8b929",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "fd0609720063748929a16adc658d6dba87dd2008dfbccbd178fdc6aa032bb2b1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "3361f41f9d4b8fc6a271e70be906d552cf333ffc10d7518b3707161861a9b807",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "0bdfb05ef48a5b7a4fd7a4286d55759cd00fd9269bc17acb3d6b904bc2466fee",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "ce6e0bea707b9952974be5d82ef49a613cb573f6e6d817dbe66d339fafb358f0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "88dea67c694250ab46506aa64ec68ded062b53e59d5902ca6824b9106a45e173",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "a54f2c6a8c7c4e66374db32aeb9b2f51844fafb2913d0c692e2d3e2900d2b806",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "7d4e87cc2ba5666f2473a44527a08d25d0c2912370a6d60ff6cba1f42d943a58",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "4049f81c62d676263d312d882a88ed273091e00518f0f507478131763ebde751",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "706d6dfab0fae5c7c725da6c0a7bc3e5a46d31bd148ad167b563fe3c40f4463d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "54d04363f1290a7311ce61eca9d8e4bba134dbed103338293cf9529304269a51",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "8d74dfe88cea6c8631284cb2e9d43acad40db1bbbe68c67aa40c56cdc2f3ecac",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "179ffea1f8077002ac54e096101327ea0b734e00f6620f0478389d710ab95ebf",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "ee6bbb44f4553ebc0557f0e2387bca07a555dac3b20aa5e5d5fb7289d7faed9d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "886b4a6c9eb6b26c047194b2ed33a87d0b7c75381c4e95276a2f9a0f0054c74a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "a2f781b4e2df0e0f14306dcbf36381f067bfe7444d7b8cec6296cef0ff0f96ee",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "6930aa0129be6eb57609cb14af1d525cdf687b97d789dadb654aa9a45acfc7a8",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "5e2fc86fcd2e081465367db31d5357e7c02a5aec6ef58ede31074dd1ffc5b188",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "3f666df1b93d95086f1a09d3dafb2f991376b72ca77b0a3ddcf77c0ea482eb01",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "7bd5100bdee4850e5357c2c5b901a99e664f6c2ba97b05130426b1d836032070",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "86bbe0a046a10aa9b2b11743c9cfbf17e402f84cb3591e2c089ecded0486e35d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "0aaeeb1e41fab03f8e10cc7cc4cf4806c6ca4803fdd41cfbea9f0040a1d07cbf",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "0d4bca39e2a764d3bb59deee873dc55b3f469076b7b83a2f01d170375cd93d11",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "e864bb23a06cc9c6292046c7349bde7c085fefeff749a357de5edea39920ed9d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "703da8cf6ba80ccae90dc83fe5e27e65f1c9240171b81490640f7017dce8e8d3",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "c78b69ff4a123708e2772d20d485e6c1dd8e08d70d3d40d5f862f67087c0e928",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "a389321301ebc330e71d751d3815d0b9c1d6da6be503b14554aa58393ef0c0a4",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "a2511cb37c707d2d3300d5a7272a4e8e0e8248b4b5ee502d823155b38e163646",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "8c4b05de29472f42471c63280c0f6a7d97c04a49aa6f5a150b27a7836e33940c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "160516e90e77dfa360a9335a62aa806b150401e17865742225dab56d81905b39",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "5417e0e2e4fc6b70f67ca9ea42368daeb719b573f190321c70d102b61350ef3a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "acc26134f942e4ee7ec95e69695466d8e62a2673918b384e1e06b2298deee82a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "4e871bec7e92c83cd2d662f371ed29adabe90c9c9f27d38a1c011ccd47fa89a7",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "da2021269e66f2eeae01b035403a7d3a714ed88c8c8f6bb2705f77d51940ec79",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "db0e2e2581e1ab39b441f060192ec433ae2664a27c5c1fbde237f406e0713930",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "2fbb60c85ad5e67ce0490d86b0a7a46488204da4e5133666d9b0092df889184a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "8ad2abb532182f2b8df1d1fe62587f0606c7b505a1a264154a3533da8f951946",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "23ac3790e4fb039aa9d5740df49c1602f6916e16f888b1e28104476dd28fcf21",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "9ad00c2d877895a470aa73f31538280f6472800c1bceb77ff71bc26c12d9d2a6",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "6206743676f9ebb9e3ce05f5b52910c6b66e9651ef9b1c43c430e364a5c2d4fe",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "93a8b2e5799e3ab95596d53784479ba6a61680a2140acad94c4ea62555968e33",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "b7a64df4ff6a992a3dd0dc481c0feefc6527ce3d800d09b9aceca332f3f99773",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "6c3cf8262da8d9989d52c2dd8d861845b8a4c813b48bb520f7e310d0c449e90b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "6380a00b2cfbc9fe8169f3d39cd9840e848260c91df519946beeca2b7a87590c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "029c8d86d54adcf1089a0da1679e3f939d52ca4a382792a17c331c88fec66f9a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "d995ad9b94661e214954c16e05772a2a03263f4130055cd7cd744df82a3d24ca",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "159fe7b84b1e0a7369bebea4848642755bb234d2cc418f6b51d7e14d98ecfe00",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "7505e3374b2aca23b115877009a8082fcfdc91cf3efc0191fd349bfdca432ca1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "718fafadb7c3d6ab01ae94ccd0deb8bd094e967f730f1c04150e1bd8c7d07faa",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "2325f1a3ba03c8d6f9de7986db9428ebab3ce594dcedda20ae81477aa4529aed",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "ec5447192cdff28f0d159198ce7bf96e89f668a27109cfbb0ea89b6ce8cd9527",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "b1c086ea94bdf8739808bd998f8ad8614e8e4d0ad7a236bf32ae3e8a647e6ecd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "e41c18582dc122a1cd932b4c442c78f5c4d42a99ea19f898725a408bf041158c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "bd5bba68cc194871a93feef2c94671f6e014e18a59190a7b9fc5cb298a3eed1e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo II · De la letra de cambio",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "cec266bb2ed22bee31acf5699a22399a16c6f38544269cb403ccead2d56f26b0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo III · Del pagaré",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "26c8b80253d847ceaf88d4ae88f9c118698ce5f82a3a4f1af2be3547668401bd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo III · Del pagaré",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "cebc631e2a6a07f8ac23658803db3e4ea4303c076ae33ab517e67d4a3527c5a0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo III · Del pagaré",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "d9b4562b831201a37017c9c41aa3c5e68aac5663453eb0d3023b183af2f8f5a5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo III · Del pagaré",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "47b5cb594e9bc56d7ffc27259ddf121c116b2f25e49e9b187535298a3e131de1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo III · Del pagaré",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "4af9b010f4f18b82c4ee5ee4c615951f748e87091035fd96065bfd4a21172717",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "8a45aa252a697ac4f13ab68c22525e5cd3e1fc33a286ebba3e63a2bf183b99fc",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "d1d24bd3a6240c8cb4daf36df4dff57463a3180c99f5ddfcd4e7b48a066d33d6",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "02c9edd0d297a1e315cca02a37242e91b828af8f2869f4ebba63f07baa72bad4",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "92e7d5d99a9fd48e391f0f5ca0971125f9ea563325dff25d45465c9a68f2d7a5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "c697a2722190af97066a3f29e4f15fef69b34b043393a61b6cc25354cc1d38ed",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "fae96827b1edc57799439679a60df340238c36f2cc14e979bbc48a6f096a9a1a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "9b86c2958319cbee49c3f4acfd5325207777cbe60fb6d3adae5a2b1fa469658a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "1a823cae3979fe53cfe40bf38383ddefcf55c5bc8c2627098341c986d98ba816",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "b09a2270f850599ab5b48d86492892a690c7937bac88e13facd8d7befbf76be0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "0c3144d62e25072eef9316fdbb0148e23c78ce0c0f26956488f50cba76f17e2b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "c1a4dab92e5cac8ba0396c4527b3751bae99422867a33c45c2b64daba4aa8de5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "669720454a79fdf91528eabed3a8e385bbd9fc3f0ef4805f49d61681f2f879d2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "c081035107658025a3bfcc61682f7d01174ff45df1624797d671911251a9a1cf",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "2fb7dcb65a549306011c52df509f01017f7bae45bb6a1cf7ee48cce80a2d7492",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "c24b6a6a2b6c712ef9fa1fa80e862ad45fa50ca0499330ee39e83fb71050b625",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "7c9f13bd5b6f69c54c44208df026b4547cc7e0e4aa2efbe2474e253367e4ac6a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "90cb41b31819773cade9019d01981bb71febc82524e46f69848cc94508b56faa",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "4010f444e4aff785a72f58799757eb72bcaa421c4416780fc042f819821dbabe",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "d5f19b0ef6601d5cb27ef66724f0455945c4b6b109315de884837b32645a477b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "ab03e36c020a517d17c6d46afe20aa81b2e67434bb59ac6494bda41f3d754635",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "84151a46f4fa2db35a26351e83a31166d24642687b6262329b972c11e98556ae",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "820b0687ffee3c23dc58a46f585afda48f20a71ed2577789de4c1fcb09348634",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "15568b7ae8b7cac79a119f30950ba4d37a04ba35a4a37ae97ce4c737ba413c19",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "b680107abe0dfb04120211775714556b8dc01b9efa3aa5dc6e3949e2895a449b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "41b86335234a829b571b7d3768d7acd75a4e53a991690335476f74d4aa86a058",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "8a1462e77cb1fb8e6fb629aca0dc4079ba9fb4f1b5f616c70ced8251bfb6c577",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "78838ac9a817ccb4788cfb8066df680ccda3615e6a872633cc455ef50f48e4ca",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "42d77db998549df8a34a6eb5a3dc80bda8501a3d56edd90672ad962a74dd8592",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "3a95014d2a3e8b158fdace20674022c2c323b59088af2f3a3ea926d8e4f9fc18",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "5ca279be3e76bc53f1fed16a353730d8957b6f70845348f6a5ce12c21254191f",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "8075b25a4d11cc6c83101a25a0555a013576e429a139dd61c890f7c873834e2d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "b457c8fd782305ae0f063f5b6666208cabe00e67f25edd83b95ccb74fff1b38a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo IV · Del cheque",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "ba50cf0a4a38a04593a86b76fe37dfb5781de3e27d7d185143573841df4749e2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "a1b974d212cd0951e2ff9efd4090b0e3ed9734ed7d226b034021ed7d76a62089",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "766d9f0ad35ce41eeb6816c77282a157395b6224ef2dd86a6dcd0d908ccc0680",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "210-bis": {
+  "archivo": "articulos/art-0210-bis.md",
+  "sha256": "a057d51b39321141fd1a0c66e8b7b865d7a1c41b6643af3116fa1a35679e2705",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "de9ec206f391c6240e12b8c79308e57e7ea49002167cd3e45758e2d6664698dd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "c2c28a9db26444edf290e8b0910462b001d02a163281cb1bff24fbd83fa13073",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "bc14f7917c9dd63c0f9b26b26b99c4d6f684d8cae1a16f82fef368f6c6b07a5e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "19f3ea3d59298f3158cee60c5d82780c1b726d51a25e2d9a2241fa333a9b6634",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "fa216d865beadadf7ae0bedc3ce20188d4b1c91cdbee9ecacf8a51a8b1dd2879",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "f0eedf9ed814b3bd6c9b2728c35b6e46191b461fd08130f1ff07784100ad2617",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "0731748fe230519d082387fc9f6cdac232214d9b900891344320abfd2fa8f408",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "c6efc5c0642ad40f4e1393975dd57174d309e5e3685b8feaaf89acaaea4b7c2e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "f7faa7c8c3012a8cedbf3f8fa9f747c80c1d174d2f0b49b8b42f55a482aa4c0f",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "68ca7485ace8a478e40802106d54ea13797a0421cb4b0737323cf34038b41fd7",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "466794f439c907d80154bf86333490615593bbf5a4c2e7c4efa9ce7078a9b484",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "bbaa0ca76afa8d5df8eea15ceddec2ffb7d224ccc005d78c5219acd5f91d4da5",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "8b75dfbb16288a20939728679993359d1a485d7de42bb9c206a23dd904cd7344",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "8dbf514b6f9b590f31cf8af7c7886fff7b2efef0808bc33e6f8e6d7202920181",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "42fc98ddd0e1e45d20f9d03d0fe7e4e56c11a9ee97a975341f586ef1ddb013e8",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "0dc560a09700f598233c882f3f40f506d62b864e13e40852f021646922d25b80",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "72a36e1409056db53824ed83969b6ab0eacc3ce870bb25d054145ef6b7761d7c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "ffb4a5a8ec696474506ff9d6414b21cdbfb52b015b9f183792b22c9200e1dccf",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V · De las obligaciones",
+  "derogado": false
+ },
+ "228-a": {
+  "archivo": "articulos/art-0228-a.md",
+  "sha256": "f40fac7899286fbbc46f8eab25b860e7a99d4af7e82efe5a0a01a29434ac65e4",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-a-bis": {
+  "archivo": "articulos/art-0228-a-bis.md",
+  "sha256": "505dd58c3f3e9daa12f88a36486d5725dd8275c2fd1b29cd48c9b001f0a9fa9d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-b": {
+  "archivo": "articulos/art-0228-b.md",
+  "sha256": "13a2263fb864d6a2a35f7bc390397a3e5af5f60300e3880a333f8827ba4ae3ac",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-c": {
+  "archivo": "articulos/art-0228-c.md",
+  "sha256": "2d16b5aa244cc7716e04a089fb807526f8b2cd9cc0986c8a8efd9b69857a237d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-d": {
+  "archivo": "articulos/art-0228-d.md",
+  "sha256": "1a33fee5b874b08c124f97dfd35fe43849e972945d6d764040401438cad2f037",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-e": {
+  "archivo": "articulos/art-0228-e.md",
+  "sha256": "e55755811aac4d63c4035b00f2e0a60f33f3764e6a56b9badfa252faeeb06eba",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-f": {
+  "archivo": "articulos/art-0228-f.md",
+  "sha256": "6a9958f780fd89e422521fd0620175106eb43ac7e0c9bf8659c1eec2cc787540",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-g": {
+  "archivo": "articulos/art-0228-g.md",
+  "sha256": "45e09c62aa9c901e4f93055ee09c8383836a3dbb48c12aa5dc3dd9f4c2ef7138",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-h": {
+  "archivo": "articulos/art-0228-h.md",
+  "sha256": "24a393638c390ad1b7b4993c3191acdf76d48a3f8f4ab4e8a270b16598c263dd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-i": {
+  "archivo": "articulos/art-0228-i.md",
+  "sha256": "193e2206846292868c1c53e64bb360ee2475d1a78b44ec3854951405b1e86f65",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-j": {
+  "archivo": "articulos/art-0228-j.md",
+  "sha256": "8b311a62f99ccd3570185771e2ead74ea69a29bdca34ea20f41b023a57f16b00",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-k": {
+  "archivo": "articulos/art-0228-k.md",
+  "sha256": "2204094637e11bf473f89f99652f83583a94d702bb392499ecbf70e3cc2d3791",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-l": {
+  "archivo": "articulos/art-0228-l.md",
+  "sha256": "7061ee7945356b1f013e5dd8c368f237f661934b93146eba1207bc872fe44acd",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-m": {
+  "archivo": "articulos/art-0228-m.md",
+  "sha256": "3d12388021d32ac752acda302d355d1e67f7ccb42751d8f26e2af655d087e30c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-n": {
+  "archivo": "articulos/art-0228-n.md",
+  "sha256": "f69c3a6e0f967b39e4754ce721fcf2d0afa401e5e156620eaf1c0fed9739daf1",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-o": {
+  "archivo": "articulos/art-0228-o.md",
+  "sha256": "19439cc46641f25c1774c487b08e2d4c9ea28397c5e0a8b240d9d8c3c912d9fa",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-p": {
+  "archivo": "articulos/art-0228-p.md",
+  "sha256": "db79200a11f2002b2529ba847bf9a2e3d5a2bfb644859e1abd2900bcc6655014",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-q": {
+  "archivo": "articulos/art-0228-q.md",
+  "sha256": "c2ac8c28b1e4ac1bdd03ad2da372b22a953721a3771360cf9a854ef7c076152c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-r": {
+  "archivo": "articulos/art-0228-r.md",
+  "sha256": "60ab111cc570935b6e331a12a619c2da1e5f3fb1821361da68aa1244070c0d74",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-s": {
+  "archivo": "articulos/art-0228-s.md",
+  "sha256": "8f27c04c8e5afec28284c9a31d5dcb29537061516a8a5eecef4a9725705a6a5a",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-t": {
+  "archivo": "articulos/art-0228-t.md",
+  "sha256": "b369a759fb19d3c0e378518039a805a294d781f025894bd808a8e7bdeb0aa272",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-u": {
+  "archivo": "articulos/art-0228-u.md",
+  "sha256": "07704a7f79b80f8c4e181d8c22c053447c0002cdcb45a3770de9c24dfb7b7c58",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "228-v": {
+  "archivo": "articulos/art-0228-v.md",
+  "sha256": "a1d2e9cbefb6e42345497c9e9d527e10d07e76d0228713c8ed6959410d9b3bc2",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo V Bis · De los Certificados de Participación Capítulo adicionado DOF 31-12-1946",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "f1a94075b319ee1611ba1a5b3e7d962d1a9569db638ef4b63ca8a66a43a51b57",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "d61d6893554aebc71bde5e1d4552c0d3e25104bcbacd66825f7135e2e18c3bf9",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": true
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "a0693995027f72e13626c77af57c4c3dfcb3bace7aa260d6febc3c6bdb8b8aeb",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "4b2ad9c1fd6bd0cbf6df8d071faaf362c140e9d0476e1557639cbd7558e90bf6",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "a05212e8e23656a117b9876d426b9ee3d7b0eea7c9409586a3c1ab00ae3cf793",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": true
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "1ddb1c04711acba9d877217cf13cc51e9b19943fd93adb2036425eb380ae9e27",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": true
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "c03401b7b3b9dde8f5cef6fdf57968201fbf446dc2aeadd216e2a2ddd1c8079d",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "bd1638b5d35fc188d7e5beaf006d54f2f04aa2a31a2bdeb5aaf8b412019c12e9",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "4dab5f3a39e467f7f09eeccb659a34b9282bd5b32592ee041fd6d531a1f3c789",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": true
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "e4ba7e79b336399b30dc2bb3fb77d251a2145b8bf6ace7f6dbe07edb97b78f9e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "2bebd8402a306f5230bd04893a52dc94e33655a0560a5962bd534017d00da688",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "53b5241d4a45ef152e52130646d7c6f8abe97b15fe080d63addf23e10f0d071e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "878196e988baccdbac01dfb19049e3337ae29e0253f42f1db4a73bfd4fae6b37",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "d570bd2359f279ea78ec80e8c439537ec65c0966ff42fc0269e0b2d87ab62ec3",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "2b1785b3d3943ed1e47229197ef39d6e9ef7a14ab18becbfa886ac535b3e9ee0",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "57e1dca664f43e997882838d4e9e85b26ece83f0dfc8add8759a72c8eeb84a53",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "c30dacf48db6e9ab7176f3344c6a5c2dac1c75853ab9f1fc4251e2a4566fd60b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "36607fdfe75ecc78eb8252884931fcc67e6f93a9bca7f800fb63b50588f8922e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "2a00c8e086ab68e232d38ff9c4deb880e25ed6d180e29a690922880bc464be5e",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "20af00436e5165d8ca98b9630092f816d542e1dacb5c079e66c7f7a8c78162ab",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "51ecf47c45200849b7d90692918004185d37d58e91065cdea5dbf042d40c71ca",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "250": {
+  "archivo": "articulos/art-0250.md",
+  "sha256": "57cafc12729045c0e9c100545f7c027d80d9dd046d8bf9c89f205dd2f5b3847b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "251": {
+  "archivo": "articulos/art-0251.md",
+  "sha256": "e9a11f9f352146a18622b963ef9d449386f9587b4bf0f06495345eb6b748543c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VI · Del certificado de depósito y del bono de prenda",
+  "derogado": false
+ },
+ "252": {
+  "archivo": "articulos/art-0252.md",
+  "sha256": "f4c8641333a219f08451afb932fa3e3a4e109b7cdb2e35b660bf9db3fffe1346",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "253": {
+  "archivo": "articulos/art-0253.md",
+  "sha256": "bc5656da9868946792dd312bf423d0d79147036923550c2cf89cdb60ae052035",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "254": {
+  "archivo": "articulos/art-0254.md",
+  "sha256": "11c0474d3c6e8f5837801963b47cbf6ae0866f05ea71a71d855bc17ce193918c",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "255": {
+  "archivo": "articulos/art-0255.md",
+  "sha256": "7a86a005ba995c4d23daa2eab92b061dc0580268764f4ccb2c62adbf543afddc",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "256": {
+  "archivo": "articulos/art-0256.md",
+  "sha256": "b4b2d6c2888569a62f54559900017d3c47ddae0cffef05b163a57a576a6c5895",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "257": {
+  "archivo": "articulos/art-0257.md",
+  "sha256": "068d1de3c53179665f7d6c3cb14068a00caa2c0fc728c1c7374816b555f86932",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "258": {
+  "archivo": "articulos/art-0258.md",
+  "sha256": "4c425f4c19ac2679cfec7b71ab7cb324edaf7448f12159e2bcd6a648f41fd17b",
+  "ubicacion": "Titulo PRIMERO · De los Títulos de Crédito / Capitulo VII · De la aplicación de leyes extranjeras",
+  "derogado": false
+ },
+ "259": {
+  "archivo": "articulos/art-0259.md",
+  "sha256": "51f98bbf6ced21f711a4cd498e1165286f1d722c21260af61f8ebb160f17088f",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "260": {
+  "archivo": "articulos/art-0260.md",
+  "sha256": "c22202e5e8fdcd6458ffb41bc44816ba6e83a3d02b0aa45d5417ba9c44c7eeb2",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "261": {
+  "archivo": "articulos/art-0261.md",
+  "sha256": "b3d85c73d02f3b00016c8eb8b0b15536f646a92c9493883e86f0e2cef6d00799",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "262": {
+  "archivo": "articulos/art-0262.md",
+  "sha256": "d87cff076aa1a1298a9ca0585000a13673c4e7e3817e65172bd52e66cfd2c9dc",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "263": {
+  "archivo": "articulos/art-0263.md",
+  "sha256": "e089421d3ccc5188358d53b4245db1723f25f81cfd3ec581a8036f9163a6060f",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "264": {
+  "archivo": "articulos/art-0264.md",
+  "sha256": "3015031c3e65774e902c9cf7463392ad39883829cecc17fb572626e87ea8fa59",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "265": {
+  "archivo": "articulos/art-0265.md",
+  "sha256": "d4d0577b6b9684b6782fe36a98ae61f4df834a889cf929a388619a26fd267705",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "266": {
+  "archivo": "articulos/art-0266.md",
+  "sha256": "99ef15a9e7f0f44bfa64b2b9e7805c07ee14af058efb89f1f4d58edec9207efb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo I · Del reporto",
+  "derogado": false
+ },
+ "267": {
+  "archivo": "articulos/art-0267.md",
+  "sha256": "69396a653119ecda7c0a2aaaf08728377e4c44c8a2e7ace2d030f412d92eeab1",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "268": {
+  "archivo": "articulos/art-0268.md",
+  "sha256": "2288b26199cf8a75d2c5078f3b90bb1a1be9953fbf12c3b8c534298845cf2724",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "269": {
+  "archivo": "articulos/art-0269.md",
+  "sha256": "ed289fda0e3ce945a33c4f05344a09d177b8caffe2fcbe9c4b9815d2bf531cea",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "270": {
+  "archivo": "articulos/art-0270.md",
+  "sha256": "14df92e08f4487ed1e8523dc23ab83b8a12eb6efa284ce0abb83c29ed9190a4d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "271": {
+  "archivo": "articulos/art-0271.md",
+  "sha256": "a3a4d95b7e96a22c4ac584309ff2d3a620af8dbc451995bc2debcf1afd3bb71f",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "272": {
+  "archivo": "articulos/art-0272.md",
+  "sha256": "0a052516fe806113650ef4c3ab0965d14921cc77b1aebf9ed973d1db57b33c71",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "273": {
+  "archivo": "articulos/art-0273.md",
+  "sha256": "8573ee7716e418b27330d4c4d0c36094db47bc1cd05de3de8182e686a40bcd8e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "274": {
+  "archivo": "articulos/art-0274.md",
+  "sha256": "a1d1731f08564451af534300e1d3c2d8b7ee9abf32a63b0469c209efc5928339",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "275": {
+  "archivo": "articulos/art-0275.md",
+  "sha256": "84840b3a104ea795675feb9fbca6387b260e1db5af93bffeb10ab609eba6aa3b",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "276": {
+  "archivo": "articulos/art-0276.md",
+  "sha256": "18de2ea5c88824a80b5540921c356bc8008f5e451a173ccaef48681c252ecbee",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "277": {
+  "archivo": "articulos/art-0277.md",
+  "sha256": "2355ce98f92222f91fcd3718b511229fe35a94cc4539161299e2a9e7c6fe57dc",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "278": {
+  "archivo": "articulos/art-0278.md",
+  "sha256": "c58a9a1f5a89c2526550dc8348d13c0014b9bd8a3c097317404cc7ea49572d8e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "279": {
+  "archivo": "articulos/art-0279.md",
+  "sha256": "f7980375a0fbcc16e00ca0dbc8eea4730413a5097f99e3cec782bc23f739659a",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "280": {
+  "archivo": "articulos/art-0280.md",
+  "sha256": "7c47a2ab2e09228223ef7f89e34a37d80f657976305b35a6747b4a43dda022da",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "281": {
+  "archivo": "articulos/art-0281.md",
+  "sha256": "df8c569f59db080826c9615c29f682b7cbc6f94ce744ec8cf33cdcd29b3c3d0e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "282": {
+  "archivo": "articulos/art-0282.md",
+  "sha256": "0fe8ce8b965387c4fdd8e4f42ff2f31a5178b5955bd8d2b08294b19ec62427a9",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "283": {
+  "archivo": "articulos/art-0283.md",
+  "sha256": "15ec81ea8af12837c533e636543af3701186a7b14a7812974f72b52e7639f8e1",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "284": {
+  "archivo": "articulos/art-0284.md",
+  "sha256": "ffd68501bf6371331b1620613bb452724971643a068d79f44ab712873e65bdbd",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "285": {
+  "archivo": "articulos/art-0285.md",
+  "sha256": "cbd7c383a8d3619bc1ebc7d4299a6e20d8b13ab748cf8717ec26b561172d78c7",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "286": {
+  "archivo": "articulos/art-0286.md",
+  "sha256": "d5bc05188e099da4643a09d60690d02ccbe5fe2fa264dfc453c137a4cde488d4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "287": {
+  "archivo": "articulos/art-0287.md",
+  "sha256": "16b449d42496153df76a7b363f19cf46731a74e93bfd41ab1c6a931fc78a7b20",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo II · Del depósito",
+  "derogado": false
+ },
+ "288": {
+  "archivo": "articulos/art-0288.md",
+  "sha256": "1c465bd82b8ad0d30279c3a4965fdfb387952b55cfbe125b5f739c731a96b888",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo III · Del descuento de créditos en libros",
+  "derogado": false
+ },
+ "289": {
+  "archivo": "articulos/art-0289.md",
+  "sha256": "590a330ef8553c13c8e00e71486d3a306d129aae50a95646efc098aaacea4272",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo III · Del descuento de créditos en libros",
+  "derogado": false
+ },
+ "290": {
+  "archivo": "articulos/art-0290.md",
+  "sha256": "8120f1398d0c2e20a48fae47eeb34a94af6d841128da9a294b6d8d0e061944d6",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo III · Del descuento de créditos en libros",
+  "derogado": false
+ },
+ "291": {
+  "archivo": "articulos/art-0291.md",
+  "sha256": "3a2a4ff02081da80f775812efca64fdb593e00c794ccac35ee759400543474be",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "292": {
+  "archivo": "articulos/art-0292.md",
+  "sha256": "9f3da5985341a8556898f20347b9883d1ebda4b76b8784dcf4c2f908cc9876c0",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "293": {
+  "archivo": "articulos/art-0293.md",
+  "sha256": "0aee4472006e8ea31b93d416e640d948a1a0a0439eec92ea67d0d9d940eade71",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "294": {
+  "archivo": "articulos/art-0294.md",
+  "sha256": "657f8e4f26e74161eadf20a4edacdd638c80b99063a2f0b7b5225305f492bbcb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "295": {
+  "archivo": "articulos/art-0295.md",
+  "sha256": "4ecea56fd110b25f8d0aa8219a61374381551b630e918cbd5ebaade9c3815f87",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "296": {
+  "archivo": "articulos/art-0296.md",
+  "sha256": "6430cad632e3b3ee2c7fd7232c8edfdc08f900733e36df154cc9c5b51f32af84",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "297": {
+  "archivo": "articulos/art-0297.md",
+  "sha256": "fa4665e17f7f8c35b6b4b78f748495eafea95bf4c59bcee5d3569e50dddea661",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "298": {
+  "archivo": "articulos/art-0298.md",
+  "sha256": "18d89bb1c4facb19867d986155c30aaeec3606c532902b8109fc3a9e349ffad6",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "299": {
+  "archivo": "articulos/art-0299.md",
+  "sha256": "54bffb803d483fbdc8c65bcdd14d6ca0c870c3ca211925b26f1d37ab4ad37b81",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "300": {
+  "archivo": "articulos/art-0300.md",
+  "sha256": "51ae8911a5ac86886d8a6199e5798eb67dae58013bd5effdd05f7c309366bf50",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "301": {
+  "archivo": "articulos/art-0301.md",
+  "sha256": "9da63af1a1ea7eeb7ab8c9434371b102d3b39741e0f67ab7549de6b763c68a99",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "302": {
+  "archivo": "articulos/art-0302.md",
+  "sha256": "decfa65bdf7c9c9c271f06e85f72ff7f89bc1f981411a1e86a1477c257b23aa4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "303": {
+  "archivo": "articulos/art-0303.md",
+  "sha256": "709c974592a660671bead185c8e8310c844a5c3c9cf6c55bf90cabf1c580d94e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "304": {
+  "archivo": "articulos/art-0304.md",
+  "sha256": "bcbf9fde7c824aa9b2ce96c6f16f2a2b8d951c2514d4d7095cc3e45248257d14",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "305": {
+  "archivo": "articulos/art-0305.md",
+  "sha256": "a436d73ab4fbc79f9e59132638e9e15f8ee26a0d76c4c249e4a4444373df0c86",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "306": {
+  "archivo": "articulos/art-0306.md",
+  "sha256": "81f4c9063d7b81c3e150c029ab1c7195465d4a6b73383f0c27acf854496de534",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "307": {
+  "archivo": "articulos/art-0307.md",
+  "sha256": "3e59722ebf2c585c7909431f6bbb9a4f8658814d68ae19329c33c0aaf12061e3",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "308": {
+  "archivo": "articulos/art-0308.md",
+  "sha256": "c1be8de0b8b48420bdcf5e8544f7f9975e009e7faf44ded1f06bd6a0c8e5d0d3",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "309": {
+  "archivo": "articulos/art-0309.md",
+  "sha256": "44cda6756786e4419625aabcbaefebc339d70cfdc333947c25e1d04d25fc3df0",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "310": {
+  "archivo": "articulos/art-0310.md",
+  "sha256": "1e582c4f83606c3965a1e40a5a32ceed41ae6241c2238da9783c38164e16c006",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "311": {
+  "archivo": "articulos/art-0311.md",
+  "sha256": "dc7b653950f2de0c7106c86869e2d986afc674e479578c105473a674c858a775",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "312": {
+  "archivo": "articulos/art-0312.md",
+  "sha256": "dafebee54ed3f3e11d02b6437a50e629c06bc35624411085e0c20c5365bcfc61",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "313": {
+  "archivo": "articulos/art-0313.md",
+  "sha256": "bbd675e37138113afb0f896ccafe6c019514be432763dedf2d081a3304513cd7",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "314": {
+  "archivo": "articulos/art-0314.md",
+  "sha256": "61f11285d61b06639db08307de8d5a1ec7d9fe43ffbb2e1c80531d11399bc5b1",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "315": {
+  "archivo": "articulos/art-0315.md",
+  "sha256": "c98d1a74e0fe224a82e739c8a52dad1d22283a77c5a5d305902c9af92316ca37",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "316": {
+  "archivo": "articulos/art-0316.md",
+  "sha256": "2025c00c76f1bc32517aae1ba47d4f0f5793717e92c3ba16bff34ca39dd95e0e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "317": {
+  "archivo": "articulos/art-0317.md",
+  "sha256": "55f776f5d9e479021f005c33d3e8e4dce808b62683b1d747f39476e23a6629bc",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "318": {
+  "archivo": "articulos/art-0318.md",
+  "sha256": "077a18842ffbb07f9c3289e1164823a1789358cb97659f8b9db2a147bb75d876",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "319": {
+  "archivo": "articulos/art-0319.md",
+  "sha256": "72131db1925d243c58b2b88449e6345ccd6d3a3d40d719fc7cd04396881fb934",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "320": {
+  "archivo": "articulos/art-0320.md",
+  "sha256": "dcb2c75af84c7a68de120ebfc8af74e40c73866c40d4154b12b06c953ba2712a",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "321": {
+  "archivo": "articulos/art-0321.md",
+  "sha256": "01cc2909328c71e17042ce0f2e4526aab7fe2cd807940caac9b39aae0b7f929c",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "322": {
+  "archivo": "articulos/art-0322.md",
+  "sha256": "e7e7bb68539e863da98b1619d651ace5a02e3986297d5ab37c402dbb92f1c108",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "323": {
+  "archivo": "articulos/art-0323.md",
+  "sha256": "ef51a3b55bf421154f29b563d45005aa5e654d586bbd3107eea5ca0eb21caf4a",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "324": {
+  "archivo": "articulos/art-0324.md",
+  "sha256": "3a23163f10ae3902ee37777dfd0df3f741ed0ccd4081d5f605482707bc185cca",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "325": {
+  "archivo": "articulos/art-0325.md",
+  "sha256": "fc814cc74b21ebc8e9bb52098db25cb14b94bce5ec63e89626a27f489a7732f4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "326": {
+  "archivo": "articulos/art-0326.md",
+  "sha256": "a69fe389261ebe35e5af224c43459d2e8a3e374c80d4c5bb61eb296f9445b7f0",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "327": {
+  "archivo": "articulos/art-0327.md",
+  "sha256": "4f22e70fca7fb7a71ffb11b3dc68cd3df057b60e714d40652c6755dac26f401b",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "328": {
+  "archivo": "articulos/art-0328.md",
+  "sha256": "55a343abbee485d5e0f8d4ab40a3220801384e091b70c7236eec79a8b16394fe",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "329": {
+  "archivo": "articulos/art-0329.md",
+  "sha256": "4a589c5399ea6f28a764be97c3ff22ebbd82ed133f7992c6319b88f67ca86914",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "330": {
+  "archivo": "articulos/art-0330.md",
+  "sha256": "95fa2a1c7b7b81cc26813491867367d2ea7c1e83eb1374962854ebfe9839b397",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "331": {
+  "archivo": "articulos/art-0331.md",
+  "sha256": "59030d146a32234a842424c6cf91c6ba8a31fc0de814fe9a56e9aee04fb34305",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "332": {
+  "archivo": "articulos/art-0332.md",
+  "sha256": "6f46ddcf4dd5b8b5ab33a41525a93662640c740b8c52c1297e6e584ba920d2a8",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "333": {
+  "archivo": "articulos/art-0333.md",
+  "sha256": "5206e8c2e9b59d2aca0d66b2bfbcbee91f563e51c8601185421f854c84401ffc",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "334": {
+  "archivo": "articulos/art-0334.md",
+  "sha256": "904fb839a1bc469e9ec6bef8185071818c8349f346e2c7af8778bde621ac3652",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "335": {
+  "archivo": "articulos/art-0335.md",
+  "sha256": "e28c9fd69402f55dae0bb73ae6f1f4f2bb36f1109ce1a9c5830c2dc36c8c285e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "336": {
+  "archivo": "articulos/art-0336.md",
+  "sha256": "f8e744a712f5f881e45eb9b0c5d8c5b74cb2b9446c7c6704e1bf22d822b87b8f",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "336-bis": {
+  "archivo": "articulos/art-0336-bis.md",
+  "sha256": "af72409e2cb7e4f01f39da932e7c608a9896e4e9943694f554e14d472bf35098",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "337": {
+  "archivo": "articulos/art-0337.md",
+  "sha256": "196c242b6e42ce2ec77ee7b46a3fb2c49a9804eb491e4ef0fcae23806be09928",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "338": {
+  "archivo": "articulos/art-0338.md",
+  "sha256": "d6c2cefe4fdf9736ad26cb1d66350c5c9c6bdbba886650662bd32ccbac6c19ed",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "339": {
+  "archivo": "articulos/art-0339.md",
+  "sha256": "4422b7924ede3fe05ab2b8e927404e559f33a8853fdddb8394826ee6dfc9ea0d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "340": {
+  "archivo": "articulos/art-0340.md",
+  "sha256": "5f1966b924ea352faa1b060643baf578ba0d74ac013c3c7282827f23a7c4e492",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "341": {
+  "archivo": "articulos/art-0341.md",
+  "sha256": "08c4aa0b4698fec04fdd8f246e1346143558e16babeaf25b98af68923501d307",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "342": {
+  "archivo": "articulos/art-0342.md",
+  "sha256": "6d7b4061489432b6f61fc9e8929246dc8755ff33f40321796a57b304ce543d77",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "343": {
+  "archivo": "articulos/art-0343.md",
+  "sha256": "35e01b18292dcac5600dcb16fa0d1f0b84825518e9e2d5c4aa59682058ca60fb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "344": {
+  "archivo": "articulos/art-0344.md",
+  "sha256": "bf1da33372d8a54ed7c5b36ea1fe6d4a0cc3947c31c95a89778b9249b335579d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "345": {
+  "archivo": "articulos/art-0345.md",
+  "sha256": "49a10de2fb8e283908f9148f8f85b7327ea1a66f5873e32da92b0790e0a08107",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "346": {
+  "archivo": "articulos/art-0346.md",
+  "sha256": "e0d0212c334a294e680e319b9474e0d4934f791365f9382f0ce5461e8e0649f4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "347": {
+  "archivo": "articulos/art-0347.md",
+  "sha256": "83b60471c17179c0da0c1ecd448dbadb8422281f4643cc1538b76d4d6ae432fd",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "348": {
+  "archivo": "articulos/art-0348.md",
+  "sha256": "76c1b4cec5781fa54fca65d9e5a5195f39312266e004d5a2c3497bc041084862",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "349": {
+  "archivo": "articulos/art-0349.md",
+  "sha256": "17cc37a9470355b404c8b93980b7b0a81383d0bd03680faefe87deb30026188c",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "350": {
+  "archivo": "articulos/art-0350.md",
+  "sha256": "ded49de9056ef4855b33855e0aa1c75428ced0f732cf835e51c2183350b085e0",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "351": {
+  "archivo": "articulos/art-0351.md",
+  "sha256": "464eb3ccf6b3f30e9f4ea0d34e229cf22bc69568dab06c6882cdb94c6bcb7ccf",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "352": {
+  "archivo": "articulos/art-0352.md",
+  "sha256": "f64c76f967e78b2118c70b40f7f093ee3a3ed077052df1848d55d5b3f68979ee",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "353": {
+  "archivo": "articulos/art-0353.md",
+  "sha256": "24944db876563dc0d8d1cf4547ce3a0468bc9f6598e15e0f4c118f30ea08ed4f",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "354": {
+  "archivo": "articulos/art-0354.md",
+  "sha256": "8b368951b99ed06e562ee050dd5929a1447dc9d0ed9b217611036de1001ac788",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "355": {
+  "archivo": "articulos/art-0355.md",
+  "sha256": "e902ec4f5ca75c1423a10a993e5027a64569a57e882c8e7aa10fbb648fd179e4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "356": {
+  "archivo": "articulos/art-0356.md",
+  "sha256": "68f5ca512e7f5f8cd22fd61d92675ff90cd018ac302b19bc0026c19074f64b7c",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "357": {
+  "archivo": "articulos/art-0357.md",
+  "sha256": "0e12c2ed8d2c1f376f7fdcc6353e0ed8bc98ccc1816e779bdc8336878843c383",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": true
+ },
+ "358": {
+  "archivo": "articulos/art-0358.md",
+  "sha256": "93fb873c988c71d84f284089b109ed14304459420ef963b978b4b17fff97633d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "359": {
+  "archivo": "articulos/art-0359.md",
+  "sha256": "b7ce4f0ce572d895769e6e02d3f7c0c21a9b7dae9e55ced225a96548eafd98b4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "360": {
+  "archivo": "articulos/art-0360.md",
+  "sha256": "494c79f1d0c096274a6d2f936642c6fb840630262b92fb4b3e8717426f25b570",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "361": {
+  "archivo": "articulos/art-0361.md",
+  "sha256": "a87c09465e01bfa795a69b830fa8acb179d58e6eaeedd3ee7efba77e888eecc6",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "362": {
+  "archivo": "articulos/art-0362.md",
+  "sha256": "41dda2d25b222d41e3a7e0f38a57995f49da760f90ef759cefd3a818e42f46f1",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "363": {
+  "archivo": "articulos/art-0363.md",
+  "sha256": "d2e24cec3c251c3b63548528b0447f323e4252f1c7ae6af0e7d48a4583e0154d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "364": {
+  "archivo": "articulos/art-0364.md",
+  "sha256": "2cf19892eb30193241194115e2174c1a64cf89ac81f01111ae53dfefd98d392e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "365": {
+  "archivo": "articulos/art-0365.md",
+  "sha256": "e12287d8fdd33110fdea961628f3a34d9ed83ba7470b4d21c754b8c291197875",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "366": {
+  "archivo": "articulos/art-0366.md",
+  "sha256": "a675d3d751d6c8706c5d832cb0b72408464d9aa0a9f7316622140f8a6e13df80",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "367": {
+  "archivo": "articulos/art-0367.md",
+  "sha256": "f805c0f879aab637e40140a41863fec98a8648bf072142f55e3a9d524b3a3017",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "367-bis": {
+  "archivo": "articulos/art-0367-bis.md",
+  "sha256": "d03f491e8961ea5e6513be667b19f23516d3ece914801222ab390a70112f0b8e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "368": {
+  "archivo": "articulos/art-0368.md",
+  "sha256": "29682ca4b7b6f21fe0b9ad2c41ae5a40993d18b87c82ab8efb788a3a7e797089",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "369": {
+  "archivo": "articulos/art-0369.md",
+  "sha256": "315ca99797f582c1a3325e9cd3e1ba78f6a58105a8cd8a16a0ecd1eb7e5eff29",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "370": {
+  "archivo": "articulos/art-0370.md",
+  "sha256": "d5b899d5bd2da4f010062897fd4a9c2338cc7e18b06256373e79903d7cc0c776",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "371": {
+  "archivo": "articulos/art-0371.md",
+  "sha256": "ae40868dfb3c7612063a4b33671881d15b35b2d33378f1b7af0a6b9c3c929c86",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": true
+ },
+ "372": {
+  "archivo": "articulos/art-0372.md",
+  "sha256": "fbcad07c977e739fd6beab8f3513d38bb53488b08deaaf6859e587e82662e6f7",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "373": {
+  "archivo": "articulos/art-0373.md",
+  "sha256": "7285bfa832b82c26c0ece1f39c71a9575da5ceb2a07613d9d1a917fd340df110",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "374": {
+  "archivo": "articulos/art-0374.md",
+  "sha256": "47dff4a8bea4a6dd4c830d6b16783ab46967e7548cebfdd1e11714b44eeba714",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "375": {
+  "archivo": "articulos/art-0375.md",
+  "sha256": "96fb5dba409f295f58f4696389d38b2ac20dc2437a57a1f707c1202e3f2bf619",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "376": {
+  "archivo": "articulos/art-0376.md",
+  "sha256": "7d104469b12d99546993f5f87d9f9ce278f7ea50b2dfdab9e5d511c190d2b791",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "377": {
+  "archivo": "articulos/art-0377.md",
+  "sha256": "8f5bb9bfd3fdb03f1bab31588abf67743a782cf9cfb2bc09c181e4a7291e8383",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": true
+ },
+ "378": {
+  "archivo": "articulos/art-0378.md",
+  "sha256": "60bbff10c63ecd4432a2cefd934a01d8312f0d47910a6be1e2a1e58f6767a177",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "379": {
+  "archivo": "articulos/art-0379.md",
+  "sha256": "56e8826d9459264a2b4672110f409cae4695adeda16c53e10581782b716c46a4",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": true
+ },
+ "380": {
+  "archivo": "articulos/art-0380.md",
+  "sha256": "5e5f042b88557ec5d73de7a824d9d725227aff833e1e27c61c7fec913b116957",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo IV · De los créditos",
+  "derogado": false
+ },
+ "381": {
+  "archivo": "articulos/art-0381.md",
+  "sha256": "04b753593ea5a7f7e87c0ef4e61795dc85d3d7f7ef42533195922e3b71c7f756",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "382": {
+  "archivo": "articulos/art-0382.md",
+  "sha256": "a4aef7319820fe16005fe06768b7ab693f2799bd3e36cf5bebb61d1852922d40",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "383": {
+  "archivo": "articulos/art-0383.md",
+  "sha256": "59d9d4a9e5ec331a792e06179a25fcefefbd49eca8ce3e0b9659a0e4b66ccbce",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "384": {
+  "archivo": "articulos/art-0384.md",
+  "sha256": "2a8e2bea6a7b493788082fc828144001748e96b48717840e8b1a453261066195",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "385": {
+  "archivo": "articulos/art-0385.md",
+  "sha256": "1e5d0f1e5300a6841b2eac8b097ca47e1216f84a00b58d40c2d09d570600ea9e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "386": {
+  "archivo": "articulos/art-0386.md",
+  "sha256": "a990e44926870be21735faf132086d78f53967cdbd4f8ebdfdbc70d05db760c7",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "387": {
+  "archivo": "articulos/art-0387.md",
+  "sha256": "a2db3f093b95dce8c410a629af2af5a72a9f81dc081551b26a51349e55e0bf8b",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "388": {
+  "archivo": "articulos/art-0388.md",
+  "sha256": "dd02fcf602c0a62cb6881621206a3afdabdb0562495a4332136579eb01c501bb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "389": {
+  "archivo": "articulos/art-0389.md",
+  "sha256": "09716659feffdcefcfdfd9d7ddc6802d68c18bf81d7e76d8ff6eb3545883b2ee",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": true
+ },
+ "390": {
+  "archivo": "articulos/art-0390.md",
+  "sha256": "a97392afdf0c087c9e034dc825d9a330964cb60842d2030153fbbf4ee3dc51a6",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "391": {
+  "archivo": "articulos/art-0391.md",
+  "sha256": "6ef0a71f7d1164138e598757c80c97ee7901a137df083f2fce039223943e22bb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "392": {
+  "archivo": "articulos/art-0392.md",
+  "sha256": "608e8fe995c670bb65e09ee88b49218322d919689abedcd623e3a8d13802da16",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "392-bis": {
+  "archivo": "articulos/art-0392-bis.md",
+  "sha256": "356a96df43462c95a9e5f17a18e89081e0c7d71b3c655795196685473e43d9ee",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "393": {
+  "archivo": "articulos/art-0393.md",
+  "sha256": "e7e6bb69931ee0018ebe6a7d3be237be44a6c2805321df43d3eb7eff5625870d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "394": {
+  "archivo": "articulos/art-0394.md",
+  "sha256": "41cbece8837c02557dc0f69d98547de1d2a9282bcc0f30379346eedf08224853",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "395": {
+  "archivo": "articulos/art-0395.md",
+  "sha256": "2b542e8c92d4fec944fc780b155e0db965c070077b105b7260db681c1f23692a",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "396": {
+  "archivo": "articulos/art-0396.md",
+  "sha256": "2a0faa340d11879bac95f01b15bf5bbb6f4708c6ac2630dc2c3f3119cf5f98c8",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "397": {
+  "archivo": "articulos/art-0397.md",
+  "sha256": "d2323af56ac7c6ac1ea40ee6ccb6748150d99688af8983618cf1a6aeb4e8b211",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "398": {
+  "archivo": "articulos/art-0398.md",
+  "sha256": "695c336c6df7fb5b546dc21d77c573a02cfa2102ccf098c1c38f78a71f7aa045",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "399": {
+  "archivo": "articulos/art-0399.md",
+  "sha256": "fe860e0a83099cc05719cdf0d811303b4cb1245c0dccd46c71c74f7a7443d269",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "400": {
+  "archivo": "articulos/art-0400.md",
+  "sha256": "f280e9aabc68f1680bf1d94b63ee5889ed0e5452337a7490a50bc923abdd1322",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "401": {
+  "archivo": "articulos/art-0401.md",
+  "sha256": "5480d1661039182f3a4f123d753ae73da0a6571fde25cc6a0e6033cace29b2f8",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "402": {
+  "archivo": "articulos/art-0402.md",
+  "sha256": "10c32c298af2157b067e5175ca9febe8ceabcafaf539701f97955caa05a9cfab",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "403": {
+  "archivo": "articulos/art-0403.md",
+  "sha256": "f5609743b585d298d7dea220895d73948bb22917389fc7ece14130115704bea6",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "404": {
+  "archivo": "articulos/art-0404.md",
+  "sha256": "638e2680c33c88a89507fcbc964f9e8d8295146a13ebd30f85b79d0985353003",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "405": {
+  "archivo": "articulos/art-0405.md",
+  "sha256": "5cd3eddac143a8ffd44eaf418200040a7836b81b66f889cf23ebf39499c1d191",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "406": {
+  "archivo": "articulos/art-0406.md",
+  "sha256": "822b8a123c5c34c0f7bea09678861bb4581c716e90d3203b5c6b097ba4ad0636",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "407": {
+  "archivo": "articulos/art-0407.md",
+  "sha256": "0396d61b2d789858e9fc938cd7da454a11a3c00f34b5d2e9bab9531a2f2eb1bb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo V · Denominación del Capítulo suprimida DOF 23-05-2000",
+  "derogado": false
+ },
+ "408": {
+  "archivo": "articulos/art-0408.md",
+  "sha256": "5fb1b4f88fe4a62e3f4ffbd026c86360aa7b228296f200a9a82f5997811da3bb",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "409": {
+  "archivo": "articulos/art-0409.md",
+  "sha256": "2418c246225220c4edbbd26af13c1533a6f7862a350b4f1348bbc0540cecb6c2",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "410": {
+  "archivo": "articulos/art-0410.md",
+  "sha256": "614db06e144b3f62d9498e47c3671c2b50b337afc4789a077a983c0426b6cc1e",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "411": {
+  "archivo": "articulos/art-0411.md",
+  "sha256": "ebd2c4071a4d78ca471f246e4dcc72176543f9fecb04022c7591ce2bb4552afe",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "412": {
+  "archivo": "articulos/art-0412.md",
+  "sha256": "18b13f80ab9201369ebe2d15a0b2dbd1b8ff9ed35624212c6b4d5cc809b43460",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "413": {
+  "archivo": "articulos/art-0413.md",
+  "sha256": "f7ed558a64f4899be2da0e326aca57a2d7392c9fef060af45a5f7ad4fede3a94",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "414": {
+  "archivo": "articulos/art-0414.md",
+  "sha256": "1aafcc65cdf1f177b2274d3710ef384777755a8e19760e1b4c269bc68a59b0d8",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "415": {
+  "archivo": "articulos/art-0415.md",
+  "sha256": "60533443350e442ec70b563b613e28f85bde1ee8ed1e7a1769129c98ece0f550",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "416": {
+  "archivo": "articulos/art-0416.md",
+  "sha256": "2080f3a2ece3365497b38d0f0b818cc7a4e643e671ffc2c7ea2af0d8336a01cd",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "417": {
+  "archivo": "articulos/art-0417.md",
+  "sha256": "3cfa0ba77b63440419b19022f8c2713cc577251a62f424c725b59cbe19c55103",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "418": {
+  "archivo": "articulos/art-0418.md",
+  "sha256": "a87de40d076834eb0e36a0ba1f3c4bbbf3706ebaf079b8506e2d954ab5a013c1",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VI · Del arrendamiento financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "419": {
+  "archivo": "articulos/art-0419.md",
+  "sha256": "0421e4eb916303f7030b664000c8032f5444f8732676af8c8fea80f9f38b6a72",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "420": {
+  "archivo": "articulos/art-0420.md",
+  "sha256": "8657bba099a1e1f21fba2b0f8f24a6fc70f02fc94527a057a94a551a1f2fa102",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "421": {
+  "archivo": "articulos/art-0421.md",
+  "sha256": "43a6a8fddc4b1ed629e2b5d249e7293d077fa12e4aa8cbe9b6185efc7d596a9c",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "422": {
+  "archivo": "articulos/art-0422.md",
+  "sha256": "2fcc2463d14f5f7ff0e8e6dab6954aa853e4cb88ce5caac4186eecfec23c2687",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "423": {
+  "archivo": "articulos/art-0423.md",
+  "sha256": "85ad04067d84521bde6c854ea20256476edfaf4977645570458dc5908e3ff72d",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "424": {
+  "archivo": "articulos/art-0424.md",
+  "sha256": "6abd0268a1849b94f31406cec60ac6350de9e3f5bbcbfdfd96c3a5e1081de70b",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "425": {
+  "archivo": "articulos/art-0425.md",
+  "sha256": "eb03c19d4b701158f65d9a115fdab9b95f5fac34371b28d4504ded1ca2c71eef",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "426": {
+  "archivo": "articulos/art-0426.md",
+  "sha256": "c34d26dfbabe54d8bf0573b2ee18f6a1fa3655ca1d026fced17dca575f946008",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "427": {
+  "archivo": "articulos/art-0427.md",
+  "sha256": "fc2fd67e872209d3f3728659b2a207a435132f10b41a2aba11ebfeccc6f30acd",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "428": {
+  "archivo": "articulos/art-0428.md",
+  "sha256": "d80ba028bad59eb095aca9c4f66c2cd6e7b9b226256102e81d2beedb12cf3ed1",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "429": {
+  "archivo": "articulos/art-0429.md",
+  "sha256": "21c3ea99c1b93f60d85ed208f24c93bfdbc5c8e5a7547b3c612eaeedf16d3d63",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "430": {
+  "archivo": "articulos/art-0430.md",
+  "sha256": "1af317cdc63e3b6d692df66bfb2653f9e12873727552d1d759367a4b617174bf",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "431": {
+  "archivo": "articulos/art-0431.md",
+  "sha256": "fd3445fe45d298eeddef501fe64a98d71d9c9ca1dfaf9cac9ed96e5ee5be0b59",
+  "ubicacion": "Titulo SEGUNDO · De las Operaciones de Crédito / Capitulo VII · Del Factoraje Financiero Capítulo adicionado DOF 18-07-2006",
+  "derogado": false
+ },
+ "432": {
+  "archivo": "articulos/art-0432.md",
+  "sha256": "594e09df4405bb19adc5861cc22265f8b25d83a4494cf18df23ae8d88c135dac",
+  "ubicacion": "Título Tercero · De los Delitos en Materia de Títulos y Operaciones de Crédito Título adicionado DOF 26-06-2008 / Capítulo Único · Capítulo adicionado DOF 26-06-2008",
+  "derogado": false
+ },
+ "433": {
+  "archivo": "articulos/art-0433.md",
+  "sha256": "70c82b154ee0f19e6807dd4d65a56a750340f411d3f2141836f2e709340b04e6",
+  "ubicacion": "Título Tercero · De los Delitos en Materia de Títulos y Operaciones de Crédito Título adicionado DOF 26-06-2008 / Capítulo Único · Capítulo adicionado DOF 26-06-2008",
+  "derogado": false
+ },
+ "434": {
+  "archivo": "articulos/art-0434.md",
+  "sha256": "403cdfe87820bc5d985fea8dcafc509865b284159bcaf69cad9cde2ada369fa5",
+  "ubicacion": "Título Tercero · De los Delitos en Materia de Títulos y Operaciones de Crédito Título adicionado DOF 26-06-2008 / Capítulo Único · Capítulo adicionado DOF 26-06-2008",
+  "derogado": false
+ },
+ "435": {
+  "archivo": "articulos/art-0435.md",
+  "sha256": "95a917f415173b3c5ed6e8d84c9ace01c25eef0a810899d76a4c3d6d3f6969d7",
+  "ubicacion": "Título Tercero · De los Delitos en Materia de Títulos y Operaciones de Crédito Título adicionado DOF 26-06-2008 / Capítulo Único · Capítulo adicionado DOF 26-06-2008",
+  "derogado": false
+ }
+}

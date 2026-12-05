@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LCF",
+ "nombre": "Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/1439.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2025-12-24",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "62a97b3b3fc24b08f8ed5872b955dcc0c3a7a44d2e740032627432466b65159d",
+ "sha256_texto": "ae6ea3e4e064620624d1588c42f100c2ece2b20b4a26d8c07cc90899ca68cfc3",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 62,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "fiscal",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

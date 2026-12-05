@@ -5,7 +5,7 @@
 # fase: en qué fase se termina de investigar
 # casos: los corre "python motor.py probar". confirmado:false = no cuenta como falla (espera firma o dato oficial)
 
-version_base: "0.8.0"
+version_base: "0.9.0"
 
 reglas:
 
@@ -1697,3 +1697,296 @@ reglas:
       - {nombre: "10 M deducidos y 1.6 M de IVA: 4.6 M, fracción III", fecha: "2026-06-30", entradas: {monto_sin_iva: "10000000.00", iva_acreditado: "1600000.00", acredito_materialidad: "no"}, esperado: {isr_omitido: "3000000.00", iva_omitido: "1600000.00", impuesto_omitido_total: "4600000.00", tramo_cff_108: fraccion_iii}}
       - {nombre: "Límite: 8,439,733.34 deducidos dan 2,531,920.00, tope de la fracción I", fecha: "2026-06-30", entradas: {monto_sin_iva: "8439733.34", iva_acreditado: "0.00", acredito_materialidad: "no"}, esperado: {isr_omitido: "2531920.00", iva_omitido: "0.00", impuesto_omitido_total: "2531920.00", tramo_cff_108: fraccion_i}}
       - {nombre: "Tres centavos más de deducción: 2,531,920.01, fracción II", fecha: "2026-06-30", entradas: {monto_sin_iva: "8439733.37", iva_acreditado: "0.00", acredito_materialidad: "no"}, esperado: {isr_omitido: "2531920.01", iva_omitido: "0.00", impuesto_omitido_total: "2531920.01", tramo_cff_108: fraccion_ii}}
+
+  - id: R-200
+    nombre: "Importación definitiva: IGI, derecho de trámite aduanero (DTA) e IVA de importación"
+    estado: NUEVA
+    fase: 3
+    parametros: [DTA_TASA_GENERAL_MILLAR, DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR, DTA_CUOTA_MINIMA, IVA_TASA_GENERAL]
+    calculadora: contribuciones_importacion
+    citas: [{ley: LFD, articulo: "49"}, {ley: LIVA, articulo: "27"}, {ley: LIGIE, articulo: "1"}, {ley: LA, articulo: "64"}]
+    fuente: "LFD art. 49 fr. I, II y III; LIVA art. 27; LIGIE art. 1 (tarifa); LA art. 64 (valor en aduana). Texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Al importar se paga el impuesto general de importación (la tasa de la fracción arancelaria en la LIGIE, o la preferencial de un tratado), el derecho de trámite aduanero (8 al millar del valor, nunca menos de la cuota fija) y el IVA sobre el valor en aduana más esas contribuciones."
+    correcto_si: "IGI = valor en aduana × tasa; DTA = valor × 8/1000 (1.76/1000 para activo fijo temporal de IMMEX) y, si sale menos, la cuota de la fracción III; base del IVA = valor + IGI + DTA + demás contribuciones; IVA = base × tasa general."
+    hallazgo: "La tasa del IGI la da quien captura: sale de la fracción arancelaria (fuentes/leyes/LIGIE/tarifa.csv, lectura automática sin cotejar) o del certificado de origen de un tratado. Las cuotas fijas de la LFD 49 se actualizan con el Anexo 19 de la RMF, que no está cargado: DTA_CUOTA_MINIMA queda por confirmar. El pedimento redondea cada contribución según su Anexo 22 (no cargado); aquí va al centavo. No incluye cuotas compensatorias, IEPS de importación ni la prevalidación."
+    casos:
+      - {nombre: "100,000 de valor con arancel de 15 %: IGI 15,000, DTA 800, IVA 18,528", fecha: "2026-06-30", entradas: {valor_aduana: "100000.00", tasa_igi: "15"}, esperado: {igi: "15000.00", dta: "800.00", base_iva: "115800.00", iva: "18528.00", total: "34328.00"}}
+      - {nombre: "50,000 con arancel 0 % sin trato preferencial: el 8 al millar da 400 y se paga la cuota mínima (con T-MEC ver R-214)", fecha: "2026-06-30", entradas: {valor_aduana: "50000.00", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "50461.61", iva: "8073.86", total: "8535.47"}}
+      - {nombre: "Límite: 57,701.25 da justo la cuota mínima", fecha: "2026-06-30", entradas: {valor_aduana: "57701.25", tasa_igi: "0"}, esperado: {igi: "0.00", dta: "461.61", base_iva: "58162.86", iva: "9306.06", total: "9767.67"}}
+      - {nombre: "Activo fijo temporal de una IMMEX: 1.76 al millar", fecha: "2026-06-30", entradas: {valor_aduana: "1000000.00", tasa_igi: "0", regimen: temporal_activo_fijo}, esperado: {igi: "0.00", dta: "1760.00", base_iva: "1001760.00", iva: "160281.60", total: "162041.60"}}
+      - {nombre: "Otro régimen con cuota fija: avisa en vez de adivinar", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "0", regimen: exportacion}, espera_error: SinValor}
+
+  - id: R-201
+    nombre: "Reserva legal de la sociedad mercantil (LGSM 20)"
+    estado: NUEVA
+    fase: 3
+    parametros: [LGSM_RESERVA_LEGAL_PCT, LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL]
+    calculadora: reserva_legal
+    citas: [{ley: LGSM, articulo: "20"}, {ley: LGSM, articulo: "21"}, {nif: "C-11"}]
+    fuente: "LGSM art. 20 (texto de la Cámara de Diputados, sin cotejar con el DOF); NIF C-11 para su presentación en el capital contable"
+    que_dice: "Cada año, de la utilidad neta, la sociedad separa al menos el 5 % para el fondo de reserva, hasta que la reserva llegue a la quinta parte del capital social. Si la reserva baja, se reconstituye igual. La sociedad por acciones simplificada no está obligada."
+    correcto_si: "Separar = el menor entre 5 % de la utilidad neta y lo que falta para llegar al 20 % del capital social; sin utilidad no se separa nada; en una S.A.S. es cero."
+    hallazgo: "Es un MÍNIMO: la asamblea puede separar más. Repartir utilidades sin separar la reserva es nulo (LGSM 21). La utilidad neta es la contable del ejercicio, después de ISR y PTU, una vez aprobados los estados financieros. Se presenta como parte de las utilidades acumuladas o como reserva dentro del capital ganado (NIF C-11)."
+    casos:
+      - {nombre: "Utilidad de 1 M con capital de 2 M y sin reserva: 50,000", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", reserva_actual: "0.00"}, esperado: {separar_minimo: "50000.00", reserva_despues: "50000.00", tope: "400000.00"}}
+      - {nombre: "Límite: faltan 20,000 para el tope y el 5 % daría 50,000", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", reserva_actual: "380000.00"}, esperado: {separar_minimo: "20000.00", reserva_despues: "400000.00", tope: "400000.00"}}
+      - {nombre: "La reserva ya llegó a la quinta parte: nada", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", reserva_actual: "400000.00"}, esperado: {separar_minimo: "0.00", reserva_despues: "400000.00", tope: "400000.00"}}
+      - {nombre: "Ejercicio con pérdida: nada", fecha: "2026-06-30", entradas: {utilidad_neta: "-100000.00", capital_social: "2000000.00", reserva_actual: "0.00"}, esperado: {separar_minimo: "0.00", reserva_despues: "0.00", tope: "400000.00"}}
+      - {nombre: "Sociedad por acciones simplificada: no está obligada", fecha: "2026-06-30", entradas: {utilidad_neta: "1000000.00", capital_social: "2000000.00", tipo_sociedad: sas}, esperado: {separar_minimo: "0.00", reserva_despues: "0.00", tope: "400000.00"}}
+
+  - id: R-202
+    nombre: "Estados financieros que la sociedad presenta a su asamblea y fecha límite (LGSM 172, 181 y 272)"
+    estado: NUEVA
+    fase: 3
+    parametros: [LGSM_ASAMBLEA_ANUAL_MESES]
+    calculadora: estados_financieros_obligatorios
+    citas: [{ley: LGSM, articulo: "172"}, {ley: LGSM, articulo: "177"}, {ley: LGSM, articulo: "181"}, {ley: LGSM, articulo: "272"}, {ley: CCOM, articulo: "33"}, {nif: "B-6"}, {nif: "B-3"}, {nif: "B-4"}, {nif: "B-2"}]
+    fuente: "LGSM arts. 172, 177, 181 y 272; Código de Comercio art. 33 (obligación de llevar contabilidad). Texto de la Cámara de Diputados, sin cotejar con el DOF. La forma de presentarlos la dan las NIF de la serie B (índice en fuentes/nif)"
+    que_dice: "La S.A. presenta cada año a su asamblea el informe de los administradores con el estado de situación financiera, el de resultados, el de cambios en la situación financiera, el de cambios en el capital y las notas, más el informe de los comisarios; la asamblea ordinaria se reúne dentro de los cuatro meses siguientes al cierre. La S.A.S. publica su situación financiera anual en el sistema de la Secretaría de Economía."
+    correcto_si: "S.A.: los siete puntos del art. 172 más el informe del comisario, aprobados a más tardar 4 meses después del cierre (30 de abril si cierra el 31 de diciembre). S.A.S.: informe anual en el sistema de la SE; dos ejercicios sin presentarlo dan lugar a la disolución. S. de R.L.: el art. 86 no le aplica el 172; lo fijan sus estatutos."
+    hallazgo: "El «estado de cambios en la situación financiera» del 172 hoy se presenta como estado de flujos de efectivo (NIF B-2); el de resultados como estado de resultado integral (NIF B-3). Los accionistas pueden pedir que se publiquen 15 días después de aprobados (LGSM 177). La fecha de la S.A.S. la fijan las reglas de la SE (LGSM 263), no la ley: no se calcula."
+    casos:
+      - {nombre: "S.A. que cierra el 31-dic-2026: asamblea a más tardar el 30-abr-2027", fecha: "2026-06-30", entradas: {tipo_sociedad: sa, cierre_ejercicio: "2026-12-31"}, esperado: {estados: "situacion_financiera;resultados;cambios_situacion_financiera;cambios_capital;notas;politicas_contables;informe_administradores;informe_comisarios", fundamento: "LGSM 172", aprobar_a_mas_tardar: "2027-04-30"}}
+      - {nombre: "Límite: cierre el 31-oct (ejercicio irregular de liquidación) da 28-feb", fecha: "2026-06-30", entradas: {tipo_sociedad: sa, cierre_ejercicio: "2026-10-31"}, esperado: {estados: "situacion_financiera;resultados;cambios_situacion_financiera;cambios_capital;notas;politicas_contables;informe_administradores;informe_comisarios", fundamento: "LGSM 172", aprobar_a_mas_tardar: "2027-02-28"}}
+      - {nombre: "S.A.S.: informe anual en el sistema de la Secretaría de Economía", fecha: "2026-06-30", entradas: {tipo_sociedad: sas, cierre_ejercicio: "2026-12-31"}, esperado: {estados: "situacion_financiera_anual_publicada_en_sistema_se", fundamento: "LGSM 272", aprobar_a_mas_tardar: ""}}
+      - {nombre: "S. de R.L.: el 172 no le aplica por remisión", fecha: "2026-06-30", entradas: {tipo_sociedad: srl, cierre_ejercicio: "2026-12-31"}, esperado: {estados: "", fundamento: "LGSM 86 (no remite al 172: lo fijan los estatutos)", aprobar_a_mas_tardar: ""}}
+
+  - id: R-203
+    nombre: "Interés legal cuando no se pactó: civil (9 %) y mora mercantil (6 %)"
+    estado: NUEVA
+    fase: 3
+    parametros: [CCF_INTERES_LEGAL_PCT, CCOM_INTERES_MORATORIO_LEGAL_PCT]
+    calculadora: interes_legal
+    citas: [{ley: CCF, articulo: "2395"}, {ley: CCOM, articulo: "362"}]
+    fuente: "Código Civil Federal art. 2395 y Código de Comercio art. 362 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Si un contrato no fijó intereses, el interés legal civil es de 9 % anual; en una deuda mercantil, quien paga tarde debe el interés pactado o, si no se pactó, 6 % anual desde el día siguiente al vencimiento."
+    correcto_si: "Interés = monto × tasa anual × días de atraso / 365; los días se cuentan desde el día siguiente al vencimiento hasta el día del pago."
+    hallazgo: "Ningún código fija si el año es de 360 o de 365 días: aquí 365 (criterio). Es interés SIMPLE. Para la CDMX el Código Civil local tiene su propio artículo (CMX-CC). Un interés pactado desproporcionado lo puede reducir el juez (CCF 2395); el pactado manda sobre estos. No aplica a créditos fiscales: ahí son recargos (CFF 21, R-108)."
+    casos:
+      - {nombre: "Deuda civil de 100,000 con 365 días de atraso: 9,000", fecha: "2026-06-30", entradas: {monto: "100000.00", vencimiento: "2025-06-30", pago: "2026-06-30", materia: civil}, esperado: {dias: "365", tasa_anual: "9", interes: "9000.00"}}
+      - {nombre: "Factura mercantil de 58,000 pagada 45 días tarde: 429.04", fecha: "2026-06-30", entradas: {monto: "58000.00", vencimiento: "2026-03-01", pago: "2026-04-15", materia: mercantil}, esperado: {dias: "45", tasa_anual: "6", interes: "429.04"}}
+      - {nombre: "Límite: pagada el día del vencimiento, sin interés", fecha: "2026-06-30", entradas: {monto: "58000.00", vencimiento: "2026-03-01", pago: "2026-03-01", materia: mercantil}, esperado: {dias: "0", tasa_anual: "6", interes: "0.00"}}
+      - {nombre: "Límite: un día de atraso", fecha: "2026-06-30", entradas: {monto: "100000.00", vencimiento: "2026-03-01", pago: "2026-03-02", materia: civil}, esperado: {dias: "1", tasa_anual: "9", interes: "24.66"}}
+
+  - id: R-204
+    nombre: "Hasta cuándo se conserva la documentación: CFF (5 años) contra Código de Comercio (10 años)"
+    estado: NUEVA
+    fase: 3
+    parametros: [CFF_CONSERVACION_ANIOS, CCOM_CONSERVACION_ANIOS]
+    calculadora: conservacion_documentos
+    citas: [{ley: CFF, articulo: "30"}, {ley: CCOM, articulo: "38"}]
+    fuente: "CFF art. 30 y Código de Comercio art. 38 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Para el SAT la contabilidad y sus comprobantes se guardan cinco años desde la declaración con la que se relacionan; para el Código de Comercio, el comerciante guarda los comprobantes originales al menos diez años. Una empresa guarda lo más largo."
+    correcto_si: "Fiscal = fecha de la declaración + 5 años; mercantil = fecha de la operación + 10 años; conservar hasta la fecha más lejana."
+    hallazgo: "El art. 38 del Código de Comercio no dice desde cuándo corren los diez años: aquí desde la operación (criterio). En el CFF hay plazos especiales: actos con efectos que se prolongan (pérdidas, inversiones, capital), contabilidad de quien no presentó declaración, y la información de beneficiario controlador (6 años, CFF 30 párrafo final): no se calculan aquí. Sirve para la política de archivo de los clientes de Timbra."
+    casos:
+      - {nombre: "Factura del 15-mar-2026 en la anual 2026 (31-mar-2027): fiscal 2032, mercantil 2036", fecha: "2026-06-30", entradas: {fecha_operacion: "2026-03-15", fecha_declaracion: "2027-03-31"}, esperado: {fiscal_hasta: "2032-03-31", mercantil_hasta: "2036-03-15", conservar_hasta: "2036-03-15"}}
+      - {nombre: "Límite: operación del 29-feb-2024 (pago mensual del 17-mar) cae al 28-feb diez años después", fecha: "2026-06-30", entradas: {fecha_operacion: "2024-02-29", fecha_declaracion: "2024-03-17"}, esperado: {fiscal_hasta: "2029-03-17", mercantil_hasta: "2034-02-28", conservar_hasta: "2034-02-28"}}
+
+  - id: R-205
+    nombre: "Medios de defensa: plazo del recurso de revocación, del juicio de nulidad (vía sumaria u ordinaria) y del amparo"
+    estado: NUEVA
+    fase: 3
+    parametros: [CFF_REVOCACION_PLAZO_DIAS, LFPCA_DEMANDA_PLAZO_DIAS, LFPCA_SUMARIA_VECES_UMA_ANUAL, LAMP_PLAZO_DIAS, UMA_ANUAL, CFF_DIAS_INHABILES]
+    calculadora: medio_defensa
+    citas: [{ley: CFF, articulo: "121"}, {ley: CFF, articulo: "12"}, {ley: LFPCA, articulo: "13"}, {ley: LFPCA, articulo: "58-2"}, {ley: LAMP, articulo: "17"}, {ley: LAMP, articulo: "18"}]
+    fuente: "CFF arts. 12 y 121; LFPCA arts. 13 y 58-2 (reforma DOF 09-06-2026); Ley de Amparo arts. 17 y 18. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Contra una resolución del SAT hay 30 días hábiles para el recurso de revocación (por buzón tributario) o 30 días para demandar la nulidad ante el Tribunal Federal de Justicia Administrativa; si el importe no pasa de 30 UMA anuales, el juicio va por la vía sumaria. El amparo se pide en 15 días. Todos se cuentan desde el día siguiente a que surte efectos la notificación."
+    correcto_si: "Revocación: 30 días hábiles del CFF 12 (sin vacaciones del SAT) contados desde el día siguiente a `surte_efectos`; nulidad: 30 días y vía sumaria si importe ≤ 30 × UMA anual vigente cuando se emitió la resolución; amparo: 15 días."
+    hallazgo: "Sólo la revocación trae fecha de vencimiento: el TFJA y el Poder Judicial tienen sus propios días inhábiles, que no están cargados. La revocación es optativa antes del juicio de nulidad (CFF 120). La reforma a la LFPCA del 09-06-2026 cambia plazos del Tribunal que entran en vigor 240 días después (Transitorio Tercero, 4-feb-2027): no tocan el plazo de la demanda. Las excepciones del amparo (contra leyes autoaplicativas 30 días, penales, agrarios) no se calculan. `surte_efectos` es la fecha en que SURTE EFECTOS la notificación (CFF 135), no la de recepción."
+    casos:
+      - {nombre: "Revocación: surte efectos el 15-jul-2026, las vacaciones del SAT no corren → 9-sep", fecha: "2026-11-30", entradas: {medio: revocacion, surte_efectos: "2026-07-15"}, esperado: {plazo_dias_habiles: "30", via: "", vence: "2026-09-09", aviso: ""}}
+      - {nombre: "Revocación: surte efectos el 2-mar-2026, salta el 16-mar y jueves y viernes santo → 16-abr", fecha: "2026-11-30", entradas: {medio: revocacion, surte_efectos: "2026-03-02"}, esperado: {plazo_dias_habiles: "30", via: "", vence: "2026-04-16", aviso: ""}}
+      - {nombre: "Nulidad, límite: 1,283,839.20 (30 UMA anuales de 2026) va por la vía sumaria", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "1283839.20"}, esperado: {plazo_dias_habiles: "30", via: sumaria, vence: "", aviso: "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}}
+      - {nombre: "Nulidad: un centavo más va por la vía ordinaria", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "1283839.21"}, esperado: {plazo_dias_habiles: "30", via: ordinaria, vence: "", aviso: "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}}
+      - {nombre: "Amparo: 15 días", fecha: "2026-07-01", entradas: {medio: amparo, surte_efectos: "2026-07-01"}, esperado: {plazo_dias_habiles: "15", via: "", vence: "", aviso: "Días inhábiles de la Ley de Amparo (art. 19) no cargados."}}
+      - {nombre: "Resolución emitida antes de la reforma del 09-06-2026: el tope de la vía sumaria no está cargado, avisa", fecha: "2026-07-01", entradas: {medio: nulidad, surte_efectos: "2026-07-01", monto: "100000.00", fecha_emision: "2026-05-15"}, espera_error: SinValor}
+
+  - id: R-206
+    nombre: "Horas extra: dobles, triples, tope legal (reforma de 40 horas) y parte exenta de ISR"
+    estado: NUEVA
+    fase: 4
+    parametros: [LFT_HORAS_EXTRA_DOBLES_SEMANA, LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA, LISR_EXENTO_TIEMPO_EXTRA_PCT, LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA, UMA_DIARIA]
+    calculadora: horas_extra
+    citas: [{ley: LFT, articulo: "66"}, {ley: LFT, articulo: "67"}, {ley: LFT, articulo: "68"}, {ley: LISR, articulo: "93"}]
+    fuente: "LFT arts. 66 y 68 (reformados DOF 01-05-2026, Transitorio Cuarto: 9 horas dobles en 2026-2027, 10 en 2028, 11 en 2029 y 12 desde 2030); LISR art. 93 fr. I. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Las horas extra dentro del tope semanal se pagan al doble; las que lo pasan, al triple, y desde mayo de 2026 no pueden ser más de 4 por semana. Para ISR, quien gana el salario mínimo no paga impuesto por el tiempo doble; los demás exentan la mitad del tiempo doble sin pasar de 5 UMA por semana. El tiempo triple siempre paga ISR."
+    correcto_si: "Dobles = mín(horas, tope del año) × salario por hora × 2; triples = el resto × salario por hora × 3; exento = todo el tiempo doble (salario mínimo) o mín(50 % del tiempo doble, 5 × UMA diaria); gravado = total − exento."
+    hallazgo: "Se calcula por SEMANA: el tope y la exención son semanales. El tope de horas dobles crece por la reforma de 40 horas (la jornada baja de 48 a 40 entre 2027 y 2030, LFT_JORNADA_MAX_SEMANAL). Pasar las 4 horas triples es infracción (LFT 994 fr. IV Bis), no cambia el pago. La ley dice «cinco veces el salario mínimo»: aquí UMA por la desindexación, como el resto de la base; hay quien sostiene salario mínimo, POR CONFIRMAR. Antes del 1-may-2026 no había tope de horas triples: `excede_maximo_legal` sale vacío. Para IMSS el tiempo extra no integra al SBC dentro de los límites (LSS 27 fr. IX): no se calcula aquí."
+    casos:
+      - {nombre: "9 horas a 100 por hora: todo doble, exentos 586.55 (5 UMA)", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "9"}, esperado: {horas_dobles: "9", horas_triples: "0", pago_dobles: "1800.00", pago_triples: "0.00", total: "1800.00", exento_isr: "586.55", gravado_isr: "1213.45", excede_maximo_legal: "no"}}
+      - {nombre: "12 horas: 9 dobles y 3 triples", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "12"}, esperado: {horas_dobles: "9", horas_triples: "3", pago_dobles: "1800.00", pago_triples: "900.00", total: "2700.00", exento_isr: "586.55", gravado_isr: "2113.45", excede_maximo_legal: "no"}}
+      - {nombre: "Límite: 13 horas = 4 triples, todavía dentro del máximo", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "13"}, esperado: {horas_dobles: "9", horas_triples: "4", pago_dobles: "1800.00", pago_triples: "1200.00", total: "3000.00", exento_isr: "586.55", gravado_isr: "2413.45", excede_maximo_legal: "no"}}
+      - {nombre: "14 horas: 5 triples pasan el máximo legal (se pagan igual)", fecha: "2026-07-01", entradas: {salario_hora: "100.00", horas_extra_semana: "14"}, esperado: {horas_dobles: "9", horas_triples: "5", pago_dobles: "1800.00", pago_triples: "1500.00", total: "3300.00", exento_isr: "586.55", gravado_isr: "2713.45", excede_maximo_legal: "si"}}
+      - {nombre: "Salario mínimo (315.04 / 8 = 39.38 por hora): el tiempo doble está exento completo", fecha: "2026-07-01", entradas: {salario_hora: "39.38", horas_extra_semana: "9", salario_minimo: "si"}, esperado: {horas_dobles: "9", horas_triples: "0", pago_dobles: "708.84", pago_triples: "0.00", total: "708.84", exento_isr: "708.84", gravado_isr: "0.00", excede_maximo_legal: "no"}}
+      - {nombre: "2028: el tope sube a 10 horas dobles", fecha: "2028-07-01", entradas: {salario_hora: "39.38", horas_extra_semana: "10", salario_minimo: "si"}, esperado: {horas_dobles: "10", horas_triples: "0", pago_dobles: "787.60", pago_triples: "0.00", total: "787.60", exento_isr: "787.60", gravado_isr: "0.00", excede_maximo_legal: "no"}}
+      - {nombre: "Antes del 1-may-2026 no había tope de horas triples", fecha: "2026-03-01", entradas: {salario_hora: "100.00", horas_extra_semana: "14"}, esperado: {horas_dobles: "9", horas_triples: "5", pago_dobles: "1800.00", pago_triples: "1500.00", total: "3300.00", exento_isr: "586.55", gravado_isr: "2713.45", excede_maximo_legal: ""}}
+
+  - id: R-207
+    nombre: "Prima dominical (25 %) y su parte exenta de ISR (1 UMA por domingo)"
+    estado: NUEVA
+    fase: 4
+    parametros: [LFT_PRIMA_DOMINICAL_PCT, EXENTO_PRIMA_DOMINICAL_VECES_UMA, UMA_DIARIA]
+    calculadora: prima_dominical
+    citas: [{ley: LFT, articulo: "71"}, {ley: LISR, articulo: "93"}]
+    fuente: "LFT art. 71 y LISR art. 93 fr. XIV (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Quien trabaja en domingo cobra una prima de al menos 25 % de su salario diario por cada domingo. Para ISR está exenta hasta una UMA por domingo; lo que pase paga impuesto."
+    correcto_si: "Prima = salario diario × 25 % × domingos; exento = mín(prima, 1 UMA × domingos)."
+    hallazgo: "Es un mínimo: el contrato puede dar más. Si además el domingo es su día de descanso, se paga también el salario doble del LFT 73 (no se calcula aquí). La ley dice «un salario mínimo»: aquí UMA, como el resto de la base; POR CONFIRMAR."
+    casos:
+      - {nombre: "Salario de 800 y 2 domingos: prima 400, exentos 234.62", fecha: "2026-07-01", entradas: {salario_diario: "800.00", domingos: 2}, esperado: {prima: "400.00", exento_isr: "234.62", gravado_isr: "165.38"}}
+      - {nombre: "Límite: salario de 469.24 y 1 domingo: la prima es justo 1 UMA", fecha: "2026-07-01", entradas: {salario_diario: "469.24", domingos: 1}, esperado: {prima: "117.31", exento_isr: "117.31", gravado_isr: "0.00"}}
+      - {nombre: "Salario de 400: la prima (100) queda exenta completa", fecha: "2026-07-01", entradas: {salario_diario: "400.00", domingos: 1}, esperado: {prima: "100.00", exento_isr: "100.00", gravado_isr: "0.00"}}
+
+  - id: R-208
+    nombre: "Multa por omisión de contribuciones según el momento en que se paga (CFF 76 y LFDC 17)"
+    estado: NUEVA
+    fase: 3
+    parametros: [CFF_MULTA_OMISION_MIN_PCT, CFF_MULTA_OMISION_MAX_PCT, CFF_MULTA_REDUCCION_45_DIAS_PCT, LFDC_MULTA_AUTOCORRECCION_PCT, LFDC_MULTA_DESPUES_ACTA_PCT]
+    calculadora: multa_omision
+    citas: [{ley: CFF, articulo: "76"}, {ley: CFF, articulo: "73"}, {ley: LFDC, articulo: "17"}]
+    fuente: "CFF arts. 73 y 76; Ley Federal de los Derechos del Contribuyente art. 17 (texto de la Cámara de Diputados, sin cotejar con el DOF)"
+    que_dice: "Si pagas lo omitido por tu cuenta antes de que el SAT te revise, no hay multa. Si te corriges durante la revisión, antes del acta final o del oficio de observaciones, la multa es 20 % de lo omitido; después del acta y antes de la resolución, 30 %. Si el SAT lo determina, la multa es de 55 % a 75 %, y baja 20 puntos si pagas dentro de los 45 días siguientes a la resolución."
+    correcto_si: "Multa = lo omitido (sin actualización ni recargos) × porcentaje del momento; en «determinada» y «pago_45_dias» sale un rango (mínimo y máximo)."
+    hallazgo: "No aplica a contribuciones de comercio exterior (tienen sus multas en la Ley Aduanera). El pago espontáneo sin multa exige que no haya mediado requerimiento ni facultades de comprobación (CFF 73). Sobre la multa determinada pueden caber reducciones de los arts. 70-A y 75 y el acuerdo conclusivo (PRODECON) con condonación: no se calculan. La multa se actualiza (CFF 70); aquí va sin actualizar. Los porcentajes vigentes del 76 vienen de la reforma de 2014: fecha POR CONFIRMAR."
+    casos:
+      - {nombre: "Pago espontáneo: sin multa", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: espontaneo}, esperado: {multa_minima: "0.00", multa_maxima: "0.00"}}
+      - {nombre: "Autocorrección antes del acta final: 20 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: antes_acta_final}, esperado: {multa_minima: "20000.00", multa_maxima: "20000.00"}}
+      - {nombre: "Después del acta final y antes de la resolución: 30 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: despues_acta_final}, esperado: {multa_minima: "30000.00", multa_maxima: "30000.00"}}
+      - {nombre: "Determinada por el SAT: 55 % a 75 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: determinada}, esperado: {multa_minima: "55000.00", multa_maxima: "75000.00"}}
+      - {nombre: "Pago dentro de 45 días de la resolución: 35 % a 55 %", fecha: "2026-06-30", entradas: {omitido: "100000.00", momento: pago_45_dias}, esperado: {multa_minima: "35000.00", multa_maxima: "55000.00"}}
+      - {nombre: "Límite: un centavo omitido", fecha: "2026-06-30", entradas: {omitido: "0.01", momento: determinada}, esperado: {multa_minima: "0.01", multa_maxima: "0.01"}}
+
+  - id: R-209
+    nombre: "IEPS ad valorem por bien o servicio (LIEPS 2, tasas 2026)"
+    estado: NUEVA
+    fase: 2
+    parametros: [IEPS_TASAS_AD_VALOREM]
+    calculadora: ieps_ad_valorem
+    citas: [{ley: LIEPS, articulo: "2"}]
+    fuente: "LIEPS art. 2 (Decreto DOF 07-11-2025, en vigor el 1-ene-2026); texto de la Cámara de Diputados, sin cotejar con el DOF"
+    que_dice: "Algunos bienes y servicios pagan IEPS además del IVA: bebidas alcohólicas (26.5 %, 30 % o 53 % según graduación), cigarros y tabacos (200 %), bebidas energetizantes (25 %), botanas y dulces de alta densidad calórica (8 %), juegos con apuestas (50 %), telecomunicaciones (3 %), entre otros."
+    correcto_si: "IEPS = valor del acto sin IVA × tasa del concepto; las cuotas fijas (cigarro, litro de bebida saborizada, combustibles) van aparte."
+    hallazgo: "Las cuotas por unidad (por cigarro, por litro de bebida saborizada o de combustible) se actualizan cada diciembre por acuerdo en el DOF: no están cargadas. Hay exenciones y casos especiales (LIEPS 8: exportación, algunos telecomunicaciones de internet, alimentos con ciertos requisitos) que no se resuelven aquí. El IEPS forma parte de la base del IVA (LIVA 12). Tasas anteriores a 2026: no cargadas, la base avisa."
+    casos:
+      - {nombre: "Cerveza (hasta 14 °G.L.) por 10,000: 2,650", fecha: "2026-06-30", entradas: {concepto: bebidas_alcoholicas_hasta_14_gl, valor: "10000.00"}, esperado: {tasa: "26.5", ieps: "2650.00"}}
+      - {nombre: "Cigarros por 10,000: 200 % = 20,000 (más la cuota por cigarro, no calculada)", fecha: "2026-06-30", entradas: {concepto: cigarros, valor: "10000.00"}, esperado: {tasa: "200", ieps: "20000.00"}}
+      - {nombre: "Botanas de 275 kcal o más por 1,234.56: 98.76", fecha: "2026-06-30", entradas: {concepto: alimentos_no_basicos_275_kcal, valor: "1234.56"}, esperado: {tasa: "8", ieps: "98.76"}}
+      - {nombre: "Límite: primer día de las tasas 2026", fecha: "2026-01-01", entradas: {concepto: juegos_con_apuestas_y_sorteos, valor: "1000.00"}, esperado: {tasa: "50", ieps: "500.00"}}
+      - {nombre: "Antes de 2026 la base no trae las tasas: avisa", fecha: "2025-12-31", entradas: {concepto: cigarros, valor: "1000.00"}, espera_error: SinValor}
+
+  - id: R-210
+    nombre: "ISN de Chihuahua: 3 % más 6 % de impuesto adicional universitario sobre el impuesto"
+    estado: NUEVA
+    fase: 4
+    parametros: [ISN_TASA_TABLA, ISN_ADICIONAL_TABLA]
+    calculadora: isn_con_adicional
+    citas: [{ley: CHH-LH, articulo: "72"}, {ley: CHH-LH, articulo: "75"}, {ley: CHH-LH, articulo: "79"}, {ley: CHH-LH, articulo: "82"}]
+    fuente: "Ley de Hacienda del Estado de Chihuahua arts. 72, 75, 79 y 82 (texto del Congreso del Estado, última reforma POE 24-12-2025, sin cotejar con el Periódico Oficial)"
+    que_dice: "En Chihuahua el impuesto sobre nóminas es 3 % de las remuneraciones del mes; sobre ese impuesto se paga además 6 % de impuesto adicional universitario. En total, 3.18 % de la nómina."
+    correcto_si: "ISN = remuneraciones × 3 %; adicional = ISN × 6 %; total = ISN + adicional (cada uno redondeado al centavo)."
+    hallazgo: "La base decía 4 % «por confirmar, fuentes en conflicto»; la Ley de Hacienda dice 3 % (art. 75). El 4 % que circulaba probablemente sumaba el adicional anterior o confundía con otra tasa: por eso estaba en conflicto. El adicional universitario de 6 % sobre impuestos ordinarios es el del art. 82 tal como quedó en la reforma POE 24-12-2025 (antes de esa reforma la tasa no está en la biblioteca: POR CONFIRMAR si cambió). Exenciones y conceptos que no son base: arts. 73 y 77 (no se calculan)."
+    casos:
+      - {nombre: "Nómina de 100,000 en Chihuahua: 3,000 + 180 = 3,180", fecha: "2026-06-30", entradas: {entidad: CHH, remuneraciones: "100000.00"}, esperado: {isn: "3000.00", adicional: "180.00", total: "3180.00"}}
+      - {nombre: "Límite de redondeo: 12,345.67 da 370.37 + 22.22", fecha: "2026-06-30", entradas: {entidad: CHH, remuneraciones: "12345.67"}, esperado: {isn: "370.37", adicional: "22.22", total: "392.59"}}
+      - {nombre: "CDMX no tiene adicional cargado: solo el 4 %", fecha: "2026-06-30", entradas: {entidad: CMX, remuneraciones: "100000.00"}, esperado: {isn: "4000.00", adicional: "0.00", total: "4000.00"}}
+
+  - id: R-211
+    nombre: "ISN de Querétaro: 3 % sobre la nómina menos 8 UMA mensuales"
+    estado: NUEVA
+    fase: 4
+    parametros: [ISN_TASA_TABLA, ISN_DEDUCCION_BASE_TABLA, UMA_MENSUAL]
+    calculadora: isn_desglose
+    citas: [{ley: QUE-LH, articulo: "70"}, {ley: QUE-LH, articulo: "72"}]
+    fuente: "Ley de Hacienda del Estado de Querétaro arts. 70 y 72 (texto del buscador de legislación de la SCJN, última reforma P.O. 15-07-2026, sin cotejar con La Sombra de Arteaga)"
+    que_dice: "En Querétaro el impuesto sobre nóminas es 3 % de las erogaciones del mes, pero antes se resta una deducción de ocho veces el salario mínimo «elevado al mes», que hoy se entiende como 8 UMA mensuales. Una nómina menor a esa deducción no paga."
+    correcto_si: "deducción = 8 × UMA mensual (2026: 8 × 3,566.22 = 28,529.76); base = remuneraciones − deducción (nunca negativa); ISN = base × 3 %."
+    hallazgo: "Querétaro no estaba en la tabla de ISN. Al leer su Ley de Hacienda apareció la deducción a la base del art. 72, que ninguna calculadora modelaba: sin ella, una nómina de 50,000 pagaría 1,500 en vez de 644.11. La equivalencia salario mínimo → UMA viene de la nota del editor (transitorio de 2016) y «elevado al mes» se toma como × 30.4: POR CONFIRMAR."
+    casos:
+      - {nombre: "Nómina de 50,000 en Querétaro: base 21,470.24, ISN 644.11", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "50000.00"}, esperado: {deduccion: "28529.76", base: "21470.24", isn: "644.11"}}
+      - {nombre: "Límite: nómina igual a la deducción no paga", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "28529.76"}, esperado: {deduccion: "28529.76", base: "0.00", isn: "0.00"}}
+      - {nombre: "Nómina menor a la deducción: la base no es negativa", fecha: "2026-06-30", entradas: {entidad: QUE, remuneraciones: "10000.00"}, esperado: {deduccion: "10000.00", base: "0.00", isn: "0.00"}}
+      - {nombre: "Edomex no tiene deducción cargada: 3 % de todo", fecha: "2026-06-30", entradas: {entidad: MEX, remuneraciones: "50000.00"}, esperado: {deduccion: "0.00", base: "50000.00", isn: "1500.00"}}
+
+  - id: R-212
+    nombre: "T-MEC: valor de contenido regional (VCR) por valor de transacción o costo neto"
+    estado: NUEVA
+    fase: 3
+    parametros: []
+    calculadora: tmec_vcr
+    citas: [{ley: TMEC, articulo: "4.5"}, {ley: TMEC, articulo: "4.2"}]
+    fuente: "T-MEC art. 4.5 párrafos 2, 3 y 6 y Anexo 4-B (reglas de origen específicas por producto). T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "Para que una mercancía sea originaria por contenido regional, se resta al valor de transacción (sin el flete internacional) o al costo neto el valor de los materiales no originarios, y se compara el porcentaje con el que pide la regla de su fracción en el Anexo 4-B."
+    correcto_si: "VCR = (VT − VMNO) / VT × 100 o (CN − VMNO) / CN × 100, a dos decimales; cumple si VCR ≥ el umbral de la regla específica."
+    hallazgo: "No hay un umbral general: lo da la regla de la fracción en el Anexo 4-B (fuentes/leyes/TMEC/anexos/anexo-4-b.md); es común 60 % por valor de transacción y 50 % por costo neto, y los automotrices tienen su Apéndice (75 % en vehículos ligeros, más valor de contenido laboral y acero y aluminio). Si la regla no ofrece valor de transacción, solo se usa costo neto (art. 4.5.6). El redondeo a dos decimales es de esta base: las Reglamentaciones Uniformes no están cargadas."
+    casos:
+      - {nombre: "VT 1,000 con 350 no originario: 65 %, cumple 60 %", fecha: "2026-06-30", entradas: {metodo: valor_transaccion, base: "1000.00", vmno: "350.00", umbral_pct: "60"}, esperado: {vcr_pct: "65.00", cumple: si}}
+      - {nombre: "Límite: exactamente 60 % cumple", fecha: "2026-06-30", entradas: {metodo: valor_transaccion, base: "1000.00", vmno: "400.00", umbral_pct: "60"}, esperado: {vcr_pct: "60.00", cumple: si}}
+      - {nombre: "Costo neto 800 con 420 no originario: 47.50 %, no cumple 50 %", fecha: "2026-06-30", entradas: {metodo: costo_neto, base: "800.00", vmno: "420.00", umbral_pct: "50"}, esperado: {vcr_pct: "47.50", cumple: "no"}}
+      - {nombre: "Método inventado: avisa", fecha: "2026-06-30", entradas: {metodo: promedio, base: "800.00", vmno: "420.00", umbral_pct: "50"}, espera_error: SinValor}
+
+  - id: R-213
+    nombre: "T-MEC: de minimis (10 % de materiales no originarios que no cambian de clasificación)"
+    estado: NUEVA
+    fase: 3
+    parametros: [TMEC_DE_MINIMIS_PCT]
+    calculadora: tmec_de_minimis
+    citas: [{ley: TMEC, articulo: "4.12"}]
+    fuente: "T-MEC art. 4.12 y Anexo 4-A (excepciones). T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "Si unos pocos materiales no originarios no cumplen el cambio de clasificación arancelaria, la mercancía sigue siendo originaria cuando su valor no pasa del 10 % del valor de transacción (sin flete internacional) o del costo total."
+    correcto_si: "Cumple si valor de esos materiales ≤ 10 % de la base."
+    hallazgo: "No aplica a los materiales del Anexo 4-A (lácteos, cítricos, café, azúcar, entre otros) ni a textiles (art. 6.1, con su propio tope). Ese valor también cuenta dentro del VMNO si la regla pide además contenido regional (art. 4.12.2)."
+    casos:
+      - {nombre: "80 de 1,000: 8 %, cumple", fecha: "2026-06-30", entradas: {vmn_sin_cambio: "80.00", base: "1000.00"}, esperado: {pct: "8.00", tope_pct: "10.00", cumple: si}}
+      - {nombre: "Límite: 100 de 1,000 (10 %) cumple", fecha: "2026-06-30", entradas: {vmn_sin_cambio: "100.00", base: "1000.00"}, esperado: {pct: "10.00", tope_pct: "10.00", cumple: si}}
+      - {nombre: "Un centavo arriba del 10 % ya no cumple", fecha: "2026-06-30", entradas: {vmn_sin_cambio: "100.01", base: "1000.00"}, esperado: {pct: "10.00", tope_pct: "10.00", cumple: "no"}}
+
+  - id: R-214
+    nombre: "Importación desde EE. UU. con trato T-MEC: arancel 0, DTA de cuota fija e IVA"
+    estado: NUEVA
+    fase: 3
+    parametros: [DTA_CUOTA_FIJA_TRATADO, IVA_TASA_GENERAL]
+    calculadora: contribuciones_importacion
+    citas: [{ley: TMEC, articulo: "2.4"}, {ley: TMEC, articulo: "2.16"}, {ley: LFD, articulo: "49"}, {ley: LIVA, articulo: "27"}]
+    fuente: "T-MEC art. 2.4 y Anexo 2-B (Lista de México: las 12,526 fracciones leídas tienen categoría 0 para EE. UU.), art. 2.16.3 (sin derecho de trámite aduanero sobre mercancías originarias); LFD art. 49 fr. IV (cuota fija por operación); LIVA art. 27. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020); LFD y LIVA, texto de la Cámara de Diputados"
+    que_dice: "Una mercancía originaria de EE. UU. con certificación de origen válida entra a México sin arancel, y en lugar del 8 al millar paga el derecho de trámite aduanero de cuota fija por operación. El IVA de importación (16 %) se paga igual."
+    correcto_si: "IGI = 0; DTA = cuota de la LFD 49 fr. IV (461.61 en el texto de la ley, por confirmar con el Anexo 19); base del IVA = valor + DTA + demás contribuciones; IVA = base × 16 %."
+    hallazgo: "Con 1,000,000 de valor la diferencia es grande: 8 al millar serían 8,000 de DTA; con T-MEC es la cuota fija. R-200 tenía un caso llamado «con T-MEC» que calculaba 8 al millar: se renombró (su número es correcto para arancel 0 SIN trato preferencial). Solo vale para la mercancía originaria; si en el pedimento van mercancías no originarias, esas pagan DTA normal. Las listas del Anexo 2-B usan la TIGIE de 2018 (8 dígitos), no la de 2022 con NICO."
+    casos:
+      - {nombre: "1,000,000 originario de EE. UU.: DTA 461.61 e IVA 160,073.86", fecha: "2026-06-30", entradas: {valor_aduana: "1000000.00", tasa_igi: "0", trato: tmec}, esperado: {igi: "0.00", dta: "461.61", base_iva: "1000461.61", iva: "160073.86", total: "160535.47"}}
+      - {nombre: "Límite: valor bajo, el DTA sigue siendo la cuota", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "0", trato: tmec}, esperado: {igi: "0.00", dta: "461.61", base_iva: "1461.61", iva: "233.86", total: "695.47"}}
+      - {nombre: "Trato T-MEC con arancel distinto de 0: avisa", fecha: "2026-06-30", entradas: {valor_aduana: "1000.00", tasa_igi: "5", trato: tmec}, espera_error: SinValor}
+
+  - id: R-215
+    nombre: "T-MEC: vigencia de la certificación de origen, solicitud posterior y conservación de registros"
+    estado: NUEVA
+    fase: 3
+    parametros: [TMEC_CERTIFICACION_VIGENCIA_ANIOS, TMEC_SOLICITUD_POSTERIOR_ANIOS, TMEC_CONSERVACION_REGISTROS_ANIOS]
+    calculadora: tmec_plazos
+    citas: [{ley: TMEC, articulo: "5.3"}, {ley: TMEC, articulo: "5.8"}, {ley: TMEC, articulo: "5.11"}]
+    fuente: "T-MEC arts. 5.3.6, 5.8.1 y 5.11.2. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "La aduana acepta una certificación de origen durante 4 años desde que se llenó; si no se pidió el trato preferencial al importar, se puede pedir (con devolución de aranceles) hasta un año después; el importador guarda la documentación 5 años desde la importación."
+    correcto_si: "Aceptada hasta = fecha de certificación + 4 años; solicitud posterior hasta = importación + 1 año; conservar hasta = importación + 5 años (mismo día del mes, o el último si no existe)."
+    hallazgo: "Una certificación para múltiples embarques ampara como máximo 12 meses (art. 5.3.5(b)). El año para la solicitud posterior es el mínimo del tratado: la ley de cada país puede dar más (en México, ver la Ley Aduanera y las Reglas del T-MEC, DOF 30-jun-2020). Conservar 5 años del T-MEC convive con los 5 del CFF art. 30 y los 10 del Código de Comercio art. 38: se queda el más largo."
+    casos:
+      - {nombre: "Certificación del 15-ene-2026, importación del 10-mar-2026", fecha: "2026-06-30", entradas: {fecha_importacion: "2026-03-10", fecha_certificacion: "2026-01-15"}, esperado: {certificacion_aceptada_hasta: "2030-01-15", certificacion_vigente_al_importar: si, solicitud_posterior_hasta: "2027-03-10", conservar_hasta: "2031-03-10"}}
+      - {nombre: "Límite: importación el último día de aceptación", fecha: "2026-06-30", entradas: {fecha_importacion: "2030-01-15", fecha_certificacion: "2026-01-15"}, esperado: {certificacion_aceptada_hasta: "2030-01-15", certificacion_vigente_al_importar: si, solicitud_posterior_hasta: "2031-01-15", conservar_hasta: "2035-01-15"}}
+      - {nombre: "Un día después ya no se acepta", fecha: "2026-06-30", entradas: {fecha_importacion: "2030-01-16", fecha_certificacion: "2026-01-15"}, esperado: {certificacion_aceptada_hasta: "2030-01-15", certificacion_vigente_al_importar: "no", solicitud_posterior_hasta: "2031-01-16", conservar_hasta: "2035-01-16"}}
+      - {nombre: "29 de febrero: un año después cae en 28 de febrero", fecha: "2028-06-30", entradas: {fecha_importacion: "2028-02-29", fecha_certificacion: "2028-01-10"}, esperado: {certificacion_aceptada_hasta: "2032-01-10", certificacion_vigente_al_importar: si, solicitud_posterior_hasta: "2029-02-28", conservar_hasta: "2033-02-28"}}
+
+  - id: R-216
+    nombre: "T-MEC: envíos de entrega rápida (mensajería) entre México y Estados Unidos"
+    estado: NUEVA
+    fase: 3
+    parametros: [TMEC_ENTREGA_RAPIDA_TABLA]
+    calculadora: tmec_entrega_rapida
+    citas: [{ley: TMEC, articulo: "7.8"}]
+    fuente: "T-MEC art. 7.8.1(f) y 7.8.2. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    que_dice: "El tratado obliga a México a no cobrar aranceles en envíos de mensajería de hasta 117 USD ni impuestos hasta 50 USD, y a dar trámite simplificado a los de menos de 2,500 USD. A EE. UU. lo obligó a 800 USD."
+    correcto_si: "Sin aranceles si valor ≤ monto de aranceles; sin impuestos si valor ≤ monto de impuestos; trámite simplificado si valor < monto del trámite. Valor en la moneda del país importador."
+    hallazgo: "Son mínimos del tratado, no la ley que se aplica: en México lo aplican las Reglas Generales de Comercio Exterior (régimen de mensajería). Estados Unidos dejó de aplicar su de minimis de 800 USD a todos los países en 2025: la calculadora lo avisa y el monto de EE. UU. queda por confirmar en su fuente oficial."
+    casos:
+      - {nombre: "Paquete de 100 USD a México: sin arancel, con impuestos", fecha: "2026-06-30", entradas: {pais_importador: MEX, valor: "100.00"}, esperado: {moneda: USD, sin_aranceles: si, sin_impuestos: "no", tramite_simplificado: si}}
+      - {nombre: "Límite: 50 USD exactos, sin arancel ni impuestos", fecha: "2026-06-30", entradas: {pais_importador: MEX, valor: "50.00"}, esperado: {moneda: USD, sin_aranceles: si, sin_impuestos: si, tramite_simplificado: si}}
+      - {nombre: "Límite: 2,500 USD ya no tiene trámite simplificado", fecha: "2026-06-30", entradas: {pais_importador: MEX, valor: "2500.00"}, esperado: {moneda: USD, sin_aranceles: "no", sin_impuestos: "no", tramite_simplificado: "no"}}
+      - {nombre: "Envío a EE. UU.: da el monto del tratado y avisa de la suspensión", fecha: "2026-06-30", entradas: {pais_importador: USA, valor: "300.00"}, esperado: {moneda: USD, sin_aranceles: si, sin_impuestos: si, tramite_simplificado: si, aviso: "EE. UU. suspendió su monto de 800 USD para todos los países (2025): por confirmar en su fuente oficial"}}

@@ -1,0 +1,19 @@
+{
+ "clave": "LCE",
+ "nombre": "Ley de Comercio Exterior",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCE.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2026-05-01",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "3f114f47007c21b4691bad502b786b45aa5e45c1571bd56dd8ca4f5af991b459",
+ "sha256_texto": "d233de422928b0f7f8edbff3de6aa0258750d6960440e87203bf081089e73327",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 109,
+ "derogados": 0,
+ "materia": "comercio_exterior"
+}

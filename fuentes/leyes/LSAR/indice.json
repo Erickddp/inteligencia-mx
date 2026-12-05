@@ -1,0 +1,890 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "c5f6a86e0e190335aff051a99071a437ce1e54c15474d51e17a264f0774f2513",
+  "ubicacion": "Capitulo I · Disposiciones Preliminares",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "6401f7b680f9890cc4789860768b39f9006036f7e378cd4249a093c6dbae9e4e",
+  "ubicacion": "Capitulo I · Disposiciones Preliminares",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "97a9aff4e03b2c34937d238cd620a1c8c32d7f997da058b6de375c85a7a60f83",
+  "ubicacion": "Capitulo I · Disposiciones Preliminares",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "2b37efaec13a618b29b38a7f4f7643a5f36aa7d5cd15bffc7266429ffc7cc545",
+  "ubicacion": "Capitulo I · Disposiciones Preliminares",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "7b93fc81afd241cdcc41fb4648c06f5e81bfd99ac4a1d3a52309645b0cf626ff",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección I · De la Comisión",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "a25eb4e641d1980b7098833c4ebd87f02478855fade0b04f2871347b8f2c5e2a",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "01aad4678817a7f85618dfd91e9eb34349afea99a5c8660b16f2462d770faf28",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "014ba55f0e1ede541c35343e4e56231a58645c6f2bb54784696360180ff490ff",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "dabd4a752c489abe911ba54b4f109ac1c0752f6bcc9e790a07e0f2c3d823d847",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "768b103f3248b4488b65e4bebb77ee3ea2a7fc49a5df37b5bd010350a10d04fe",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "b20f7ea6e6180c874d69cc7d795e174102e0091f7922666ca0befe69f83745cc",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "a56cbd5c51c6359be14fc6e684c0211f9aaaf6740be97500fda88bb5f8c5409d",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "bb930e91a111d0c46b9663931aaf3a9cef8fd8e6e10a1e0b6e61221ed1a79218",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "7a0550feebf18e76071939982f088bd85e88a34e77fcf4891ae983f64fe80955",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "65621f1584da1045b2fdf0fff37121d6d72ff6e7e1e32cc73259dae43d0a87ea",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "f2c12d787f71524d1525233ad2efc594c5aecb06eb385d2069c0224b3787e799",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "5f6cdfb062c75c778b5ecb2176e8f23e13fa6be199c9565a7942b0b2b6b994f7",
+  "ubicacion": "Capitulo II · De la Comisión Nacional del Sistema de Ahorro para el Retiro / Sección II · De los Organos de Gobierno",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "9699c833d5013dbe4b917174f203fe4afc68561d5b89995d1e2ebb138edd36aa",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "18-bis": {
+  "archivo": "articulos/art-0018-bis.md",
+  "sha256": "0036abd2e618586c28e31892075ed23034a81b114a3e8a41ba771866a3c8e63e",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "db069b1e4302dc9f3770c925e7adffbcc5f5f6331084fdae6eacced2663aad2b",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "217f8e105e4cb1f37fe4692731313148b1351c8250a1e88d8065b34836911e3f",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "540859e35f4e3c42213a9701ef93024b5d5f470e6d08a81004717c49dca91876",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "21-bis": {
+  "archivo": "articulos/art-0021-bis.md",
+  "sha256": "c90ab613d10dec787d379e34d823a40e7af21bbde42cb7dcc3c9baa6d5a645f6",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "97fd328104fe47204ba72623f6f071610c2a78f80e28c91efdb088de0328a32f",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "04d39ee7a7fe42fa8fdaadbc2d677001abf914f91c5b53d5b80461fee2d29cfd",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "e0b2d96e34c7c649d86782c20bfec226ce11fa9f720c67d40a0b2e9494ce6fc9",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "dc4b7d3c7408c83e908e1ef5632523b19cf05e0efe005440ce43ef4aac121e06",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "cc175e9f394aee23961842639a53f18aa8bbd33a04cc93af3426c820847d9fbb",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "d3d0bfed4d5762781684e1c9fa0c929460d06caa5598d95ba5abc2048e95daaf",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "0d348bf3854b276b425022091b481b7b4a7eda2faca947eb08141418fa95051b",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "d361229907a5d6e33179c51b82955dd0562742cefea4cd194079801945fc7157",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "723296ef5b34b207c13be3f35d0c1f1e95d541b2b658a7f92533d9c26bc9457b",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "dcf15558eb41f6d6340a3bd366a3458c1bdc0df4b76e5fa48b3c9af9bb8f526b",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "0798a8969dc012855acfeb9cfbfe9a826201346f6706c6cce69daf56a5b82f35",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "f763197d86522f2d50c8a12a5379ec859fba2ce99a6ebab1a41797602f662660",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "221740c28b93cdad0d2a4725e6c5742ed0d982fee757f4de3dfee1792e13a385",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "b210ea1febb09ee7ef4d7361d1c4de93e6aa252498c817a4565b469ee6e6559e",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "ba12a1723a3573c78a799d771b9114881d06b0d98b8a1322270d26abb6772611",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "a318cf6f1889c8a516c5bdff0af1b4fb81bb6965d278b3bf8a2da55277a010be",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "37-a": {
+  "archivo": "articulos/art-0037-a.md",
+  "sha256": "ee9a80b7acb1bc09d45e228be42de7a020b10696ef2e70c5f7528412e3aef4a3",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "37-b": {
+  "archivo": "articulos/art-0037-b.md",
+  "sha256": "85503c2cda671ce4286f7405a2504ca22e06ecb848427116d9e1608370fcf712",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "37-c": {
+  "archivo": "articulos/art-0037-c.md",
+  "sha256": "17833ba313af31d189e5a8738dbb26905d0ae805055d29b44afdb7b3e59d13af",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "6f97437f884f6d1e740ae9cfb8ed7ea176264caea5828f297fa93ed010b31175",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De las Administradoras de Fondos para el Retiro",
+  "derogado": true
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "ae9168b33a23520cfd3aab6c0c6753690335ae4f42527e6dc3a5651815bfffe1",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "94b3bd95ec3d120d4e1c20c31aeaac6351dfbfaf2fb2bdde2fd7f0746284ef6c",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "dedd6901b8f3be03724fca9ffe59c410b5f16bde38bc3f2cc49fb66ee76bd472",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "d38a9f82e69224dc68fb2c6fa5a7cc82f9d3848dd50c0e103f9adff392ad014a",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "42-bis": {
+  "archivo": "articulos/art-0042-bis.md",
+  "sha256": "37202216442a45749207118212de69a79e358a85cc40360e361c93860d031dac",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "e80003b396819e290fa09d316a521e410afeceeb887211ea57eb62a22f0f8dda",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "4908fe1024c760c777430f6a79b0e21ac5a20a18323f90ec227a0d39bce08b86",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "44-bis": {
+  "archivo": "articulos/art-0044-bis.md",
+  "sha256": "ee154bfc41da1e1111432de26b9c70bebaba90e2c220c20eb7da3286e0ef7a39",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "e2641133fe4fcd0fa4a9ec9c131ca30dd258d5f29c335de145dc84efb5880699",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "ae92e6dccc3cf3a91cfc4a11a91add0db812c45c346e3ee34e12c7fcf2ba888c",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "681197ac838b93cee0a0ffd3f6aa9ba758d16d87389d09939331b650c6fe71c1",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "47-bis": {
+  "archivo": "articulos/art-0047-bis.md",
+  "sha256": "b3e3ca2feb48087a75e166c6a84adb585328ab94d1a79ee48431ec1e8ae0c664",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "018bf027d8aa41a3f1d814550a4516746ad7f07b0d4f381c683f6f3a1118a280",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "d655753d6b8fca27cefe01ac15ffb20d44ca69fd1d48ea6e01176f37e29914e3",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "9623eea5d99db221efb5b45092eabe5bb73bac6ad453dff3ba1e79d0f10a9dc9",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "e6e167d5126f03a6709e22c20f5f92be2b84695d729d245ca90694f7d6552506",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "b4f91e37cba2fc2f60243a12140d9485d5e5bdbd3d164e311c6e59f3b51ec751",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "b917be2b0ab0b9e60d6c9a1a0e057d5a51208cf6facadb990b1a047d277fe3f8",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "9c74cee8afbbb1a1dc6ea28db337e03ac8d2e1efeb7978d3d34a7e180c1ab74d",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "cf1966cd937134de3f9a0f25208974002f3d11bb59d8afac67a537a67dde2307",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "865757b51fd197d7ab003b1e1414d797ab3adddffc7abe67170cf00dd3bde4ac",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · Disposiciones Comunes",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "5c91ebe7a64ec1ad9214414d1195315bf22a94218c09764ed37b171f6edbf442",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "f7f219c44727f90b583ac4f00aaae685f9a57826922ea86468f01607fcd3f233",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "080523a4742a1c4a1e61febb1007d0d9fac29ef0c696706d370132f805dce49d",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "dcab4740b2c41e129fac370f8d3887d7ca891d45830942cbf346396f56a606e2",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "9ae9286bc963d77c8ed2c87044391656f34756b8e27ec4781828270a04e79409",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "caa7c32e7c85b4e177c69162d1845c49a873496498eb5c08efd37f4408e23b19",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "b8de6a451322a16455e6cbfc3365395b85679da1b6394c469da2db50c3083544",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección IV · De las Empresas Operadoras de la Base de Datos Nacional SAR",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "a3ac19b6ff4c164ce8fb5c2d8fd2bb36ea7bb4e273278493edbf8d3792551ea9",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "64-bis": {
+  "archivo": "articulos/art-0064-bis.md",
+  "sha256": "731b41b86981c523ff2a6ee339be7049c12cea7ea327b81c0bb710febb2e192a",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "64-ter": {
+  "archivo": "articulos/art-0064-ter.md",
+  "sha256": "638fe690f2d4906f3f68ea117a2b5f15ff837c705f673abbadcf1edd1c48bbcf",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "7752486bff3f61e31add258c85c15d76854f004fa22663be643e3937bff1b4cc",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "fcf68b70e5d00c0714d1ff124b88639a127c6358b74f95c78c65cbdec24a77d2",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "66-bis": {
+  "archivo": "articulos/art-0066-bis.md",
+  "sha256": "0566760b2c149efc8311887e635b0cacfa7087f2ca5f8700294a17604f0f1112",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "03f539b988faa46bba2d60a58dc3f74a896a7e9725724591c16da64e67c98106",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "381de6a700cc5ab4778f421d33f2e2431c0b5f729ad0be4b84a3b99c34d6ba28",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "06adad7c981fa2a2ce139a9c09f51c5dd70bf44a21e2ce90484ab7afbce6cae3",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "400b4249fc9b4e8b6a776d0688e40f79db2c00c3cbeb98c240b42e18cac0081f",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "967afa3e89bb1cb13180498d1049d4ad3208983b03ab7cfb05799b2f683e1e37",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "3f1ab4538bd0da36cd163665815359cd9e4b5183b91d9a4f77d3addc5e181097",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "1ca3e9558538e8b9a72aa149ec1519c46c9597e115b82260a5d396181b9af7a1",
+  "ubicacion": "Capitulo III · De los Participantes en los Sistemas de Ahorro para el Retiro / Sección V · De las Relaciones entre las Administradoras y los Grupos y Entidades Financieras y de los Conflictos de Interés",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "601df70f3ea897b4e2e3eb1558b302e99f2112f42dd902e26efab629a779c546",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "74-bis": {
+  "archivo": "articulos/art-0074-bis.md",
+  "sha256": "1e4d1ff9b4241510cf05a6eb8f5639563c7ce253f19475dded5b35d6a704aa4d",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "74-ter": {
+  "archivo": "articulos/art-0074-ter.md",
+  "sha256": "c5f0ae29af938d38dc5da65558b808ada41b43919dace47b530b0b768a3291bd",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "74-quater": {
+  "archivo": "articulos/art-0074-quater.md",
+  "sha256": "59bb98fc6aecdd6b1e7861ccb95f564dfa141f6747e22b5e133ddffa90cb03ae",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "74-quinquies": {
+  "archivo": "articulos/art-0074-quinquies.md",
+  "sha256": "ab93bd44565f56281f6ce909ef7b0bce516aa213851a21cac2a6eea0c0485add",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "24e7cf5b6b2554a9415ff467c3df38eb0ad30986c936530156092e6d55577ca1",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "98d51fdb9975a5843d4b8b8d6b9352d0a0e3401ba10d461a331b13d9c161acc2",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "453852ecb1dadfacf0620f18945717354dfc85133cc3ea4c7235f609309018ec",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "ceffa3d30a4e722ce6aeb523bd3ad309a708b67560216bed380b27b5f12b0dfa",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "14192720577910748cfbca639d880dfafb9ead542b5643126d77a00ff9fa4c8b",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "2d03f9473f28a3a477fda20ecc82161c1cd84dc7415e27f7dab3113757239378",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "309dc9840ee174f5a824d18954ca36d70302338ff697e46a0fbdd4d6ca1a4bfc",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "81-bis": {
+  "archivo": "articulos/art-0081-bis.md",
+  "sha256": "acfbf765c5d2415c549a7fa94e887405de405c4b16b9f280197d693c84eabf08",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección I · De la Cuenta Individual",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "34a8b9f35c11886304940d13d778e61bf23b47a26610999005007454ba2fb938",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección II · Del Registro de Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "04bf343964e904a3f5453dfb4f2441776cb1afc3be0e67ee1524f1ce14ac3d7c",
+  "ubicacion": "Capitulo IV · De la Cuenta Individual y de los Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva / Sección II · Del Registro de Planes de Pensiones Establecidos por Patrones o Derivados de Contratación Colectiva",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "355667b96b21bcc44015a8e98f51049e5bb1ad37e2906f54506f388a940932e0",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De la Contabilidad",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "05759a9e640558701680cf0787ba1bd0b2632a1948929a5e43f05c27378ff6ac",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De la Contabilidad",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "971f75ae3752f32e45d6bc55defbe8575401f0b1007400ed0ff4d36ef024406a",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De la Contabilidad",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "db06ebbf8d572d93c8553f17e92f24b0dac0e134fae6d7fd22f64a4c089ce030",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De la Contabilidad",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "6b48007f7ad27669df79bbcdebf1001ec143f10a509a6116fd0afe2da826445b",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección I · De la Contabilidad",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "38d172834f6489cd5fe685e01fb19e63dfe25a0175a6260299fc6edf7d33171c",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "015c459d42280da5949d6ffdc597763fe4deb4f1dd6e49632bedfbfdc7d7f9fb",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "a56ff08a453246adae1957fc41831d16731789b39cbdffa3cc533d9d105ff8e4",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "593dc137698b60a9fd15be20611c0f9007726af7a3d56153087c3d9a3de5c3f0",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "3500f990a44e5b08125b881f266c0007eb2d692ea7b8b82996c989c9916649e3",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "939f89daf6eea97275fa03c8ac878475b9de48f739ed697a32981ba12853cd98",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "4f74c9102d75897bb068bad0fccd5ed42a1079fb2dc47d239a3fb406bcf7bd3c",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección II · De la Supervisión",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "a35856e5799f82bf81372ca0966bda44a26705acd25db30778e74e821654cfcd",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · De la Intervención Administrativa y Gerencial",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "6a388312b36dbcadb48dbeed0e24a7a918a572af0018f92017e1b55153f00451",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · De la Intervención Administrativa y Gerencial",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "f81c11587f899c2642d9704f4f60e8df97eb84be53324791a10ee1555493f44b",
+  "ubicacion": "Capitulo V · De la Supervisión de los Participantes en los Sistemas de Ahorro para el Retiro / Sección III · De la Intervención Administrativa y Gerencial",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "2de8cb3cd2a2ba97f554de637c2658c091125673dc3324ed9227ac5d4eae24e0",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "a20bd07d64425cb688b9e4c81c4e246b89edf4581b79c01235a111733d92a294",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "100-a": {
+  "archivo": "articulos/art-0100-a.md",
+  "sha256": "4a09dcc893ceecba3455dfe6ef198caba763ba2d81ad8d3610f3a6d7f7a52d8a",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "100-b": {
+  "archivo": "articulos/art-0100-b.md",
+  "sha256": "38a5823b1dc8f4b836cc00d1016958051508d619b31e95f1c1246193b5f8689d",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "100-bis": {
+  "archivo": "articulos/art-0100-bis.md",
+  "sha256": "7e281e53ff50aca2193200f1287288d3edcc8508400664ea6d573ae76900d170",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "100-ter": {
+  "archivo": "articulos/art-0100-ter.md",
+  "sha256": "67a3e97dc9eaea44d112f7c53848e65beb19da9acb35bdda43a18b86ca27ee80",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "100-quater": {
+  "archivo": "articulos/art-0100-quater.md",
+  "sha256": "997387238032462298a0b5e407d79729e668b09b0a3c868ab1316c5b1e4177d5",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "f8eb26853dc6cce41d90c51e245da8cfeebbebe540d78b9fe24bbe553d31a481",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "9dd04f0a61b66b1cc574723917e73412749958de5d87a8c5758fe2e6b5fc7b30",
+  "ubicacion": "Capitulo VI · De las Sanciones Administrativas",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "b99e471bbcc4e8e050c9b7a0535c74e9bf76fec36aa6768457326737780ec8b2",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "e7bd62435f380d2b426fd85216a1604b955a6c1b9457d7387c1c7a03a03b8aec",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "26d4015650004a6820f5f40932703366d82dec4c4879f8c078bcf660393413ff",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "b2e78cf6c9522cbbe5f18e3deb3efb39dd600290b7c48a9bc31937d41adb806e",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "78a04e42f390095f9b0b0071c442afb2bba6b33e34ebf4ad143974c3430a253e",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "107-bis": {
+  "archivo": "articulos/art-0107-bis.md",
+  "sha256": "7b16740e7d2167503b1c2e7e0611b92da8c0eeb476c2ca9895f626eea8b1484c",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "107-bis-1": {
+  "archivo": "articulos/art-0107-bis-1.md",
+  "sha256": "a71288c326109204862e138db54b4f5ee47b15c736e51fbd43236165313846ce",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "34971149448a0af0dc9e59381c799f98b38814792e1b7a24d0f8975b1daad570",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "108-bis": {
+  "archivo": "articulos/art-0108-bis.md",
+  "sha256": "e554d955d7eca8f4eb153c60127e87f1784dc39149e68f3975a05e78bda2e97f",
+  "ubicacion": "Capitulo VII · De los Delitos",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "f17bc3cacca173031dc8cb82e7338d060a328785d1a741adb3c4f864bfbc1bee",
+  "ubicacion": "Capitulo VIII · Del Procedimiento de Conciliación y Arbitraje",
+  "derogado": true
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "d3aea1b6ee3b33ceff0e8d8cbf06eb0161f373cddc0170951f281942d18fa9e3",
+  "ubicacion": "Capitulo VIII · Del Procedimiento de Conciliación y Arbitraje",
+  "derogado": true
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "69898a4795196640614476c64c7f12fc0bdc1c63240e8860a7f4aa1951b4f557",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "2c0042c4bf293ec3bd99c04c033cafc31e7ab741b4afb21faafb54a7945b33ae",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "0a2059233ebecd8c3a66d9d9a7e459240fb62109a9631a5b5bd6bff090350ca3",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "ed04986899b24a665f9a6ac81edcf843397d5878f3d45cb58e9196edea6a118b",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": true
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "817a72195c04696cc7fc2440b608aafb4de403c04c5cae9fc54ba9f78591aead",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "115-bis": {
+  "archivo": "articulos/art-0115-bis.md",
+  "sha256": "8618f746714f914b9c242ac3dd22fd94b415db56554268eb12bc1806b1f7a33e",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "efaef4179a595a83c8e7c35ecdb54a3e8382c3ac431aa0e83d623dbcf4697f66",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "f7bb588bd551e75ce204b202ef8cfad31aa9776bea35247ef97b7a324d64c2dc",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "5e9b026ed89ea253ee7e1a116b6e0495db58b42d545ed87a7f48d8566191c991",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "5c49a8e4aab91c5d7713cda371acc266cb92c47ad20579ddb53ba43e0cc6170d",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "6bec21f1b743324808d3713293ac1fa59561d8b3924eb332db0ad245f9cef9dc",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "fc64372d5b4c0c92d0d27533440689fd21f636f44936ebf634470d2b336eb5aa",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "aec1db017ae0b62876b15eb5d9cd44e97e4093d18e31cdcb8cdd02e65c959abd",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "eea6dd456285be7d34685345829f23bf09b556bdc41980ead1b979811d6d74b3",
+  "ubicacion": "Capitulo IX · De las Disposiciones Generales",
+  "derogado": false
+ }
+}

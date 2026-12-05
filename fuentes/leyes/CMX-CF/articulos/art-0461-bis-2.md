@@ -1,11 +1,13 @@
 # CMX-CF · Artículo 461-BIS-2
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro CUARTO · DE LAS INFRACCIONES Y SANCIONES, RESPONSABILIDADES RESARCITORIAS Y DELITOS EN / Título SEGUNDO · DE LAS RESPONSABILIDADES / Capítulo II · Del Procedimiento Resarcitorio en Línea
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro CUARTO · DE LAS INFRACCIONES Y SANCIONES, RESPONSABILIDADES RESARCITORIAS Y DELITOS EN MATERIA DE HACIENDA PUBLICA / Titulo SEGUNDO · DE LAS RESPONSABILIDADES RESARCITORIAS / Capitulo II · Del Procedimiento Resarcitorio en Línea
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
 
-ARTÍCULO 461 BIS 2.- Las notificaciones que se practiquen dentro del procedimiento resarcitorio en línea, se efectuarán conforme a lo siguiente:
+_(ADICIONADO, G.O. 21 DE DICIEMBRE DE 2020)_
+
+ARTICULO 461 BIS 2.- Las notificaciones que se practiquen dentro del procedimiento resarcitorio en línea, se efectuarán conforme a lo siguiente:
 
 I. Todas las actuaciones y resoluciones que conforme a las disposiciones de este Código deban notificarse en forma personal, por correo ordinario, telegrama, edictos o estrados, se deberán realizar a través del Sistema en Línea;
 
@@ -13,11 +15,9 @@ II. Se enviará a la dirección de correo electrónico del solicitante y del pro
 
 III. El Sistema en Línea registrará la fecha y hora en que se efectúe el envío señalado en la fracción anterior;
 
-IV. Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema en Línea genere el acuse de recibo electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al expediente electrónico, lo que deberá suceder dentro del
+IV. Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema en Línea genere el acuse de
 
-CONSEJERÍA JURÍDICA Y DE SERVICIOS LEGALES
-
-plazo de tres días hábiles siguientes a la fecha de envío del aviso a la dirección de correo electrónico de la o las partes a notificar, y
+recibo electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al expediente electrónico, lo que deberá suceder dentro del plazo de tres días hábiles siguientes a la fecha de envío del aviso a la dirección de correo electrónico de la o las partes a notificar, y
 
 V. En caso de que, en el plazo señalado en la fracción anterior, el Sistema en Línea no genere el acuse de recibo donde conste que la notificación fue realizada, la misma se efectuará de acuerdo a lo dispuesto en el Capítulo III, del Título Segundo, del Libro Tercero de este Código, relativo a las Notificaciones, al cuarto día hábil contado a partir de la fecha de envío del correo electrónico, fecha en que se tendrá por legalmente notificado.
 

@@ -1,0 +1,19 @@
+{
+ "clave": "LOTFJA",
+ "nombre": "Ley Orgánica del Tribunal Federal de Justicia Administrativa",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOTFJA.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2025-10-16",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "b32c33fa4ed071dc8bea1ad69ce8510cdb05016967e9e4fcb60f10c6f2216628",
+ "sha256_texto": "74966f7f077ae8fe6ce42605cfc32a06e57a0a28d5ae64639c176fdcbde059fc",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 70,
+ "derogados": 0,
+ "materia": "administrativo"
+}

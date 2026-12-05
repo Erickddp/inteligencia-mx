@@ -3,22 +3,24 @@
  "nombre": "Ley Aduanera",
  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
  "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
- "ultima_reforma_segun_pdf": "2025-11-19",
+ "ultima_reforma_segun_pdf": "2026-10-23",
  "ultima_reforma_origen": "encabezado del PDF",
- "descargado": "2026-11-07",
- "sha256_pdf": "43927095d22ff7bc7780e78132d2160b5050b5f76026b539daec32be09d7341d",
- "sha256_texto": "5df44f547f56cb8a2911cca2cbbd37291dacad9a19a4310ed3a3c8efa0622d8e",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "c7338696813eb8b3bd875340cd97e8c37d7c5eb9e8708df4d60341b8fd4c3ac9",
+ "sha256_texto": "36570f212f3a8a04e21f4ce2aea5db218a4697182db3d2fd81caab8f342a6403",
  "cotejado_dof": {
   "ley_completa": null,
   "articulos": {}
  },
- "advertencias": [
+ "advertencias": [],
+ "articulos": 277,
+ "derogados": 15,
+ "materia": "comercio_exterior",
+ "advertencias_resueltas": [
   {
-   "fecha": "2026-11-07",
-   "texto": "El DOF publicó el 23-oct-2026 un decreto que reforma y adiciona diversas disposiciones de la Ley Aduanera (nota 5802077). Este texto, de la Cámara de Diputados (PDF modificado por última vez en enero de 2026), no lo incluye: está desactualizado. No firmar parámetros que citen esta ley hasta regenerarlo.",
+   "fecha": "2026-12-04",
+   "texto": "Regenerado desde la Cámara de Diputados con la última reforma DOF 23-10-2026: ya incluye el decreto que reforma y adiciona la Ley Aduanera (nota DOF 5802077). Sigue sin cotejar con el DOF.",
    "fuente": "https://dof.gob.mx/nota_detalle.php?codigo=5802077&fecha=23/10/2026"
   }
- ],
- "articulos": 277,
- "derogados": 14
+ ]
 }

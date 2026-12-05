@@ -24,6 +24,8 @@ Subir el **texto** de una ley no cambia ninguna cifra y lo puede hacer cualquier
 
 Solo cuenta un documento de un dominio **oficial** ([`fuentes/dominios_oficiales.yaml`](../fuentes/dominios_oficiales.yaml)): cualquier `.gob.mx` (DOF, SAT, IMSS, Infonavit, CONASAMI, congresos y periódicos oficiales de los estados, gobiernos estatales y municipales), más INEGI y Banxico. Un blog, un despacho, una nota de prensa, un foro o un video sirven para **encontrar** la fuente, no para citarla.
 
+Si el sitio del congreso o del periódico oficial del estado no responde, el **buscador de legislación de la SCJN** (`legislacion.scjn.gob.mx`) también es fuente oficial y tiene el texto vigente de las leyes estatales: `node scripts/bajar_scjn.js lote.json carpeta` baja el Word y su ficha, y `extraer_ley.py --pdf carpeta/CLAVE.docx --url <ficha>` lo registra. Se registra como `emisor` la SCJN y como `diario` el periódico oficial del estado; el cotejo sigue siendo contra ese periódico.
+
 Que el dominio sea oficial es condición necesaria, no suficiente: quien revisa el PR comprueba que sea el documento **vigente**. Si solo hay fuentes secundarias, no se sube el texto; si es un número, entra como `por_confirmar` y el PR lo dice.
 
 ## 3. Claves
@@ -52,7 +54,7 @@ Sale en `fuentes/leyes/QUE-XXXX/`: `manifiesto.json`, `indice.json`, `articulos/
 | `descargado`, `sha256_pdf`, `sha256_texto`, `articulos` | sí | sí | Huellas y conteo; `articulos` = los del índice |
 | `ambito` | (federal por omisión) | `estatal` o `municipal` | |
 | `entidad` | no | clave ISO (`QUE`) | La clave de la ley empieza con ella |
-| `materia` | opcional | obligatoria | `fiscal`, `contable`, `laboral`, `seguridad_social`, `mercantil`, `civil`, `penal`, `electoral`, `administrativo`, `otra` |
+| `materia` | opcional | obligatoria | `fiscal`, `comercio_exterior`, `contable`, `laboral`, `seguridad_social`, `mercantil`, `civil`, `penal`, `electoral`, `administrativo`, `otra` |
 | `emisor`, `diario` | no | `emisor` obligatorio | Quién publica el texto y dónde se publican sus reformas |
 | `cotejado_dof` | lo llena una persona | lo llena una persona | Regenerar no lo borra |
 

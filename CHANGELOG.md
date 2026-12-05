@@ -2,6 +2,55 @@
 
 Generado por `scripts/release.py --changelog` al preparar cada versión. Cada entrada sale de la comparación contra la versión anterior.
 
+## [v0.9.0] - 2026-12-04
+
+Pruebas: 436 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
+
+### Parámetros nuevos
+
+- CCF_INTERES_LEGAL_PCT
+- CCOM_CONSERVACION_ANIOS
+- CCOM_INTERES_MORATORIO_LEGAL_PCT
+- CFF_CONSERVACION_ANIOS
+- DTA_CUOTA_MINIMA
+- DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR
+- DTA_TASA_GENERAL_MILLAR
+- LGSM_ASAMBLEA_ANUAL_MESES
+- LGSM_RESERVA_LEGAL_PCT
+- LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL
+- CFF_REVOCACION_PLAZO_DIAS, LFPCA_DEMANDA_PLAZO_DIAS, LFPCA_SUMARIA_VECES_UMA_ANUAL, LAMP_PLAZO_DIAS
+- LFT_HORAS_EXTRA_DOBLES_SEMANA, LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA, LISR_EXENTO_TIEMPO_EXTRA_PCT, LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA, LFT_PRIMA_DOMINICAL_PCT, EXENTO_PRIMA_DOMINICAL_VECES_UMA
+- CFF_MULTA_OMISION_MIN_PCT, CFF_MULTA_OMISION_MAX_PCT, CFF_MULTA_REDUCCION_45_DIAS_PCT, LFDC_MULTA_AUTOCORRECCION_PCT, LFDC_MULTA_DESPUES_ACTA_PCT
+- IEPS_TASAS_AD_VALOREM
+- TMEC_DE_MINIMIS_PCT, TMEC_CONSERVACION_REGISTROS_ANIOS, TMEC_SOLICITUD_POSTERIOR_ANIOS, TMEC_CERTIFICACION_VIGENCIA_ANIOS, TMEC_CERTIFICACION_PERIODO_MAX_MESES, TMEC_ENTREGA_RAPIDA_TABLA, DTA_CUOTA_FIJA_TRATADO
+- ISN_ADICIONAL_TABLA, ISN_DEDUCCION_BASE_TABLA; ISN_TASA_TABLA suma QUE y CHH pasa de 4 a 3 (Ley de Hacienda art. 75)
+
+### Reglas nuevas
+
+- R-200
+- R-201
+- R-202
+- R-203
+- R-204
+- R-205 (medios de defensa), R-206 (horas extra), R-207 (prima dominical), R-208 (multa por omisión), R-209 (IEPS ad valorem)
+- R-210 (ISN de Chihuahua con el adicional universitario), R-211 (ISN de Querétaro con deducción de 8 UMA mensuales)
+- R-212 a R-216 (T-MEC: contenido regional, de minimis, importación desde EE. UU. con DTA de cuota fija, plazos de certificación y registros, envíos de mensajería)
+
+### Biblioteca (plan de 8 fases, docs/PLAN_8_FASES.md)
+
+- Cada ley federal trae su materia; materia nueva `comercio_exterior`.
+- Fiscal: LIF2027, LFDC, LFPCA, LSAT, RLSS-ACERF.
+- Comercio exterior: LA regenerada con la reforma DOF 23-10-2026, RLA, LCE, RLCE y LIGIE (tarifa por capítulo y `tarifa.csv`).
+- Civil: CCF, CNPCF, CFPC, LFPC.
+- Mercantil y contable: CCOM, LGSM, LGTOC, LGCG; las NIF de presentación apuntan (`obliga`) a los artículos que obligan.
+- Segundo bloque: CPEUM, Ley de Amparo, LFPA, LOTFJA, CPF, CNPP, LCM, LGSC, LIC, LPDUSF, LFEA, LFPDPPP, LSAR, LISSSTE, LFTSE, LFPRH.
+- El extractor ya lee «58-1.» y «69 C Bis.-»: la LFPCA recupera la vía sumaria y el juicio de resolución exclusiva de fondo.
+- De 27 a 60 leyes y de 10,830 a 23,007 artículos, todos sin cotejar con el DOF.
+- Sitio: texto de cada artículo con búsqueda dentro de la ley y filtro por área.
+- Leyes estatales: Chihuahua (12, del Congreso), Estado de México (6), Querétaro (7) y CDMX (4, con el Código Fiscal regenerado: M-505), estas del buscador de legislación de la SCJN (`scripts/bajar_scjn.js`). En total 88 leyes y 37,563 artículos.
+- T-MEC completo (`scripts/extraer_tratado.py`): 555 artículos, 73 anexos, cartas paralelas y las listas arancelarias de México y EE. UU. del Anexo 2-B en CSV.
+- El extractor lee Word (`--pdf ley.docx`), la numeración libro.artículo del Edomex y las notas de reforma de la SCJN, y acepta `--ultima-reforma` cuando el texto no la trae.
+
 ## [v0.8.0] - 2026-11-24
 
 Pruebas: 389 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
@@ -21,6 +70,7 @@ Pruebas: 389 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - R-197
 - R-198
 - R-199
+
 
 ## [v0.7.0] - 2026-11-21
 
@@ -65,6 +115,7 @@ Pruebas: 358 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado a�
 - R-192
 - R-193
 - R-194
+
 
 
 ## [v0.6.0] - 2026-11-14
@@ -139,6 +190,7 @@ Pedido 03 de Timbra, bloques 1 a 6. Cae UNA firma de valor (DEPRECIACION_TASAS_A
 
 
 
+
 ## [v0.5.0] - 2026-11-13
 
 Pruebas: 193 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
@@ -172,6 +224,7 @@ Para Timbra: toma lo que estaba en main sin publicar desde la v0.4.2 (pedido 02:
 - R-169
 - R-170
 - R-171
+
 
 
 
@@ -219,6 +272,7 @@ Sin cambios de valores: no cae ninguna firma. Se agregan reglas, calculadoras, p
 
 - R-138: CORREGIR -> OK
 - R-52: CORREGIR -> OK
+
 
 
 

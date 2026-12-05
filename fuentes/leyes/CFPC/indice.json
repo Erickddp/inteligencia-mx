@@ -1,0 +1,3782 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "37bdfdbbd0cbae75cfe4d3ef5f5262bb24daff45359309950075e09eea7241d0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo I · Personas que pueden intervenir en un procedimiento judicial",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "9e8b1b2d0e7ef320300557fb00152c9714c5dd46b8bdda62991af66c76155de4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo I · Personas que pueden intervenir en un procedimiento judicial",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "ad63f998424c4f641f20f983e82f939c7418cc0f58b86ccb0090932e158690bb",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo I · Personas que pueden intervenir en un procedimiento judicial",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "35d23da04150792df9bc2237b87033f3af2361d5c9d370c45f313a0d5a8522ea",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo I · Personas que pueden intervenir en un procedimiento judicial",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "da46d69e04cfd4bf176b20e0e44ca004892b84dbcf4b357eb91d6a3e365b49f2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo I · Personas que pueden intervenir en un procedimiento judicial",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "b5b1b521f2eadbebe78bcdbe7d93095d7d5bf2f222cb5f5d7ff44b7526c8672e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo I · Personas que pueden intervenir en un procedimiento judicial",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "d9fd713be0bcb9b42616ea38cae2735bb8955d10b6e9f2c7e0840588a871b5a5",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo II · Obligaciones y responsabilidades de las partes",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "3edbed5eeb4d08630f7eaf19228ffa223d702166cf2dfd5818687dc7f0880921",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo II · Obligaciones y responsabilidades de las partes",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "fda3b0d0a941fb33aa06135b7677a04e25e270bba4d02e35418e5f6682b7b377",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo II · Obligaciones y responsabilidades de las partes",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "13189241c590d699771c0a78f6b23e3c29452ce03cacb1e35529d4fea5544ee0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo II · Obligaciones y responsabilidades de las partes",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "aacd32db745854c935f09d07a7643c1167e81721224e3f2dd6b80a74ba92d547",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo PRIMERO · Partes / Capitulo II · Obligaciones y responsabilidades de las partes",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "e93b1088b1d31b560a7c27a25d43d321c7d2fe99db58c40cbef53b4c939e7611",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "07c47f172e5d8cc1c96da4a5afdbda06c3e6063b83a06bb630665178e6584647",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "15bbc2f216dbd230c300e946eb3d382ba09417f41c5fd10fe27033a1160d1286",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "586d4c60baf76c6da9c03ee845bbc81f9dab455fd132b33b8629ef89c0263d41",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "2ddd527b1959a932c730048ebd9b650d4555b41c0b95d4bd564c2d05c7fb1c8b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "f6277fdf6d9ed8ec9deb398efb48eac3a40cabcb7ca8bad77e2a7f8244a529f6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "f3a5337d685301a3255d54c53eb2a152613ff11e42dd36ddf2a3e3fca555b7a2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "b61d919af7557ad3fcba21dd5f6969795be4f87c5debe8443a280004ea8bf007",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "e00b5888ce8ff0b7607596983b3c507b3fb85198ce0f8109d19e6f87b5387f4c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "b9f81c18991bbfe2f4cbaba186066952c81165c2d6a23d1b590a06ae3b38b570",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "abf4e635336b100eaee8111c18d0931737a2f5c0124eaaf3eccf3fc83d84f984",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "d4e98803ea600a23b29292895aeb3c8213fee390742a2d38adbb35549e1d0b52",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "62f21f847891be2e57d2fd47feaf243bb4915bc7a06c983c606389859313728b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "c6de18c64265aca3638f1f7dbf578a1223c453815219b9effed32e8df2771bb2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "e012689472b1d4892299045312945801b8cccfa12db06ce63d1f4bdc4469efa9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "a63baf02fe0d366ad0610a20571eb2347c88f342071a1015723120de5fcc1692",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "9a6aa16cedc04965d1ede26cf527225cae582965dd8a3774f62ab40262936169",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "71dbe4485d97da7830e12250a51f410eb17aff00076f01620ee1ba44f0bb25a2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "12c1bf3d44cfbbad0492d5a43dce02bfc5fddfb651b08b7ac21b16b14d52b5d5",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "82f4cd0999ebe06e6b65a3f962b16b37136b7f71dc21a5ff3c3aaa691786a1d6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "cb9fd423bbe635afb2ceffcf3c96d0d84cb8ed3673063ed3dc135a7af889c82b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "f31c5b1e2ec78443c34a34b981f76ec0748125dbf81ba0d1e26be68ef7703779",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "511b2de68d414b94a6cae6633a969472d0cd6c7e9c0264dffca02e3453163c91",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "9baecf2981d8507351bd746c2cf8f07fc03e21730bfd3e409a3cc18ccd38ef6f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "8877f0b689ed85fa3e55d7c42aa9d112013fa88b75cccddf1f0aa98e2a3ff7a9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "807f85ad01b117f016d4e8dd042a95289643fce12a1df731145b9d8e0c02ae28",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "d8f825b3231eeb11208524452518856fb3243c0261f158d2b5ab8ace1a22860b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo I · Competencia",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "bda52ef1105ae4be6bcedb8b43cd5c934427ea75a3ecb99e7bba806c492d63ba",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "2e0e197b363c4bf4f1cc7d135b4efd81cb346c12e518c96a0b75834a10dfcd7c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "10cebf42e70b12e98e512fcb1129f516e2a24267a7dbee90ed304153957c98cf",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "5e93e226a9c7afc153afd519b345de8adf695e321843e0665af70d31b1bc951c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "6b84d87e226916469a0d8ab8bee02844b932c0985b28d2724ae7a906fed36511",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "6d1938c221e5f797aecde983aab4d0e46dfef070e13ba4225298799f4ca89b74",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "3b44fcc5a6460d0fc66cba063e6e6d17e54e00edd198c229f6f5de967f7be5cf",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "4e5d2723f6bda5715637ba05668364cbaf1cd1c214dd18ce2445a438f3ef74bd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "c9bd1d3db64890703ea3162edde57689786783f5e88b4518b52240f3c5e6bf71",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "e48752525a63e9567ead66be0cd299c8540a0e3875973d086ad022d32184dfa7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "0c15d54cb5930bb2a631e816edd11d8c73123aa0e27efd7ff6486fa4445205b4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "634f89b7fb36f824d7622e3604fccb64481321b39406c13560fcad99be95d6f6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "d7cd9f8e248f3659e5c302e3d58a9c3282ada928b6be623f9aa2909ad7088f0f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "f5f9b1f0d39ecc9e860069a0a93487e015ba2b5118223d15ecb33df47240cad8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "8856bbdb8f159c27cee01675156944fa0440e87d1be2802f095f45ddbf877f5e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo II · Impedimentos",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "85a148463dacd91d4b071743cb543548604370472033933d9bd8136cc1674358",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "a13928a82c9f3279c7036a524711e4e206956400f765474e737aa150dfebae71",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "59a2d5cb38aaa3d9552b58203529b7f3f5273fccfec45943243a2805e719a973",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "538c4ad66225eed3266d4c5b921be43676308fa894848388922a01629ed07f87",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "092c4b9c92e7aa86a2e1bb5c0ffc9c284282bc942e8afdffb4f7b1d310a97da5",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "e4f3ec39d7a2ff19078d43f1646abe0e9ef50361ae1b898028c314ab3f8742ba",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "6d77d8b4e22ba53d333050dde34eed9388120519b665085f07d55b830613c1ba",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "3993789048b3bbfa3a8de384981ea4b3ba500d37d840a71a59228c62bb8cfdb0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "44050ab5af7a90b58c32b07327a3a0a56bc6b254c309622be9dc32b40781333e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "44dfb85750b621333020796d022d954a80a23164697121c3741f3ec004bef4f9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "dbf8811beb771b1e79cd3b5bd8fa4a3b1fa05e42a003ea261c574a536b04aba6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "3fa1d7b8b4edbfa69e7daea6eaa84fd97ffb2516a297755598acb6eb70ee46e5",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "eb8fdc243180da0bb1f4bfed917fb6f3f9d9bb096fdb18de59ad85f54090a1c9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "39aa5d59283619e21c5d9a4c292040d6e1b2113c227b7ead2de0a4f425ea4fde",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "1048bf88bd8abd3bdd7bfbe9bd4ea17eafd36bca44f2da289823d305ebb02586",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "f3d2d2056f95433f5c305cbb9ae5159d2ff888e981febc12951017388be2b906",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEGUNDO · Autoridad Judicial / Capitulo III · Facultades y obligaciones de los funcionarios judiciales",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "58500b0cf5f25a19df0eb3adab7dff39e2f42380b5187e7291333e7c65087a0b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "4b434b4dc3938b19741eb0b8b42c7235dcb85437246cf22d7283e83a1ea52ca7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "b742628d19a8969ab1b1a9406d2362f6cfa57c5818a9d050cbcec5ea5c5a68c6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "dd29caed143707103eeaa95b926d19cfe4e3da0f4121752b86f9480568cddead",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "a1a30a99cbe89a6531386779fa21e1bb7170219707372c6ebf681d206091062e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "21a86688dae98cb3f2a99b22dcb01c7151c9da742ced94b1c1e1ada3a228d7b7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "f26e1818be0fb2933d50284c60514a1e8c1c2633c84864912e1a0c7207726e0f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "7f3b566440db99980928ae6afd5b6be897d2a2038c4b3b45b57f2cd8be995a91",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "d8a259c4db07cb3226218d10c9607437b3d0da0ce27c20508a5f9aa5cdb591dc",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo TERCERO / Capitulo UNICO · Litigio",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "864e084afd6eb71d3759772016b4cb15b2594ba8c0f3185d740a66c52efbefb1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "a684732baf1606ffd395f74828a6503d18040ac7d65e185a24a90ef4ca9b4301",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "f5cf924b804c9063a445d1839f193baad2fc74f6dd09d8de9de1685cbc5e4490",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "1b117265c672a7804fa6bce5c9047202cb1fd32dca8179d6a2e4fb4a21e0141f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "3cfdc3d1cc0ef55aca361f7ef4ad5c63e5734b2e1dce8402ce9930aff069979d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "609c58c20388c71c3c7b98289a2d4ed66ce3cd47db578e136b3126cc3e98dfc4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "84a296748a57588d157091ed145b07fce7ae5ca6345475ac342b5dd1fbb55f7d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "ba6c0fbea7dcb30c7ca968e55197608d231a7cd4d7a60558fa94511e85fc193a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "86-bis": {
+  "archivo": "articulos/art-0086-bis.md",
+  "sha256": "bf37807a46555e9fcc7e5e0eff2e0f4827302edc8a05e5a822b947cc8fc4426e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "fdce1be237b15efd22773a5358bb8056810b1d9a9086f7c2efd924f7d7710850",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "12bc5a1c3236f18fdc3d0c18f1d68fba007c901fcc079b77ffb3e276c00fc597",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "7f5b3992256b199f8a265fb551d0e4e8ef3894ce7a6575c349172511381dcde7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "5d90ce37ced1a8e1fd82c1edde20066ae3f2bb28a59dd59ad93449dac93c7442",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "61c37b0612a222b6bd634af91a51924d465f0250841f934c1d20f7640907a06f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "859cd6e998170ba80275aa9e73d5ea0c1c4d9e233caa439a2da6bbc1ae0b22b4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "c6f33c1f08be0a29f46b8688d15988d0832dcd8b462c6d1c5ff67de6a15785dd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "3e91f1867b233736ea963a84e76a5918111053d157370dde44178439567f4a00",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "bf76c3cdb186c7e31dba64504cb6c6b2903cf2be28c329e8a51faba682ef9430",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "caf9f2f3ddb6704a78e4732b75bf94f627b05f0ce9afef1b5f7d24b2dfc81e73",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "42535905ebdf1cc3b6ad3ebb6b76e7dc739a5a4dc3cc9b6d2ddea4d28e1762d7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "16a70754d07d8bad499df22b3f10d90fced61835201e94d4b5b11ad4214101aa",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "0d37083e49ac349b675749aee8b35e3f655020a71249b9d4825803d7357e5e71",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "8616b2e71e51313cb8ea2f2c44b52e9add46926037e4ad55886cecdd9cf0b5b1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "2e9f59ca10f900166dddb99e244c032dc0eeec7ca92b3b530668186db3565329",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "af03be0984aceaa670f906c00b3072820079d14240376b5c921c315e1922adaf",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "d2d035ed2f5af8d6ac9dc3e18c3450765acb64788a8c00357875714514a9dfd4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "5a3069486b7528cc1bf46d8c7d651be99631f754a5285f1a363e518a60d818a2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "81523847d79c601ce8f3efed344f473f97092fba1fcf4c40f25cbd7c8c413fb0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "f5dc48b310b2f1f6cf7e3d55682f86423d99d281914dc3ab2209fceeb0dfd2e0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "d7c880ddd08190ddcc661c9818873c3f23f4dda4650660addf8c7167af8cdc47",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "fb00ec86a789417a43b9b8bed564fce32b274f7830247b75cc2339d2ffbfedfe",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "29e62e41a81c7968ead25fce3ac3bfcd2b8442665e942ba446f800becaa5e39d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "30ffbe382f9a8aadd51d5a5e1e5af4cf48720a5873d8ede3dc1b4690ae43a319",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "97c76cd503bb9133589df94d7b83926d75437998f915e0d575c8222e74b0f333",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "821bbdb59dca90e0da6187128fdb60a2f1a85925db21cb2db14b9670077b17be",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "e177dc1b1a8cb1b068359602a31c3812f680eb05b5baca45cd900854e8b8b8cd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "851ec4d43e168c2005f40800c447b4444f4da7f278088691afe095ca42fcb498",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "6ed561a2ce129b71ba0788dd81844fda77d070bef659ddfcac141f56e0a5eeab",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "01bcb143a08a83082039ca4d86d75ff9641f8318ede2d1369e45cfd2483a22c8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "21fefa91340cf8c6b23ec2166ee003930297eaf39e3f7001f1d1d7f460dea8d7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "0ff1ab8c084131a1cd2c1c03ccc986e824fe4f7b786f65e1f2994350b6a5a13d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "3ef673b7ce7aaa43524862b6b631b7a41022c2d0a3159fcd27bda43af30705b1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "dde0774a438c2dcbd5b2797d3271e55e9e410699737cd94214df3d6eb942f817",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "2ea85300a90c5ce0db3c7fb3928351a372caeb95e5fbbe965a1b228ed967d626",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "50903f9b1af614b6f28a65c6a02064096cd85a04dfb969dc074f6ff6611d6890",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "f480a7ac0c3f725cce2dc704e73ea41eb6c7f98677622a35fb82d71b0b8b885a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "950a48849d00d55fe49aef358c5a98dba8b131a1264b2fdeaab7ba44875471bd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "49cd2a2966ffa48de50653dc60ac02a9a0fe503e35376197ad5480c3f4955a2b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "bb085e0e6b372ab72444e6739325bfc0100d2faab094a3fa3c292a8ee9a48202",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "4d766221deb02ba0b08cf8a1a201d8835b60073e0c422b4a778d4d4cb1f4158f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "c2bbeeb074c67589fe9adac571034a415dcb215b9487ca3dbaab5510ced7043c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo II · Confesión",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "24c4ed27d97366211b8744fcfd3af4d222796b641024a549b559cd66307d97f9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "1650b9d41fa20ca6cb68573b3a17d695b9d3467299fee079849b81ea561fc318",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "bd9836b5b9df0d0e20bbbbc8b0555d107cd1dfb2b6a7bfd943546b00c707ce06",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": true
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "13839c769911a01c4a7defb05bc7c8da6fd817719a2164ca939ed7a5ca72ecc1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "1c921201fd7d30ff85792aa53bf3ced975e3b4f29eae8f8dc0435ab17a01e6c8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "7b7e8c4148bfc30fc3b4bda604bc698d5c8b0f3558e37d70af725b37670f1e87",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "7db2269b0b899a4079e95def1e3d417e3ce081fbd3c7711101bba93ba12ccf9e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "754838cc24e35af1a5c9c192432d5b63a4ccfd6998be61ff1d2f9d44b920f032",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "2007f0c30835825ede3177025e1da53da0c6356a93ca6d05badfe1e1d9058b2b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "8ec692a170958dfb14eb48ce99e65f2c903983b9f182c5c96eda67c3b1082e5f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "d423948d5636fad76ad89994155eedbca5baef037945f2ec5e373c3e3cc4765e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "eaea8c8776b364c641ba68c68f0cb1afcd1ecd81e05f39fde2307cd0ffa96793",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "8ca28a8104443d0ee012c6d70d39f7630a7d529bb5e9d3bc5b5f80e1852fb400",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "567dbe260efb28b8ee7c2fa2510526fc4faf14d09f49ffc48a90255cb10d3dcf",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo III · Documentos públicos privados",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "bb4c28ab6d6640461cc56e3d91bcf9949e90c7791e0b5f3b2dba248b3cd79b98",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "1145f8af2a813e05a82c329252f22a1e6ad72ee5894a64698c38d104f8af6151",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "d88dbbfaa3cc0b2afd661ad73bf6a2cc76d08638859c3b7becf4b2fe79e91c96",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "93f0ffd68fdd8c79bb3e32537bb5bd5a5ac56efa56231abd4f9ab561b5497508",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "6b62e19d8a37e46f682c027ff7a458eb31b440ac8ebdc3ff42f301e3dda15728",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "47ecf7e36c57669c3fd8c4a559f63ce295904adc577aa2a96d79ac044dbeee11",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "ed86526a969dd21f06ade280985aacfa10e5d8cb475f40cc5ebe4be6056e2042",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "82feaf13bfacd23f801e0a2276fdf8e33b4d1424fb4affe8e4b65020a82d23d0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "bdb18ac6579efbe96b512fb29c79d5917245bf36058f14bd23209e2e43261236",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "14e2976a0480f3d3387a9610b83e611c4c959c58f967067b740e9a36d54a8ecd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "26e2695f5d3f2b91bb108748e8d737394e37cd0285b2f2d8626ba8cf28553763",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "5e0a21b44e3b7811e47203677526c884cd9a5f554aac6f2a8d19964b3787e7c7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "0dc4d90d60f6a24b66ec59eee77e0b8a93f21d74037b91075185bb4257fc2717",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "30eaf885e792f74c88bcad549f5209368cdf2845bc7786ed21fba96f8578b095",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "d5e5d6a5d8854a6e7f8e3dfe196aecbe4e07d16ec2b6df20f73ca4e4aedbe9a0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "b02687c92bd90809885d4ce3066d0ac8694ae98d312ea8f23e57d4bfb5c13d61",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "f715487fba721d23671161de18f9dededfaf03128e7e8e1d7c2ea83af00486f7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "9cf419d445427c6a494572af826756b1a129288e8e1fb4b3616e17240e725cb1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IV · Prueba pericial",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "6e81e2a735b4de585883cc8970da33e91bf81e373edb6f6a766cd51aea7d529d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo V · Reconocimiento o inspección judicial",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "03c1ad6ee282358ec32f573feb5f5f4ea6d011a6118cf6da8ca62b7067923b25",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo V · Reconocimiento o inspección judicial",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "3ee6a7ba0602c7a161bce38a547ae26c5262e7acdeaa643bdb3086a9ee1ff4ad",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo V · Reconocimiento o inspección judicial",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "5f1653e8e9fb9bdf772b0b3c01b084c417342f9959528ac6d762183794c235ae",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo V · Reconocimiento o inspección judicial",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "d590ec5ae8b335b9a824fae85f6aa257d9311004a392bcf0afe342a2234178c9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "ff47b346842258bfd1d51a182b271f0e2b256fd2881a0ce69cd2a566ca487375",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "c56d8550eb49af9fa8fbc6256b993907fba1c6c95594c0881d154dade7c2ece0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "726095b0ab5babb8f3aab45777b70601840a4e42d21da09afab7ce611e1a0ee6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "83d59c4f856737823fb40228849bd9fcd95ffc98f1d0c4c7aff9d1ec56c18dd7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "85d98e8d3f178a6fee45723f8fc13b558d3a6582ff2b47f9f9052acdbb6d12e8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "84025e99a13c91f0e4f9634df2cdf1d2f9929505e4baad9aa5866e0f985ccac1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "cc0b53af70ca1fc0a6ce1c5d390e935132bed331273fcf3e3bc79aa58ace6741",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "3b528ad47dfbf02ebb47e9850ea84b439cabc55655efec9b39054242ce5adbbe",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "8b7f087d1108393325361bd119570a2b45e6b7d0c359cf3ea5b69c0dd0685b6f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "7cca08858daeefa910d1fe2a38b78aa9ced8d6379d2a203fee643526765f55a0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "2f83b89ffef335b598cf0cbf08924be4f1001d832b802e4d16f7cf3fc0b88c16",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "8c0a7186c6bd30a0e2575e21b2a50062449984a1f67172260084bf9c8c64b4cc",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "78d3f4357a312660f19a56172182e304996def3b45769fea070afa5cd040aed1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "ceab825a2bc7db31812e6b9efad39527a9a231a00626849e0374566f10d29519",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "9e0c15b5f521359e1bb685422fecd03ce30bccef2274acdf0152071f276ca031",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "87515b4fcd035f62f7dc5bbe9c7fd214365673e11bec750e4dde1ed0a073ec53",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "bdf35fa3fe9cbbfc189bef6bb4cf39106e6b7032c55b6c5b9c85ee89b290bc77",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "fa39b354b0c3a8f15fb06def735e456a03d84fce13725e1bccab49d2a18325a6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "16786a3c8add0347f556f4b3ae03f35d861df3f180f0c8cc897d63c2a4a02a54",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "73dc68e5e98ce920d5360c36f19e227294cc67ad281c5f0bf7995a0a70d7f2f8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "edb51dbb1303265870506e235e291c83543db8cc4104c3d83407faadbb842b77",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "d3aa0f798c00d25db811bff4b64cb688b739af381f8026606cdd0fe72071102f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VI · Prueba testimonial",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "57b0eb4f58045b6f6488682f4b8520dd870169ffcd7f703aa4b3cc9de2d3bebe",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VII · Fotografías, escritos o notas taquigráficas, y, en general, todos aquellos elementos aportados por los descubrimientos de la ciencia Fe de erratas a la denominación del Capítulo DOF 13-03-1943",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "8eb74c4c8e7f118720f214469b7c1af43376fd6cf298cefd9ab6d701852cbcdc",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VII · Fotografías, escritos o notas taquigráficas, y, en general, todos aquellos elementos aportados por los descubrimientos de la ciencia Fe de erratas a la denominación del Capítulo DOF 13-03-1943",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "372419d11ad795e0c8d86417d8e25d6f57576fd3cab66ae89e2732bd1970330b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "524693eac05730ad055486be896cf7c6734d72d935a137da03e0376ad9077066",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "0a6a5aaaa36674d5923fde0817bc13da946b50cbb4c38c77d68107ce3452f7ff",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "52ef33970d0888452f988a8b995fe600131fafa9f210a4a336bbbd8df087beb4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "7f76f7c6bfa367d67132456172043a0add0ba488ddc5186ca775752ca30fe4f7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "2bdb8e3b9de1498d2f4eefefefe50153d9dc1e671115f070ce5dc740c3abf9a2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "32a188b14ef46183b5ba2a00f3b5d58b36a6a8c3c842dfb594129fbaf0d3d91b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo VIII · Presunciones",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "94d7e6e1948e2ba0ed19dfd7ae1a648577c2dbb195972ae14d7f503f0cb0a23c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "7d6816a28ccd9e916bf95ee8f44e0a1cc640e8d10f31499937a53e04bc0b368e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "fad7676945b06f41ef083ec6c780ed312278f7352d0a021b9b2837812fc4f8c8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "479a4414199389b47acb64cb723282584d2724d3560bc4ee23436b106c15e394",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "1de83642e71e3e61f217170397189fa2ff8a699c14e607ef8bfbdb0d4abd6535",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "269ab1a56181e595d6a691d8b6bcdeba40ed6f2a0995293813fa6da5022e2563",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "44f1f2d70a51fd47eb2da4daae41f6170cda2c4fb7e584dde4e6602f2b46809d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "372e470b2634c29fd98e84ba6a44fe7bfee69bbbe2bffab4a594f161de4672b7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "ffcea53553a0afe2b66938a249e9f9b22c1e2cfd86a2eab703aea37b3af50d87",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "988f7c2d79cba1ee561ccabcc8c5cacba0ce7368bb0212955e14c1dc896f952f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "b0ddccb93e136fafc6bb2b2b6d6236fdff4d70b7a21b7f30eca11f30b539d07a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "7b8d9ddd988e8fbc9a8aa0614c5b6ae55b21a0f264c0c19fd552ccea2955169e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "baa99abfff1609986de28d0531e3b14eff58df01c3dbdb9dfcf8059913b8914b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "8d63efbeb47af2bfdd8e36212d915d25e8a3f5f5ee12ff3af5a529e93975577b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "210-a": {
+  "archivo": "articulos/art-0210-a.md",
+  "sha256": "24f2c4822c26444a0a134361cf70c2e15d7b9b1821811ed0b7a893fc9238c2a5",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "a75110257cb7078d4625761d00bf06f6b3d494c99ecdb09074e9ed43054e8011",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "15b12aee7fd9e459a1bc4dc7d5a24d4071128e8a92857d51ca9ee30d52cbe2f8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "96989b20281069a681f3d80e9203dd7eaced43efeda3548cefb790074ec1c97b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "8c9d7efa9b6261a98fdb9fb6606681e190ac778652c05196cb77bec8f05cc26a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "6a0d04dace173136346a1a24eef2908614cf9c2d5b2610046f7a6323b6ad2e88",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "1400ae5bfb3bf150e968c95cc1007dff664453c5a7b7802922d6be299b1f22b4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "bf85ca0ce8c6f61d54a7251a577201c08ec1389edeea66893cbd9dd84dc4e82d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "42a5f9d58585bcbf9c5375e75e3431317e2ae0217d7a7e6a29d5f7e2ff4abefd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo CUARTO · Prueba / Capitulo IX · Valuación de la prueba",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "ee0d3b9aff10c2a5d2a4d0976b29c4818852fa2e77a578045d0d6abd6b93ab23",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "5fc8ff348cb8242574aada1fa4e5a6da847d51f4d4ef836799675e94186d7562",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "bd2b67684537b33c4c0adef0e1f41060789dd0ebfd7f53d423675bc2fe5d9b8f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "c8959325b44ae3a997fee281f03a44c93f83e1237ef37019a07a3ab3387df362",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "222-bis": {
+  "archivo": "articulos/art-0222-bis.md",
+  "sha256": "8d4ea21893ec975cb4189f415aa34bbd29076faa3145c161e7d268de90879e7c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "c353ccdb6e2bcc446f42234818ea5dd9bc872930c6d14b9f59de046b2880fbee",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "fd7f3b69010c8ce7d4aac15c75b46875244174e96bb98d75f36f430acbd336db",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "36cf632bcff47bfd6a3452d26c9cbbbdaa36b07855fa7fc76dfbd6f48f7ff7f3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "eaf65ac836b3a9571612bb00e89fe39d72d46b1e1a717cb0e4d1984d7adc16ce",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo QUINTO / Capitulo UNICO · Resoluciones judiciales",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "0f549c230b7366e32a4035612eafab638544d30647c51732494cf21a915ccd36",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo I · Revocación",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "5543ab7280d22fcacfcec0d9825fd12f9ce25ce97330529ff488207872e9ff0d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo I · Revocación",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "95a07717b82bfa17a3dfe824e5832f49ee44f03aa7fa38d1ad4b67cbcfa01270",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo I · Revocación",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "c6544ac2c5cd4f0955daee8981b193cc193015fcf09fdb6d847cec523b83243d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo I · Revocación",
+  "derogado": false
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "cec8e9a59ecc5b1b7ea323574b44b2de2d3aeed9ed4207d9599f8b7f9aa940d9",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "c40e94ce8fc027f14716bdf25bd220f7a2c4b01b26d8a049565b33867778fc9f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "ede4c2e34e3c9ed622fd7d0461d6205b527f7f1af04c48ecba33d589c36d4998",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "a24c3eab8399d984d5ca8616ac109abfe60bac3adea14818420ec1ecc2dfb576",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "0412873235432c5388a8036e508e23cbc715132e3eb93c34ae59c6747b5ece5c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "daf8779e3cb6bbc63f7ac1d8269ec2f0afabce7a5f46ecb293be05225703e9f2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "05ae48711204de006a2db5a3dc4acf68b1d0d77f7dcd2726d952a552849e06d3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "c80529eb2c5b137453d11d961ee8ad2b2165fffff49406af52cb1ccc4b519aef",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "d0efc772c350f63414386dda743a6ff75b2fe38420923f8184dbd92c4d13dc55",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "e712a81e66c4967c662fbff5b57caaad9c16d78c00ad5b7eb5d396265a65bbe1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "5a292757999d568189636f56af445951c7f11ec62251ec1b64a9d333272b34ff",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "1dfb29e81dbc5a2441c6bcfdfbdc328afd65bad3c08cd566d5047ca0e8048fec",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "4126a18b24bb181d099b169d888c10998365333e6a86c76ec2448c484895fc0e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "d3f657ea22b5e305408ad483897c6b8115b0d9a7a3bef1311fa0e7d324d04cf6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "33455a216552962b0eaeb7f24b6d0c30bf7d7c2824575f642180465d7b11bd86",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "2f03341fa99e02883f0806d0d8eecfb8f7666f6e8259453d887617a60a4690a2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "1d288b59a97df5af95fc2b0d1d7d7d614e8fbee3ce2e5e57d6d18eb633a9a4ea",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "82e109bfd51a8df116f3329cc4c5a4014ba6e82ba46963eb6e6596ec367466cf",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "a39885474709a9c4fc10e542a30f7336fa83e2c3d19ab9b49dfebe59c69f460a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "250": {
+  "archivo": "articulos/art-0250.md",
+  "sha256": "7c1c10985c4bad9660f8a602b40f6d961a6ef1eefa145f3d60f07c6491d9fadb",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "251": {
+  "archivo": "articulos/art-0251.md",
+  "sha256": "18979ef7206febdac69157c6fb3a10143778c0859b7c65f955f3a654586365f4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "252": {
+  "archivo": "articulos/art-0252.md",
+  "sha256": "46b8c471d18b0e55d4cfd66665348fe74815576c9d53557cb3c460302ce5f11c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "253": {
+  "archivo": "articulos/art-0253.md",
+  "sha256": "1f0a5f56b3c896073356d0c92e2b79ae04a171b6df3b94392d5dec576a1c78bd",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "254": {
+  "archivo": "articulos/art-0254.md",
+  "sha256": "93e74a48d3af9a90aab83c3b1b0c38d694a5635056c3941cf2e18cb907c74ebe",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "255": {
+  "archivo": "articulos/art-0255.md",
+  "sha256": "4abc961091a233b5fe3dc56b3db71465e2568618efb4a9088503eec160fefe1f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "256": {
+  "archivo": "articulos/art-0256.md",
+  "sha256": "ea0dad35a6c1f9c028d0a8e6aaf493323085c11f3013b1897a94bbaac3ce21f1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "257": {
+  "archivo": "articulos/art-0257.md",
+  "sha256": "93a832a38f298fa229d61a39957a7d18751ae7858eba22fa6ddf81a009b70dff",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "258": {
+  "archivo": "articulos/art-0258.md",
+  "sha256": "00cc7453edc7094e681e16eeb0bda61b135b8307140600295b516147a68fcfa3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo II · Apelación y revisión forzosa",
+  "derogado": false
+ },
+ "259": {
+  "archivo": "articulos/art-0259.md",
+  "sha256": "191569114bd9903beb4ba1a2a8c66ff7d20d653ab21dd65c305b5b6e2738f462",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "260": {
+  "archivo": "articulos/art-0260.md",
+  "sha256": "fad8a39223194582b7177d2f7ca9c7d31a333ca523a49b049676dea841c63034",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "261": {
+  "archivo": "articulos/art-0261.md",
+  "sha256": "bb8d18cc32d3f6d61c4d551d41f6d90708c2a7ed8670bfa8e1ab2a8402ba53f4",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "262": {
+  "archivo": "articulos/art-0262.md",
+  "sha256": "6947695e01c025f9d3647e535942e74cee1407616516aa400eeda31fd58485aa",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "263": {
+  "archivo": "articulos/art-0263.md",
+  "sha256": "ae7e3177316f7648991ce09640cca16b7b7c9950cd5d7478ea8efeb5f34c31bb",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "264": {
+  "archivo": "articulos/art-0264.md",
+  "sha256": "2e94317ccd687a1d3bd867909dde7b8ea5aa7228842074f2620584bf2ae5c0ec",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "265": {
+  "archivo": "articulos/art-0265.md",
+  "sha256": "e045b9aee7f872cf466e2bad348fe607f4b65990400ceea247e31aa472e650cb",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "266": {
+  "archivo": "articulos/art-0266.md",
+  "sha256": "14a090670b99b05bfcea1eb88eae8a88d1e34ddf07edf9faca0cd3a5d867a00a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo III · Denegada apelación",
+  "derogado": false
+ },
+ "267": {
+  "archivo": "articulos/art-0267.md",
+  "sha256": "6da7b21a416e4ac00c5a1a1e774e1109cf42bdc3177556b4e12b25e768400558",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo IV · Disposiciones comunes",
+  "derogado": false
+ },
+ "268": {
+  "archivo": "articulos/art-0268.md",
+  "sha256": "7b2427757886cfc19a91e8fd3274782aa52a3dd25e74d064e9c33f581a6e10e0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo IV · Disposiciones comunes",
+  "derogado": false
+ },
+ "269": {
+  "archivo": "articulos/art-0269.md",
+  "sha256": "85a524a0128e87bebbe358924165da03265087014ecd2ca6f0eebf991cded4f3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEXTO · Recursos / Capitulo IV · Disposiciones comunes",
+  "derogado": false
+ },
+ "270": {
+  "archivo": "articulos/art-0270.md",
+  "sha256": "37d8f1a3152c6c316722aac6a9de5f8834c222b9b0bd23fef253c2935f7399ac",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "271": {
+  "archivo": "articulos/art-0271.md",
+  "sha256": "06da02e19207b6f4511c08640e6ebec740a653ac33bc0bf3e4a5dc6dd5ab75be",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "272": {
+  "archivo": "articulos/art-0272.md",
+  "sha256": "56e0d46d5675354b6f9aa8c8cb1cd65b0570de900aaae3b4b926085def7c3435",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "273": {
+  "archivo": "articulos/art-0273.md",
+  "sha256": "7e29d865ffe3443bbb0bb220be77fa09930a20bc830cf136a01765f6497381f1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "274": {
+  "archivo": "articulos/art-0274.md",
+  "sha256": "358489da8849927daeb3c268122e035e0b2d54d8ff7431821788c375345c89d6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "274-bis": {
+  "archivo": "articulos/art-0274-bis.md",
+  "sha256": "9cab68cd279bc46d36033c91940dcac6da527bed8c027c2116b029376356ed68",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "275": {
+  "archivo": "articulos/art-0275.md",
+  "sha256": "4d0245d65eebf2bfa38ba101fe3db0da3725d8987484247e38dc07bda95c36ab",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "276": {
+  "archivo": "articulos/art-0276.md",
+  "sha256": "138274e9f3cacac6083e9f2412ae2c3cba8768de637a1330a1838c278b422c49",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "277": {
+  "archivo": "articulos/art-0277.md",
+  "sha256": "8c498855b37fddc3ed0fe9396eebe711c790e461d6c541a051bceea99384a70e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "278": {
+  "archivo": "articulos/art-0278.md",
+  "sha256": "6ed4dcd3a74af85ecb2d966bf7a9be35571ed712b7ab6cc6795aec51f58e5e71",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "279": {
+  "archivo": "articulos/art-0279.md",
+  "sha256": "586aefdea1f095f2e44398ea291f4cd1f3d2be7f6a558d29208f746a3000c41d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "280": {
+  "archivo": "articulos/art-0280.md",
+  "sha256": "e093d42e3351455eb3f64f7970949d5c04d445a0885a0f50a03c875d0cf71f5f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo I · Formalidades judiciales",
+  "derogado": false
+ },
+ "281": {
+  "archivo": "articulos/art-0281.md",
+  "sha256": "cb07162cb5507dcb21f30b9e2222b59048c4694d5d2f8d423e81cc12bbb6c08d",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "282": {
+  "archivo": "articulos/art-0282.md",
+  "sha256": "915853853642cbd7f1e6b7ed2ac51573d0144d123e3aa63cf4c727b373ba81ac",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "283": {
+  "archivo": "articulos/art-0283.md",
+  "sha256": "5ebb0c6b292f7288194fcef504f471c42bb75ee2104f035358b7f97462c8ca08",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "284": {
+  "archivo": "articulos/art-0284.md",
+  "sha256": "71bc4037aefe4e35aa7cff0bcb0daf663e5ddfd110cd9e03974d30450ea21db3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "285": {
+  "archivo": "articulos/art-0285.md",
+  "sha256": "05556f869c3c2ba6e06367e57a3a7832bcb4779b57891c56e650c42ba862f9df",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "286": {
+  "archivo": "articulos/art-0286.md",
+  "sha256": "bbc282c99ad0212643fa520a79a1e5b51b4dcbf27efdc81e6c10f8dddb70321f",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "287": {
+  "archivo": "articulos/art-0287.md",
+  "sha256": "65d3e64c8534bdc2a089c2788eb1f0d79579fa233aa405f554aacf73c66c439e",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "288": {
+  "archivo": "articulos/art-0288.md",
+  "sha256": "2b9ae88b94145d1eb2c2d80a3456d9b9fa400f4b205174fc6873ed5cde900e01",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "289": {
+  "archivo": "articulos/art-0289.md",
+  "sha256": "bb00ed064eb0e4e04752bd8861c41423449dae01e8bf83e9fe4f54db18bae504",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "290": {
+  "archivo": "articulos/art-0290.md",
+  "sha256": "f050d9047d13ec62564a66b02e3abac52fa05846d2e962417eba92be48e9cb3b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "291": {
+  "archivo": "articulos/art-0291.md",
+  "sha256": "25a6bebed6528f26a7b24de1ae8e15c2a87a6c7980bb1ac06ff4252047ca2b8b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "292": {
+  "archivo": "articulos/art-0292.md",
+  "sha256": "8d4ad45d0d5b3f9632a8cdf32ba2076e91cd032aa3fbdde7ebd733dc925378c3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "293": {
+  "archivo": "articulos/art-0293.md",
+  "sha256": "9fe410492309cfbe9794e79967bd5dc320d81da762c1c9a30e384d7c570b4766",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "294": {
+  "archivo": "articulos/art-0294.md",
+  "sha256": "ddfaf09bd43116a14bb94874213f98ecf2d8d7ddf5fee5a46a0e633b74e2904a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "295": {
+  "archivo": "articulos/art-0295.md",
+  "sha256": "8a0a5934c2ba880e1ac24759b39fd7c97bb797dd4868134d100678b00a85a008",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "296": {
+  "archivo": "articulos/art-0296.md",
+  "sha256": "245779d200509b0f56bb0bebe3966e03b3935bb8ae7b685569a7a256f3571196",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "297": {
+  "archivo": "articulos/art-0297.md",
+  "sha256": "765927484e80fa9768648142551fbe402a14740ea5a89e5fec2de2914d5d3f5a",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "298": {
+  "archivo": "articulos/art-0298.md",
+  "sha256": "8de4b41f19735417742d706da2ac47530cb0c1a5444704cadc262b86cfb0f740",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "299": {
+  "archivo": "articulos/art-0299.md",
+  "sha256": "c0c9b12dfbfae882487901b72d006e00a2a80716bef4b02779123cb82c94915c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "300": {
+  "archivo": "articulos/art-0300.md",
+  "sha256": "8333433ba0ecfaf15c368c75549e723d119047b0a90d255133c773d5ec572474",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "301": {
+  "archivo": "articulos/art-0301.md",
+  "sha256": "f7cdd058530613e8a58dad4b9a7338f8c44291a09dd7e520f4fa46b5d9b3b9b8",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": false
+ },
+ "302": {
+  "archivo": "articulos/art-0302.md",
+  "sha256": "bc02a7b0e10be1015f9a3136c2c6bed373afe09a2f7844ba13e56cfe66c7e7d2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo II · Tiempo y lugar en que han de efectuarse los actos judiciales",
+  "derogado": true
+ },
+ "303": {
+  "archivo": "articulos/art-0303.md",
+  "sha256": "90539a4d24853ee99c5833954e4a19a28b4b7733f7fa26aba1fd6bb463ab60f3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "304": {
+  "archivo": "articulos/art-0304.md",
+  "sha256": "d4360d2b2b5cde5013a39633dfd8f1f31afb9d3799728bc6a2932b94221cd7ec",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "305": {
+  "archivo": "articulos/art-0305.md",
+  "sha256": "b54354260e66ccd4a9c2ba90ddeb427d726ed80583ba6fb4baad430b1bd82de7",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "306": {
+  "archivo": "articulos/art-0306.md",
+  "sha256": "75f281050174c3cb2388e962859a0bd1a71c2f5f7dcb73972dee5d49bd735e4b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "307": {
+  "archivo": "articulos/art-0307.md",
+  "sha256": "fe63d19d37e17002c47a0b4e6d44f7052576acc8ce26d4ec90f6e288dd407eb0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "308": {
+  "archivo": "articulos/art-0308.md",
+  "sha256": "0006fae7daf8f804b8ab8fd39c246d15b99397d520442405731b35a0b99910a6",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "309": {
+  "archivo": "articulos/art-0309.md",
+  "sha256": "98b05dd29387a5d94cb6d73b1d9301bb1ddc36c7226c2548677c203dce33c0a3",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "310": {
+  "archivo": "articulos/art-0310.md",
+  "sha256": "4e2d7d06d366a04af85a6a4ca0448d49509dacad64bc0574fa6c95ffc45f03ff",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "311": {
+  "archivo": "articulos/art-0311.md",
+  "sha256": "ebc5059ac8438831952ccdc0f29ab9f28ce45a0ab90c148557162150757a2091",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "312": {
+  "archivo": "articulos/art-0312.md",
+  "sha256": "93289980ccae9240696d0ebbc73a00a43d316e177654164c7b597773ac330e88",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "313": {
+  "archivo": "articulos/art-0313.md",
+  "sha256": "0870672951d12526321377150247db51010a27355d31a86d0f3d110b0925860b",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "314": {
+  "archivo": "articulos/art-0314.md",
+  "sha256": "1f14e8bf140d3f03c0c61d80fb3f98a552ffae0acb927f7329d804ef608c28f0",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "315": {
+  "archivo": "articulos/art-0315.md",
+  "sha256": "38a5deef62ba4eade1a569830e243fb5b40ca03d94de02a925a1288d806b1695",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "316": {
+  "archivo": "articulos/art-0316.md",
+  "sha256": "85b93965979f327561aee7abd7691cf4c7c0cdeab404771508a437f7aa63fe76",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "317": {
+  "archivo": "articulos/art-0317.md",
+  "sha256": "5b2bfb4890d4b97caa3f19d1bd60b39d01b9cdd906c59e4d0f7844176f17f9b2",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "318": {
+  "archivo": "articulos/art-0318.md",
+  "sha256": "76923c5616ea51db8ba33e96eea6cceb1686143b3ac16a60daf8897bcdadc635",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "319": {
+  "archivo": "articulos/art-0319.md",
+  "sha256": "9033ff5c1f17a28e342f401e51d3d75bae010e198130863d7be1356c0979a55c",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "320": {
+  "archivo": "articulos/art-0320.md",
+  "sha256": "bb03b428182f877b248d720217ea1e6ab597325a99f9c5e8d356adc99571a8a1",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "321": {
+  "archivo": "articulos/art-0321.md",
+  "sha256": "db338d0b51a50639822a7dfe339015e3f030793737166b04972a6441cb8d9831",
+  "ubicacion": "Libro PRIMERO · Disposiciones Generales / Titulo SEPTIMO · Actos Procesales en General / Capitulo III · Notificaciones",
+  "derogado": false
+ },
+ "322": {
+  "archivo": "articulos/art-0322.md",
+  "sha256": "50ab57800e9d0b1c1b6cbdeb68640320a9d057f6a9db5fb5eb4ec82bae8e5c57",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo I · Demanda",
+  "derogado": false
+ },
+ "323": {
+  "archivo": "articulos/art-0323.md",
+  "sha256": "9c3c92eb0a12d5dadfe459c0a18cc5f97e35c26a4c02cb8676ef75153bb08786",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo I · Demanda",
+  "derogado": false
+ },
+ "324": {
+  "archivo": "articulos/art-0324.md",
+  "sha256": "9ace00c6e669cd5fac6997d823fe78219fc4a8ea7c07d5d747766194259b55c9",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo I · Demanda",
+  "derogado": false
+ },
+ "325": {
+  "archivo": "articulos/art-0325.md",
+  "sha256": "606913dfd4bcebccd6d8d54d53421f13974af14b45a8355ee31d631f4ad4c3b9",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo I · Demanda",
+  "derogado": false
+ },
+ "326": {
+  "archivo": "articulos/art-0326.md",
+  "sha256": "32f13c736639bc829817aa227c7a6414c39412f110959ce346cd8c1eba951a67",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo I · Demanda",
+  "derogado": false
+ },
+ "327": {
+  "archivo": "articulos/art-0327.md",
+  "sha256": "264d494c242360ed38cf6bb46d0fe665e749d44bcb1bbf89112a89a026e159db",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo II · Emplazamiento",
+  "derogado": false
+ },
+ "328": {
+  "archivo": "articulos/art-0328.md",
+  "sha256": "27c136003ccce81928339856ecf0383979903267ad9ec1a0311b6c7a1b50d972",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo II · Emplazamiento",
+  "derogado": false
+ },
+ "329": {
+  "archivo": "articulos/art-0329.md",
+  "sha256": "e988ebc175c5cf0a187e61adb2e9e91ea5e46ea6507881785dbcc827005f7962",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "330": {
+  "archivo": "articulos/art-0330.md",
+  "sha256": "64dc8d94dc6178403fdd2f06f5b2ee021e81beeffa8cefdd8381c7f9b0da6ca6",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "331": {
+  "archivo": "articulos/art-0331.md",
+  "sha256": "0333854d442d21f6392a8c0e7622db97d00e94c87c94bab968e3927cc3979b75",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "332": {
+  "archivo": "articulos/art-0332.md",
+  "sha256": "2adedaedbd1071258f51d87a150f8b48e34fedf77acb9bc3c2f61670cc7494c8",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "333": {
+  "archivo": "articulos/art-0333.md",
+  "sha256": "2b606e0f0e30dd76b96c7030f5b6149f314afe264f70168735af257ec49401fe",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "334": {
+  "archivo": "articulos/art-0334.md",
+  "sha256": "a0437621f13732d20c8a92871c615218287fca291b061dcbc724685c8d94fba7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "335": {
+  "archivo": "articulos/art-0335.md",
+  "sha256": "7f9d9880eccad7d6fb3bf3428860686355cc31907a31376964afce9b0ae7a45f",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "336": {
+  "archivo": "articulos/art-0336.md",
+  "sha256": "dc8b6b6d1342a5f8991628065b02cf28d0df7b71253097699e375051326ab8b9",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo III · Contestación de la demanda",
+  "derogado": false
+ },
+ "337": {
+  "archivo": "articulos/art-0337.md",
+  "sha256": "ec179fde52e9c03bf0a3d7a489c8070ff5a2771200433a55415672151af123d8",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo IV · Término probatorio",
+  "derogado": false
+ },
+ "338": {
+  "archivo": "articulos/art-0338.md",
+  "sha256": "24333a0bbdf9d6dfd4c6d84ed79ba38c82a3e990de515dc7ff41a7ea25c9e198",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo IV · Término probatorio",
+  "derogado": false
+ },
+ "339": {
+  "archivo": "articulos/art-0339.md",
+  "sha256": "af0e79e1befa3c0b164a4c308cb6fb7d54f1db818f6fbfc1fabec234ef216d8e",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo IV · Término probatorio",
+  "derogado": false
+ },
+ "340": {
+  "archivo": "articulos/art-0340.md",
+  "sha256": "c180d3aa821f4434a868049f33b322f56992b0e84c5a3746229e87e8d94a4a3b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo IV · Término probatorio",
+  "derogado": false
+ },
+ "341": {
+  "archivo": "articulos/art-0341.md",
+  "sha256": "067568018a72404e6fd38148dd586ade249b64199970436371499624cbd6b796",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo V · Audiencia final de juicio",
+  "derogado": false
+ },
+ "342": {
+  "archivo": "articulos/art-0342.md",
+  "sha256": "1a932a12f33f462b4ce9b6d4bee9cd265c646da84960ab5edfec62fe94527c8b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo V · Audiencia final de juicio",
+  "derogado": false
+ },
+ "343": {
+  "archivo": "articulos/art-0343.md",
+  "sha256": "6cc0558677314c02ce77ffb52a81dac4c102e0e86ed6dc8f76fb08c482b0f204",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo V · Audiencia final de juicio",
+  "derogado": false
+ },
+ "344": {
+  "archivo": "articulos/art-0344.md",
+  "sha256": "0a24ba4b433bc2100a50440de5f2c66d8f4a858fc209cf55e817e53e9083384d",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo V · Audiencia final de juicio",
+  "derogado": false
+ },
+ "345": {
+  "archivo": "articulos/art-0345.md",
+  "sha256": "a52abb6cac17b6991e2313c77b76c80fe0e12856c297d9305a67b047b208abf1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "346": {
+  "archivo": "articulos/art-0346.md",
+  "sha256": "8e27f395e6e972dfca1feb10bdd46082a65d1ee4ac3605a7073c3366ada10fa1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "347": {
+  "archivo": "articulos/art-0347.md",
+  "sha256": "2b846216fdf2f423467d1a7076c8bbec34e8b456a528b397ec2d9c92e0144243",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "348": {
+  "archivo": "articulos/art-0348.md",
+  "sha256": "35fff91dcea6e6b3feab9eca813c2b0ac22ffdaa5c189472a091fa9d7e1d96db",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "349": {
+  "archivo": "articulos/art-0349.md",
+  "sha256": "e9286c30a7268f7b06d59e7ea6389f3db9e4003a59db888d6044a8567a7a67da",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "350": {
+  "archivo": "articulos/art-0350.md",
+  "sha256": "7a5ca33bd3eb737590af978088fe7ec4f88655194ee687ed6ab3c4c97204b61c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "351": {
+  "archivo": "articulos/art-0351.md",
+  "sha256": "cec89baeab308320d2c32e20a2b4d450758658348322020e378f1ee789c69e82",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "352": {
+  "archivo": "articulos/art-0352.md",
+  "sha256": "73896cc7f9a34edcdd4f41a364ea188a4f6e9ce7b30ce62e53b3405064c6d142",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "353": {
+  "archivo": "articulos/art-0353.md",
+  "sha256": "7cfd69cf5599e79231ab487ab641fcf361b04cfb851aabe969350c8ba145980c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VI · Sentencia",
+  "derogado": false
+ },
+ "354": {
+  "archivo": "articulos/art-0354.md",
+  "sha256": "13e33e4040a695dbcdfd400a6f87b011ee351ab61b7ee70f43acf99e0b60ee15",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VII · Sentencia ejecutoria",
+  "derogado": false
+ },
+ "355": {
+  "archivo": "articulos/art-0355.md",
+  "sha256": "9172828ebda620d714fa90525ecd9f12a43a46af6a148979b3ee13beefaac306",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VII · Sentencia ejecutoria",
+  "derogado": false
+ },
+ "356": {
+  "archivo": "articulos/art-0356.md",
+  "sha256": "66d9d16366db9468f956c3a826126c9e95e443e31e59bfd53da82c71c4f449f7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VII · Sentencia ejecutoria",
+  "derogado": false
+ },
+ "357": {
+  "archivo": "articulos/art-0357.md",
+  "sha256": "c63e3f8ddf948a2c061c2436f55dc3197a5768441a6cc4242826e849d7907059",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo PRIMERO · Juicio / Capitulo VII · Sentencia ejecutoria",
+  "derogado": false
+ },
+ "358": {
+  "archivo": "articulos/art-0358.md",
+  "sha256": "4c7ee0d0c0c53b16e0df379e5e63b0cc7801c0f16b77cb6dbdf577f27b627e37",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "359": {
+  "archivo": "articulos/art-0359.md",
+  "sha256": "0a65a252782d58356490200278295e32f2bd4ecb7d8bb5fcce85fa4983c048eb",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "360": {
+  "archivo": "articulos/art-0360.md",
+  "sha256": "eb62aab622f3f82bc990f48286b61a8ef4fddb16e8c0d96e01cb1c48ff7e2dee",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "361": {
+  "archivo": "articulos/art-0361.md",
+  "sha256": "13c7af5f995ad0171b0b1e93e5eb271b2c9125c24f70ab2f5fadcaa705ba48b1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "362": {
+  "archivo": "articulos/art-0362.md",
+  "sha256": "e12b282ef4ecc0ef2a82f8fcd1ad497765fefc8975c491c10238d7c92afa705e",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "363": {
+  "archivo": "articulos/art-0363.md",
+  "sha256": "77c0951b33c81357893645d6c2f5e53f8ea2d6c7173e1ef6f3128bb1495bf822",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "364": {
+  "archivo": "articulos/art-0364.md",
+  "sha256": "5b15f72dc5a357936782c6fb0064a5eaaf0cc218985cb15522137803a8a2769b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo SEGUNDO / Capitulo UNICO · Incidentes",
+  "derogado": false
+ },
+ "365": {
+  "archivo": "articulos/art-0365.md",
+  "sha256": "a7109eda8428d4c971a10107434fcea9ba579ce21d708e23dc0151f1926b4ef0",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo I · Suspensión",
+  "derogado": false
+ },
+ "366": {
+  "archivo": "articulos/art-0366.md",
+  "sha256": "4a6d145456ce4b5a4df5d9596b993db9ef0dab510e869badb00851112e45e0c2",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo I · Suspensión",
+  "derogado": false
+ },
+ "367": {
+  "archivo": "articulos/art-0367.md",
+  "sha256": "cfb1167f86ac27a740a5f064c252f3889045511537753b4e904e77566d253c2b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo I · Suspensión",
+  "derogado": false
+ },
+ "368": {
+  "archivo": "articulos/art-0368.md",
+  "sha256": "2a5fddff2dc58198d7f788af6133da043cd7807d1aaa8e36a3366d3499ac6bf9",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo I · Suspensión",
+  "derogado": false
+ },
+ "369": {
+  "archivo": "articulos/art-0369.md",
+  "sha256": "f7c8ec2d1e9b46c23505162c70a37884407a06797047d99ee76ee7f043746a93",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo II · Interrupción",
+  "derogado": false
+ },
+ "370": {
+  "archivo": "articulos/art-0370.md",
+  "sha256": "81cc32371abeaa9795c2a98a782ebddec6e075bb421780a14d772d3af7b41d43",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo II · Interrupción",
+  "derogado": false
+ },
+ "371": {
+  "archivo": "articulos/art-0371.md",
+  "sha256": "d0d4a434156636be41ebb1fae94c037e2dbe5cf572e96daeb5575389be7d22bb",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo II · Interrupción",
+  "derogado": false
+ },
+ "372": {
+  "archivo": "articulos/art-0372.md",
+  "sha256": "b151b4a317ac40c7fe3e1c0ac797d642fda0539dc01d8839b756613dc5d8eade",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo II · Interrupción",
+  "derogado": false
+ },
+ "373": {
+  "archivo": "articulos/art-0373.md",
+  "sha256": "8566fe91fd3e27f37e9083ca8b0f01432895192e37ce92c147fad825056a545c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo III · Caducidad",
+  "derogado": false
+ },
+ "374": {
+  "archivo": "articulos/art-0374.md",
+  "sha256": "b75a29b7fdd08666503fc6d65939e60c3b18293c0def0705710e80f87c83f4cd",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo III · Caducidad",
+  "derogado": false
+ },
+ "375": {
+  "archivo": "articulos/art-0375.md",
+  "sha256": "84b91c40a455b564358fb143f83e18db895f176a659e64a04bcc15f4f3113e57",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo III · Caducidad",
+  "derogado": false
+ },
+ "376": {
+  "archivo": "articulos/art-0376.md",
+  "sha256": "b2e5579d59f8655543f2d3f0f0e2cf928a61b3eb66941894672af7d2cf547efb",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo III · Caducidad",
+  "derogado": false
+ },
+ "377": {
+  "archivo": "articulos/art-0377.md",
+  "sha256": "3387f88a6d84652f67758aeb16372fbfca30d0ca6ca6ce4b39807bf006086089",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo III · Caducidad",
+  "derogado": false
+ },
+ "378": {
+  "archivo": "articulos/art-0378.md",
+  "sha256": "ea29ffbbb9d62942daf4a2218493ce3f7948a017869138feb5dfa0dea8948515",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo TERCERO · Suspensión, interrupción y caducidad del proceso / Capitulo III · Caducidad",
+  "derogado": false
+ },
+ "379": {
+  "archivo": "articulos/art-0379.md",
+  "sha256": "ece46f66882f02d654b138968b00d369c4933f18ef7fb989d6f466e70e87236b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "380": {
+  "archivo": "articulos/art-0380.md",
+  "sha256": "0d58fce29a976f567fd236d06eea172634ae201baa2aa8aa697e133504a1b86a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "381": {
+  "archivo": "articulos/art-0381.md",
+  "sha256": "0116ec3b09dd59c31ca996242719a527a47c8f404ef4f89d82458958a5299f43",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "382": {
+  "archivo": "articulos/art-0382.md",
+  "sha256": "995cb0d2a50ac263d0639520bb8fa80251ce0b52abed455489edfc7bffec0db1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "383": {
+  "archivo": "articulos/art-0383.md",
+  "sha256": "02a641b66b8731d9963371da0299078c352fd5c3fe17657de21e2a31938b8f20",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "384": {
+  "archivo": "articulos/art-0384.md",
+  "sha256": "fb7478bf03a52f04cb23e426b3e8495aed2776209ec07a2d1ab39c201d8b305c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "385": {
+  "archivo": "articulos/art-0385.md",
+  "sha256": "07e8ec1948ee3e4e27eef843a997316cdaaa5df50fd99e31f98df262281f646d",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "386": {
+  "archivo": "articulos/art-0386.md",
+  "sha256": "c39902723a2b9df600e37448b0f43a726360a577c1dd801256fbbab0e8dd9284",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "387": {
+  "archivo": "articulos/art-0387.md",
+  "sha256": "72b4571932a5c03f3ba0dc8a66318c3e0c2e5343775d26541ffd6fbe0bf3ca08",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "388": {
+  "archivo": "articulos/art-0388.md",
+  "sha256": "21adcb665fc84eb37485dec85619b4298c44871eeb3c61dc5e7f548c14810505",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "389": {
+  "archivo": "articulos/art-0389.md",
+  "sha256": "157a0884de9f24de3d83a40676220a1478fed012faa1418d6737282f31095319",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "390": {
+  "archivo": "articulos/art-0390.md",
+  "sha256": "df4700723b87760ab273d69fe8a17f53a14f16e3c2c4f062de733bf68cfd5b59",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "391": {
+  "archivo": "articulos/art-0391.md",
+  "sha256": "e5de4a473f654ab9190712b7cb48f5e7c0f05e2c2ed3bea1abd595bd5eacedcb",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "392": {
+  "archivo": "articulos/art-0392.md",
+  "sha256": "f23a91fe3e33ff1a4323388877e5bcedf3b2a0a5b99dcf7cd9cd75d6687d1c53",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "393": {
+  "archivo": "articulos/art-0393.md",
+  "sha256": "04727e10ab49b6cc3c280e002046490bd95966009e2a1c7a3fd17540a107dcc3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "394": {
+  "archivo": "articulos/art-0394.md",
+  "sha256": "476cb3e8518e5b5901ca46edb94edc2773aaa821b9217d7b974bb4544953cfa5",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "395": {
+  "archivo": "articulos/art-0395.md",
+  "sha256": "91fbeac1295514cf903ba78bad3b15cd72a17010a2cb7eafce6aa898d35fd511",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "396": {
+  "archivo": "articulos/art-0396.md",
+  "sha256": "c1e99d9c91aff489c521cd798e563489949097f542fda0e36e5cfb2b6a3869f7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "397": {
+  "archivo": "articulos/art-0397.md",
+  "sha256": "8b97557895046c91dcfb0638e17ebf9ac582d135f64e68f41f9c51b3d5c5b48c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "398": {
+  "archivo": "articulos/art-0398.md",
+  "sha256": "d6943898b60c46edb5cea07117b154cfbb136b88d572164e19f510da4516a671",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "399": {
+  "archivo": "articulos/art-0399.md",
+  "sha256": "69f34cdfcf02fcedc9ad01cd507162ba45fb038c507b23d4ddc8436cd1f90a6a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo CUARTO / Capitulo UNICO · Medidas preparatorias, de aseguramiento y precautorias",
+  "derogado": false
+ },
+ "400": {
+  "archivo": "articulos/art-0400.md",
+  "sha256": "1c5969806ed05f74d3045232a02a71217ca6e90a7b64b625b3ffff0958e1457a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "401": {
+  "archivo": "articulos/art-0401.md",
+  "sha256": "1711bafbc87bdfb9608c04a0aa7e7812fa8ced3e0f4f17031a97f11ca9535826",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "402": {
+  "archivo": "articulos/art-0402.md",
+  "sha256": "1c88152cc381edd66bf70eff3447449282531cd3b61731fdb05272ff4930f421",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "403": {
+  "archivo": "articulos/art-0403.md",
+  "sha256": "e943ac4af35709144399595984147cd96c84e2ee5788a81168d42cd43afdc095",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "404": {
+  "archivo": "articulos/art-0404.md",
+  "sha256": "dd9fb2cf127248b894eb41ed79ec9274c24a93fd416906970281e594074c1df4",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "405": {
+  "archivo": "articulos/art-0405.md",
+  "sha256": "399992327297705bb288a4af2688214df10730eccb10b4529b2164f6716d8a1a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "406": {
+  "archivo": "articulos/art-0406.md",
+  "sha256": "3b92180187f59a375bf12405dc36511319d830c7b9fab9093236f8d9622c3c41",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo I · Reglas generales",
+  "derogado": false
+ },
+ "407": {
+  "archivo": "articulos/art-0407.md",
+  "sha256": "88dd4ad0124d5d9e6e2636de361c846e346e91b2c37d2a65d63839cb6d9ac0fe",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "408": {
+  "archivo": "articulos/art-0408.md",
+  "sha256": "45b65e877b43ce4916e4465c50ba80c2ec4a7c2ff47d5420ff2f5d06634bea41",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "409": {
+  "archivo": "articulos/art-0409.md",
+  "sha256": "d27ce3f90e1379314024d1a50b77406197acb33eae97b098c7d0b8f72502d319",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "410": {
+  "archivo": "articulos/art-0410.md",
+  "sha256": "c4669fa9ea43a385a41773d47e81cdeb6af08b1cd3f537b12390f80542a7aa2d",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "411": {
+  "archivo": "articulos/art-0411.md",
+  "sha256": "979d04636935dc2576e504378eed06cad97bebb81e93a312012e75b87f5cf1ac",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "412": {
+  "archivo": "articulos/art-0412.md",
+  "sha256": "20f112e3ae291b0cc5cb74ca114abb44f8119b9d9a87097a7c053d325a703643",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "413": {
+  "archivo": "articulos/art-0413.md",
+  "sha256": "2a140cb9331ddef34013f9199a8aa657977ba7434e61890d6ea2f384126d8c8d",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "414": {
+  "archivo": "articulos/art-0414.md",
+  "sha256": "cf9f090e715df7220f3037a63b98b4d0603bfcb2d7c55177f23f0eaa87cc6f3c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "415": {
+  "archivo": "articulos/art-0415.md",
+  "sha256": "1dae7fe4f19f2b531faddac44734373b0b91ecd28e0b3eb1dcbe88cf2131aea7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "416": {
+  "archivo": "articulos/art-0416.md",
+  "sha256": "deec6565f1ca746662a5d87e8d67341dc5297fd19066cdb827148b2e28343e40",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "417": {
+  "archivo": "articulos/art-0417.md",
+  "sha256": "ecc0fb639d7a28bbaf9b5e008f63845c680c0f4916893b3ead09109f97e1acc8",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "418": {
+  "archivo": "articulos/art-0418.md",
+  "sha256": "30847f36c79b683df7d27f4475012c4d3d491ac57b1a2ffdc021641177ec6edd",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "419": {
+  "archivo": "articulos/art-0419.md",
+  "sha256": "21ebc40d8a8de04cb4d564396ba5c1ce640fe0e659310b000ccf955542c690b8",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo II · Documentos ejecutivos",
+  "derogado": false
+ },
+ "420": {
+  "archivo": "articulos/art-0420.md",
+  "sha256": "90665a77af032d2853a86000e3edbd294f09599ed7b77ffbf5c1a221065aab1b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "421": {
+  "archivo": "articulos/art-0421.md",
+  "sha256": "39eb2c9b73e1a1bc664979754c2ce33ef714c170bc9dcd27de573ad47c639932",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "422": {
+  "archivo": "articulos/art-0422.md",
+  "sha256": "a0c6019579c932a52cecf0b7b78ca748c774e319e42fff9c080086f7337faa57",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "423": {
+  "archivo": "articulos/art-0423.md",
+  "sha256": "052ed80842513a440a5728cccba61c9210b35aa12d139dc163ad37040da97a32",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "424": {
+  "archivo": "articulos/art-0424.md",
+  "sha256": "26c9bca81e935c14981c6224341529ec968b87cc8e444976e5839e9de08d9396",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "425": {
+  "archivo": "articulos/art-0425.md",
+  "sha256": "83f4383793f8d93994d27b69b228a30dc2155feecd40c77f0fd65ebe107ed8f7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "426": {
+  "archivo": "articulos/art-0426.md",
+  "sha256": "ff951ac52209b85bcbd4f18ab82e3916b5f757795ebf8ad89c5725f2c5b58ab1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "427": {
+  "archivo": "articulos/art-0427.md",
+  "sha256": "34c88fa43baa5e2e454e3cf057a0d754992f335610544a8454815297f6a92b68",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": false
+ },
+ "428": {
+  "archivo": "articulos/art-0428.md",
+  "sha256": "e0f91c196bc5335c4129d18a4fc4fd53ee8462ba9c421a59efbba1ae0534f446",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo III · Formas de ejecución",
+  "derogado": true
+ },
+ "429": {
+  "archivo": "articulos/art-0429.md",
+  "sha256": "013988f397c65bb74fc2a4fa40349556dced31ce5bd94a836a500c732d55e5a6",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo IV · Oposición de terceros a la ejecución",
+  "derogado": false
+ },
+ "430": {
+  "archivo": "articulos/art-0430.md",
+  "sha256": "0b11e6fae0477876e824c2ac749f023c44b26784872a770ad865bc740d9429e0",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo IV · Oposición de terceros a la ejecución",
+  "derogado": false
+ },
+ "431": {
+  "archivo": "articulos/art-0431.md",
+  "sha256": "831193fdd97f795b4556dd9fcb6a5cc9d373b302045095bdfcd4c1758fa4ac15",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo V · Responsabilidades de las partes en la ejecución",
+  "derogado": false
+ },
+ "432": {
+  "archivo": "articulos/art-0432.md",
+  "sha256": "b409a6905377755953da228ff11b215b0334bff63d837af4223f24ee597dbd37",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "433": {
+  "archivo": "articulos/art-0433.md",
+  "sha256": "21a9bc0d49af4f18a00ce109862c83560180f4315deb5d6e76c9a5ca12c551aa",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "434": {
+  "archivo": "articulos/art-0434.md",
+  "sha256": "b115e6f2dbc9d6f1cb22e3ade9f96f0b8b1a773ac67863ad3fdb7a604a99a6d3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "435": {
+  "archivo": "articulos/art-0435.md",
+  "sha256": "38902abe2d51c17ef04a8cc92a69bada9dc43642bd09595861980c8a1bb44c0a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "436": {
+  "archivo": "articulos/art-0436.md",
+  "sha256": "e0a6ea3184dc057560e00f08fbed2ac2f3b9d12326773d63e62d3fa1c5037536",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "437": {
+  "archivo": "articulos/art-0437.md",
+  "sha256": "465440fdb7ce373d12e92201431668e8aff38f285171946e6ca1b46bd2b99792",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "438": {
+  "archivo": "articulos/art-0438.md",
+  "sha256": "dd5f71204ad0366580e0fe215cf83a0f8a54351c24dae6db012d60385a6b9729",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "439": {
+  "archivo": "articulos/art-0439.md",
+  "sha256": "cf1d331fecac1a4f9d2826e7da141f27e0723911fb81d7b416b1afc329ccbaf3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "440": {
+  "archivo": "articulos/art-0440.md",
+  "sha256": "ed8f7fe504cd4188186bcada81d6d7ea7818202c44a76f9dc14d8e9ffbeed8d0",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "441": {
+  "archivo": "articulos/art-0441.md",
+  "sha256": "31a624d2400bd9f8ca204d67b4269cd452156b2343e11b6f0906c60bc4d7124a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "442": {
+  "archivo": "articulos/art-0442.md",
+  "sha256": "25fbacb6028ed3f5b8a66e14fae0f511a7b1d8e12e7b73b4a3fce40511d609f2",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "443": {
+  "archivo": "articulos/art-0443.md",
+  "sha256": "504e9751f5f20066eec0c3cf0bf4bc425f1e6e95232becb09e8ce1d1a415e290",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "444": {
+  "archivo": "articulos/art-0444.md",
+  "sha256": "162a0bec7bb2c0247da0daceed08904cbd33c2948dc899b4f93925def2a38295",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "445": {
+  "archivo": "articulos/art-0445.md",
+  "sha256": "b78c6921c3f92e234253f9cfbcc75f2c564fec908f7cb20ef78e603987b95631",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "446": {
+  "archivo": "articulos/art-0446.md",
+  "sha256": "8ff291b8c82d977f1f21fbbbf66dd5900e36f43a5bc0634becd4538e4cb66f6a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "447": {
+  "archivo": "articulos/art-0447.md",
+  "sha256": "7ee3aaec80a71b6ac82528114fa31e680d2322647cc954f5a1135efd3e68496e",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "448": {
+  "archivo": "articulos/art-0448.md",
+  "sha256": "130abd41401ee3429c9a502adae129a324387a4d651a97c15c161392376e1d8e",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "449": {
+  "archivo": "articulos/art-0449.md",
+  "sha256": "3de5f8f136ba89af7b1921124b558ec8956fe37e76b283813faf31ff999cfdd0",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "450": {
+  "archivo": "articulos/art-0450.md",
+  "sha256": "2d77f2158f3db26ab7b41211c69dcfb5a38d3d31b11d25279d25390632727d90",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "451": {
+  "archivo": "articulos/art-0451.md",
+  "sha256": "f4ea004cf16c596a80d0ccdfb3d4421ae944db019c3bd70c319de5bcb28de09b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "452": {
+  "archivo": "articulos/art-0452.md",
+  "sha256": "46e16db8b771a52d410bf570d32ab404936b52d73d2f229f1d657be43ecacbc3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "453": {
+  "archivo": "articulos/art-0453.md",
+  "sha256": "0bbb17977e7938a3b892581e5867144bfd59312647ee5766b2ca54dffc13e4fe",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "454": {
+  "archivo": "articulos/art-0454.md",
+  "sha256": "a067390c3a3e483dc6ad7529035b03fb6fb26a6e238c3b6ef1f353e07e72f5d8",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "455": {
+  "archivo": "articulos/art-0455.md",
+  "sha256": "5a540d71c7d9d2adc46139e46ce33bc9edfeec072f656caa03a6414481d2ccd3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "456": {
+  "archivo": "articulos/art-0456.md",
+  "sha256": "d92493ccf175d3fccb40d92f0e92b09228e99672307f90b69dc6e5a489902832",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "457": {
+  "archivo": "articulos/art-0457.md",
+  "sha256": "20c1a863802f2a1c168bebe9bd664700e425cd29da93cc2b452116722dde61e2",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "458": {
+  "archivo": "articulos/art-0458.md",
+  "sha256": "05328ca49b6a98bef13f6b4d50117a47015f458d3abb5217affe0cdd1571023b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "459": {
+  "archivo": "articulos/art-0459.md",
+  "sha256": "4b1fb92c28a80890c496e03128d133f9c808636aa275742c082904e30dce19a1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "460": {
+  "archivo": "articulos/art-0460.md",
+  "sha256": "7fec40b7d409cb3d2fba288c4a3391c591e9d2fc869d28ede6111e5d94955bdc",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "461": {
+  "archivo": "articulos/art-0461.md",
+  "sha256": "ca35a898e17519336c7fa542e0880ba6aa3fa62482dfb83a4a42e00808bcbac7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "462": {
+  "archivo": "articulos/art-0462.md",
+  "sha256": "cc3e820c3a99ea56b36dfe0a2355b303298b4252054965f76685dcb6cf08001b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "463": {
+  "archivo": "articulos/art-0463.md",
+  "sha256": "3e05779b900c5dbb025a6cf368e6031a00655c27331d9bf36c34c37c6bbe2b60",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "464": {
+  "archivo": "articulos/art-0464.md",
+  "sha256": "7399a82c64b086330cf8e74339e0edad31b5e60cc924860b1bc033b92b1db176",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "465": {
+  "archivo": "articulos/art-0465.md",
+  "sha256": "e4e9cce65c2777c0c92f2aa70acaa5786ed2616f60830eaf99566e854cfe44f1",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "466": {
+  "archivo": "articulos/art-0466.md",
+  "sha256": "901d081a07242b5d991584a35f4f03501852de0c34c5788aeeb3088e555b8706",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "467": {
+  "archivo": "articulos/art-0467.md",
+  "sha256": "71811bae8938dcf15448f026ac7ecc219f71751c65b28ccf9f668a5e51659af5",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "468": {
+  "archivo": "articulos/art-0468.md",
+  "sha256": "037f6f9de0e5afa1d4589b19fac9138bf1fe8cb836c08ea33e27f950ff0e9be5",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VI · Embargos",
+  "derogado": false
+ },
+ "469": {
+  "archivo": "articulos/art-0469.md",
+  "sha256": "958b0878402554deddef2702dac7f234661751661a5e006c63ef656c4d10e99b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "470": {
+  "archivo": "articulos/art-0470.md",
+  "sha256": "17b32bb06366c60d5d99d2af817ef215b6d5a5a8079ef06c81e7cd34174f2048",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "471": {
+  "archivo": "articulos/art-0471.md",
+  "sha256": "3d2c04017142e9ce95184a039cede9951acd18e3647d7eb6cfc136a95705cab6",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "472": {
+  "archivo": "articulos/art-0472.md",
+  "sha256": "b7527e59ffecab34eb9aa1c71572b3fea09e8a8f060860501aee7b4b864386af",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "473": {
+  "archivo": "articulos/art-0473.md",
+  "sha256": "a4372d783e8b4da959e7dd0e1a940bdc27a13c215b3c6ff5785bd608a9ebbcb7",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "474": {
+  "archivo": "articulos/art-0474.md",
+  "sha256": "8422d275ed410cf32fa4718af482c7b508ce31778a596686c5303ea5d1083ebc",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "475": {
+  "archivo": "articulos/art-0475.md",
+  "sha256": "ec50f2b85a235b1b61c4126a1f611c4e53b9c9d326bdfb41cda19a527d13d933",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "476": {
+  "archivo": "articulos/art-0476.md",
+  "sha256": "7f86e3bc62a9b9c1377c95dedff1709bad54dee0ac311b12a4555d912958e6f3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "477": {
+  "archivo": "articulos/art-0477.md",
+  "sha256": "89de3623d23f21bc1e8d5ac23523fe7826e1aeba5e605fc949eca33d9c6b4033",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "478": {
+  "archivo": "articulos/art-0478.md",
+  "sha256": "b55eefbd28a3e996a050c40d2500bd99dd6de1810e9a12bdcd1d865c6f0cb9bb",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "479": {
+  "archivo": "articulos/art-0479.md",
+  "sha256": "363d5f8ab96944f7c4a21395282bbac077bb85922df8477b840c7d92405fb3a8",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "480": {
+  "archivo": "articulos/art-0480.md",
+  "sha256": "3c88cee41932d5c518faf6c576e1854fd98014e7add00ffaf7f300bc592afddd",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "481": {
+  "archivo": "articulos/art-0481.md",
+  "sha256": "2cbccef823f703df1958b859ef80f8f29b2b1e90f829dfa2a4dac1e0d118ecff",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "482": {
+  "archivo": "articulos/art-0482.md",
+  "sha256": "b599219611a92b75fce619db42195e03d32770e2fd0a6b6660b4ee863d661908",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "483": {
+  "archivo": "articulos/art-0483.md",
+  "sha256": "b6a5bb867565dad75f55f8f0e5968684de064cdf4cc409f1ba4c572b36d66a94",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "484": {
+  "archivo": "articulos/art-0484.md",
+  "sha256": "c14e51ba5bd88bec0114c1015a77da85ca51bf308cc34e3e64d89cc13f74db9a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "485": {
+  "archivo": "articulos/art-0485.md",
+  "sha256": "8e8c1c31dbd5dd5f8a4660c5d12c64ac82ac7e7fc0b046917c614363f7cfe72a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "486": {
+  "archivo": "articulos/art-0486.md",
+  "sha256": "6eeb84dd4de9ea0c5c0127ae94c77ec39250cdf6200d00cd4b4a36aa0f16011a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "487": {
+  "archivo": "articulos/art-0487.md",
+  "sha256": "d2e629be46081e2fc1ddb82f224d30ee366a3c87432e066ad4336eeedb66fcda",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "488": {
+  "archivo": "articulos/art-0488.md",
+  "sha256": "678ec6a659d8529782a87e038d051470a0799c25e6bd0f44f00dba7315b07db6",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "489": {
+  "archivo": "articulos/art-0489.md",
+  "sha256": "1a3a64db56f76f7aaca284af2c2d2ed6e1f824dc3f158002a13170b78eeb2180",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "490": {
+  "archivo": "articulos/art-0490.md",
+  "sha256": "af9092ed4ac6cf5da1f4b8860c791b6759d1b993e5a5386603f4ec0355280468",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "491": {
+  "archivo": "articulos/art-0491.md",
+  "sha256": "63920254ae5eb1aee897243d5705793eef06c8c905fd0c5defe7586ec1ac42fa",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "492": {
+  "archivo": "articulos/art-0492.md",
+  "sha256": "a727009c1b9c81f00aead4f59021480285bc370f0e1d75c6f02a47d416a31e25",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "493": {
+  "archivo": "articulos/art-0493.md",
+  "sha256": "132653839dfdb766b7f3ba6c9ce2ee7a8c4d1df5ccb5c2145a25ff1047d0991a",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "494": {
+  "archivo": "articulos/art-0494.md",
+  "sha256": "e8b6308b4dbe45d68ff542cecdf4d75d68aa747f4fd72735b53a22484171ef0c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "495": {
+  "archivo": "articulos/art-0495.md",
+  "sha256": "bb712dc7d3389350f8916229d5056bdc229749780652271f29a93d92b7fefd75",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "496": {
+  "archivo": "articulos/art-0496.md",
+  "sha256": "57a124afbc2eaf34a984089bda084ca55d06dec51aababf5b20eeea87874ef86",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "497": {
+  "archivo": "articulos/art-0497.md",
+  "sha256": "f75ae87f5c95bf1151add5d653c280c649ce2957ac0a5f74ea67acc0c82e1602",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "498": {
+  "archivo": "articulos/art-0498.md",
+  "sha256": "1682309a1f635e9fdd0ce47e7bae33146d0000eacc07741bf5b30be3409af05b",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "499": {
+  "archivo": "articulos/art-0499.md",
+  "sha256": "81e15f0444b32a6758cf9dd5f4077d94f4b3a11b349541e2d81a380f66d9c8c9",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "500": {
+  "archivo": "articulos/art-0500.md",
+  "sha256": "437225941366c3359c5bcebf449b309d0c5d71e0fcd6300925bc66488ca2318c",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "501": {
+  "archivo": "articulos/art-0501.md",
+  "sha256": "1ea2747e2089c3064e4033004a42ec6803863b78270111ccc1db4b419023a8d3",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "502": {
+  "archivo": "articulos/art-0502.md",
+  "sha256": "e637c9aa8403dbeb1ba04911f53f63d2c4cd520ff1332d4db9f609087cf98182",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "503": {
+  "archivo": "articulos/art-0503.md",
+  "sha256": "33c6a1ccfcf125e0c9ce6bff66aeb653c95e6c27ed4bb9e3438f9cf2289dc071",
+  "ubicacion": "Libro SEGUNDO · Contención / Titulo QUINTO · Ejecución / Capitulo VII · Remates",
+  "derogado": false
+ },
+ "504": {
+  "archivo": "articulos/art-0504.md",
+  "sha256": "f2f038e3b35814259ca0631d0ef58265c72e913b7ae3dda1fd51d047058dd810",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo I · Concursos",
+  "derogado": false
+ },
+ "505": {
+  "archivo": "articulos/art-0505.md",
+  "sha256": "148618a27ad0f59ab9ecbe1fe404b396d65af19ed4cdba4503a8aaeae0ff0bb2",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo I · Concursos",
+  "derogado": false
+ },
+ "506": {
+  "archivo": "articulos/art-0506.md",
+  "sha256": "ffee740c0c2526286d6d4bbe9132c9e62b42770d842a3799a045dc52bd14716a",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo I · Concursos",
+  "derogado": false
+ },
+ "507": {
+  "archivo": "articulos/art-0507.md",
+  "sha256": "f017c8e684a8cfc736e033071ab3f422a4c98f93842f4fb62bf8a84846f747ac",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo I · Concursos",
+  "derogado": false
+ },
+ "508": {
+  "archivo": "articulos/art-0508.md",
+  "sha256": "90d7d2683d39e028f9a1dda38a9307f697246183584c78a6c838cbdf1deb2b96",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo I · Concursos",
+  "derogado": false
+ },
+ "509": {
+  "archivo": "articulos/art-0509.md",
+  "sha256": "52fae52d61a0c631b446c4ed7ff507f0ad19adf1e26c0a15b274fb84d01f46ba",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo I · Concursos",
+  "derogado": false
+ },
+ "510": {
+  "archivo": "articulos/art-0510.md",
+  "sha256": "639b45b7a3f230fcab2a9fc70b5d608f099e0edbd2838a0359e8a5c7d9cec5aa",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo II · Del juicio de sucesión",
+  "derogado": false
+ },
+ "511": {
+  "archivo": "articulos/art-0511.md",
+  "sha256": "ba748b7963d69172ab6b4db4145ca3e39a2725bc072bb902390a5b91fafc9363",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo II · Del juicio de sucesión",
+  "derogado": false
+ },
+ "512": {
+  "archivo": "articulos/art-0512.md",
+  "sha256": "d41c73428d8bd6d2e06b631042394587232149d0c142dfd0390ed6ddef869c89",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo II · Del juicio de sucesión",
+  "derogado": false
+ },
+ "513": {
+  "archivo": "articulos/art-0513.md",
+  "sha256": "9e20c22a94612df3be29dc37a05e5c8a3e953642b196179225fe0192444a0cd2",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "514": {
+  "archivo": "articulos/art-0514.md",
+  "sha256": "c9186181fcdeb56c8840dc272c2b87eaed3d4237be19201eae93002b88ee4433",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "515": {
+  "archivo": "articulos/art-0515.md",
+  "sha256": "aad1c4e8c2d0d40934137c81230320f52f51fe85a73f5b10f039148431879598",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "516": {
+  "archivo": "articulos/art-0516.md",
+  "sha256": "220191495846068ae4aa23fc7b7f679c925c1999e0fead3d1f84c0ab135245d6",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "517": {
+  "archivo": "articulos/art-0517.md",
+  "sha256": "c81c044b0fff23dc9b1bdb0485617b99d096944a3627a73b8b57011d4787cfe2",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "518": {
+  "archivo": "articulos/art-0518.md",
+  "sha256": "11a469d4e998fdbe49cce0e6801a15eea068b571a20bc32dcfc332276017f70c",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "519": {
+  "archivo": "articulos/art-0519.md",
+  "sha256": "84ebe99868624cf67c849bc3644e95cca49059d8090cedec5a82984f25d1670b",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": false
+ },
+ "520": {
+  "archivo": "articulos/art-0520.md",
+  "sha256": "3b1f590cfde8b5f7c85cccdcdcf642d8565fd50bfb4d818f769e37b134ad5fce",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo III · Apeo o deslinde",
+  "derogado": true
+ },
+ "521": {
+  "archivo": "articulos/art-0521.md",
+  "sha256": "16dc772374a90527d01ad4f01cf38bfc119e79699b13fa3c6442853375f7eed7",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "522": {
+  "archivo": "articulos/art-0522.md",
+  "sha256": "9b1bb4dfcdc782f76f1e2143a39768af71e42dfdb392ffe43ac1c304737ef39e",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "523": {
+  "archivo": "articulos/art-0523.md",
+  "sha256": "77e8749605fa3676b3e4e828f00e501cb7d8b83d472cb66cb6d654e21252c1cc",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "524": {
+  "archivo": "articulos/art-0524.md",
+  "sha256": "50d00d80ee99554cb1defb9c056a1699775dc5158aac21efd1e60ff043d29dd2",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "525": {
+  "archivo": "articulos/art-0525.md",
+  "sha256": "ef50857a3c372621e2cffc3751a0688c1d802452b7ad35909bbe8617b96a373e",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "526": {
+  "archivo": "articulos/art-0526.md",
+  "sha256": "e36013fe5e786e1107bff6f80241403e3670d200b4b549a6e264b5505ee15e28",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "527": {
+  "archivo": "articulos/art-0527.md",
+  "sha256": "a10cf8830d9d7f63d37f6528e1399ff49665218c4dcd03297bed8cdf8deed562",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "528": {
+  "archivo": "articulos/art-0528.md",
+  "sha256": "57f442680487a01089fd4634b339b26ee93a5c500a23906b60a4c92f5219346b",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "529": {
+  "archivo": "articulos/art-0529.md",
+  "sha256": "27347b4d3949c252016d0c7bd202f3378be771fd5f8a48c210b8593bdc1d604a",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo PRIMERO / Capitulo IV · Procedimiento de avalúo en los casos de expropiación (Se deroga) Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012",
+  "derogado": true
+ },
+ "530": {
+  "archivo": "articulos/art-0530.md",
+  "sha256": "a6792cbdcc28d2cba3ccc9619311093a618c2facf34544a125a0cf61fc498fe5",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "531": {
+  "archivo": "articulos/art-0531.md",
+  "sha256": "68174d87080bc56f7f7c384274713561901e80f2d5727d0c1864d5785c5a6fdc",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "532": {
+  "archivo": "articulos/art-0532.md",
+  "sha256": "9ec87356b5f4ddeb2434228c486fdc2a96fc602f46fcb708002d5563cbdf0e85",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "533": {
+  "archivo": "articulos/art-0533.md",
+  "sha256": "a8c9f87f5d7985dad2ad330ffcf19f8187de807b56ab998a785bf38296e113c1",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "534": {
+  "archivo": "articulos/art-0534.md",
+  "sha256": "ebbf5b70d68b1cd0a7f88e40a836eb561d8efa904707b3b2d4dd090efb5d6929",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "535": {
+  "archivo": "articulos/art-0535.md",
+  "sha256": "1c61c59776015f36e529289f16e22c8ecc3a9bba01b96d181b6f59ca7330e405",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "536": {
+  "archivo": "articulos/art-0536.md",
+  "sha256": "0049d8d44c898fe0145f7193d343cec001c1fd1215ffa01c773e0c8461084769",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "537": {
+  "archivo": "articulos/art-0537.md",
+  "sha256": "5b8c1b5668edfee17eca0991ce5a5a0f46dad9ab068bca0b0f13d4470637097c",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo I · Disposiciones generales",
+  "derogado": false
+ },
+ "538": {
+  "archivo": "articulos/art-0538.md",
+  "sha256": "43e092f98e4c1c30265d7298014e52ab3a0aa2e1a332e001f7cef8f259770ac4",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo II · Informaciones \"ad perpetuam\"",
+  "derogado": false
+ },
+ "539": {
+  "archivo": "articulos/art-0539.md",
+  "sha256": "5ed5bd6c3bb763731aca9026da108165443a72010f71954a7cc33e8b2e6e18d4",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo II · Informaciones \"ad perpetuam\"",
+  "derogado": false
+ },
+ "540": {
+  "archivo": "articulos/art-0540.md",
+  "sha256": "00297569eb664f09d865ff8040abb2c2a910e7aee7d02ab90ec13bf80378c447",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo II · Informaciones \"ad perpetuam\"",
+  "derogado": false
+ },
+ "541": {
+  "archivo": "articulos/art-0541.md",
+  "sha256": "d23d8025a684239e4c5b7caa21d9b92e7dcd5bbe24ebd67d02e94e33a618620b",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo II · Informaciones \"ad perpetuam\"",
+  "derogado": false
+ },
+ "542": {
+  "archivo": "articulos/art-0542.md",
+  "sha256": "1803b27b72e80b20b7cc36d47d955de8b402622984e3fa14666c4159ae0d7a48",
+  "ubicacion": "Libro TERCERO · Procedimientos especiales / Titulo SEGUNDO · Jurisdicción voluntaria / Capitulo II · Informaciones \"ad perpetuam\"",
+  "derogado": false
+ },
+ "543": {
+  "archivo": "articulos/art-0543.md",
+  "sha256": "870944bb8640266c3784526a91a3a0916f137b2e99bed0e500389972f88de5d2",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo I · Disposiciones Generales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "544": {
+  "archivo": "articulos/art-0544.md",
+  "sha256": "50304adbbb5b278da6559809752012c637718b95e0da47d062bb5e4bf1c27812",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo I · Disposiciones Generales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "545": {
+  "archivo": "articulos/art-0545.md",
+  "sha256": "5fb6c81395b94f6c7c39a5b9d3f4be39f9cefdffbf2f2da63a5632b9f42c747d",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo I · Disposiciones Generales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "546": {
+  "archivo": "articulos/art-0546.md",
+  "sha256": "b55e51105c4574d8f768f3222b79535efba684283182f3ce6bb07e5b7323424f",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo I · Disposiciones Generales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "547": {
+  "archivo": "articulos/art-0547.md",
+  "sha256": "cb810685660ed235a3dda9333120b1d4dc923d2a24e9d88dc65002e2f7af0498",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo I · Disposiciones Generales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "548": {
+  "archivo": "articulos/art-0548.md",
+  "sha256": "7c1a72736e82f66bf46fc9d829491025eb72fbba8f8a5042a14add8f2070ea72",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo I · Disposiciones Generales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "549": {
+  "archivo": "articulos/art-0549.md",
+  "sha256": "3ca088903790e866bf6f3247251b4f72eb84ed643b2f947dac4d8bc51603ca69",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "550": {
+  "archivo": "articulos/art-0550.md",
+  "sha256": "a5a7a2b6136db861a3f1a7ab7c9fa353108831f2f51607a1686d5ed6dc5fbc94",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "551": {
+  "archivo": "articulos/art-0551.md",
+  "sha256": "0497fa2bd033c3cc7972e8a3291551c18ae8c73c7239cfa213059c76296f2343",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "552": {
+  "archivo": "articulos/art-0552.md",
+  "sha256": "2ad54178f420bda5c1f4d8250c52b561fc5976072e0da8935259153a4a1d0a9d",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "553": {
+  "archivo": "articulos/art-0553.md",
+  "sha256": "f5b7670ecfabbe88ba6de3ca3c27aed42367bb997f2f00e2d4e83ea432e886d8",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "554": {
+  "archivo": "articulos/art-0554.md",
+  "sha256": "520cce221b28e6211e52637feb056a2e4fe5a5a8f429d15f2148cc724d381329",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "555": {
+  "archivo": "articulos/art-0555.md",
+  "sha256": "e783047453d962de64558cdff0b6c91b65321519f2acb891a1bfa13441b6abab",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "556": {
+  "archivo": "articulos/art-0556.md",
+  "sha256": "db3548f5416d91c8d646d8dea5dea98fb2f3ce30c099c8823af539543be278d7",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo II · De los Exhortos o Cartas Rogatorias Internacionales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "557": {
+  "archivo": "articulos/art-0557.md",
+  "sha256": "d910d76d0fcc01fe86636e07c44f51f5c96d853dc4bee1a06c8585d761403a72",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo III · Competencia en materia de actos procesales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "558": {
+  "archivo": "articulos/art-0558.md",
+  "sha256": "092e5de84967e39886cd0e33b94d02880bbbd73fdb3c9120c7516182e7a73357",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo III · Competencia en materia de actos procesales Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "559": {
+  "archivo": "articulos/art-0559.md",
+  "sha256": "ccfba143b26a332727fad19b838cc5d8aa0bb730c31bd6db3c6f3f3c163c70bb",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo IV · De la Recepción de las Pruebas Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "560": {
+  "archivo": "articulos/art-0560.md",
+  "sha256": "afd5e0d2b8085d132b2c045c4672012178fc99dd935b63fab90bd101c4ae146a",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo IV · De la Recepción de las Pruebas Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "561": {
+  "archivo": "articulos/art-0561.md",
+  "sha256": "e9b37c62e19c520e339135399768a81da82a0c02b700a309c7b4a8b8ce1eac15",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo IV · De la Recepción de las Pruebas Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "562": {
+  "archivo": "articulos/art-0562.md",
+  "sha256": "990bd8e0624a53db0e28b5c6a3dce467e56c942b7c4688867f1c685191095d24",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo IV · De la Recepción de las Pruebas Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "563": {
+  "archivo": "articulos/art-0563.md",
+  "sha256": "acc4bd0c286f7afd84869271a2254d0b0a29b74720c2cb1c7d086ff30fbbe78f",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo IV · De la Recepción de las Pruebas Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "564": {
+  "archivo": "articulos/art-0564.md",
+  "sha256": "969d256986e37534ccaccc3201f39da084d6d9d7984b73ed9dcbc07816cf58fe",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo V · Competencia en Materia de Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "565": {
+  "archivo": "articulos/art-0565.md",
+  "sha256": "227f23b0179095801231dfb19f2943b1443a0a000be177146f4248d825e9ffc7",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo V · Competencia en Materia de Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "566": {
+  "archivo": "articulos/art-0566.md",
+  "sha256": "918f6c1b128d29c7a89462e696f000100bb6bedfc8f2ca80c99256c9a7dbb4c1",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo V · Competencia en Materia de Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "567": {
+  "archivo": "articulos/art-0567.md",
+  "sha256": "0298b42e85390833da356eccc80d0f82ba3b8380d1a8eac20828ddbf9427f588",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo V · Competencia en Materia de Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "568": {
+  "archivo": "articulos/art-0568.md",
+  "sha256": "76542a5b34d6d5e6cff5c73d6a3ccfd3cb2f3bd7ed7a0b7d30509d3c080eb495",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo V · Competencia en Materia de Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "569": {
+  "archivo": "articulos/art-0569.md",
+  "sha256": "9e8068b16010d18b22f6cece15f615b21826d11ad2ec20ccf111ce0cc5f3f32e",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "570": {
+  "archivo": "articulos/art-0570.md",
+  "sha256": "e7129b7e0493453b195b9bdb735ef7a88314925573cd6e40b69513e5669a4d58",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "571": {
+  "archivo": "articulos/art-0571.md",
+  "sha256": "2eec2100f82650a68b847ebc453eb7b96ba17d5827fa995a952f8e3d11a14f45",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "572": {
+  "archivo": "articulos/art-0572.md",
+  "sha256": "6e6552434ec5013506deeacf290cfb10513982871125a001c60ff61ab9e478ef",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "573": {
+  "archivo": "articulos/art-0573.md",
+  "sha256": "2d72b43960d4eaa068c92a16b4ece9dd40bd15cc111add3bf56a5c640004d74a",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "574": {
+  "archivo": "articulos/art-0574.md",
+  "sha256": "fce54ec110e98af9c3139649f11f8809acc48d3fc43ec2af345ecfa35fbe4617",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "575": {
+  "archivo": "articulos/art-0575.md",
+  "sha256": "f5c44f7225473f401b89008474dcecbb2382a322b08a2a605bd4dfc0e8992a01",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "576": {
+  "archivo": "articulos/art-0576.md",
+  "sha256": "7dff64be1e886f44d35a16afb9b0e030fc5d1c70b5c402d20e6b2c7a5241957e",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "577": {
+  "archivo": "articulos/art-0577.md",
+  "sha256": "a9a64447a718fae1aef63bba587e10a20d4645437ad94e6669933d3c12d1d495",
+  "ubicacion": "Libro CUARTO · De la Cooperación Procesal Internacional Libro adicionado DOF 12-01-1988 / Titulo UNICO · Título adicionado DOF 12-01-1988 / Capitulo VI · Ejecución de Sentencias Capítulo adicionado DOF 12-01-1988",
+  "derogado": false
+ },
+ "578": {
+  "archivo": "articulos/art-0578.md",
+  "sha256": "65bc1dc1ab9052203e9979374d988554be71e552eae1a5519a9e9e8241ffe1d4",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "579": {
+  "archivo": "articulos/art-0579.md",
+  "sha256": "0bb9c7d1883b4105add8b3603dc756bea2346ab59893c1d8ae490ece200280de",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "580": {
+  "archivo": "articulos/art-0580.md",
+  "sha256": "6178ae56d45c48891a25491f893bc0547354b49bb2be193f62c93c8af4c9c788",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "581": {
+  "archivo": "articulos/art-0581.md",
+  "sha256": "2a6d619e7279308a7bcdc2e002b1bd3be209d2529042e02eb8159078315f8480",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "582": {
+  "archivo": "articulos/art-0582.md",
+  "sha256": "7d86426a9e34a1a24cc0a1c515ea9836cfee70076493ea243a6686c8bd960ea9",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "583": {
+  "archivo": "articulos/art-0583.md",
+  "sha256": "9f80c8515834bb9c9872e672ca7f5173c399871f05729feb9ccd06702c6cdd52",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "584": {
+  "archivo": "articulos/art-0584.md",
+  "sha256": "20a308787a75d3b7cd782560f2e39d1f2b05a02284053cbdc9b754905e69b985",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo I · Previsiones Generales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "585": {
+  "archivo": "articulos/art-0585.md",
+  "sha256": "d39c158f9f94b56b1ac0f293a2189c04c239f605d69538a6ada20957192ed01e",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo II · De la Legitimación Activa Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "586": {
+  "archivo": "articulos/art-0586.md",
+  "sha256": "d9378284423f017e3d7c9a448dea1acbf77bac1bf9eba4d0f0946972704a6c2a",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo II · De la Legitimación Activa Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "587": {
+  "archivo": "articulos/art-0587.md",
+  "sha256": "297b4c2909985567e389275163dc05ab52cb20a9282d54bd8ed920cb447f4ca8",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "588": {
+  "archivo": "articulos/art-0588.md",
+  "sha256": "fcc96c273bcebd8f2eb95d361977b0c0041218784a7ec261a2c35ea8f7e30996",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "589": {
+  "archivo": "articulos/art-0589.md",
+  "sha256": "71482c65c7490ac97b851e4117fb5e2f3ad2e92d9bc6ce184beb890a28f97cfc",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "590": {
+  "archivo": "articulos/art-0590.md",
+  "sha256": "a1686d3e90d7ec1d530d8aae5c392d6dd748418ff69b767da23f93baf1b27fd6",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "591": {
+  "archivo": "articulos/art-0591.md",
+  "sha256": "b12182511008e8b0234da266fd458167caef02e200deef0d5e96d86ca3783e18",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "592": {
+  "archivo": "articulos/art-0592.md",
+  "sha256": "d483891c1ec52813b5b0e3aabba8971c0f95c5b271cceef83c82dcb8193829c9",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "593": {
+  "archivo": "articulos/art-0593.md",
+  "sha256": "7f30d352fa06c597603985ab979f421400210b643d06637b557db5ebc9c070de",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "594": {
+  "archivo": "articulos/art-0594.md",
+  "sha256": "e7343666c40350308940df8a3dff2e1704bae26301b57ad08b8e7d2d90228b1c",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "595": {
+  "archivo": "articulos/art-0595.md",
+  "sha256": "5392ed3108b5e0ddd4822797e602122d36e14e76c00b314b3bcb48ece40ff9c4",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "596": {
+  "archivo": "articulos/art-0596.md",
+  "sha256": "0fcbdc6764736b152360f90aeb8bf92b17e21cea62c5c930f660157a7c858376",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "597": {
+  "archivo": "articulos/art-0597.md",
+  "sha256": "714075de7c4103116d68addfbd3df84bec09470569ea0c55941ba5dc4cb47479",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "598": {
+  "archivo": "articulos/art-0598.md",
+  "sha256": "58fb0de293a87d97cdb0cf8e2b5095d956d89a557d81230efe328a508ff70c7a",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "599": {
+  "archivo": "articulos/art-0599.md",
+  "sha256": "10bce97d6279e203531b44bd9fec61f33d9ca1d76b4d0dc95b854d2c25c5ba17",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "600": {
+  "archivo": "articulos/art-0600.md",
+  "sha256": "bce1553ef54eb0b4824efe0892f1e21fa868398328156bda994ce70416020ebf",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "601": {
+  "archivo": "articulos/art-0601.md",
+  "sha256": "36ad0f0217293505c74c0967223365f28e36c9b9cf86f6438479a836e66ddd60",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "602": {
+  "archivo": "articulos/art-0602.md",
+  "sha256": "3b63522fa71f2d2f4b662b4d8a7a06dcd55aa58461d9a527988e3d776c25cd74",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo III · Procedimiento Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "603": {
+  "archivo": "articulos/art-0603.md",
+  "sha256": "8cc1c8e1e7b9e70872db074490b12a241653044edd4b8989661268509f27827c",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "604": {
+  "archivo": "articulos/art-0604.md",
+  "sha256": "249e1b0622e974743c745798b7784a2fca73dcfb53fca3334ac9966b6f6f9569",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "605": {
+  "archivo": "articulos/art-0605.md",
+  "sha256": "2178e249edf3c64effd7eb429a3ce0ced9cd4f30a6b6d4805595d9648a83bf66",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "606": {
+  "archivo": "articulos/art-0606.md",
+  "sha256": "76876a00a89626c5247d8ec5561e84b27486b0aa3eb7a154f398f08bd6553a0e",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "607": {
+  "archivo": "articulos/art-0607.md",
+  "sha256": "8d34f355c9192f90e7fc362d2de250de0252d6b02cbc509db5853dcbdc1d9c95",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "608": {
+  "archivo": "articulos/art-0608.md",
+  "sha256": "1668d31d7119c209114f0889f9c6e2f2c69296f2aa69c7e81dd43b3f7ab4db52",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "609": {
+  "archivo": "articulos/art-0609.md",
+  "sha256": "78138c4f2d9a01f85e1306e32e441d3185067e15f2dfb18f3900b00cc5b2fd74",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IV · Sentencias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "610": {
+  "archivo": "articulos/art-0610.md",
+  "sha256": "7270427bb363e0384e784c0de40fb97278ab50ce4fe8630ff468c68c960d7bb3",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo V · Medidas Precautorias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "611": {
+  "archivo": "articulos/art-0611.md",
+  "sha256": "62e42abcabc4431911316f980482af547605850155f96047ab6497ca6efa9d16",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo V · Medidas Precautorias Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "612": {
+  "archivo": "articulos/art-0612.md",
+  "sha256": "b4a73ca33a08b073d915f66fe7debfb47d8e1f9890228d6a46eee3e8a7ca26b4",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo VI · Medios de Apremio Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "613": {
+  "archivo": "articulos/art-0613.md",
+  "sha256": "548906b5df1a65ebc476be7e889aaa43026a72e794f9f125d3a3ad94eab2cc6d",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo VII · Relación entre Acciones Colectivas y Acciones Individuales Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "614": {
+  "archivo": "articulos/art-0614.md",
+  "sha256": "66364c03184288d956b4d6cb90cd9c918c256ce3972e76c3ece49faa01201b13",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo VIII · Cosa Juzgada Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "615": {
+  "archivo": "articulos/art-0615.md",
+  "sha256": "1d9ad7932ef4c219a4be0bf674b8f0fe83cfbd31fba60fa0413b726ca2e5fec1",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo VIII · Cosa Juzgada Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "616": {
+  "archivo": "articulos/art-0616.md",
+  "sha256": "05f8018c413d29839831a575214a1fc0b6f040aec40b83618f0d34c7ee323934",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IX · Gastos y Costas Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "617": {
+  "archivo": "articulos/art-0617.md",
+  "sha256": "4830a5feef3c6387a499fef4718647d4af4b066865469dfc93a920dd91469e19",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IX · Gastos y Costas Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "618": {
+  "archivo": "articulos/art-0618.md",
+  "sha256": "448c1f6fcb411e71946c5fb2b27aab6ed27864e25abfd60e2e8e6a32cde1bd40",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo IX · Gastos y Costas Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "619": {
+  "archivo": "articulos/art-0619.md",
+  "sha256": "8846fc2dd5c6c8d3de343112c51a48308dcc5cd0318af819681c2c71d9d75177",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo X · De las Asociaciones Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "620": {
+  "archivo": "articulos/art-0620.md",
+  "sha256": "e196e1398491fd3ef1e8e6f6a4f952796eefbbf2fc69007e8619f8acc0ee8882",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo X · De las Asociaciones Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "621": {
+  "archivo": "articulos/art-0621.md",
+  "sha256": "f7ea3e25c1a31f0e519f14a18c75591a6b46d1e84b58ad84167205af9958317a",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo X · De las Asociaciones Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "622": {
+  "archivo": "articulos/art-0622.md",
+  "sha256": "d5f806cb610fc2d136038da663aefb85ac26ff9e4f6bc4989659b4828135f0c4",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo X · De las Asociaciones Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "623": {
+  "archivo": "articulos/art-0623.md",
+  "sha256": "a43d23f5b13fe102d915dd6d4370c5b71e831a9f9ef48d9683b6e2271026ab42",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo X · De las Asociaciones Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "624": {
+  "archivo": "articulos/art-0624.md",
+  "sha256": "718e99cc3d5c144a78a7f18f4c32a113619e784ab766b1f9ee40a8bc8a22b14d",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo XI · Del Fondo Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "625": {
+  "archivo": "articulos/art-0625.md",
+  "sha256": "ca5b9767d2101f5ec37d722ee859d3f6e1d2cffe72e9b4edb4c9dc216de09c39",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo XI · Del Fondo Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ },
+ "626": {
+  "archivo": "articulos/art-0626.md",
+  "sha256": "869b934aeeca5e38bbe3db5707df539f2cebfcc35400493fae396c23d27f1c64",
+  "ubicacion": "Libro Quinto · De las Acciones Colectivas Libro adicionado DOF 30-08-2011 / Título Único · Título adicionado DOF 30-08-2011 / Capítulo XI · Del Fondo Capítulo adicionado DOF 30-08-2011",
+  "derogado": false
+ }
+}

@@ -1,19 +1,15 @@
 # CMX-CF · Artículo 161-BIS-4
 
 Ley: Código Fiscal de la Ciudad de México (CMX-CF)
-Ubicación: Libro PRIMERO · DE LOS INGRESOS / Título TERCERO · DE LOS INGRESOS POR / Capítulo VI · Del Impuesto sobre Tenencia o Uso de
-Texto según: Consejería Jurídica y de Servicios Legales de la Ciudad de México, última reforma Gaceta Oficial de la Ciudad de México sin dato · https://data.consejeria.cdmx.gob.mx/images/leyes/2025/CODIGOS_2025/CODIGO_FISCAL_DE_LA_CDMX_26.2.pdf
+Ubicación: Libro PRIMERO · DE LOS INGRESOS / Titulo TERCERO · DE LOS INGRESOS POR CONTRIBUCIONES / Capitulo VI · Del Impuesto sobre Tenencia o Uso de Vehículos
+Texto según: Suprema Corte de Justicia de la Nación (buscador de legislación), última reforma Gaceta Oficial de la Ciudad de México 2026-10-08 · https://legislacion.scjn.gob.mx/Buscador/Paginas/wfOrdenamientoDetalle.aspx?q=u3mSVZXiTTdVnqIPCt1bg0UqtFGvh+axNsoRLrv+EzoOXCXELJRfrnsObleojjC1
 Cotejado con Gaceta Oficial de la Ciudad de México: NO (no se firma ningún parámetro que cite este artículo)
 
-ARTÍCULO 161 BIS 4.- En el caso de vehículos nuevos o importados, el impuesto deberá calcularse y enterarse en el momento en el cual se solicite el registro del vehículo, permiso provisional para circulación en traslado o alta del vehículo.
+_(ADICIONADO, G.O. 30 DE DICIEMBRE DE 2011) (REUBICADO, G.O. 31 DE DICIEMBRE DE 2012)_
 
-Los importadores ocasionales efectuarán el pago del impuesto a que se refiere este Capítulo,
+ARTICULO 161 BIS 4.- En el caso de vehículos nuevos o importados, el impuesto deberá calcularse y enterarse en el momento en el cual se solicite el registro del vehículo, permiso provisional para circulación en traslado o alta del vehículo.
 
-CONSEJERÍA JURÍDICA Y DE SERVICIOS LEGALES
-
-CÓDIGO FISCAL DE LA CIUDAD DE MÉXICO
-
-correspondiente al primer año de calendario en el momento en que los vehículos queden a su disposición en la aduana, recinto fiscal o fiscalizado o en el caso de importación temporal al convertirse en definitiva.
+Los importadores ocasionales efectuarán el pago del impuesto a que se refiere este Capítulo, correspondiente al primer año de calendario en el momento en que los vehículos queden a su disposición en la aduana, recinto fiscal o fiscalizado o en el caso de importación temporal al convertirse en definitiva.
 
 Para los efectos del párrafo anterior el impuesto se entenderá causado en el momento en que queden a su disposición en la aduana, recinto fiscal o fiscalizado o en el caso de importación temporal al convertirse en definitiva.
 
@@ -21,7 +17,9 @@ Por el segundo y siguientes años de calendario se estará a lo dispuesto en el 
 
 Las personas físicas o morales cuya actividad sea la enajenación de vehículos nuevos o importados al público, que asignen dichos vehículos a su servicio o al de sus funcionarios o empleados, deberán pagar el impuesto por el ejercicio en que hagan la asignación, en los términos previstos en el siguiente párrafo de este artículo.
 
-En la enajenación o importación de vehículos nuevos de año modelo posterior al de aplicación del impuesto a que se refiere este Capítulo, se pagará el impuesto correspondiente al año de calendario en que se enajene o importe, según corresponda. El impuesto para dichos vehículos se determinará en el siguiente año de calendario bajo el criterio de vehículo nuevo.
+En la enajenación o importación de vehículos nuevos de año modelo posterior al de aplicación del impuesto a que se refiere este Capítulo, se pagará el impuesto correspondiente al año de calendario en que se enajene o importe, según corresponda.
+
+El impuesto para dichos vehículos se determinará en el siguiente año de calendario bajo el criterio de vehículo nuevo.
 
 Para los efectos de este Capítulo, también se consideran automóviles, a los omnibuses, camiones y tractores no agrícolas tipo quinta rueda.
 
@@ -31,9 +29,7 @@ Cuando la enajenación o importación de vehículos nuevos se efectúe después 
 
 TABLA:
 
-MES DE ADQUISICIÓN FACTOR APLICABLE AL IMPUESTO
-
-CAUSADO
+Mes de adquisición Factor aplicable al impuesto causado
 
 Febrero 0.92
 
@@ -56,6 +52,8 @@ Octubre 0.25
 Noviembre 0.17
 
 Diciembre 0.08
+
+_(REFORMADA, G.O. 31 DE DICIEMBRE DE 2012)_
 
 Sección Segunda
 

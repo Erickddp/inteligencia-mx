@@ -1,0 +1,422 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "8d179f31f8dba05129b1cf07e6b609f69900e61d87ea595843b38a98ebc2e524",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · Del Tribunal Federal de Justicia Administrativa",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "9004c92a4944ed1cae1b6e2a71f378c5abddd5cf6d491d9f86d3e8d7c4253406",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · Del Tribunal Federal de Justicia Administrativa",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "d47db4df444598f92fdfbc2b3d5e555a0a21a3656870160e5b577bea7b9c3f84",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · De la competencia del Tribunal y los Conflictos de Intereses",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "390206a45da94d7aaf3e43a819bf93f2883f6034e19f13250d12285e7199eb01",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · De la competencia del Tribunal y los Conflictos de Intereses",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "06cac39547306c7c5c6eb69f7b02bfab7edd6f4b1588a7a1e957d178f71074b9",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · De la competencia del Tribunal y los Conflictos de Intereses",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "4baa7601554cb36926e0c31312efa150e9aa363291d897ea0e2c25fadd540f96",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo I · De la Estructura",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "74ba72d85b7f3c3cef75f524130b80541bf303a693e1d6869c845de6e78f4f46",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo II · De la Sala Superior",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "a744750e035b26fd1b5b12fe9cc5d9380075edb758a86fc8591219039f7be3a5",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo II · De la Sala Superior",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "8beb60f633f5e3b87ac07f0ad01385ecd53e1a713363287f4b00dbcb09f92a2b",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "91b6a3b1956b19398e10ad1eca40c8d5d5b1fd6b501f54fc4d85cda551347588",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "8fd7f46d2843f2d636e64492942fa8ff918a24f8635bd8c1c50aac37220359eb",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "1569ac72916c9e1338866c4a3980dd9e2ada055feab3a49aed24a4b5c6b5d799",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "9e2d4a7fe4ef54db03986a302b5a57a1a91099814d1e47b938ee371ab0c17419",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "f960d370969db201e058ece0282e01e8d59aa59bf93afb508d768aacd4f4cf44",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "9294085600657ad3d29eb8bd1f9f348441200f908a67eb2a8af92dfd672dda96",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo III · De los plenos y Secciones de la Sala Superior",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "ffcb3b3dc898981fabe900201aacfcfba49828f36ba294d9ff96ef18806fbb6e",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IV · De las atribuciones del Pleno General",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "1633ca5d788294340108d76eaec1a9413dd31084bcc72d10b28adf0a6a41017c",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo V · De las atribuciones del Pleno Jurisdiccional",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "aa1602bb367aae18740cb842d4d6b6d3de101887a222651f2ef1a56c349ac805",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VI · De las atribuciones de la Primera y Segunda Sección de la Sala Superior",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "9dd543f9a2d313f61bbec169f0658e134e1270d91293f5b83b76d79aba018c0e",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VI · De las atribuciones de la Primera y Segunda Sección de la Sala Superior",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "065bc73fc16c1eba5329ffc9a4275abdb29dadb61ccc981569db687f49e0a844",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VII · De las atribuciones de la Sección Tercera de la Sala Superior",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "ee4ea1ed23f5a2c86c82d146732e02f09aefbc899724473114351599e0d5fd4f",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "4f4afa0b5d2dc637026db227178154b7f1eedbb45480793aa6210f2e59a48000",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "16c540becee96c884980ddc6d9e0d6fcce56d2ef46c1d5daa8f7e48bfc88b5f1",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "940dad9e7b36c5e2a8c6d993d00c7ce91ecc7402f41f1c149fe9da0bb2fc2af1",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "edecac85dd7834a40b0d36796dcd58eb1e6ae96c971b4fcaa1d5b99386a59142",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "eed9f0bca67ecfc9f7a204e4e20e43cce8fd70d680f979fae2610e83723accac",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "85b2b3b27bdc0612e10610758d059a49b8123095b4dea92965ee42561ad45b43",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo VIII · De las atribuciones de la Junta de Gobierno y Administración",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "b4e6164e9b9780f3a3f4a4e77d1625b4b4556193488bb6af3962419f172ee1de",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IX · De las Salas Regionales Ordinarias, Auxiliares, Especializadas o Mixtas",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "54f495c28446cfdb2834f9c61983f82441b70e85b0e9f95537d3ad04eeb72a6e",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IX · De las Salas Regionales Ordinarias, Auxiliares, Especializadas o Mixtas",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "b5e345ddcda92de6be93544ac944815cf4b11773a2fb84680fdae2ba5d6d0271",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IX · De las Salas Regionales Ordinarias, Auxiliares, Especializadas o Mixtas",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "65c42b0e49b7a5902f46bdbf5f5bc6bbb79e659be4c33101369d40e49a048275",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IX · De las Salas Regionales Ordinarias, Auxiliares, Especializadas o Mixtas",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "d769bdf2e92c25230cf114c608bfb0d97bc118cab6bdf97dfcca47db565f09df",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IX · De las Salas Regionales Ordinarias, Auxiliares, Especializadas o Mixtas",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "b1a64cf6c459a21dac137ebfa6959221688c5a58f183d653aeec058881fa0732",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo IX · De las Salas Regionales Ordinarias, Auxiliares, Especializadas o Mixtas",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "594ff2994c3d4dee6988453963acb5598910b34a1787b06c7dc6525c2907a15c",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo X · De las Salas Regionales Ordinarias",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "10265bc258a1b5f18de496a763ec30a7ba48c744bc8ada9cdabe40c51ec8dbfc",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo X · De las Salas Regionales Ordinarias",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "4fcf05c2ac5a78e08f42a92b95cd15f0d1987786068f624481da60f17f255369",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo X · De las Salas Regionales Ordinarias",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "4efb33b53493cba7fe90456be26a6bd225928e80cf07a805f7e2adce802f4619",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo XI · De las Salas Especializadas en Materia de Responsabilidades Administrativas",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "77647aeb2646335ca71267f781ef22f978631267378dfefcd586cf98c42ea31d",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo XI · De las Salas Especializadas en Materia de Responsabilidades Administrativas",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "29f24f40b2cdd239ac05b066eea0fac4d93277095d6107c709040f6d3390b670",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo XI · De las Salas Especializadas en Materia de Responsabilidades Administrativas",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "3e96464221381b17a044df3640b89975ce799ddfc1e80140f3de7692aca7ca26",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo XII · De las Salas Regionales Auxiliares",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "665409c9a5ffb7a4321b84e7b985c6aa0870770e7efce788a40f597cddc1702a",
+  "ubicacion": "Título SEGUNDO · INTEGRACIÓN Y FUNCIONAMIENTO DEL TRIBUNAL / Capítulo XII · De las Salas Regionales Auxiliares",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "9ed88c9acfcd3d480177b23b417899ece32ed1bbf17b11eb813eca3f84197353",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "e0771c770f97482763d2b9f8ab2a21ae60f407f16519e4a728a96a22ee11b6ac",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "7a9f518c56a48ccc60fea65504af4bbcdc96e69110fd92d633283ce000f4d82f",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "247077c974c42b2fdb1b57b344c384e04810ff7065386fb8d4fb3e0211ea566f",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "40ff594ed319b3b2eab3647e1b23dbb131b17a866e9ed40f18347a4c84f93c2e",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "2ced167e13a6b22020c5a775e860eda58badd2467e47db16c9d2e01cbfb53a11",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "a38e48e6a32d12de113a8ab4d06ee2d87667cd56627b21c10e0b80c7533553ee",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "962a6cc738e431883cd148a436a1a7ec494815da08054711d5bba8cd0c9df70a",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "205d81aa843fa58fee74c09c4572638291cf96cf1587109d2852666e2bddfffd",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "ffa03fcc523acc79d039aa6a4af63f8edf925691a801ddaeaae2490e9fedb2ac",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "f0e7f3ff5a42ec8119ff89dc301031aeac2c25b22de7ed1271ef9321cdb0f3a2",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "6c3cc3e87e11ad884427942d9b0d9fd24d44a9700cec11bd6fea74ccc5b320f7",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "aeddc6640c6d1ff37b7a55e4d5b54b0997812482332841be76031169846aee08",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "ada11089ec9d2d7a89cc6972a24c9122598537f72857dff1d987a43ae8d12ecc",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "35f22b5aa2894eaec4b0294c5554303061709bdcb8010784c766e51940bdefb5",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "4bd81a8acdc637cf2fa81738036243ed821b2467c9c599502eb9eb36afa027a6",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "742a600c19e2a51ce55084db53cfcc5f8c7ace98978602cbdd5b171d8dc86694",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "a6d8b03f33f0b056e772333238698b5654d86f81c0a90fd8149250526ba14c8d",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "155bac9fa1dd90249b1e9caa4dd13f2cc484b5d194fb7445507842e5e4e31831",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "11fc1dcd60e95e48fb60b15f9bbc9ff5c5b968ef840886238e2eb7b938574d6f",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "e8a9283c15acba534df1b708ef35f7e214c1d2248c170efd29fbb17bfc7d7b39",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "09eabf1279f87475676fb3e68918e44a109fef885dcb20a221454b33045198bc",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "dac4e6d7f79c949bdb5fa49c81e81a4cb10ba3055a83083c886a61f448daecbf",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "22d9f7dc0e298fef8449d9167863cd848b911fe77540ec985249eb30c0448b45",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "f7a612768a5209d519473f857eed48adbb60ed83a1165a9de46da7f0e664194a",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "8219c7e996cbb5764d73a7cfa2d87d804f063901e64bdcdbe31ce01bfd100d48",
+  "ubicacion": "Título TERCERO · DEL PERSONAL DEL TRIBUNAL / Capítulo Único",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "4421e3116db7d608174542db2141a4986f779474d3f77b9b407ef0ebe5596a07",
+  "ubicacion": "Título CUARTO · DE LOS PRECEDENTES, TESIS Y JURISPRUDENCIA / Capítulo Único",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "c22654c3a7b80a9c3dbc827a9d9244db11c022ce0a6a481e0165c3058c007c54",
+  "ubicacion": "Título CUARTO · DE LOS PRECEDENTES, TESIS Y JURISPRUDENCIA / Capítulo Único",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "478ab6011dd16f636e296f1be51a69e461597607b3d4f1ce23df302634715490",
+  "ubicacion": "Título CUARTO · DE LOS PRECEDENTES, TESIS Y JURISPRUDENCIA / Capítulo Único",
+  "derogado": false
+ }
+}

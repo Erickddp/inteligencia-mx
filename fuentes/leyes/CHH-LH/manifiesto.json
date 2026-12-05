@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LH",
+ "nombre": "Ley de Hacienda del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/1442.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2025-12-24",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "64ff4bbda91f60b90773a72690445e8489944daca0c6e33b8d0783b786d413e0",
+ "sha256_texto": "d06779f50f973da2129cacd455f845a75b25958688a33e8db9f607361ed45810",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 105,
+ "derogados": 5,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "fiscal",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

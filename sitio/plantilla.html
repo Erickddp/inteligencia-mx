@@ -67,6 +67,15 @@ a{color:var(--accent)}
 .dos p,.dos li{font-size:14px;color:var(--muted);margin:0 0 6px}
 .dos ul{padding-left:18px;margin:0}
 footer{margin-top:30px;font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px}
+.areas{display:flex;flex-wrap:wrap;gap:6px;padding:8px 14px;border-bottom:1px solid var(--line,#ddd)}
+.areas button{font:inherit;font-size:12.5px;border:1px solid var(--line,#ccc);background:transparent;border-radius:99px;padding:3px 10px;cursor:pointer}
+.areas button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.verley{font:inherit;font-size:12.5px;margin-left:6px;border:0;background:none;color:var(--accent);cursor:pointer;text-decoration:underline;padding:0}
+.lector{margin-top:8px;border-left:2px solid var(--accent);padding:6px 0 6px 12px}
+.lector input{width:100%;font:inherit;padding:6px 8px;margin-bottom:8px}
+.art{margin:0 0 12px}.art h3{font-size:13.5px;margin:0 0 2px}.art .u{font-size:12px;color:var(--muted)}
+.art p{white-space:pre-wrap;font-size:13.5px;margin:4px 0 0;max-height:22em;overflow:auto}
+mark{background:var(--warn-bg)}
 @media (prefers-reduced-motion:no-preference){.tabs button{transition:background .15s}}
 </style>
 </head>
@@ -89,15 +98,24 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);display:flex;flex-wra
     <button type="button" data-k="par" aria-pressed="false">Cifras de ley</button>
     <button type="button" data-k="reg" aria-pressed="false">Reglas de cálculo</button>
   </div>
+  <div class="areas" role="group" aria-label="Área">
+    <button type="button" data-a="" aria-pressed="true">Todas las áreas</button>
+    <button type="button" data-a="fiscal" aria-pressed="false">Fiscal</button>
+    <button type="button" data-a="comercio_exterior" aria-pressed="false">Comercio exterior y aduanas</button>
+    <button type="button" data-a="civil" aria-pressed="false">Civil</button>
+    <button type="button" data-a="mercantil contable" aria-pressed="false">Mercantil y contable</button>
+    <button type="button" data-a="laboral seguridad_social" aria-pressed="false">Laboral y seguridad social</button>
+    <button type="button" data-a="administrativo penal otra" aria-pressed="false">Otras</button>
+  </div>
   <div id="estado" aria-live="polite"></div>
   <ul id="res"></ul>
 </div>
 
 <div class="dos">
-  <section><h2>Fase 1 · hoy</h2>
-    <ul><li>Consulta de __NLEYES__ leyes y reglamentos (federales y de la Ciudad de México).</li><li>Cifras de ley por fecha, con su fuente y estado.</li><li>Reglas de cálculo con casos al centavo.</li></ul></section>
-  <section><h2>Fase 2 · propuesta</h2>
-    <ul><li>Texto de cada artículo y búsqueda por palabra dentro de la ley.</li><li>Calculadoras públicas (ISR, RESICO, dividendos, vacaciones).</li><li>Más materias: laboral, civil, derechos del contribuyente; más estados.</li></ul></section>
+  <section><h2>Hoy</h2>
+    <ul><li>__NLEYES__ leyes, códigos y reglamentos (federales y de la Ciudad de México) con __NART__ artículos: ábrelos con «Ver artículos» y busca dentro del texto.</li><li>Áreas: fiscal, comercio exterior y aduanas, civil, mercantil y contable, laboral.</li><li>Cifras de ley por fecha y reglas de cálculo con casos al centavo.</li></ul></section>
+  <section><h2>Lo que sigue</h2>
+    <ul><li>Cotejo del texto contra el DOF.</li><li>Calculadoras públicas (ISR, RESICO, importación, reserva legal).</li><li>Leyes de hacienda de más estados.</li></ul></section>
   <section><h2>Cómo se mantiene</h2>
     <p>Nada entra sin fuente oficial (DOF, SAT, Cámara de Diputados), sin casos de prueba y sin la firma de quien mantiene el repositorio.</p></section>
 </div>
@@ -113,7 +131,8 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);display:flex;flex-wra
 <script>
 const D = __DATOS__;
 const $ = s => document.querySelector(s);
-let kind = "todo";
+let kind = "todo", area = "";
+const cache = {};
 const norm = s => (s||"").toString().normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const esc = s => (s||"").toString().replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pillEstado = s => {
@@ -125,8 +144,10 @@ D.leyes.forEach(x => x._t = norm([x.c,x.n,x.e,x.m,x.a].join(" ")));
 D.par.forEach(x => x._t = norm([x.i,x.n,x.v,x.f].join(" ")));
 D.reg.forEach(x => x._t = norm([x.i,x.n,x.c].join(" ")));
 
-const vLey = x => `<li><div class="t"><span class="id">${esc(x.c)}</span><span class="nom">${esc(x.n)}</span><span class="pill">${esc(x.a)}${x.e ? " · "+esc(x.e) : ""}</span></div>
-  <div class="det">${esc(x.t)} artículos · última reforma ${esc(x.r)} · ${x.h==="si" ? "cotejada con el DOF" : "sin cotejar con el DOF"} · <a href="${esc(x.u)}" target="_blank" rel="noopener">fuente oficial</a></div></li>`;
+const AREA = {fiscal:"fiscal",comercio_exterior:"comercio exterior",civil:"civil",mercantil:"mercantil",contable:"contable",laboral:"laboral",seguridad_social:"seguridad social",administrativo:"administrativo",penal:"penal",otra:"otra"};
+const vLey = x => `<li><div class="t"><span class="id">${esc(x.c)}</span><span class="nom">${esc(x.n)}</span><span class="pill">${esc(AREA[x.m]||x.m||"")}${x.m ? " · " : ""}${esc(x.a)}${x.e ? " · "+esc(x.e) : ""}</span></div>
+  <div class="det">${esc(x.t)} artículos · última reforma ${esc(x.r||"sin dato")} · ${x.h==="si" ? "cotejada con el DOF" : "sin cotejar con el DOF"} · <a href="${esc(x.u)}" target="_blank" rel="noopener">fuente oficial</a><button type="button" class="verley" data-c="${esc(x.c)}" aria-expanded="false">Ver artículos</button></div>
+  <div class="lector" id="lec-${esc(x.c)}" hidden></div></li>`;
 const vPar = x => `<li><div class="t"><span class="id">${esc(x.i)}</span>${pillEstado(x.s)}</div><div class="nom">${esc(x.n)}</div>
   <div class="det">${x.d ? "Último valor desde "+esc(x.d) : "Se calcula con"}: <code>${esc(x.v)}${x.u==="%" ? " %" : ""}</code></div><div class="det">${esc(x.f)}</div></li>`;
 const vReg = x => `<li><div class="t"><span class="id">${esc(x.i)}</span><span class="nom">${esc(x.n)}</span>${pillEstado(x.s)}</div>
@@ -134,7 +155,8 @@ const vReg = x => `<li><div class="t"><span class="id">${esc(x.i)}</span><span c
 
 function buscar() {
   const q = norm($("#q").value.trim()), partes = q.split(/\s+/).filter(Boolean);
-  const ok = x => partes.every(p => x._t.includes(p));
+  const enArea = x => !area || area.split(" ").includes(x.m);
+  const ok = x => partes.every(p => x._t.includes(p)) && (x.m === undefined || enArea(x));
   const grupos = [["leyes","Leyes",vLey],["par","Cifras de ley",vPar],["reg","Reglas de cálculo",vReg]]
     .filter(g => kind === "todo" || kind === g[0]);
   let html = "", total = 0;
@@ -156,8 +178,40 @@ document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click
   buscar();
 }));
 $("#q").addEventListener("input", buscar);
+document.querySelectorAll(".areas button").forEach(b => b.addEventListener("click", () => {
+  area = b.dataset.a;
+  document.querySelectorAll(".areas button").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+  if (kind === "todo" && area) { kind = "leyes"; document.querySelectorAll(".tabs button").forEach(o => o.setAttribute("aria-pressed", String(o.dataset.k === "leyes"))); }
+  buscar();
+}));
+function pinta(c, filtro) {
+  const lec = document.getElementById("lec-"+c), arts = cache[c], partes = norm(filtro).split(/\s+/).filter(Boolean);
+  const hits = (partes.length ? arts.filter(a => partes.every(p => a._t.includes(p))) : arts.slice())
+    .sort((x, y) => (y.a === partes[0]) - (x.a === partes[0]));   // «2395» pone primero el artículo 2395
+  const VOC = {a:"[aáà]",e:"[eéè]",i:"[iíì]",o:"[oóò]",u:"[uúüù]",n:"[nñ]"};
+  const patron = p => p.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/[aeioun]/g, c => VOC[c]);
+  const marca = t => { let h = esc(t); for (const p of partes) { if (p.length > 2) h = h.replace(new RegExp("("+patron(p)+")","gi"), "<mark>$1</mark>"); } return h; };
+  const lista = hits.slice(0, 40).map(a => `<div class="art"><h3>${esc(c)} · Artículo ${esc(a.a.toUpperCase())}${a.d ? " (derogado)" : ""}</h3><div class="u">${esc(a.u)}</div><p>${marca(a.x)}</p></div>`).join("");
+  lec.querySelector(".lista").innerHTML = (lista || `<p class="det">Ningún artículo tiene esas palabras.</p>`) +
+    (hits.length > 40 ? `<p class="det">… ${hits.length - 40} artículos más: afina la búsqueda (palabra o número de artículo).</p>` : "");
+  lec.querySelector(".cuenta").textContent = `${hits.length} de ${arts.length} artículos`;
+}
+$("#res").addEventListener("click", async e => {
+  const b = e.target.closest(".verley"); if (!b) return;
+  const c = b.dataset.c, lec = document.getElementById("lec-"+c), abrir = lec.hidden;
+  lec.hidden = !abrir; b.setAttribute("aria-expanded", String(abrir)); b.textContent = abrir ? "Cerrar artículos" : "Ver artículos";
+  if (!abrir || lec.dataset.listo) return;
+  lec.innerHTML = `<p class="det">Cargando el texto…</p>`;
+  try {
+    if (!cache[c]) { const r = await fetch("leyes/"+encodeURIComponent(c)+".json"); cache[c] = await r.json(); cache[c].forEach(a => a._t = norm(a.a+" "+a.x)); }
+    lec.innerHTML = `<input type="search" placeholder="Busca dentro de ${esc(c)}: palabra o número de artículo" aria-label="Buscar en ${esc(c)}"><div class="det cuenta"></div><div class="lista"></div>`;
+    lec.dataset.listo = "1";
+    lec.querySelector("input").addEventListener("input", ev => pinta(c, ev.target.value));
+    pinta(c, "");
+  } catch (err) { lec.innerHTML = `<p class="det">No se pudo cargar el texto. Usa la fuente oficial.</p>`; }
+});
 document.addEventListener("keydown", e => { if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); } });
-$("#cifras").innerHTML = `<span><b>${D.leyes.length}</b>leyes</span><span><b>${D.par.length}</b>cifras de ley</span><span><b>${D.reg.length}</b>reglas</span><span><b>${D.casos}</b>casos de prueba</span>`;
+$("#cifras").innerHTML = `<span><b>${D.leyes.length}</b>leyes</span><span><b>${D.leyes.reduce((s,x)=>s+(+x.t||0),0).toLocaleString("es-MX")}</b>artículos</span><span><b>${D.par.length}</b>cifras de ley</span><span><b>${D.reg.length}</b>reglas</span><span><b>${D.casos}</b>casos de prueba</span>`;
 buscar();
 </script>
 </body>

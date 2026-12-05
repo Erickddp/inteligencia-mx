@@ -1,0 +1,386 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "7a24f3d3e0b296eb85fe3051a04d1c56c6ac1d3227692c6809cac86bc89a6bc8",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "e2eaf4554b3e3aba96d1a31a77171789c1ba0fbe54302cf3b4f407659d33c3b2",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "1389c28799702e67ddb013c39d8ef1b2376fdb3378d5b6d53e955ca7fc9ae621",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "adbe3232b7377a62088a4340597574da5bc4e25e78d1513ad13b7ed1feebc1db",
+  "ubicacion": "Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "48641734c3bd278e21b2e9d78024c5b45c5353694924ba5508b09ec5124f81ed",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "6468f06cdfc602dc8770a1d921c5782a24920a4d6e39ad4e531bc655c9dfbb4e",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "9f96746f11fa707562b12e2d54c199466b59477f77381164b62dbf6613ac55a0",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "7685caa09074803f81381c835910ad5460c396836c9b54429d8f732820dcd414",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "de0001a4cc257bb53bdebcfcb33147a61b7aed6508071628e9fd9fe149880acc",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "f9f5573149a033818f0d1a6f9014e815ad9e989a35d99a9d1f46822aa845f5f3",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "c36a7785c1619fceb8b5ffd593f08c68e86bbd7e9f7e33af4b145960d524e4de",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "028e3a76f6bf3c97262e3e40866b3b3c8c92ba1e96a8caebfcdbe0558746ceab",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "c1b580755b46ccd986e680ebb974ef307cbb4151940969d252ba873e0e5e8b12",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "1b19bc611288c5bc53f21a218bf59ae0fed556cc7d2ca85496f77539b0950eb2",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "bf284728cac5088a8f35d54954071132102ae52ac3418f00409e2c1a70634a11",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "49b49c555e79443beebdd0e121549b55c4838e041ad9214d4797cb1feb8793e9",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "f48525eb399646a9ec4c858edc5810a5140cbfdf3ed9e801b8088760c4840729",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "d6e9c63793df7919c8b56d04c0612020105c6803754410bf496c43b834302fe3",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "f2a336cbc4fc6fa49be95f30ac15598cfb5b12593511bfa57ca27332254dd9bd",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "783f2b5ac8f5adafebfdba344d21b64d360f8a5b885b61d56156dfc1e1f599bb",
+  "ubicacion": "Capítulo II · De los Principios de Protección de Datos Personales",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "eb092a8781a24a82fc9e7530bc39cac772bae1e3799ac553c930490faaa638a4",
+  "ubicacion": "Capítulo III · De los Derechos de las Personas Titulares de Datos Personales",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "558f509a4b6c176b1176abd754318e2c858a28fde829d033a49f4e3d78694714",
+  "ubicacion": "Capítulo III · De los Derechos de las Personas Titulares de Datos Personales",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "39e5c479a66bf5f5f4d033e63bc73c051d0d2044ceb306401c43a22f49d41326",
+  "ubicacion": "Capítulo III · De los Derechos de las Personas Titulares de Datos Personales",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "19b6fe8dcf52bdfcea75832cdfae87eac5f37580c0747027a7076e95f4c99058",
+  "ubicacion": "Capítulo III · De los Derechos de las Personas Titulares de Datos Personales",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "cf0435c23533cc7a564df8c02cad6619b0de09308fbc9eafd2913bf7ab163500",
+  "ubicacion": "Capítulo III · De los Derechos de las Personas Titulares de Datos Personales",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "f2276d85fa9b61e04cb8948059cd743a3c9e7c7f53ee6b07ddc532f0e47e29ca",
+  "ubicacion": "Capítulo III · De los Derechos de las Personas Titulares de Datos Personales",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "fe61423bcd5da39ca2c41d0366605fe214ff1f50d57f7ea618abb5ff0102ab1d",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "de7889b03b816fd075c5ee623afc9fbe31a8f743f58c673194828ca735244050",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "5cc8edab35a934246eb9996085372d6f87bd64ef1b2d0eb2f60703d6104dfe72",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "46d2c82936f1949a2356ef1836bd7f39e181bf473ce2ceaad0bfa039b4f405eb",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "22529fec9682028df5222d3bf9cf42bd348b3ac5145888f525eb318a74353b97",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "34643279bee40f90c3a0070e2f2e39adc715212e8ec64c97035e197db1fe6111",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "6e1dbec7a0dc36701029516b100dfa9c99a18d5238188f062eb634f000613670",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "01cbfb787c9594951f86f227d19681143a5d8374caee55e489f561a7288a2eaa",
+  "ubicacion": "Capítulo IV · Del Ejercicio de los Derechos de Acceso, Rectificación, Cancelación y Oposición",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "f4ea6771d7f5e7f476a1c63cc4962cbdf270a451e86a7db4ceaf258f39fcfe94",
+  "ubicacion": "Capítulo V · De la Transferencia de Datos",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "f087c911673dcbf705b9acb61853cb1927798ee9319ab28e9f18e1e1eec8cbfa",
+  "ubicacion": "Capítulo V · De la Transferencia de Datos",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "1a47346f4293555874d4db30fec47121011f608b3636315cd636c4cf8be9f16f",
+  "ubicacion": "Capítulo VI · De la Autorregulación",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "0d0e07a2e4bf94d9c7fb673946178c21f4c14e30e738af8aca71b45040b5f741",
+  "ubicacion": "Capítulo VII · De la Secretaría",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "7e286db2844a10d6b644e63e3bded8a2e5f401d6ee4e2ed9368f4a4b00fd16d7",
+  "ubicacion": "Capítulo VII · De la Secretaría",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "7391126ea0b186025ab6984d2b86d1c2ee71e3c42317e1566e061ff1214d1d29",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "d033f4d469c43a8d117b23eaaa030ac0ec5175bdde0a6e3660925d3f0c6a3481",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "b8d9dbe054ebd8a8083eebca57186a13c96a29d8e6ff2c24c8cb9b5b353efa89",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "2bae2c166ff6360580ddf4efaf5686d8c9d17069c4364039524c1b3c045bdf8a",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "db7d01a4d78161816873bd1400bb1823027c0b51895f380d8788caafefb4be91",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "fe2158e9543078d95f2f2a478724a0af9ba1158edbef1965f02103f5b1c16a0b",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "e075c5f8925bea85715c1e68367ef4373df3d60233c3abd576e7b37aa130630e",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "1f5cb9fd12afb2ccb46c172d212d09b4093c64ab4ca1f3bfa39af5212b60b106",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "6947e5481f24d5593262482bbcaddac63a54f8242d73f2c583d84d0c7b8a5fa6",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "f34edb0e53491ee5b013af74934dc4f1ee527bea4d4a39c049069b94bc609427",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "9b57a4ba5768725834234d7cc369f4a0b166e502657ef4604570fb4fba8a4180",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "029cfa477abb33529622396fe376c57d97066a82f80baeecc854fd94ab519ec5",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "ecd60b5b69689843f9f5733fa59a5ffb0b57b557ec0193da47003d5fee6a0fd5",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "cde8bbfff9e466b25083c756ec700789d07d1abe72828a941482926e96eaba1b",
+  "ubicacion": "Capítulo VIII · Del Procedimiento de Protección de Derechos",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "c77f53fe464f3d44503f81e74f15d8183cf5a4f3ecffe1241377557ee1395cc0",
+  "ubicacion": "Capítulo IX · Del Procedimiento de Verificación",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "2556c31e1906ba8b31574dcac398f23c9390123c30bd9fc6dc7a21467b839948",
+  "ubicacion": "Capítulo IX · Del Procedimiento de Verificación",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "c204c9690e44e14bac8ca861fb987ca5ca4ed6ce662e685d20c02da64da03d71",
+  "ubicacion": "Capítulo X · Del Procedimiento de Imposición de Sanciones",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "3eb657e858bcdb3e69ba5b53e47c2c003e6edd3ac0cb9a08d7974b6a15c74610",
+  "ubicacion": "Capítulo X · Del Procedimiento de Imposición de Sanciones",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "ff27f4e9517baf950cc97cf7a2dd3ebf5454a14f5b4b7e99c63947f15c6ad865",
+  "ubicacion": "Capítulo XI · De las Infracciones y Sanciones",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "7bdc5e7c8c23e54f7b9309ca395d572b92010b97a3c1635d11d1b435ffbda08a",
+  "ubicacion": "Capítulo XI · De las Infracciones y Sanciones",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "47518f7ad589a8de5011e65fe5f2256726db35846d857d0d856a9d033515d5df",
+  "ubicacion": "Capítulo XI · De las Infracciones y Sanciones",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "a5b112c642f10188d1c69572ba10c1444fabeadbfdce814927db163e922bf54d",
+  "ubicacion": "Capítulo XI · De las Infracciones y Sanciones",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "d964cbd54452bf5e91dfe72311baa050b404f93422805851ae7d0d82260d9622",
+  "ubicacion": "Capítulo XII · De los Delitos en Materia del Tratamiento Indebido de Datos Personales",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "2290c2fa7b7ba2a60e391111d7f6466446ccffd6259e96b0327c04d0bc14cbde",
+  "ubicacion": "Capítulo XII · De los Delitos en Materia del Tratamiento Indebido de Datos Personales",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "9df432628d414969d5e3020e99969c08df852ab0174a0f5e4c58ef18e3eec4f2",
+  "ubicacion": "Capítulo XII · De los Delitos en Materia del Tratamiento Indebido de Datos Personales",
+  "derogado": false
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-LPECG",
+ "nombre": "Ley de Presupuesto de Egresos, Contabilidad Gubernamental y Gasto Público del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/1011.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2023-12-20",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "1e6c271951ee26cd0a027e6848e4cf826339db2546763a0bbf51245f33eebfe2",
+ "sha256_texto": "8bef5b98f15d45571b00e180f04743e8e38a388953590547f9a1d650dec5bd65",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 184,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "contable",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

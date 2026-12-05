@@ -34,7 +34,7 @@ def dir_base() -> Path:
         if (c / "parametros.yaml").is_file() and (c / "reglas.yaml").is_file():
             return c
     raise FileNotFoundError("No encontré parametros.yaml y reglas.yaml: " + ", ".join(str(c) for c in candidatas))
-VERSION_MOTOR = "0.8.0"
+VERSION_MOTOR = "0.9.0"
 
 # Estados de un tramo. Los NO_APLICABLES nunca se usan salvo en simulación.
 ESTADOS_APLICABLES = {"vigente", "por_confirmar"}
@@ -612,7 +612,33 @@ def calc_isn(b, f, entidad, remuneraciones):
     tabla = {e: t for e, t, _c in b.valor("ISN_TASA_TABLA", f)}
     if entidad not in tabla:
         raise SinValor(f"ISN: entidad {entidad} sin tasa cargada")
-    return str(red(D(remuneraciones) * tabla[entidad] / 100))
+    return str(red(isn_base(b, f, entidad, remuneraciones) * D(tabla[entidad]) / 100))
+
+
+def isn_base(b, f, entidad, remuneraciones):
+    """Base del ISN: las remuneraciones del mes menos la deducción a la base que dé la ley de la entidad
+    (Querétaro: 8 veces la UMA mensual, Ley de Hacienda art. 72). Sin deducción cargada, la base son las remuneraciones."""
+    try:
+        deduc = {e: D(v) for e, v, _f in b.valor("ISN_DEDUCCION_BASE_TABLA", f)}
+    except SinValor:
+        deduc = {}
+    if entidad not in deduc:
+        return D(remuneraciones)
+    return max(D(0), D(remuneraciones) - red(deduc[entidad] * b.valor("UMA_MENSUAL", f)))
+
+
+def calc_isn_desglose(b, f, entidad, remuneraciones):
+    """ISN con su base a la vista: remuneraciones, deducción a la base, base gravable e impuesto."""
+    base = isn_base(b, f, entidad, remuneraciones)
+    return {"deduccion": str(red(D(remuneraciones) - base)), "base": str(red(base)), "isn": calc_isn(b, f, entidad, remuneraciones)}
+
+
+def calc_isn_con_adicional(b, f, entidad, remuneraciones):
+    """ISN de la entidad más los impuestos adicionales estatales que se calculan sobre él (p. ej. Chihuahua: 6 % universitario)."""
+    isn = D(calc_isn(b, f, entidad, remuneraciones))
+    adic = {e: D(p) for e, p, _c in b.valor("ISN_ADICIONAL_TABLA", f)}
+    extra = red(isn * adic.get(entidad, D(0)) / 100)
+    return {"isn": str(isn), "adicional": str(extra), "total": str(isn + extra)}
 
 
 def calc_rep_fecha_limite(b, f, fecha_pago):
@@ -1267,6 +1293,218 @@ def calc_efos_efectos_receptor(b, f, monto_sin_iva, iva_acreditado, acredito_mat
     total = isr + red(D(iva_acreditado))
     return {"isr_omitido": str(isr), "iva_omitido": str(red(D(iva_acreditado))), "impuesto_omitido_total": str(total),
             "tramo_cff_108": calc_cff_defraudacion_pena(b, f, str(total))["tramo"]}
+
+
+# ---------- comercio exterior, sociedades y estados financieros (plan de 8 fases, fase 6) ----------
+def calc_contribuciones_importacion(b, f, valor_aduana, tasa_igi, regimen="definitiva", otras_contribuciones="0.00", trato=None):
+    """Importación: IGI (tasa de la LIGIE o de un tratado, la da quien captura), DTA (LFD 49 fr. I u II, con la cuota de la fr. III
+    como mínimo) e IVA (LIVA 27: valor en aduana + IGI + DTA + demás contribuciones, por la tasa general). Al centavo: el pedimento
+    redondea cada contribución con las reglas de su Anexo 22, que no se cargan aquí."""
+    v = D(valor_aduana)
+    igi = red(v * D(tasa_igi) / 100)
+    millar = {"definitiva": "DTA_TASA_GENERAL_MILLAR", "temporal_activo_fijo": "DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR"}
+    if regimen not in millar:
+        raise SinValor(f"régimen {regimen!r}: solo definitiva o temporal_activo_fijo (las cuotas fijas de la LFD 49 se actualizan por el Anexo 19)")
+    if trato == "tmec":  # mercancía originaria con trato T-MEC: arancel de la Lista de México (0 para EE. UU.) y DTA de cuota fija
+        if D(tasa_igi) != 0:
+            raise SinValor("trato T-MEC: la Lista de México (Anexo 2-B) da 0 a toda mercancía originaria de EE. UU.; revisa la tasa")
+        dta = red(b.valor("DTA_CUOTA_FIJA_TRATADO", f))
+    elif trato is not None:
+        raise SinValor(f"trato {trato!r}: solo «tmec» está cargado")
+    else:
+        dta = red(v * b.valor(millar[regimen], f) / 1000)
+        minimo = b.valor("DTA_CUOTA_MINIMA", f)
+        if dta < minimo:
+            dta = minimo
+    base_iva = v + igi + dta + D(otras_contribuciones)
+    iva = red(base_iva * b.valor("IVA_TASA_GENERAL", f) / 100)
+    return {"igi": str(igi), "dta": str(dta), "base_iva": str(red(base_iva)), "iva": str(iva), "total": str(igi + dta + iva)}
+
+
+# ---------- T-MEC (México - Estados Unidos - Canadá) ----------
+def _pct2(x):
+    return D(x).quantize(D("0.01"), rounding=ROUND_HALF_UP)
+
+
+def calc_tmec_vcr(b, f, metodo, base, vmno, umbral_pct):
+    """T-MEC art. 4.5: valor de contenido regional. Valor de transacción: (VT − VMNO) / VT × 100; costo neto: (CN − VMNO) / CN × 100.
+    El umbral lo da la regla de origen específica de la fracción (Anexo 4-B), no hay uno general."""
+    if metodo not in ("valor_transaccion", "costo_neto"):
+        raise SinValor("método: valor_transaccion o costo_neto (art. 4.5.2 y 4.5.3)")
+    base, vmno = D(base), D(vmno)
+    if base <= 0 or vmno < 0 or vmno > base:
+        raise SinValor("la base (VT o CN) debe ser positiva y el VMNO estar entre 0 y la base")
+    vcr = _pct2((base - vmno) / base * 100)
+    return {"vcr_pct": str(vcr), "cumple": "si" if vcr >= D(umbral_pct) else "no"}
+
+
+def calc_tmec_de_minimis(b, f, vmn_sin_cambio, base):
+    """T-MEC art. 4.12: la mercancía sigue siendo originaria si los materiales no originarios que NO cumplen el cambio de
+    clasificación no pasan del 10 % del valor de transacción (sin el flete internacional) o del costo total."""
+    base = D(base)
+    if base <= 0:
+        raise SinValor("la base debe ser positiva")
+    pct = _pct2(D(vmn_sin_cambio) / base * 100)
+    tope = b.valor("TMEC_DE_MINIMIS_PCT", f)
+    return {"pct": str(pct), "tope_pct": str(_pct2(tope)), "cumple": "si" if D(vmn_sin_cambio) * 100 <= base * D(tope) else "no"}
+
+
+def calc_tmec_plazos(b, f, fecha_importacion, fecha_certificacion):
+    """T-MEC: hasta cuándo aceptar la certificación (art. 5.3.6), pedir el trato después de importar (art. 5.11.2) y conservar
+    los registros (art. 5.8.1). Fechas AAAA-MM-DD."""
+    imp, cert = dt.date.fromisoformat(fecha_importacion), dt.date.fromisoformat(fecha_certificacion)
+    vig = _mas_meses(cert, 12 * int(b.valor("TMEC_CERTIFICACION_VIGENCIA_ANIOS", f)))
+    return {"certificacion_aceptada_hasta": vig.isoformat(),
+            "certificacion_vigente_al_importar": "si" if cert <= imp <= vig else "no",
+            "solicitud_posterior_hasta": _mas_meses(imp, 12 * int(b.valor("TMEC_SOLICITUD_POSTERIOR_ANIOS", f))).isoformat(),
+            "conservar_hasta": _mas_meses(imp, 12 * int(b.valor("TMEC_CONSERVACION_REGISTROS_ANIOS", f))).isoformat()}
+
+
+def calc_tmec_entrega_rapida(b, f, pais_importador, valor):
+    """T-MEC art. 7.8: montos mínimos del tratado para un envío de entrega rápida (valor en la moneda del país importador)."""
+    tabla = {r[0]: r for r in b.valor("TMEC_ENTREGA_RAPIDA_TABLA", f)}
+    if pais_importador not in tabla:
+        raise SinValor(f"país {pais_importador!r}: MEX, USA o CAN")
+    _p, moneda, sin_arancel, sin_impuesto, simplificado = tabla[pais_importador]
+    v = D(valor)
+    r = {"moneda": moneda, "sin_aranceles": "si" if v <= D(sin_arancel) else "no", "sin_impuestos": "si" if v <= D(sin_impuesto) else "no",
+         "tramite_simplificado": "si" if v < D(simplificado) else "no"}
+    if pais_importador == "USA":
+        r["aviso"] = "EE. UU. suspendió su monto de 800 USD para todos los países (2025): por confirmar en su fuente oficial"
+    return r
+
+
+def calc_reserva_legal(b, f, utilidad_neta, capital_social, reserva_actual="0.00", tipo_sociedad="sa"):
+    """LGSM 20: separar al menos el 5 % de la utilidad neta del ejercicio hasta que la reserva llegue a la quinta parte del capital social.
+    La sociedad por acciones simplificada no está obligada."""
+    tope = red(D(capital_social) * b.valor("LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL", f) / 100)
+    if tipo_sociedad == "sas" or D(utilidad_neta) <= 0:
+        return {"separar_minimo": "0.00", "reserva_despues": str(red(D(reserva_actual))), "tope": str(tope)}
+    falta = max(D(0), tope - D(reserva_actual))
+    separar = min(red(D(utilidad_neta) * b.valor("LGSM_RESERVA_LEGAL_PCT", f) / 100), falta)
+    return {"separar_minimo": str(red(separar)), "reserva_despues": str(red(D(reserva_actual) + separar)), "tope": str(tope)}
+
+
+def calc_estados_financieros_obligatorios(b, f, tipo_sociedad, cierre_ejercicio):
+    """LGSM 172 (S.A.; el art. 86 no lo extiende a la S. de R.L.), 181 (asamblea ordinaria dentro de los 4 meses siguientes al cierre)
+    y 272 (S.A.S.: informe anual de situación financiera en el sistema electrónico de la Secretaría de Economía)."""
+    cierre = dt.date.fromisoformat(cierre_ejercicio)
+    meses = int(b.valor("LGSM_ASAMBLEA_ANUAL_MESES", f))
+    limite = _mas_meses(cierre, meses)
+    if tipo_sociedad == "sa":
+        return {"estados": "situacion_financiera;resultados;cambios_situacion_financiera;cambios_capital;notas;politicas_contables;informe_administradores;informe_comisarios",
+                "fundamento": "LGSM 172", "aprobar_a_mas_tardar": limite.isoformat()}
+    if tipo_sociedad == "sas":
+        return {"estados": "situacion_financiera_anual_publicada_en_sistema_se", "fundamento": "LGSM 272", "aprobar_a_mas_tardar": ""}
+    if tipo_sociedad == "srl":
+        return {"estados": "", "fundamento": "LGSM 86 (no remite al 172: lo fijan los estatutos)", "aprobar_a_mas_tardar": ""}
+    raise SinValor(f"tipo de sociedad {tipo_sociedad!r}: solo sa, srl o sas")
+
+
+# ---------- civil y mercantil (plan de 8 fases, fase 6) ----------
+def calc_interes_legal(b, f, monto, vencimiento, pago, materia="civil"):
+    """Interés legal cuando no se pactó: CCF 2395 (civil, 9 % anual) o CCom 362 (mora mercantil, 6 % anual, desde el día siguiente
+    al vencimiento). Interés simple sobre año de 365 días (criterio: ninguno de los dos códigos fija la base)."""
+    pid = {"civil": "CCF_INTERES_LEGAL_PCT", "mercantil": "CCOM_INTERES_MORATORIO_LEGAL_PCT"}
+    if materia not in pid:
+        raise SinValor(f"materia {materia!r}: solo civil o mercantil")
+    dias = max(0, (dt.date.fromisoformat(pago) - dt.date.fromisoformat(vencimiento)).days)
+    tasa = b.valor(pid[materia], f)
+    return {"dias": str(dias), "tasa_anual": str(tasa), "interes": str(red(D(monto) * tasa / 100 * dias / 365))}
+
+
+def calc_conservacion_documentos(b, f, fecha_operacion, fecha_declaracion):
+    """Hasta cuándo se guarda: CFF 30 (5 años desde la declaración relacionada) y CCom 38 (10 años como mínimo; se cuentan desde
+    la operación, criterio). Gana el plazo más largo."""
+    fiscal = _mas_meses(dt.date.fromisoformat(fecha_declaracion), 12 * int(b.valor("CFF_CONSERVACION_ANIOS", f)))
+    mercantil = _mas_meses(dt.date.fromisoformat(fecha_operacion), 12 * int(b.valor("CCOM_CONSERVACION_ANIOS", f)))
+    return {"fiscal_hasta": fiscal.isoformat(), "mercantil_hasta": mercantil.isoformat(), "conservar_hasta": max(fiscal, mercantil).isoformat()}
+
+
+# ---------- medios de defensa (después del plan de 8 fases) ----------
+def calc_medio_defensa(b, f, medio, surte_efectos, monto=None, fecha_emision=None):
+    """Plazo para impugnar: recurso de revocación (CFF 121, días hábiles del CFF 12: se calcula el vencimiento), juicio de nulidad
+    (LFPCA 13 y 58-2; vía sumaria si el importe no pasa de 30 UMA anuales a la emisión) y amparo (LAmp 17). En nulidad y amparo
+    cuentan los días hábiles del TFJA y del Poder Judicial, que no están cargados: se da el número de días, no la fecha."""
+    if medio == "revocacion":
+        dias = int(b.valor("CFF_REVOCACION_PLAZO_DIAS", f))
+        r = calc_plazo_dias_habiles(b, f, surte_efectos, dias)
+        return {"plazo_dias_habiles": str(dias), "via": "", "vence": r["vence"], "aviso": r["aviso"]}
+    if medio == "nulidad":
+        dias = int(b.valor("LFPCA_DEMANDA_PLAZO_DIAS", f))
+        via = ""
+        if monto is not None:
+            fe = fecha_emision or f
+            tope = b.valor("LFPCA_SUMARIA_VECES_UMA_ANUAL", fe) * b.valor("UMA_ANUAL", fe)
+            via = "sumaria" if D(monto) <= tope else "ordinaria"
+        return {"plazo_dias_habiles": str(dias), "via": via, "vence": "", "aviso": "Calendario del TFJA no cargado: cuenta los días hábiles del Tribunal."}
+    if medio == "amparo":
+        dias = int(b.valor("LAMP_PLAZO_DIAS", f))
+        return {"plazo_dias_habiles": str(dias), "via": "", "vence": "", "aviso": "Días inhábiles de la Ley de Amparo (art. 19) no cargados."}
+    raise SinValor(f"medio {medio!r}: solo revocacion, nulidad o amparo")
+
+
+# ---------- tiempo extra y prima dominical (después del plan de 8 fases) ----------
+def calc_horas_extra(b, f, salario_hora, horas_extra_semana, salario_minimo="no"):
+    """LFT 66 y 68 (reforma DOF 01-05-2026: tope gradual de horas dobles por semana; las que lo pasan se pagan triples, hasta 4)
+    y LISR 93 fr. I: del tiempo doble se exenta todo si gana el salario mínimo; si no, el 50 % sin pasar de 5 UMA por semana."""
+    h, sh = D(horas_extra_semana), D(salario_hora)
+    limite = b.valor("LFT_HORAS_EXTRA_DOBLES_SEMANA", f)
+    dobles = min(h, limite)
+    triples = h - dobles
+    pago_d, pago_t = red(dobles * sh * 2), red(triples * sh * 3)
+    try:
+        excede = "si" if triples > b.valor("LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA", f) else "no"
+    except SinValor:
+        excede = ""
+    if salario_minimo == "si":
+        exento = pago_d
+    else:
+        exento = min(red(pago_d * b.valor("LISR_EXENTO_TIEMPO_EXTRA_PCT", f) / 100),
+                     red(b.valor("LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA", f) * b.valor("UMA_DIARIA", f)))
+    total = pago_d + pago_t
+    return {"horas_dobles": str(dobles), "horas_triples": str(triples), "pago_dobles": str(pago_d), "pago_triples": str(pago_t),
+            "total": str(total), "exento_isr": str(exento), "gravado_isr": str(total - exento), "excede_maximo_legal": excede}
+
+
+def calc_prima_dominical(b, f, salario_diario, domingos):
+    """LFT 71 (prima de al menos 25 % del salario diario por domingo laborado) y LISR 93 fr. XIV (exenta hasta 1 UMA por domingo)."""
+    n = int(domingos)
+    prima = red(D(salario_diario) * b.valor("LFT_PRIMA_DOMINICAL_PCT", f) / 100 * n)
+    exento = min(prima, red(b.valor("EXENTO_PRIMA_DOMINICAL_VECES_UMA", f) * b.valor("UMA_DIARIA", f) * n))
+    return {"prima": str(prima), "exento_isr": str(exento), "gravado_isr": str(prima - exento)}
+
+
+# ---------- multas por omisión (después del plan de 8 fases) ----------
+def calc_multa_omision(b, f, omitido, momento):
+    """CFF 76 y LFDC 17: multa por omitir contribuciones (no de comercio exterior) según el momento en que se paga.
+    espontaneo: sin multa (CFF 73); antes_acta_final: 20 %; despues_acta_final: 30 %; determinada: 55 % a 75 %;
+    pago_45_dias: la de la resolución menos 20 % de lo omitido."""
+    o = D(omitido)
+    if momento == "espontaneo":
+        a = z = D(0)
+    elif momento == "antes_acta_final":
+        a = z = b.valor("LFDC_MULTA_AUTOCORRECCION_PCT", f)
+    elif momento == "despues_acta_final":
+        a = z = b.valor("LFDC_MULTA_DESPUES_ACTA_PCT", f)
+    elif momento in ("determinada", "pago_45_dias"):
+        a, z = b.valor("CFF_MULTA_OMISION_MIN_PCT", f), b.valor("CFF_MULTA_OMISION_MAX_PCT", f)
+        if momento == "pago_45_dias":
+            r = b.valor("CFF_MULTA_REDUCCION_45_DIAS_PCT", f)
+            a, z = a - r, z - r
+    else:
+        raise SinValor(f"momento {momento!r}: espontaneo, antes_acta_final, despues_acta_final, determinada o pago_45_dias")
+    return {"multa_minima": str(red(o * a / 100)), "multa_maxima": str(red(o * z / 100))}
+
+
+# ---------- IEPS ad valorem (después del plan de 8 fases) ----------
+def calc_ieps_ad_valorem(b, f, concepto, valor):
+    """LIEPS 2: tasa ad valorem del bien o servicio sobre el valor del acto (sin IVA). Las cuotas por litro, por cigarro o por
+    tonelada se actualizan cada año por acuerdo en el DOF y no se calculan aquí."""
+    tasas = {c: D(t) for c, t in b.valor("IEPS_TASAS_AD_VALOREM", f)}
+    if concepto not in tasas:
+        raise SinValor(f"IEPS: concepto {concepto!r} sin tasa ad valorem cargada")
+    return {"tasa": str(tasas[concepto]), "ieps": str(red(D(valor) * tasas[concepto] / 100))}
 
 
 CALC = {k[5:]: v for k, v in globals().items() if k.startswith("calc_")}

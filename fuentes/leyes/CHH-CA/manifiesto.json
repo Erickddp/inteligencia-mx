@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-CA",
+ "nombre": "Código Administrativo del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/9.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2026-08-29",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "3234d6bf08bf6a44a8483ca98237e1753d1844058e87b94c0191173f76e03575",
+ "sha256_texto": "35ae4dd4677cea5ef207401ee8a646711e42d39e3271b9ed214333fc290b6a97",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 406,
+ "derogados": 2,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "administrativo",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

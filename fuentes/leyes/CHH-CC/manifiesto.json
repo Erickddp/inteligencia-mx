@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-CC",
+ "nombre": "Código Civil del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/13.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2024-08-24",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "5a9335eb98124fcdf56c68d5ea7a54736bee3ec18d00589dd23f7b34ee357c8c",
+ "sha256_texto": "1a24f9a767558b0aad9b4dc14654205a969528ada9be8efec78506cdc12b06a8",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 2953,
+ "derogados": 25,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "civil",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

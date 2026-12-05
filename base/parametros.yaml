@@ -16,7 +16,7 @@
 #    pero marcado ARRASTRADO (estimación en pantalla), para que enero no se quede en blanco.
 #    hasta con fecha = vence de verdad (estímulos con plazo, LIF anual): después da SinValor.
 
-version_base: "0.8.0"
+version_base: "0.9.0"
 fecha_corte: "2026-11-05"
 
 parametros:
@@ -1467,14 +1467,44 @@ parametros:
         valor:
           - ["CMX", "4",    "vigente: Código Fiscal CDMX art. 158"]
           - ["MEX", "3",    "vigente: Código Financiero Edomex art. 56"]
+          - ["QUE", "3",    "por_confirmar: Ley de Hacienda del Estado de Querétaro art. 72 (texto del buscador de la SCJN, sin cotejar con La Sombra de Arteaga); la base se reduce con ISN_DEDUCCION_BASE_TABLA"]
           - ["PUE", "3",    "por_confirmar: fuente secundaria"]
           - ["OAX", "3",    "por_confirmar: fuente secundaria"]
           - ["JAL", "3",    "por_confirmar: asimilados posible 5%"]
           - ["BCN", "4.25", "por_confirmar: 1.80% + sobretasas"]
-          - ["CHH", "4",    "por_confirmar: fuentes en conflicto"]
+          - ["CHH", "3",    "por_confirmar: Ley de Hacienda del Estado de Chihuahua art. 75 (texto del Congreso, sin cotejar con el POE); más 6 % de impuesto adicional universitario sobre el impuesto (art. 82, ISN_ADICIONAL_TABLA)"]
           - ["NLE", "3",    "por_confirmar: fuentes en conflicto"]
     nota: "Faltan 24 entidades. Si la entidad no está en la tabla, NO calcular: avisar."
     firma: {validado: false, por: null, fecha: null}
+
+  ISN_DEDUCCION_BASE_TABLA:
+    nombre: Deducción a la base del ISN por entidad (veces la UMA mensual)
+    tipo: tabla
+    columnas: [entidad, veces_uma_mensual, fuente]
+    valores:
+      - desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Ley de Hacienda del Estado de Querétaro art. 72 («deducción a la base equivalente a ocho veces el salario mínimo general vigente en el estado elevado al mes»); la nota del editor de la SCJN remite al transitorio tercero de la ley publicada en el P.O. 16-dic-2016: las referencias al salario mínimo se entienden hechas a la UMA. Texto del buscador de la SCJN, sin cotejar con La Sombra de Arteaga"
+        valor:
+          - ["QUE", "8", "Ley de Hacienda del Estado de Querétaro art. 72"]
+    nota: "«Elevado al mes» se toma como la UMA mensual (UMA diaria × 30.4, Ley para Determinar el Valor de la UMA art. 4 fr. II): POR CONFIRMAR con la Secretaría de Finanzas de Querétaro."
+    firma: {validado: false, por: null, fecha: null}
+
+  ISN_ADICIONAL_TABLA:
+    nombre: Impuestos adicionales estatales que se calculan sobre el ISN (porcentaje del impuesto)
+    tipo: tabla
+    columnas: [entidad, pct_sobre_impuesto, concepto]
+    valores:
+      - desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Ley de Hacienda del Estado de Chihuahua arts. 79 a 82 (impuesto adicional universitario: 6 % sobre los impuestos ordinarios; art. 82 reformado por el Decreto LXVIII/RFLYC/0462/2025, POE 24-12-2025). Texto del Congreso del Estado, sin cotejar con el Periódico Oficial"
+        valor:
+          - ["CHH", "6", "impuesto_adicional_universitario"]
+    nota: "Solo entidades cuya ley se revisó; una entidad que no está aquí no tiene adicional CARGADO (no quiere decir que no lo tenga)."
 
   # ───────── Tipo de cambio ─────────
   BANXICO_SERIE_TC_CFF20:
@@ -4084,3 +4114,345 @@ parametros:
         estado: por_confirmar
         fuente: "RLIVA art. 41 (médico, médico veterinario o cirujano dentista, siempre que cumplan los requisitos de la Ley); texto de la Cámara, sin cotejar con el DOF"
         valor: ["medico", "medico_veterinario", "cirujano_dentista"]
+
+  # ───────────────────────── Comercio exterior (plan de 8 fases, fase 6) ─────────────────────────
+  DTA_TASA_GENERAL_MILLAR:
+    nombre: Derecho de trámite aduanero, tasa general (al millar sobre el valor para el IGI)
+    tipo: numero
+    unidad: al millar
+    valores:
+      - valor: "8"
+        desde: "2005-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. I (fracción reformada DOF 01-12-2004); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  DTA_TASA_ACTIVO_FIJO_IMMEX_MILLAR:
+    nombre: Derecho de trámite aduanero, importación temporal de activo fijo de maquiladoras o programas de exportación (al millar)
+    tipo: numero
+    unidad: al millar
+    valores:
+      - valor: "1.76"
+        desde: "2005-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. II (fracción reformada DOF 01-12-2004); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  DTA_CUOTA_MINIMA:
+    nombre: Derecho de trámite aduanero, cuota de la fracción III que funciona como mínimo de las fracciones I y II
+    tipo: importe
+    unidad: MXN
+    valores:
+      - valor: "461.61"
+        desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. III y penúltimo párrafo de las fracciones («cuando la cantidad que resulte de aplicar las fracciones I y II sea inferior a la de la fracción III, se aplicará esta última»); texto de la Cámara de Diputados (última reforma DOF 07-11-2025), sin cotejar con el DOF ni con el Anexo 19 de la RMF, que actualiza las cuotas"
+
+  # ───────────────────────── T-MEC (México – Estados Unidos – Canadá) ─────────────────────────
+  TMEC_DE_MINIMIS_PCT:
+    nombre: T-MEC, tope de materiales no originarios que no cumplen el cambio de clasificación (de minimis), % del valor de transacción o del costo total
+    tipo: porcentaje
+    valores:
+      - valor: "10"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 4.12 párrafos 1 y 3 (excepciones en el Anexo 4-A; textiles: art. 6.1). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_CONSERVACION_REGISTROS_ANIOS:
+    nombre: T-MEC, años que el importador conserva la certificación de origen y la documentación de la importación
+    tipo: entero
+    valores:
+      - valor: "5"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.8.1 («por un plazo no menor a cinco años después de la fecha de importación»); el exportador o productor que certifica, 5 años desde que la llenó (art. 5.8.2). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_SOLICITUD_POSTERIOR_ANIOS:
+    nombre: T-MEC, plazo para pedir el trato preferencial y la devolución de aranceles después de importar
+    tipo: entero
+    valores:
+      - valor: "1"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.11.2 («a más tardar un año posterior a la fecha de importación o un plazo mayor si está establecido en el ordenamiento jurídico de la Parte importadora»). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_CERTIFICACION_VIGENCIA_ANIOS:
+    nombre: T-MEC, años en que la aduana acepta una certificación de origen desde que se llenó
+    tipo: entero
+    valores:
+      - valor: "4"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.3.6. Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_CERTIFICACION_PERIODO_MAX_MESES:
+    nombre: T-MEC, periodo máximo que ampara una certificación de origen para múltiples embarques de mercancías idénticas
+    tipo: entero
+    valores:
+      - valor: "12"
+        desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 5.3.5(b). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+    firma: {validado: false, por: null, fecha: null}
+
+  TMEC_ENTREGA_RAPIDA_TABLA:
+    nombre: T-MEC, montos mínimos para envíos de entrega rápida sin aranceles, sin impuestos y con trámite simplificado (por país importador)
+    tipo: tabla
+    columnas: [pais, moneda, sin_aranceles_hasta, sin_impuestos_hasta, tramite_simplificado_menos_de]
+    valores:
+      - desde: "2020-07-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "T-MEC art. 7.8.1(f) y 7.8.2. Son los MÍNIMOS que cada país se obligó a tener en su ley; lo que se aplica es su ley interna (en México, las Reglas Generales de Comercio Exterior). Tratado entre México, Estados Unidos y Canadá (T-MEC), publicación consolidada de la Secretaría de Economía (2021, con el Protocolo modificatorio); sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
+        valor:
+          - ["MEX", "USD", "117", "50", "2500"]
+          - ["USA", "USD", "800", "800", "2500"]
+          - ["CAN", "CAD", "150", "40", "3300"]
+    nota: "Estados Unidos dejó de aplicar su monto de 800 USD (de minimis) a los envíos de todos los países desde 2025 por orden ejecutiva: POR CONFIRMAR en una fuente oficial de EE. UU. (Federal Register / CBP), que no está en la red de esta sesión. La calculadora R-216 avisa en lugar de dar por bueno el monto de EE. UU."
+    firma: {validado: false, por: null, fecha: null}
+
+  DTA_CUOTA_FIJA_TRATADO:
+    nombre: Derecho de trámite aduanero, cuota fija por operación cuando un tratado prohíbe cargos sobre el valor (mercancía originaria T-MEC)
+    tipo: importe
+    unidad: MXN
+    valores:
+      - valor: "461.61"
+        desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFD art. 49 fr. IV («importación y exportación de mercancías en las que, de conformidad con los tratados internacionales, no deban aplicarse cargos o derechos sobre el valor que éstas tengan, por cada operación»); T-MEC art. 2.16.3 (ninguna Parte cobra un derecho de trámite aduanero sobre mercancías originarias). Texto de la Cámara de Diputados, sin cotejar con el DOF ni con el Anexo 19 de la RMF, que actualiza la cuota"
+    firma: {validado: false, por: null, fecha: null}
+
+  # ───────────────────────── Sociedades y estados financieros (plan de 8 fases, fase 6) ─────────────────────────
+  LGSM_RESERVA_LEGAL_PCT:
+    nombre: Reserva legal, porcentaje mínimo de la utilidad neta del ejercicio que se separa
+    tipo: porcentaje
+    valores:
+      - valor: "5"
+        desde: "1934-08-04"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LGSM art. 20 (la excepción de la sociedad por acciones simplificada la agregó el Decreto DOF 14-03-2016); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LGSM_RESERVA_LEGAL_TOPE_PCT_CAPITAL:
+    nombre: Reserva legal, tope como porcentaje del capital social (la quinta parte)
+    tipo: porcentaje
+    valores:
+      - valor: "20"
+        desde: "1934-08-04"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LGSM art. 20 («hasta que importe la quinta parte del capital social»); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LGSM_ASAMBLEA_ANUAL_MESES:
+    nombre: Meses siguientes al cierre del ejercicio para la asamblea ordinaria que aprueba los estados financieros (S.A.)
+    tipo: numero
+    unidad: meses
+    valores:
+      - valor: "4"
+        desde: "1934-08-04"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LGSM art. 181 (dentro de los cuatro meses que sigan a la clausura del ejercicio social); texto de la Cámara de Diputados, sin cotejar con el DOF"
+
+  # ───────────────────────── Civil y mercantil (plan de 8 fases, fase 6) ─────────────────────────
+  CCF_INTERES_LEGAL_PCT:
+    nombre: Interés legal en materia civil federal (anual, cuando no se pactó)
+    tipo: porcentaje
+    valores:
+      - valor: "9"
+        desde: "1928-08-30"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Código Civil Federal art. 2395 («el interés legal es el nueve por ciento anual»); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  CCOM_INTERES_MORATORIO_LEGAL_PCT:
+    nombre: Interés por mora en deudas mercantiles cuando no se pactó (anual)
+    tipo: porcentaje
+    valores:
+      - valor: "6"
+        desde: "1889-09-15"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Código de Comercio art. 362 («o en su defecto el seis por ciento anual»); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  CCOM_CONSERVACION_ANIOS:
+    nombre: Años mínimos que el comerciante conserva los comprobantes originales de sus operaciones
+    tipo: numero
+    unidad: años
+    valores:
+      - valor: "10"
+        desde: "2000-05-30"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Código de Comercio art. 38 («por un plazo mínimo de diez años»; artículo reformado DOF 29-05-2000, la fecha de entrada en vigor está por confirmar); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  CFF_CONSERVACION_ANIOS:
+    nombre: Años que se conservan la contabilidad y su documentación, desde la declaración relacionada
+    tipo: numero
+    unidad: años
+    valores:
+      - valor: "5"
+        desde: "2004-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "CFF art. 30, tercer párrafo (cinco años desde que se presentaron o debieron presentarse las declaraciones; actos con efectos que se prolongan: desde la última declaración de ese ejercicio). Fecha de inicio del texto actual por confirmar; texto de la Cámara de Diputados, sin cotejar con el DOF"
+
+  # ───────────────────────── Medios de defensa ─────────────────────────
+  CFF_REVOCACION_PLAZO_DIAS:
+    nombre: Días (hábiles, CFF 12) para presentar el recurso de revocación
+    tipo: numero
+    unidad: días hábiles
+    valores:
+      - valor: "30"
+        desde: "2020-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "CFF art. 121, primer párrafo (dentro de los treinta días siguientes a aquél en que haya surtido efectos su notificación). Fecha de inicio del texto actual por confirmar; texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LFPCA_DEMANDA_PLAZO_DIAS:
+    nombre: Días para presentar la demanda de nulidad ante el TFJA (vía ordinaria y sumaria)
+    tipo: numero
+    unidad: días hábiles
+    valores:
+      - valor: "30"
+        desde: "2016-06-14"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFPCA art. 13 fr. I y art. 58-2, penúltimo párrafo (párrafo reformado DOF 13-06-2016); texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LFPCA_SUMARIA_VECES_UMA_ANUAL:
+    nombre: Veces la UMA anual hasta las que procede el juicio de nulidad en vía sumaria
+    tipo: numero
+    unidad: veces UMA anual
+    valores:
+      - valor: "30"
+        desde: "2026-06-10"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LFPCA art. 58-2, primer párrafo (reformado DOF 09-06-2026; en vigor al día siguiente, Transitorio Primero; 58-2 no está en la lista de plazos del Transitorio Tercero). El texto anterior no está en la biblioteca. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+  LAMP_PLAZO_DIAS:
+    nombre: Días para presentar la demanda de amparo (regla general)
+    tipo: numero
+    unidad: días hábiles
+    valores:
+      - valor: "15"
+        desde: "2013-04-03"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "Ley de Amparo art. 17 (regla general; las excepciones de sus fracciones no se calculan) y art. 18 (cómputo desde el día siguiente a que surta efectos la notificación); texto de la Cámara de Diputados, sin cotejar con el DOF"
+
+  # ───────────────────────── Tiempo extra y prima dominical ─────────────────────────
+  LFT_HORAS_EXTRA_DOBLES_SEMANA:
+    nombre: Horas extra por semana que se pagan al doble (tope de la jornada extraordinaria)
+    tipo: numero
+    unidad: horas
+    valores:
+      - {valor: "9", desde: "1970-05-01", hasta: "2027-12-31", estado: por_confirmar, fuente: "LFT art. 66 (antes: tres horas diarias, tres veces por semana; desde el 1-may-2026: Transitorio Cuarto del Decreto DOF 01-05-2026, 9 horas en 2026 y 2027); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+      - {valor: "10", desde: "2028-01-01", hasta: "2028-12-31", estado: por_confirmar, fuente: "LFT art. 66 y Transitorio Cuarto del Decreto DOF 01-05-2026; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+      - {valor: "11", desde: "2029-01-01", hasta: "2029-12-31", estado: por_confirmar, fuente: "LFT art. 66 y Transitorio Cuarto del Decreto DOF 01-05-2026; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+      - {valor: "12", desde: "2030-01-01", hasta: null, confirmado_hasta: "2030-12-31", estado: por_confirmar, fuente: "LFT art. 66 (doce horas en una semana, hasta cuatro diarias en máximo cuatro días) y Transitorio Cuarto del Decreto DOF 01-05-2026; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LFT_HORAS_EXTRA_TRIPLES_MAX_SEMANA:
+    nombre: Horas por semana que pueden pasar del tope del art. 66 (se pagan con 200 % más)
+    tipo: numero
+    unidad: horas
+    valores:
+      - {valor: "4", desde: "2026-05-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LFT art. 68, segundo párrafo (reformado DOF 01-05-2026, en vigor el 1-may-2026); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LISR_EXENTO_TIEMPO_EXTRA_PCT:
+    nombre: Porcentaje exento de ISR del tiempo extra doble (trabajadores que no ganan el salario mínimo)
+    tipo: porcentaje
+    valores:
+      - {valor: "50", desde: "2014-01-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LISR art. 93 fr. I; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LISR_EXENTO_TIEMPO_EXTRA_VECES_UMA:
+    nombre: Tope semanal de la exención del tiempo extra, veces UMA diaria
+    tipo: numero
+    valores:
+      - {valor: "5", desde: "2016-01-28", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LISR art. 93 fr. I («cinco veces el salario mínimo general... por cada semana»; desde la desindexación, DOF 27-01-2016, las referencias al salario mínimo como unidad de medida se entienden hechas a la UMA, como en EXENTO_PRIMA_VAC_VECES_UMA); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LFT_PRIMA_DOMINICAL_PCT:
+    nombre: Prima dominical mínima, % del salario diario por domingo laborado
+    tipo: porcentaje
+    valores:
+      - {valor: "25", desde: "1970-05-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LFT art. 71, segundo párrafo (reformado DOF 01-05-2026 sin cambiar el porcentaje); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  EXENTO_PRIMA_DOMINICAL_VECES_UMA:
+    nombre: Prima dominical exenta de ISR, veces UMA diaria por cada domingo laborado
+    tipo: numero
+    valores:
+      - {valor: "1", desde: "2016-01-28", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "LISR art. 93 fr. XIV, último enunciado (un salario mínimo por domingo; UMA desde la desindexación, como EXENTO_PRIMA_VAC_VECES_UMA); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+
+  # ───────────────────────── Multas por omisión de contribuciones ─────────────────────────
+  CFF_MULTA_OMISION_MIN_PCT:
+    nombre: Multa mínima por omisión de contribuciones descubierta por la autoridad, % de lo omitido
+    tipo: porcentaje
+    valores:
+      - {valor: "55", desde: "2014-01-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "CFF art. 76, primer párrafo (del 55 % al 75 %; fecha de inicio del texto actual por confirmar); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  CFF_MULTA_OMISION_MAX_PCT:
+    nombre: Multa máxima por omisión de contribuciones descubierta por la autoridad, % de lo omitido
+    tipo: porcentaje
+    valores:
+      - {valor: "75", desde: "2014-01-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "CFF art. 76, primer párrafo; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  CFF_MULTA_REDUCCION_45_DIAS_PCT:
+    nombre: Reducción de la multa por pagar dentro de los 45 días siguientes a la resolución, % de lo omitido
+    tipo: porcentaje
+    valores:
+      - {valor: "20", desde: "2014-01-01", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "CFF art. 76, séptimo párrafo; texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LFDC_MULTA_AUTOCORRECCION_PCT:
+    nombre: Multa por autocorregirse durante la revisión, antes del acta final u oficio de observaciones, % de lo omitido
+    tipo: porcentaje
+    valores:
+      - {valor: "20", desde: "2005-07-24", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "Ley Federal de los Derechos del Contribuyente art. 17, primer párrafo (CFF 76, segundo párrafo, remite a él); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+  LFDC_MULTA_DESPUES_ACTA_PCT:
+    nombre: Multa por autocorregirse después del acta final u oficio de observaciones y antes de la resolución, % de lo omitido
+    tipo: porcentaje
+    valores:
+      - {valor: "30", desde: "2005-07-24", hasta: null, confirmado_hasta: "2026-12-31", estado: por_confirmar, fuente: "Ley Federal de los Derechos del Contribuyente art. 17, segundo párrafo (CFF 76, tercer párrafo, remite a él); texto de la Cámara de Diputados, sin cotejar con el DOF"}
+
+  # ───────────────────────── IEPS ─────────────────────────
+  IEPS_TASAS_AD_VALOREM:
+    nombre: Tasas ad valorem de IEPS por bien o servicio (LIEPS art. 2)
+    tipo: tabla
+    columnas: [concepto, tasa]
+    valores:
+      - desde: "2026-01-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LIEPS art. 2, fr. I incisos A, B, C, F, I, J y K, y fr. II incisos B y C (Decreto DOF 07-11-2025, en vigor el 1-ene-2026, Transitorio Primero). Las tasas anteriores a 2026 no están en la biblioteca. Texto de la Cámara de Diputados, sin cotejar con el DOF"
+        valor:
+          - ["bebidas_alcoholicas_hasta_14_gl", "26.5"]
+          - ["bebidas_alcoholicas_14_a_20_gl", "30"]
+          - ["bebidas_alcoholicas_mas_20_gl", "53"]
+          - ["alcohol_desnaturalizado_mieles", "50"]
+          - ["cigarros", "200"]
+          - ["puros_y_otros_tabacos_labrados", "200"]
+          - ["puros_hechos_a_mano", "32"]
+          - ["otros_productos_con_nicotina", "100"]
+          - ["bebidas_energetizantes", "25"]
+          - ["plaguicidas_categorias_1_y_2", "9"]
+          - ["plaguicidas_categoria_3", "7"]
+          - ["plaguicidas_categoria_4", "6"]
+          - ["alimentos_no_basicos_275_kcal", "8"]
+          - ["videojuegos_violentos_o_adultos", "8"]
+          - ["juegos_con_apuestas_y_sorteos", "50"]
+          - ["telecomunicaciones", "3"]

@@ -1,0 +1,23 @@
+{
+ "clave": "CHH-CPC",
+ "nombre": "Código de Procedimientos Civiles del Estado de Chihuahua",
+ "url": "https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/62.pdf",
+ "fuente": "Congreso del Estado de Chihuahua (texto vigente); cotejar contra Periódico Oficial del Estado de Chihuahua",
+ "ultima_reforma_segun_pdf": "2017-02-22",
+ "ultima_reforma_origen": "encabezado del PDF (Periódico Oficial del Estado)",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "ddbc9dd8b1e03109ad2f2838a32b9580bded3f8bafe4ddab6fa4bf7241de3fcf",
+ "sha256_texto": "22dc019333ef8ee5337ec8e1cc4aa0c4586ef77932567bc92d6315eec65b7c77",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 671,
+ "derogados": 0,
+ "ambito": "estatal",
+ "entidad": "CHH",
+ "materia": "civil",
+ "emisor": "Congreso del Estado de Chihuahua",
+ "diario": "Periódico Oficial del Estado de Chihuahua"
+}

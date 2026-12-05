@@ -1,0 +1,1370 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "430c3d907da70e3eddef172e6996cb540b65489eaf870d442c86ed4d1ce3748b",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "626b32e92efa30588cfec69734acff11a237b848e42447369a7c7831bca6914c",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "0239e426f5ff371ed2f667140039b3f7be5ad686fe73676148daaefa24695133",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "6e850b0b1a854c59005d20915c4efbafa050341edebbaf947bf69df45fe83007",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "b6303834ca0ab8959b75fa77ae1ec5e05efe2c44982c125bc8d3e2bef4da37cf",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "d51d64b4682e0c39834aa4e9aed161a2142ac46ab2f6b31f8c0cbfb17d741708",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "6-bis": {
+  "archivo": "articulos/art-0006-bis.md",
+  "sha256": "828baf20a36456a43a6009446ce261d0f532139540759c501e8e378f31fa49dd",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "971c7f4c7310bae5a9e9ec96637073324b9353d9b0d565a53569268c4fff7391",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "14e21b0712c775246a2a7827c2f190c3ee84b018194b7fae147a740bd33dc79a",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "1e0aa3222fb61222d21de9050035decd016dc0976cd0d3d4ae8781239922a858",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "7ddf768cc63ea1b98d7baf41e0b5b47fc5c90ccec2839b8f33f462a1029f6687",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "7d32c0f9007fa096fdc66b72b5aa854ae639aa249df41fe644eaf7e09fc1dfed",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "909752b0be6b27f4f7c560a268a9bb1d1aaf91eaf95ef6ed9d889227851d7cec",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "afbf46185e5a7144c0d2a20b2dd54b2e6456958d417ce006ef4c8d96b39f2727",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "13-bis": {
+  "archivo": "articulos/art-0013-bis.md",
+  "sha256": "f2e63492cf1b24b953c74d689e68a460b5fca1fe4cacbd806481440d16be437d",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "61cfcd23b9af34611beb8226239e953d7d3e1bfb2c5600d4994f6b7986dc6b24",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "c2b5f07883ff352838e05586aff1897d1c789c33ebb0556f83b79c208b0bf131",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "15-bis": {
+  "archivo": "articulos/art-0015-bis.md",
+  "sha256": "862862ee8ee78da34f35e1a865b10678ca5cacaf96df37450e4833676165f0ca",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "53cd71cc618bd40caa531c8fe1ced5c56677c935910a0f96aa7d2050eaa7b941",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "b8bea081ddf192ea9f1111daa584f0f8821dcf5086a38e8a06a71242c903850d",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "ec1d7d88f9077c60f6362b175e7ce891a58d14729ef4e57a61b8988ada72b755",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "9837925627e5617045e0c23879daaaad2b5a53ec78a1af9617c46bf0fb032e31",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "653b616c91f0f855fa91172bb787c774bef1c6ccd889ce5f6b8eafe72a55712a",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "86dd6fca8442aff5bef63a4ed846f5515085c3b53327f77b0e88040cf10a6ac9",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "bd1df29d4b82cdda2f35bd26acf0a40bdcda1169eaeb84695fd29e3721a43d05",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Primero · Disposiciones Generales",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "c781f26e7c1e5d6bdb7c4546bb64fced681d70c1e248ecf238ee6dccff96de95",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "7767738218b877fac5fbc174c639b70537e83f1a206f078e1f4526a572318006",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "ffcfe06c75d03a0bbf5afec4a1bd34b311df68145b53b03c6424add8c6db3e41",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "7c56fa87139e7e5d5a9c6a8475513f9a43925c25c983a6afec9895d5435352cf",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "83add89c7ad58c692a64e43bcbb87d31c566c94570ee3256873471cc73770805",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "f9b252d1780871a0fb24c55cb0be7de8cda887bbe7ac5619992ad538e299830e",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "ff2850c4e074a979ddde560f62c751232becad5c9d90a5578bfcb40c84eb9454",
+  "ubicacion": "Título Primero · Disposiciones Generales / Capítulo Segundo · De los Ingresos del Estado",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "6cf36f63abd677998a553caa04fb806edf50bd4ccef158dce82c9e23b9ce4385",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Primero · Del Nacimiento y Determinación de la Obligación Fiscal",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "7655e2da4f60ea51565a6d50b67685fb8fa1da69152e23ba8c1ba15bf774eb8b",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Primero · Del Nacimiento y Determinación de la Obligación Fiscal",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "82c3fe0e0a53c8eaae0594d0f934ccb4df93c0e0256efa4d5f6bed6de96ddc6a",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Primero · Del Nacimiento y Determinación de la Obligación Fiscal",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "05803b6ba542a7637f8d2defa0475e788fcb78cb09afeb11ddc530db40ee57bb",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Primero · Del Nacimiento y Determinación de la Obligación Fiscal",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "33186a6b580412291985ca9365f58a5a786832dd3dc0d4920ecc632a93fadde8",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Primero · Del Nacimiento y Determinación de la Obligación Fiscal",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "cab062deec782c9057b3eab3c26c93396b186fa8d97bd70cd0c53e89a46803f9",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "6ed2de4b0c09589038323fe7f1be8db50b4ec3c591541a7f4338c5f4fb81a53f",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "91864b285241fdaa09d8b397b5634a86432daa0930585c0bc41b4f214bb66648",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "2dbdeaad51164da528eb2e41fef33b29e4e903a5abe4ddec79502ada859eb317",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "38-bis": {
+  "archivo": "articulos/art-0038-bis.md",
+  "sha256": "d89143f856f6f675a6b022ae94ab18f3762f95d69471e8361d93e858abf05aa0",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "5dd8a0e12277362066f9b51c244c11eda9e585f03b13179eaf9fce73b13045c4",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "f538fb6d24d77162427f3429fc90ee4d923f3cd839e596e657f20dc967a9f00d",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "1c9393ac1ea2eb545299d8a3122d0e48968a9aec42a49856c41c08407b00646d",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "48a096d1f07268f9e1da1cf012447a1f4005fd9d276a7f914162bf0681ade66d",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "fca077a10762d4d5fc4c403604fd23fc01b83160361a0a9ef1eff7a2342d8504",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "f05af9df6c35f47f900c4c3db9530498068d093ddf317f273b81b69463430867",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "eab666f778fb41f2ac096907dd9cdbd727f477c9c05a68202954aa579513df9b",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "8724a5e90b66cec7888c127c6290f45d53c0cb9a47b138f815ad862889268466",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "f710d63959949a525f2f23053c39ac394a656d32856dcd120804e09588e6862a",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "6b255591ac130e80488d33a0b383624b6194476ef8c499a8085f90a5a3cbedb5",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": true
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "fdc37ba0fe3d4167611789d8e498788d23d67c154906cd41090a9c1b7c66983b",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "a6fe748cb93e1e354666bf0c6e2c93436ba282a121cd2f0745ec4db624a7be7f",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "573c236930972dc3d5521fa0a071010b620b9a672413087b4d13f29677325e9f",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "51-bis": {
+  "archivo": "articulos/art-0051-bis.md",
+  "sha256": "57fe079ac6eb06d5a7669b047fb660e76435ba96979e63258fa7731fac4bcdbf",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "51-bis-1": {
+  "archivo": "articulos/art-0051-bis-1.md",
+  "sha256": "cb7a3de225093aa229e1a9aa3242cff464abfbbfbd8df9538d353d82ff5f4ac6",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "51-bis-2": {
+  "archivo": "articulos/art-0051-bis-2.md",
+  "sha256": "2dea6462895de519a700eafe420f7d32e2dbfa152ee61112107461f03b454542",
+  "ubicacion": "Título Segundo · Del Nacimiento, Determinación y Extinción de la Obligación Fiscal / Capítulo Segundo · De los Medios de Extinción de la Obligación Fiscal",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "23aa8d2783c66049e731ed5fff55721f220ecea79444b0c90580d9f2a5bb9903",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "52-bis": {
+  "archivo": "articulos/art-0052-bis.md",
+  "sha256": "dff7891ae7302226c027fd221a5dfde0bcfc3023e853fefd51e473ad6aec902c",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "52-ter": {
+  "archivo": "articulos/art-0052-ter.md",
+  "sha256": "0e71e7e14bc89ec5eb72a43ed83a1c63635207ad97136c3e2c11487f36245921",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "d6900d0e09544a2f800dd1d3597efc51b9f3cacf25e9dc3ce366900d90380306",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "24e240ada71d08363407994fa3e3333d54ad93c63b0d897c7d727b1c49f3ce2a",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "d30f31f4dc66fba27574a714459c70d8667286ddcd281b321202cba19e878c59",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "55-bis": {
+  "archivo": "articulos/art-0055-bis.md",
+  "sha256": "75392a11828d5f280a75f9b953827584f9ee35405357b20c24f1ca55867f970a",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "530e73d1f816c1eb3f4d7ceeaf28265ba5622ace2ec4a1eb8481be70805cab6e",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "56-bis": {
+  "archivo": "articulos/art-0056-bis.md",
+  "sha256": "18515a8b38ed3f787f14b0fc67ff5d3e6af99e9eeec099dea2774c357d2b381f",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "f727f592c7f4538579e9bb121fd8da39862485f19be183ce4610afa69117f8dc",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "57-bis": {
+  "archivo": "articulos/art-0057-bis.md",
+  "sha256": "a695ee80367ae8b20611ed67380cfe35750391b9cf3e4faab10cf91ccc6f30bb",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "7a7d88e5613b7a65eada41bc5218f149fa14d4f580d359335072fb2aef4a8afc",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "963d950275a45fd33e6adf3c012160d93cc4d60f990ce9f37dd5e3996fed4a54",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "77cea0bfe5b58de68a69d0fed6fcc42be79dd6fef353a3ff48c4d26e3489b43c",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "bce1d2fad75ee83c61523ce0288cf74096115bef02dc620d9c5e79e577ed29d1",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "4272981c9d5a46fb5726ee7248c2e5078cf28fe582bc7d4cb778bdfd566572c5",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "de23a76a192a4d26ae38e2b963fbadc30fe7df1e90c8e19e5fd175191b086b74",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "63-bis": {
+  "archivo": "articulos/art-0063-bis.md",
+  "sha256": "90502bda8d0b627ced9de45e9e6911a68a17295a2604a260f98a92efe41760da",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "63-ter": {
+  "archivo": "articulos/art-0063-ter.md",
+  "sha256": "d9efc5b77422a7a8e51849f1a19e282cd50812e5deb6ed6dbd77a9f629d17d85",
+  "ubicacion": "Título Tercero · De los Derechos y Obligaciones de los Contribuyentes / Capítulo Único · (REFORMADO, P.O. 20 DE DICIEMBRE DE 2014)",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "f44c53f730ffd130173414b7b072158d3c23a57b2ab880f40b17c7108a08b8c1",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "f2beb72c772842e05777dacc344efe6d28061ff060fb5f1c8f996a0f273857bd",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "46c905c020b61c51a676ab5831d81e302acee2d0182c33357d2612291e28fbce",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "4dede3e23d8e11c68277295c249e89880a9d09f716118c2b4b106bea507dbc55",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "131bba9e3909c1a591b575d93c40a0c64cc13a34125868bea6f9db66e262cb47",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "5dda944aefc810c37f80bbff489c6c99de59260a1fc30207c928f53a78715619",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "a78317fef89dbd2d9a5e2938052d659d9091c17c8fb40f91f5df2e92c13bea4a",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "5cfac5ffb2b5c9fc11553c8ad3acdaea0b559459ab821bcafa0b07009350cc53",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "e54b6dbf521c2bd136ca68f87601d6d567c09a6f19f357475406611af56e96e6",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "3a0b2161345e2a880277c77103e995cd11bd89b81b5004a97d4cfc9f2ff48809",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "7771ca9c574b34c1760b990bb7bd17b429f1306dd2c9e31fe9ffa6bec8390cee",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "7bb50ac1f5f501e376407310f2f503772dcc893034c76857526110fed7ace4d7",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "afb5054935fd4228bef56530f1160ac29f4322a7a14fd1407d6e5bebb608e696",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "9cf8b67a9e27d4891b9baeac3890ba81be9d0821ac83d9537f01fd183abe8365",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "fe8b93fed9cb7535cd285a78922cdcc46ed8715e04ed5c2a7cea0ce01a55ac44",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "0e6185c83d45a546b6f063a3aa8bf77bec82ae0fed4dcbde20b213e7f084eeb8",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "a3f2d8cb795a18797185c1ea1efea21288109d5b32cd41d444d63d0ecc0e266f",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "d9f85efea96bef3de25fc8bb7be67803044e2dc305803e0305d55877af87eaf3",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "e8ae076d84b58ec872ad5623579d461f7aa41282eb2310c9d8d8c8498f496a9e",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "2e82a4c36f7e5a700c0caf73625eaf2060b420807657f3a44bd4396ea26701d0",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "229789982eed73a63f694c01423d524e280fd6bf45d79741e1bfd9fc5c87d5af",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "6c4428f478b7639af9ccb30c8012f58d689231bfc11a1da98129c8eabd8e3f82",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "a6e7231a2957d4afe324e817f562b1a5264bf8ea884f2db685c90e6302cd9fb6",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "1fcdc051e796aa28b6c5b2ce42d225a08f0000d249f66f514add777f6e06e49a",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "6e60fd09173b26afcc5467f67456f10332552e07a992a92beebf3446d0a80f2f",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "686cf3fd36c7c880e169ed19caa240c8637d337944fdb91ae9178fba71777661",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "602bb3976dc2f80b4c0f2a7f2a69807f0518b4c5a68d9f43ff17881c07ca6a6a",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "ecc66365678b13f66b9e15b76c5a3bc249999a64aaade132073d86890b3c0e44",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "d3215b8f8853fc474b5f183d80bd73accecbaec46ae8b17c40bfa36ecdd1fc1f",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "4cfac59375cd289a075f3ac42ac84860a748e78d147630cd669a9a041975dee6",
+  "ubicacion": "Título Cuarto · Facultades de las Autoridades Fiscales",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "1bd6b6dae9b77861d9d759e9f6cd36b8aff5eb837f046f7f4d3acb8df9a2ecd2",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "b8947e53a9e8536e935b98dfe9d3b525d245be20a198aabee1b89848909a7269",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "1a70e023cd7a2c78f1a61a191307fe7e041488e29ecf6117b3903c46e1c0b290",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "379f913d5a9b5296eec899856a2979bae104125a6c728e425f2540076829233e",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "2bb06d05ab3f192c715d8debf433264399defee409b507aad7923d419bb6aece",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "3eb1cb1b2796c8f7d8055ffbdc066b4cd6f823459bbd5c576bdbe387f6c7a94c",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "eb0cd97c84e0a8fb81afff27de2d847896598642b26d47bcdda47ed4cceb190a",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Primero · De las Infracciones",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "591438c069c7c6c4faa07aeebf2f3c167753c760407b5ca38bed9d815df7bfef",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Segundo · De las Sanciones",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "6203576c7c7ad2d4bf249e55b06dea30156f2d388bc171668c090cd184560766",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Segundo · De las Sanciones",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "49f66b54272d3348ce25ede656af0781bff781f1b5d4f483b6d36eefbee46e82",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Segundo · De las Sanciones",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "f52bff9f44518fbea6899b8e147abf2a43df9380f7f17b5ca564e4e374cd0482",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Segundo · De las Sanciones",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "37580859bdb4ca8571c8e1201145d93980f1eefe5d6ab72736393856b36ecde7",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Segundo · De las Sanciones",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "1170bd965da44fb72c276c69f34438570726ce7778a1851e371b97e9c1bf9cef",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "876b355016bb3a3445aa99affe8210f5771ded0c971d2d76d2752735412520b4",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "d4a5bca4a971dc3aa541d02ef943d7a682c2aa0f822be8390889f1e8a7c52e6d",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "51d139dfc4f8947e07495bf375cc0526dc9a6f684418faea54b2bf24de46e9bd",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "cd720f42888e43b65e867bbd907de0c2dc0f989da8a17cef71c50f13580f2482",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "a0566b57cc4dd618c1adca99746245105a77c24d810299798b6868eb9c17ccf5",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "6ce9f3bf585fe2c2c3d05467081422b895d7c608b437989bfd923ea5d092c65a",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "a71790c2b5b4f63da85ecc99240944cf6e90e17cba30e4e801e03406057f0f13",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "bf214b777912732f8df8215f5a7a80d887ef8e97f58a148d9c4eeaf69326703c",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "2d3fc67c18a1a2e97efe1befa2c7cd37d871b534849f480c90184b6b4d34652c",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "7188a68de49351acd84d559f94ab305b4638c3a5c32284027d92721a37ddce13",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "e6ef1e7307ed27eaba3008686c39cb17ce9ea745d5e09b5854dd26ec9875f597",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "eaf3bb7d162aa367b72e3d8d6d8db78c446c69a4409f1bd8255ca59f865c4754",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "8a7b59a7176e20a576859dc1c5a29d0c4f881b9b67b35c1a9e6297c6430e5f52",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "e550251596d4b9e71f06078cdfbdb1c41049736664d3e5c2ab531fe02a483087",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "789002f711505718a9fff56b00de841e52cf373303949305afc7b9a6cb2d5709",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "950ee31debf248438bc28ce7017bf17c4b615e7bf12bd90e5627dd551229f68b",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "a153972b30947cd6ec374ff1b16e7a446fce5afed49c430d6b714b5bdc3b805e",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "0f79bac57b0ec928f09cfc63bff2932a662e2b3cf40a92a39fd42ce2821fb369",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "bd514686191a0f17467b9e69e8662e2159f5f89a3bbc84d79a2a7a37268dbdb6",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "bcbed082bb7b984e8b7e4581a5826619892847083f47cc64463c9a2dcfa0bcac",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "83c297e2b924818097d701a28bf0843f3d7423599831123bf1f60828d722c297",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "cf5e11e22d5a66e095d9f37be550d137e9ceff4ff996da83eb8be1674e46ba96",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "79284fe84f352e8d91b277822b489dd86d0e3fee10df76bd7e66aee7a5bb52e9",
+  "ubicacion": "Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales / Capítulo Tercero · De los Delitos Fiscales",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "822dcebe616045517b6977de70f24252cfad8e774c4852f0f4fd193bdf2b1194",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Primero · Del Trámite Administrativo",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "01be5cf85428f4bd610407a14a013fc7635a6136d8171fea7858ee1f88e97c46",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Segundo · De las Notificaciones",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "4f5c18ef72340ee4bce9acf55dab23b415b60b270e5cef001b69bc0aee9f28b9",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Segundo · De las Notificaciones",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "0c2145a00ff4bc7e40690c7041fe478c546b8a715ded2c2fe02cff3fe03cdac9",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Segundo · De las Notificaciones",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "a48822f49e7462f2ebcba4a965c73dbb62cd8bd6fcf9a9ed5133f7de72822f44",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Segundo · De las Notificaciones",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "22dfaa4d2f27afe74a6cbb01cb66248ac9f35acf392aa2eb83c18d1f2b8bc140",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Segundo · De las Notificaciones",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "4dd85dff0cdd67061827178e9f89dae0d4b6bda6c117b2f983c82b8685f2522d",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Segundo · De las Notificaciones",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "a27b7ff1bff5997793507a1511aa82fce20690fba706dac78617ed64b4b10f21",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "233a5414b5cfb5a299371d9cda35ee9131858c92fd945cfa71d58c486014b20a",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "b98f80d35c8bebcb87ea7a4d081c859f4d23a370cc6fd6fb0e7ecda445bd89bd",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "1dfd4bec1505c2783a9c67162649c014b055071f8ee0023d75ed45298151cc2e",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "3d98c38133f21cb2b20e6c325b46c11dbf8ca01e9f4086b091b3958e4b07ed70",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "caa7f5ad4ad4de3a2ff809772717923e47c6f73fb2c74b4cd8735f861b3bcfa4",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "9e612797e2b1b730cbfb9764d26a3d3df05fb499835be25492997f28286eb617",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "8effee4450f5fdce149386d87d741e268c70e794fcf1175608ac4f89dfe3967e",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Tercero · De la Garantía del Interés Fiscal",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "925ae225e54f86890fbea51ab60b15d95c007ef73ae56368e79599ca33a0c191",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "1e9872ffc9546a4154f1c9cdd27c6f3a23a55a1a75cc06c580faeb0d978a61be",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "cadaa4b3082f3b6e64abd8c1febae6af89906d5f16e5fa348f4b210393d6edab",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "cd4cb18f3a61f3c9c9e561939af77e91eba8982aca4b6c3ce72664c628d381dd",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "35824751a9948a74437f26c5cee0fb9cd0c19b92d56aec8d186d4389a381e38f",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "4236f39f4b9cd6967372cc7611a30923955eaf9950caf576c5c6eef25745703d",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "994bdef608db197b2dfa3c79a576ae78e2cf592fc9b7220d2e95efafce73c11e",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "e15dd48eeeff360bf3f9e20f58b3294aa5fb1e1e24ecf3b7e6a5ee640709bc6f",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "f8a9df8295abbaca52814c07ed6891b82a2913a0a21dcaac9aed74dc77f3188b",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "37520b9a0ac1db0230ba8ffdcf1024ec88667bb2b54274160bd1b3533a01c619",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "14527a6fd2cd5b112af6f674e62ffc5f29020bfbda69ebc06478511913991aa5",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "8449519f81b513897fcabde079ddd0b9acd286564a90494a3072106172742282",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": true
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "f6a94f6ce1c5ed71d490e0099524bcb5c7333af589d113600d3ecd10d6532fb3",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "fc0982946a106e49d8be80373650f4916699332c2c7a6fc66c8f4231c231af72",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "eb8a942e63dc6481405b3d530ddefbc297a4437bd9d7d8490c4a9d0ef752cba0",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "f33da8ad6274f1c8cceda6a37e3c88c3a6010fb085d48cb1d960416c5e49a5f1",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Cuarto · Del Recurso Administrativo de Revocación",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "b01cfc3f4c8a840a231b583ad241310721d08b2b3cf4789ab1f8a475f24dccbc",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "a3b787ddfa68731b3c5aab3ef810ef16571a672476d7655c45b6c027361c67a6",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "859e43235d96d9afb0e47d272a7374ada7d4a22528e1a08fd6e1da725eefabe4",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "052e24b37f0264c7f47dd123b4ddad08df4f400017a511eb6541eba008ed9db6",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "48bddb8ef6eab4625c8e61bf3909e2371ff812dcd9f8d54dc4632ddae678db75",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "deef948d79090088180bbbdcf8caaa1dfe1096ddb269c8ba7d403012b7ec9b9a",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "5760eed144be0d2a6fdb95e2d972e45104a10f2ec2ba4434a6ca9985faefaed6",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "68cd3fe6e718eef49b223af967eb876f216113175e1b798334a6e42103d79d00",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "d3d8871d8d46e8fa2ec895b6761162fb5f83cff19f662620ba5a72d4fc64fd38",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "0700a0e7f8d51a0abd197dba388e16f885040211f5176bec961d66dcbe9b46cc",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "e1242ae70aa01d18eeec70891e9efc83c2164f1967ee88f1f4a07fa1b258cece",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "88bd2b2d5fa16a5d06673c3a24c401e6bf5915a106fd4f6306d1146f3b0296a7",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "eaedd25cd82d929a53fc7a97eaf4f5893db42f0b6aa206d85423ab6095d0746a",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "09839589a3955c89306f150f9af3c289184f76f6644f31eb78698d5874ec6c21",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "095bc0cd2981fefce92939c20438768a0c581aeb1ebb7362671e3664992d772a",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "b37d8fb80391057fbd55314435304a6349bc820cfe38db6ba087296c9805c0dd",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "b191f573e4fef16ccb706aed4cb858208e79076460849761f293f48288b3d675",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "c16a46b89f9ba20a42b0853398832f9872495e108267832a00dfff7ab2f1dabb",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "c9f5ee13a4a61c301b7c3fafe31490ddaadecb1b029eacece2429604f6e10431",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "96f096dbff2f7001ed20be3fae68e887fa96b05cf4554a9f2cd996a430970aaa",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "f8a57f433b545da118989567733ab5eb11e9b9a95480f1f3fc4e7ca6470f1c3d",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "01a145181647864213f58d0f2196144a9ce450b8e8f7659565c27e920c786a09",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "88944385fc7d1a792e67949d5b211ea189287695fd2be498c5f86e92064ecb8b",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "9a61ba3f8f3abfcdb190f6b1cc21a2726e275acd8889bd0480ceda6b52c6e4dd",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "9430b33aa1078632c9ebdf4d6ab55554b8dbd4d017df3a3cb3b17c77453d5f80",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "f43df8e05640113ba7e7fe2dc93ff78530f002100554c182177c4e3ea9de6199",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "c4979ad3c2540a2127ef32e57d9123ec1a5b2f9e439944ee6a3b8f5893663a5b",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "dcd3ecbbd88e3dae6dac305efb695c5725384706868231258fba409426164a29",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "fb61da6d0d746618e1921a70e41fd54ab91c7edca89e5b92363d68cc2e94e19c",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "02a4fce7b08b342c334af057f4039dcfb3cdd71a0cfd3c28bc4093eeb661bbd4",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "d675d5f933a7d8d4f75dd115f70f3cee34f01811523493fd5111dffdcbc8dd7e",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "d3809d64ab03b5d10411feef7d6a139728ddfd0976600499b4eeec924b37cd11",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "4775bbf663af66520340a1acfcfe9e15a3788e015bf996ef43e31211a64baa86",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "b49aa84d4e15210885451c908ca0cd522933fe380f3b0cde65ee725d0dd24cc7",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "d0fe8479b3d27b6f51bf60ea0bfd78bfb88a50c157aabd7c99de82ac8b0c5efa",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "ac5399d05a0c0c71d64106d884de164ec670b9ad8f0cd83744e8be36d1bb07ba",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "020d1de59310dff83e1391f06955fae46ad477e490636f1176db6094fae9d6e0",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "f7f9d111ebd3834ac85a8b7bee28206a1cff24efcd952f7b92e7649594e1d3a6",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "c665508698b897747ccfc73cf7548b06c8ee73cf56b55918835c223d1216b5f1",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "553ae9c118b600b71e2104447927d7ac7134a0d75ad44179e6490215d00a7e40",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "b402725c3d9315e4424e590515fbc1a94b45eda546d0a70b21226de7fddbccc0",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "3aab34c453a6ba4216fee0baf8d972d44372c7896ddca236c28d4ecb0ec78542",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "5ef78d1892557cbeee1234f32d94a7cec7b533c2f75029890d4aafb2edfe2a68",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "18ed344e1cf96ffb9cf6f1c88610ad2b52629c826e718d4c1a4bce8e1a59e38b",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "d414abde48078fdef0d7253d979e6ab59469a6451da7dfdbcb6dc57a40c8aa4f",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "11b415315e169d085d6cc8ce239d3d82cf9f05449eca0abaa7917f0ab673028e",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "7ad438e236faed4bde665f3c5d5fa78b6b60bbfcc777d7835696376982cdcb3a",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "6936bac3dd456730011d9fafe58832ad7b37eefda10168aa470706c5aadc7cc3",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "1601d61ef6132bd9d02cf1236300089693f11d7704ef2fed6602c22443dc6988",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": true
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "7d75ad71ab382315ef477477a6eb952a543e686b62b0601727b562683cb2c23e",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "7124973767c614f23bbda467ac2116a83a903a2cd27effeadcf41f092d6fce1f",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "88e7209d9b6df498ef5a82ffeef7bf82d02c7b4bb97a36444d2ef4e7cb0e38bc",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "1c8aa25316faf1d313adfde4daf235645a87ab368f9252d0d0bc17c4d52de72f",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "44c5f231ddce6c18980897df8ebb8b713568cc04115f249731831887e0f21a90",
+  "ubicacion": "Título Sexto · Del Procedimiento Administrativo / Capítulo Quinto · Del Procedimiento Administrativo de Ejecución",
+  "derogado": false
+ }
+}

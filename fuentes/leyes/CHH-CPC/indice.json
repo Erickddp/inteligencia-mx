@@ -1,0 +1,4028 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "6a7768d1c8542bacaccbfa353994526b59468037a42a6c242e0edce2ba137027",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "b684e39949aa52de2d404aec982e857c9573281dda4b6ec8ba0ab1088b11d018",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "487abd19d7a3323763fcb17c975a7b7826fbbb394a882627ae8d8243b91c0419",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "74854a91272de23761f6ea7f0f2f41b5e064fe88b1c7ec12825c1702f9dd05c0",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "02e137ad3c90f2fbffff508cf3b646dec7fecf678d6c0bff0860a0df7b5b6570",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "cf25c2c376052870cd167fd4fd713f098ad285c1c64ada39fdbe047ec4f8962f",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "3ae504c6e3a9a8a0bcead76db65e3ff325ed0d9060427c4211d0a5edf61346d8",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "44131d8dd82de3c7363ac8b21d97b099eb41c6effd51aa3ee9e4b6db0a40dfa7",
+  "ubicacion": "",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "20a2441360ab144141a0a286b2b053db70862a19272f778d01d5369aa27709bf",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "ab69ef57e2bc6fd50ef24c26688b904790040356d9b68adccbe4084f9b891aef",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "89e0114a002593a1c5788d037f57e1588368acc295b6ac4eada0cb63a36ded55",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "fffa8bab7e489ae4996cdeebeac8eca9184da1f0811eb84bac6f1890ae598c0d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "75d843f0b05f0193a4a8bca7899845354025904c62f8e83fbc38d14d665cb495",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "180a81d90ee8b8d6d43197e65bdc2ce9e0a42e81b2bc71e7e5719cd78fc69542",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "4e0467f5f8b20b2176f851abf71309e6a2ca61fe586af6c1cf1129369b7b1e33",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "8d3b7855897aa062143a1e81e60f58c3521dc7371cf4bf8144897b1513feb9b2",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "0ec8a7199ec337a735b73b96bc1fc00d1eb6eb7550aee1936a8e63a41e69e0f8",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "d51847efbd0fc07bf7af8a0a1899f7801ee292aae71eb8d159de75a7f07e682d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "4d12b4e8cede6df84779406a2fb112cd13b34ba08106fd6156c6b5dc4977b70d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "16634fe17a852cbd828bd9633156059cf83b20ce39c676d3ea5d8f8e797bc37b",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "6df8c3046e0dcedbbed24e073674f7c0aa334927210689db557ae510422c4ecb",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "8c7b6cca57410bb94e21580bb6cdf14ce51a922bf3cb791b30c240595c325e4a",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "d821b18f6505e92ff018321ce37168400a1a5dcec248155645c82721f4b10da2",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "8bf3f8446532c8407534c94e3c16b4fd62f1d8fe149fc026d9185477cb8d8b6d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "40cd9dcfffc9a7f489326614f0b428df04a8eae17d706f1d366c299fd5ddddb5",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "93c0e6fa12fb255404cd1a9a84733eb3f538c1b2e7ba0ebccab2f3b3c47514a3",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "5af6ed4c02d248ceaf6a3bb7d3b7171f0bb585a5db713464b29316c167cb67b7",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "f4ed600e2167e7d3e811e02e7220001d344f7f3f2d5f62e5cc35130692c47d2d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "26c379859ea69ed8da9abe0521791c40e32d9c74c19be900aa57ec0c946c562b",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "14af1a2eb00a3bd463e27e1ee37311f126999f905476f2fc43644639c47ed87f",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "9120ae3cd42a8a020dacfa3b77f36bc3a584bb5c33e570b8ad5e8ceeacc14e73",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "ea2242ec40f46d44a840e551ce4ff3af6d92fd949e34e4edfa2edb6fadddd93b",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "e02d39f852a7a7650020b95888a1d2a9e1eea88eb15fd9d95d32a5a1ce0cfbdc",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "6c42a56879acd62d9257481c2abeed87525aae0cf7ea72637bc4c8fa9fe5a975",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "953aaa094cb6cae62a60e2fe82835d13519940e170354e6f89fb9b25df6b68f0",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "710e392b26854e21d8dc2ea60300ac055124f1923cedcfd6c0628ec6e8b023df",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "b1e2df14b772333d91ebddf2d83cf71ac068a1043fb89db2d2c157774809eb2e",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "4d55037ccc9e01d18349c006669fcb128b466641903d49962cb183529cb5f143",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "ff99632aa03eff1083d01897e9b64e57e6604d3c4108c173f31c29ca4522850d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo I · ACCIONES",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "946910659ae119bb80576cb4814af42734ac9cefee883217068695cbcbee12a5",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "1d9d4f78ef0dcb351164d51005bc46159b8bd1ca3c5197d22eef9418670d309e",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "ead1c886185370b3ffe2ae552c338070f13389c0169940f79d322e7c78d98f55",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "9b75879c081083d414e65f17f7e43fbb6282e1fe29fa09c21070eae025b581b1",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "f4a2f7b68772504a27b970affd271f4045c07d3538aea620d1f6f9e28cf58845",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "546cad14490c2eb1e3dcc54eb671b87df32a81e5dafa7e75025169d406a9d5ea",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "90d2feb5cf42fd24e526a9cc4ab8a35e0ae4b5133ea09f4c887029e4200914c7",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "c6df78e4ee93f790dbe2d61304928a8efd5aa3d7fdc0073ae368f57a99f29e1e",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "4418d37d2f76709cd3c29fc8bdce885141f9b9abb0a05bb61f6ad821466a3139",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "b192ab64e8a49da46d0b778f3e51e170d52d44134e539d058e1ed5968e9dac07",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "23bcc7db6798441ff6dc23283a786d2eedb7e80feaa61ab21702f41a97c1dc68",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "500c13025461f6ef511a07e940569a549472010bd1f199eb00e7e06f38d919dc",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "10de67dfe799f6ac31f6d6567185bd4c76a54a8cac2341269bb46e47915a056f",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "f536ce81234c8c95119184273532c9ed2832f205584b32b7f7ab6e663298819d",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "8f9d58b9b6a2b28a81546c0359e884e34369f68f0d328fcae0b83fa14675be05",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "8e29eacc802950e08a52f70608e8d2c3348c53f16bad66f4715ebb71d2eaf94f",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "12003f5640e70b9723b9b7b62b254b15a62f6edf604e19ae8ab625c5cb833517",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "d7b4722c1fe61028626f302b0d4ab6739ea28ac6bdea9c982b900dc893d09c6e",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "2910409aefd41a2fffe7ccd8ae5927497bd0facaf6dd9cb8afc000ca0333f889",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "a984a18f0d50d5c04574138a8cc1cb1bf8d650a32a30507ec220ffcccbb6814a",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "1f43f949992d0e45efb03c48923be53e3bbbd7a68624e34a8c4e9966a7613b77",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "cd02fc9f658de21153ab4680c03ffe68f79d98cf2bb4a1742924fae6ec10e460",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "fb98f03fb5c204b02c4d72ddd622e43fc00611a05fbef6752bc02e3ded3e0b24",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "7416897f9274f701a66b4ad78bc3493e675b689f8e25e12a7555d2c0ff9d9217",
+  "ubicacion": "Título PRIMERO · ACCIONES Y EXCEPCIONES / Capítulo II · EXCEPCIONES",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "0539775c2b850a3d82055f84d6e39fc10946caa58ccef56a1c95ad73715808b4",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "73c61e16d0adbdc339cb6f307969382d7cf8413c9d4cdd832aae6c978c7ad33d",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "697e8dc489fc1f85f739fcc2c6f939e338dbc005fb7d259f4354181df75c852e",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "b2cdb1e4e062103699b1892f750b31b7f1bcd159b25884f3f85d3772dbfe5839",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "9b0d465013771376931e6944e537d7df48266fa0f5240e6d05b814e8768f1daf",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "4bbfe1db9a4d2b9eaddb6eb0fdb8a72281970ff3a001bcfa6cccabec1b2deed0",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "a27bf1fa728938feb7195a54f8a819312f90c03a616905c0b249af8ab32c7a96",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "46449acd72e6622963013c12463c01b8ed9b2a3332cd1e6ad5eff6382c66f432",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "c2d4c4a4b2d5114a60fa0438e1f8ae6081f91be48d1635010a5be12837076fbe",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "2a3a528ddd48f3067900ce67d7fd7e3712ee3ef6ea48f8f8b478de585eb42dde",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "35dbfc30fe0493bc478ed25acc032f6b9187100884e7dca561ed82a69b64a698",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "a74422e26e26f17ddbad16b62ddd933d1d3c227d10a9dcc2927269ac3c1e677b",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "9bf4af6bfa26fdf5eb203def67d0b2e59f6667ded57607e4da06f15ee55dc437",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "961269ed6da5f927ea38078ba6657b41dfaaa51aeba8a7c2c8c6d8c7376334cf",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "2074f940b0a02bafbb2187b43d1a8aec11cf655e94e5b51bb0f81dd11ebf0528",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "f3930e2bf0df5d0f9e24f6478dd42a0d680a887e3324180c98254b737f4a4613",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "4a47c847d2cf7ae92e210ce6ea2247ad7d8289bc897c434471ec6600c68fa5ab",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "b52fb8af97bedb4c0a006e3a8b46bf5937774eed4d27f237f73610bdca97b826",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "effcc403963c03b06b0021d502e49e2f528662e266c66d3ae673f08fcaad42de",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "b6bf0e0839198af25e50ed24a3999057e1f66e004c0a346845e75d83e6237a97",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "0bdde426f1b6eb7cbd1051277d21aa2f5838c3be98f93c5fd6419eb8b2dca127",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "44bc291b3938391f706037eaa6198bbd4afe2513a506ebe8bb411253f428de14",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "d9ef81a3226722feb56c86c5b2f21aef1d3b1e8657247ae07463fc5ed5cf476d",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "d54759a80da9efd9a54f81c31dfd8b4530f79fdfe1aa6457a1aac571626032ba",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "88": {
+  "archivo": "articulos/art-0088.md",
+  "sha256": "8e8b1aa28f02000b2cd80500528e2b3ea45653d6333a1ac6ea4922ba88d97d1b",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "d8b337aa173bf5d7a24a58a9931de541abdf8f63a0598419b6735eca24b0d4f1",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "294b928e4d1450624812c67286900a71c46e24307ad7e3e658e4c525dc527756",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "3584fc3358c42d2afa5f9627ca811727b17d4de5e9a728969719b1197af23df1",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "89f677b3a1406b2970ceda099c4252ed08b77ce46611f45a793cdb057a3d5e88",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "b8a981efe3cf4daecb9321e81ed7f089817ad56edc9a08377bd558c9fb68ff11",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "300d48a0e542e15453864c393a3a72d968c089cfdf6bc6b1b8aa1837a52294af",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "4781a161d812f5802395eeb49f12f45e4b1ee0d2290ef1530822311e1d925a6e",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "08999b38cfd0504c067e5b0fdd6123837298fc3b2b928e0eae4b62b4025fd6ec",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "456eb8e5d8e5ae17964ede0197201e2042627951067fa7c61d0c6f9041a8b765",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo II · ACTUACIONES",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "3d5b6188e25951a03d103324172aba7baadde92fe6aae945090e77a5854104c5",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "e9f792ce7988ae7ba7a8643ae9dbc1481abba105cdc013658bc1ceb1ccb2af3c",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "89d24f4de35070906ea4574eae9417260e596c34eea6168a0edf8d67382382ab",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "df0e412138c1947d838931d2fe78958995ca554fd02bcc17f5ce2cacec1d5bc9",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "cc569eeffe8799a9b2e7d82ba37b2b860ff7f0ae46f21d5cd9e4c402beccc3e9",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "8b80339b14a5912633e077f46a49b6405df58e1271f76e8636d7a32a0ff099ee",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "46401c2c3ddc491f8cf3571f45dd5f51fffa5f7a1fc457f7a8e7b7c6f2ab281c",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "8e3db892d31cb23fcfe1c905891d59d8749aa65d85be8c0a460a20091887b48e",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "678839b0ad1e83adf186e5d493f2394ccf33ba2cf5c830081da8798b985f25aa",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "e32fdf5645713003878ed87de1085a0d90201d1395d0986876f66f3d9f616fe0",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "b120f921b32b39d5688d2e1361cc2adab624f414a5061935fcd5915da6fb8106",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo III · AUDIENCIAS",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "0ef929e16124e544fabee3b84ee917a619c87cbf2101b8c5d268a5390c28365a",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "d12bb952664c7fdfe150bf00268e74145ca1782c5445b6333b9fe70dd7bc740b",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "e402957c6f7bd92a633cf257459ec09bf5e9a4cff4dc624df8b4299384a8539a",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "f5844f9e06025656d4eed1e7310ac51f15b98df27a50c8ea5295f5c7d28c9466",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "8ff9ef0475470749455a81de816f8e09131b32c4353013daa8e9c3fa4e5b75fa",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "02b16d91fc545e3d70dbff9e385f67f5c53774db5e426c89150b095901aaeef4",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "6e956fd97a4015b62fb1e02247675267140d3048ef7fcd25717e44274cae562c",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "f82af02394420fb9eced47531a9d7d5fa51be19eba493a8955a7fd0a30cd5b04",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "904fa7cc04f7ac12a7804912ed734408c457afd3885b6580506bfd57ebe9c3d9",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "340f4f0a26b304bda81e17bbe273776e0c0b51ebd7edb9e8a80f1ec98f13b301",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "1d2689b560216c0987f2b840774fbdb9e44689d21f5937a55ae242a6581e7ff5",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IV · RESOLUCIONES JUDICIALES",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "3db5de85f38c796383365228fcce10a01296fe5412b0350fb38c3cb31421bae3",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "60b04fb21cbf80395658f74e381f2bf1bbc078f5dcd38d55cbce0bf3bc75600c",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "d66fdcc8b52fb014f560ec4d90213970b25dbaf901566704fc6de27382f6a6a7",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "66b5aaffd658b11b6099b41ef94ac636bb015d6cd655b60f57105c95e50210d7",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "2accb242d82313b622b70e0b0cffdeefcc0a7e4a02eda198b5ee2980de59ad67",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "38b4dafc1c0a533355a3bac2b6144b9660b6fe4686cc797a1d1c312a143f83d7",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VI · TÉRMINOS JUDICIALES",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "06293a57895032d6cec6060a44c00f35224a54cef7dccfec79db5756e1a5b892",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VI · TÉRMINOS JUDICIALES",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "9717170a9eeded10aac61cfe245ea791c2eafa3cfbb86376575637bcbfb75e52",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VI · TÉRMINOS JUDICIALES",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "74efff529826b681949f0f5833eae07968387b9dc76b08346fdb07b97f6f1ad6",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VI · TÉRMINOS JUDICIALES",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "c4c09dd94b0778bf5d642ad1e592f4b6cfeaa3a277153a571892acdb1c45544b",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VI · TÉRMINOS JUDICIALES",
+  "derogado": false
+ },
+ "129-bis": {
+  "archivo": "articulos/art-0129-bis.md",
+  "sha256": "c8d4f4d44fd1d3cbb154d4909eeb0976dda5fd90e9d80e89af10aabbb4e122a8",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VI · TÉRMINOS JUDICIALES",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "337b33792ab02fb6adb3169fbda8f89474b704247670d4cb8323d3cafe4b10f5",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "f5f4335f3433fe555a2ad8aaa05c257672425c3bd4b18523495cb0c1c24a3637",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "8bfba99118030481d7efc851d34902352b7828b0db3f4d9ec5e72933c30f8201",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "f719c5ed872b9ea2aa79e5a2e81cc987c001da942c2117f33a2cdb519afe7d5f",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "5e087da3c8908edb0ba1b65dabb64b448d2de9dd4e68d0e85e4d902aff1ea257",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "a7053ff313094016f47c401803b69f61a448a47674a4371bb2d5e275b67bc8c0",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "0c293c4fc838850f8634679f85187f3580819379f022e9008028b0ef5ef6abb8",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "83cc4f57f92d66d308619511966cf09fa6c9addbdab2b66cda0335bbd38c1f09",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "16b3a94abb992a2e115d56245906ab8fd154b754df7dbf76a316fcd9619bf2b6",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "bf737206086dc44161fb2ae0cf0bce3c53a158b664000430588b486373ef9e5d",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "56eecd848c69e15e696005b05cd0bb1ede0571c2ba84751d46ace576d5fc4f73",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "373403ffd86511b59931bd7eef7bc5c78b1195052f2c1c637bbf0ea5421616b8",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "07dd4d520211c3de48cde36a941925501e41d8e67f68fb9ed2cfe683587a1664",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "c7a3094da9877b117822af55fa321b116d285fb88fb1307f21a68d6a65b46ddf",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "d984dee44994163c83f81f9f919405fcad643548e4a85743e41188fdc7074b09",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VII · NOTIFICACIONES",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "a6e44735c58eb082dba9880a750aef7b93e41f925be9e2f253267c1130432e0c",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "b1a73e19fa62af57c872a41282e67945a376d08cd04b4adb401f9bb1e58d00a5",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "f161e23a44549fbcdcc00d24078558d4879d2e98d670e6e1a1a84b2255a6c350",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "3b15707a1e8a3955c1ac1bed9517914f250db99bd6b75cb7c546fde2dfdd1c18",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "5bfd315dec473d87b99dbebd1e2f79058e1ba8a67aaa63818efc89ecc07c7aa0",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "70c22a245c86962c5719c8a8916aa03f7f7359afdadfbf6f191aa7b52a2a39df",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "7d4ac4c6c00412ecb8a5b3760373c917a4bef2f38e768bfe06a702fedfcdc2c0",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "774f98679a94ad1a820d85aa8d227a2d32f4b4e658bf79d14ecafbf417c8ca10",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "8a8f88139f3f84503e4e413186dbbbe2941c2b6cb79872cc6074da53ec336a0f",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "69516d9c743fe696c390bc5693374a0b88396673d55b7720299b425ddc17eb14",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "130d71dcfadb439b82527e99ca18ec15f7660e030a7029ef587c072a0072cc9a",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo VIII · EXHORTOS Y DESPACHOS",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "f4f7a4950a44d457d8d905322089927cce0ac045ef26984cff21e236317e2a83",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IX · COSTAS",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "614e5ceef985070f4e7ae45592eb26effcfac6311b6802513f76557208431470",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IX · COSTAS",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "e1fbc89a5b9947de057cf8083f19ab8cba8e6d80126ee342d2daf2dd82f2cd2b",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IX · COSTAS",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "2f2a718f288eec07448cf1239fc2a7bc0da3204f0dc7302211b6b9172a8e9254",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IX · COSTAS",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "d20efb7a2015b0db3b61e413d56b99bc74b2040e4a3bc402006a70db54aebc7d",
+  "ubicacion": "Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO / Capítulo IX · COSTAS",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "9ead01e66661226bbc99faf5122f143308795e4a31d2a2267b1f9e67d57976b1",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "4aa0a6666476926230184a33bd8373f37100919ae1c3f3f9bd59937484706591",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "048c2923e507b5e0a5ca4aa092ed3f1566e6abc5dd7e171ac49aa95559af6724",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "db524c40880254d2aff54f33b177187692f59e6dc8415f87f69b09907577c402",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "6f87a406a158eabddeea0a68f5ffe45270673b2044757166d16420b46488e5e6",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "516cacfa113c9cd1b97eedadd34a8ffcce53c5d9082207d1034c91087b890d65",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "00edbbd28cbdd822f2e0f24ab4902725bf60e95beba032fe50b8d91b1ca66c01",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "546ce2e843e41550d7bbbc4458ee9521d8411f01092478fd190b850029257f83",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "fe451383974dff62660a6b7658ec5d833c77e9af823f0a67b3dfef0dbe6cb691",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "b7bfaffe05b460474f759a427116ff31e6165091fff84ff09cf656bd7148c51a",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "025df9663455819a1edec6d7f7e2478fa9f92f1de697ca3c2123699474e91695",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "fe58faa4217bc2e64e19a9df617e274db6d3e1a222a863e93d31b4610b0b801d",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "66bd8d6972a6d9e31208b9718540972d88d5e2a22b2c357393dc11c141b0e84b",
+  "ubicacion": "Título TERCERO · COMPETENCIA / Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "9c4c9425cbc7689b60929308ebcc2880846aa8600ceb7bd809c7a90fdaa82dc5",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo I · EXCUSAS",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "2e45b4f6119e0cd0091edd3541bcb972da4ea38c727dbec12e314e801e74aba1",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo I · EXCUSAS",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "eda9c73b11601f7bb9f383a32542fe16c96185c93782f5872cc07149f3c315a9",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo I · EXCUSAS",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "29a678c68dd24804ac15f7dca5537aa436af279ede69a6c0c683185e722545ed",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "0a0d2dbec4394f20a68488ecfbf1f774837f162b6b049dde47fe4ead55351bf4",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "7652321a2c47198d9a03ba9e1de23eb8cfa136648694ac891d9e8f1a64885703",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "92db104266cce5e6c4e92780e2752f159664a9873b38dac3e0e59e9b2548a962",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "35c8e39992e8cfbe694b8454a1902bdc449857c1fb02f219280ca86218cd0ebd",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "5d72638b4d66c23b49fd0b3a5f86cb76c5a1b37eb2fbe2891988c8b721b7ec93",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "9f68496055b9688cc92ded569787bfb1ba0980014e08a27d8b36eaabb3876823",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "3f34197bc4c41f87ee6da4735647a6af5e098ee4208e77a4e8ab4e5df9978bb8",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "313dabed6629bf739f9f912f2f145ee4d442a338e3d4c622f86f4d5dd4cf4763",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "1d6dd96350a08198e8ff59f57591f9dd8bdc1ff9faf503f732baa02e72890bb6",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "e350c08566f7b6862c1981b60ca15549becf62e2890ecaf96827cc62215b70a5",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "e01a5180316b18bf867fc81934601e2a86ca78ca54755091f18c2b8f92052ffd",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "e31fee694f84ef1dd17f562c9ed910d32deff5a70759d294811426ca0917b167",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "37772fe4a1076dbe2625809a8e30d8d6966b2f957dfc7ae499e27a0d6f1550cb",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "17da06c7ff63206fc3c0dd6aee7b5f2dabb6f331334aa9b66f80f0e3813f0caf",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "f51f38ffa7e434a1c2b2540ed9e7c4c4be76a80bc4f738becea481f1e265b60a",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "cf94f78e6654b997616fba7fdc8daeef9f5deb7002191560990f7395a6aa6927",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "fd5a695b5e2ff59079857ea92102efe84b911bc737d6b2367a98d17e9e41a428",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "9a058d4e55bf6a700464a9564c3bc9e1d62f308992a53b02d7e71e2b6aa21eaa",
+  "ubicacion": "Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES / Capítulo II · RECUSACIÓN",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "1617c553c40656d1048805a7e470fea20d328e02749930af5da5093657623ab3",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "5e83f4a4f0c6929a7294b3369a108cd81c58a2688f4a5a94c278ae0a20064c00",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "dbb95a8280d77bd0b4a8d2f54cbce6b3b2ac82f7166d2a7d86d35f0182cdd42d",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "0b31ab7db0e1a431be6e258793518843c2291e765b09f43eaf079fcce52ad626",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "9e22b3b54f2c294bcc4d7998f278358ece66b5777d3ea6a1c494b5a61c2600b1",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "6b2e786895d75c18d73714f9dc32267dbebfbc91fb5a20cc7b2820758e3e34e5",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "bd912abae1e4881c87cc03d76bc49623c16824e83553ec666b0254cd6d700a57",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "ec88b3f17adcac283c57862b12a63d6ff5c13c37b53d54bc57efc7491a4e0a34",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "ad6e4e15817e52d968d7d58968222a84730250477fcfcd2fc7d7dc18eb6ded8b",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "9aafbb920d24f61bf2e579db4bc0702d2eccf9326cd33efd663dbb93637b722a",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "20a36339f9b12e97ea5814e1ee7f17674968b143538dcb2b8ca543954f9f1fc1",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "69c6b37523e87159f3737a61cd6affbfecd76bcdc7c3993c7fc5716c9b190741",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "aed8de67f8b4181eefce496a242fd1cd187c3ab58f5a20976fad659aaf9b3161",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo I · MEDIOS PREPARATORIOS A JUICIO",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "68ae9ca648a1d451e6b2045c51903fbe96afed85a2133cab9bb660be214a0fef",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "0345b18b602e028a707548ca7212c0747179170cacc976124ed2d7f2b632fd14",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "7f6188fe0ec2699da7a5912b02dcf37986b2938cb6c3da9b9c165bf110400484",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "a1cc943d7ef8c442143163cba2477a2ef8c54de7ddbb49a976e8d23b3dcb1c7a",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "8d393a76f08ccd5af3fdf5832afa74d97c31c4daf2deab216f980513c6ef8406",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "81cb857ccc9aff0f29a860eac5f951c23d9483240a47e1714c0c8e98deca5cd8",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "7db13039f59f2fe2d3c333c4a321e393af2267254418e3f94a2c513589824ac0",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "63958bd79055cabb8ab04c37cb3e9060139d239fab654708270bb413d5a32086",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "f6215b6f459300467bc6881c795fae81d97389a716a0f7ccb9cd41b7c3d48762",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "9f7d9d09903a4b323774438b4849d5e6d59d66bbe55290479a9e530d80183ef2",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo II · PRELIMINARES DE CONSIGNACIÓN",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "fd8496c75dc8e705ccae5fa6f4dfb49b1097f47bd69146fe1db71d33cedd456c",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "6eb58fe6bc68256042c587bcf562fd90a034f88cd21e545dcbe2bb0dd361d9b7",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "d709d30f09dfa6015e31024c01cf18c97d9df39a24a78a3b9ccdb04cc04af8a5",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "c27ba70dbee76b028d2f3fac4f1c33e903bdd77e6cdddeb01921f30f57e6fdca",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "05939222d38028d5d009a3f0a47c7d9475884d9b8451b14469d50db779ef1c97",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "a81730e580bcd1c3b369a452eeb19f8a1798f77d74bb5796fff6a396b512bc11",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "9334a0dc36231eb4dd37885fe654e42bed987d49a2f8f19aedade3b1d49f620c",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "ad7c5fb02c7dda01195717ee79a80d0e42a2d34bbc8193873d6df290f64ea07d",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "89d7fead900134b875e207a24c2dd17dd1c70eaae8ec1a63212ed0de15c3b862",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "e468f757de2d8c469271862e122abf971177f7cef26026affa3d76b09388f11e",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "063f32a97139dd551214b3d42844dac2fad887fcdb88848a57db287765f3496d",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "5c353ca1fe8765c5d1129a0ced6b53101cc126e7010fa4de7300d3d2dcb73151",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "2467d40fb889207bda37a68820f5db63b7ab7904b08e385c2979937231488b17",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "71f611e8aa51ccd8bc722c65cc97ab82210f4a909b0e49d3e0628e0d56006b77",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "28aea3d9e73ec50aad7eefaaaa7dde4344d3a5e9339e4ac05125163f3788ecd3",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "3516f9916ada84c77bdf6dadb31f2fbafe98d65a12001608b6fc7227be427547",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "c862d95fbde50c81f6ad4f1c412e083afae528f970e615fdcacfd6ad93a91b22",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "0d58e9efca78e1e58ebe73e06bcf80266f8a51ec9b41ea3a3e23dbe8bed49264",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "b262b4afa5381fb198161e52ff382fd178aa807317c6c36b9daf3609b707c0c3",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "d9c00827e22c4a17773588ddcc4c275a9b83d7a9a39411f3bf6bebead7d97671",
+  "ubicacion": "Título QUINTO · ACTOS PREJUDICIALES / Capítulo III · PROVIDENCIAS PRECAUTORIAS",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "8ef9c854b15789aa9677849373b763625e26778062199414c23e9916c2e2c101",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "8be96ab34ebfb0587cdc9c08a45b46cf07c26f0f74fd202fac815eb04f79bc19",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "d26dd7a87fa4699b6e5ca4c9236c9681a9d9c5e266c51ee10f5a06edf174c693",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "b46f0e711784dd23d99feb3ac1d8513f24f7eea810e0fdccbe31630cd84087dc",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "d42b26bea05507ed992bf6bbef880d0aec2d9db205a3e0006137a753511a3afb",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "e49650372132d3471f4a72ffb7cb55fa551db58e47fc9c2c6b29c90c19283ca4",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "a545b3bd10a82a3a4b113c6966926a1caa6333565306929bc1dc3b6dcfacb312",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "1e3cc31da3eebf414da4f106a1156222ba2dbcc9c16c7bcdbb536d9e049675e9",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "6b00e5e9edea2bbcbdbc3e1287cfcf21039f830adc9ccd0be1fb8baa59d926f1",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "41092623851f2192109cf444d71627719bc87b40b16f9cd61a7b9af6b812c612",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "96a4229279de166af940d31ddc2589540487993d8423c03f28193dfe1ab37e12",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "250": {
+  "archivo": "articulos/art-0250.md",
+  "sha256": "505d81d416c4e3861d9bdb49ee06c026bc4997eaf70fe414f2a12abdabab9d6c",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "251": {
+  "archivo": "articulos/art-0251.md",
+  "sha256": "6757d87f7cf61bfd1eb38e9ff866df8e8d4385637fbb807f559c5849a0d884dd",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "252": {
+  "archivo": "articulos/art-0252.md",
+  "sha256": "328db349a97665563e5cdd1fb3a4b12ee15476ce19178a0518b3bbcf6d6c0669",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "253": {
+  "archivo": "articulos/art-0253.md",
+  "sha256": "2eab8dacf0f4b3ae3dea78fb2105396e5bb8d5ff4b7f437454bdedac769a0ddc",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "254": {
+  "archivo": "articulos/art-0254.md",
+  "sha256": "bb6739f4358790cb312bc2254b1c4529c028474f2079652734058e9dffac42b5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS",
+  "derogado": false
+ },
+ "255": {
+  "archivo": "articulos/art-0255.md",
+  "sha256": "093db73c49a42ec1ba8500671affd08867b8e8daf0e0456244a83879799ba3bc",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "256": {
+  "archivo": "articulos/art-0256.md",
+  "sha256": "7d96e20e7255ebbe2e6abcf28b35b381a9fd8b75069dc546409adc44ed0bd6c8",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "257": {
+  "archivo": "articulos/art-0257.md",
+  "sha256": "a2029e887a5bb31fc5e8e6f7bdf6e11cf59fcfb0a257fcb2801023b17432d744",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "258": {
+  "archivo": "articulos/art-0258.md",
+  "sha256": "3eb6ce21fb50422599ea57e68402dda08142b9e0929e84e2b342c337ddda265c",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "259": {
+  "archivo": "articulos/art-0259.md",
+  "sha256": "2a5ae57472839e90334a1c0f19fe94e6f95773ae325a528f0357e85458cc5ed5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "260": {
+  "archivo": "articulos/art-0260.md",
+  "sha256": "6ea72a02ef2b72e3ea2ab60a75f735384af3b6649b73481f251cc94ab7caa246",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "261": {
+  "archivo": "articulos/art-0261.md",
+  "sha256": "aa137568b0cb3d71c8f9a0ef560db72329a4ec04c6687da289f9c9a656a55aae",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "262": {
+  "archivo": "articulos/art-0262.md",
+  "sha256": "58608d1472ec66c994573c7355fb9b427c5d25ee204c42895a9a8a5894312840",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "263": {
+  "archivo": "articulos/art-0263.md",
+  "sha256": "e14430a2c7848d81f560ef8a830f420614717330137b353347782cc326517d15",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo II · AUDIENCIA PRELIMINAR",
+  "derogado": false
+ },
+ "264": {
+  "archivo": "articulos/art-0264.md",
+  "sha256": "0db96a3511e99fbac9d43f10f43d41cad03472f967fa9d9d38cecab98898dd13",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo III · AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "265": {
+  "archivo": "articulos/art-0265.md",
+  "sha256": "7bf80d28870a4e67cb6955297f27eb81cf4f33b2beeba443eb6416d57f210d9f",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo III · AUDIENCIA DE JUICIO",
+  "derogado": false
+ },
+ "266": {
+  "archivo": "articulos/art-0266.md",
+  "sha256": "7877021911e9d0ad726390dad1fb9abc714a3435ebfe2927fc016b2c269280b3",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo IV · INCIDENTES",
+  "derogado": false
+ },
+ "267": {
+  "archivo": "articulos/art-0267.md",
+  "sha256": "b6e232597e50665afc115c8017b1e98bc6c49c1e1a1b5aa1d747a0e921e9b60d",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo IV · INCIDENTES",
+  "derogado": false
+ },
+ "268": {
+  "archivo": "articulos/art-0268.md",
+  "sha256": "d73329829c6c40b03d8a16b6723c538a4388e66dae5390d6215a5fd71b8785a9",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo IV · INCIDENTES",
+  "derogado": false
+ },
+ "269": {
+  "archivo": "articulos/art-0269.md",
+  "sha256": "4788c916af41572bc684a8bf4b012306946b4f11c6c6767c4cbeab6331d5af41",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "270": {
+  "archivo": "articulos/art-0270.md",
+  "sha256": "9da201654cfd1a9371debecdd669bb98baf3ebe5b716158833698829fa61ea9d",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "271": {
+  "archivo": "articulos/art-0271.md",
+  "sha256": "2dd1278c15db303920291d7110c68434eb5efb3c9490c6fec90430f5109a9af4",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "272": {
+  "archivo": "articulos/art-0272.md",
+  "sha256": "f917711d082c8d78354ecbf7946454af68054832dac7f510f6c69dae3316fe26",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "273": {
+  "archivo": "articulos/art-0273.md",
+  "sha256": "795ea9212f43a666b25d3b03030e732d5a942e1721f9971985a9ec797249810d",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "274": {
+  "archivo": "articulos/art-0274.md",
+  "sha256": "d224e7b9725d098801a832bb88d24191ab63ce4546ccaa78b1604dcfe8907bec",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "275": {
+  "archivo": "articulos/art-0275.md",
+  "sha256": "6e4ac03c541febb70245d56444394696fb3842c619e81f9b986288ea65e71c3a",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "276": {
+  "archivo": "articulos/art-0276.md",
+  "sha256": "efa4e3084e69172ef97253a0da1ed64bb6b437a362280edf7c49315339494c96",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "277": {
+  "archivo": "articulos/art-0277.md",
+  "sha256": "6c315d9d11655a69fa1432e7b6d5c559b67a35fceb29c5a3e1515e9f68b79643",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "278": {
+  "archivo": "articulos/art-0278.md",
+  "sha256": "fcdd9533f8e45da67bba3a4275e8ab7b203635e8eda4fa881bba2f3f298ad2e0",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "279": {
+  "archivo": "articulos/art-0279.md",
+  "sha256": "122b2c55b99b760b5f16b1d444ad49483e94a9dd321486deb97e9f118a776b10",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "280": {
+  "archivo": "articulos/art-0280.md",
+  "sha256": "ce664e378574c210621a8f6e342d79a7076adb0813d8bdbb6205e706448d9e11",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "281": {
+  "archivo": "articulos/art-0281.md",
+  "sha256": "1222dbc0e218211c9877cf0ede56e2c1d3493ef2570b1a1054fa42323f451bd2",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "282": {
+  "archivo": "articulos/art-0282.md",
+  "sha256": "f2e2b7d699accc27f203304069cbd749e971a4a5ed98c621f97199f6c750ee09",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "283": {
+  "archivo": "articulos/art-0283.md",
+  "sha256": "88c472d06ea9662882832bc30085bad861eb27a12a1c8625c8de9150c7d11193",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "284": {
+  "archivo": "articulos/art-0284.md",
+  "sha256": "77e7d5458ec24fae09b36c89ca8012a19ecff89e4c718fbf99765b5072e740fc",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "285": {
+  "archivo": "articulos/art-0285.md",
+  "sha256": "4b4296a37b9d0a967ce84f7d388ae25ce1fb0342b3f7294971ddf4bd97203b59",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "286": {
+  "archivo": "articulos/art-0286.md",
+  "sha256": "e344b3643266be5153e55c23df0e0550e36ada75178f357ea14154614f489518",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "287": {
+  "archivo": "articulos/art-0287.md",
+  "sha256": "635b932095363d44d6a9122f1120662885407de455667535cb34e5f339f9b358",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "288": {
+  "archivo": "articulos/art-0288.md",
+  "sha256": "09cd071e8abf356d78d4177a137b12fd2a697a43777a9f109f15d53d4ca6c343",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "289": {
+  "archivo": "articulos/art-0289.md",
+  "sha256": "1136bf89eef2cb55d69e2610b5e20e2b950081f94a6f8e97ca66bece88d9174f",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "290": {
+  "archivo": "articulos/art-0290.md",
+  "sha256": "0d0b6386d2d23a78d1d4b6e5b42b1ee58d65eb3ad7e12d1f97a66cd681f106e0",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "291": {
+  "archivo": "articulos/art-0291.md",
+  "sha256": "769d97c7d1ab2b34d23850d1dba9475a2ec37f2987d9598fa16a2ad8580edebe",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "292": {
+  "archivo": "articulos/art-0292.md",
+  "sha256": "b4a846ed1c67ed614f6f7944ad089f6c5e1cd0aadfe4eed9980d5c75d7436317",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "293": {
+  "archivo": "articulos/art-0293.md",
+  "sha256": "f051a1725420a1b94e3d4a708ed299ba647bdc1ebdaeb9d716577ee2f506c1a9",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "294": {
+  "archivo": "articulos/art-0294.md",
+  "sha256": "fa94e68c9dc12b419bd0df3df11afb26a84755024cd5fcab4183a1107573b845",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "295": {
+  "archivo": "articulos/art-0295.md",
+  "sha256": "1642239aeb41180e9ed26cd6485f5c966be6aadb6c121584375a857e90fe7f1b",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "296": {
+  "archivo": "articulos/art-0296.md",
+  "sha256": "03debab41f28d00799db35ba30474597c08e77bf0ed842ce6ba68db557a0f61e",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "297": {
+  "archivo": "articulos/art-0297.md",
+  "sha256": "c3797fc0ce0f474f5c4f7cbd162107b682afbb96c2981e49698afb8bf901aeb7",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "298": {
+  "archivo": "articulos/art-0298.md",
+  "sha256": "7bc4e75eae6dffb5065d69daf27f72fa40eeec2e3b72a851b56fbae5c4516de9",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "299": {
+  "archivo": "articulos/art-0299.md",
+  "sha256": "b9813e508dd30375acd0e29ff790ef9d6cd3219661f083d81b0d84c0ab3ff251",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "300": {
+  "archivo": "articulos/art-0300.md",
+  "sha256": "b523754e7d5b78baeb638616312925c376ada068379891b549d124c899e56d8c",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "301": {
+  "archivo": "articulos/art-0301.md",
+  "sha256": "667f8d8ca1ce04ca7d85b45e3fd193e22357e0c4007941f84df1e831bc7094ed",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "302": {
+  "archivo": "articulos/art-0302.md",
+  "sha256": "b54f4d4594997dd88862aa3a73e11108f85b8dffda82a393fe51b694a02b9699",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "303": {
+  "archivo": "articulos/art-0303.md",
+  "sha256": "e8ce3e3448f64d9f0ec8f08aa09ed78f9b6eb1c11f09533a5a59f7c2c9d18cb2",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "304": {
+  "archivo": "articulos/art-0304.md",
+  "sha256": "b3adb6b4c42e1964289d922bdb83d72567a5e5b6ffba857183fd908fa2de1559",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "305": {
+  "archivo": "articulos/art-0305.md",
+  "sha256": "443b118e97baf3cf4b2565728b5631a226f6dfd0e45e879e5a079a49ef672903",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "306": {
+  "archivo": "articulos/art-0306.md",
+  "sha256": "4bd905042bd79d250956165f3e7c6bb0b124b7117606bcaebf79dd8daf78d4a2",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "307": {
+  "archivo": "articulos/art-0307.md",
+  "sha256": "978739eee04600d33c7ebe93ceeab7d3b80bfde0fc9f3c7667b272099a219a4c",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "308": {
+  "archivo": "articulos/art-0308.md",
+  "sha256": "396d0530f8057dc339eb54da81cc83a8380f6c5487fde431e40df4df68603c97",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "309": {
+  "archivo": "articulos/art-0309.md",
+  "sha256": "66a29b679160491d78ad5c8990735dc2cb32bbe1639eb138d6d3b99b6ba38889",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "310": {
+  "archivo": "articulos/art-0310.md",
+  "sha256": "f7d59d30bc2f506f76fc133b6e2ce155ea6fe7162276a036b86369b0de486ed4",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "311": {
+  "archivo": "articulos/art-0311.md",
+  "sha256": "8c6d71aa507114c7755f26e76a465e24a3dabcb0be05e0b6f6cd97cd81c0f2db",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "312": {
+  "archivo": "articulos/art-0312.md",
+  "sha256": "8bd2b819420798fc6592fe1da3db18727f815a75c4a3c19da2048542e8879c93",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "313": {
+  "archivo": "articulos/art-0313.md",
+  "sha256": "2b085bac286383a5beaf3d6274fd1efe6768915da0fb37c4f4379fdfe4301fc3",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "314": {
+  "archivo": "articulos/art-0314.md",
+  "sha256": "0c833a9dd37bbd7bb0e2290e315da04d6733893df98de9d5b11ae62c2f99832f",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "315": {
+  "archivo": "articulos/art-0315.md",
+  "sha256": "e08c36ef557c57fbb7d73fbb4cb4357bd829b7524236853885056e75649c7c54",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "316": {
+  "archivo": "articulos/art-0316.md",
+  "sha256": "b6178edfa9a10c87af3f9e5268f80a9f8b367822c5d0bde9c1b6facf37419841",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "317": {
+  "archivo": "articulos/art-0317.md",
+  "sha256": "6aade32f4ea722bd6ed8d7001d5ce2c67860f7a80c882168d5e5bdead55ba761",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "318": {
+  "archivo": "articulos/art-0318.md",
+  "sha256": "54b5feb561f0fb0a859e9a3d6bd50d895b088cec24dc8471eb10a9d3fd04af23",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "319": {
+  "archivo": "articulos/art-0319.md",
+  "sha256": "a000dc065861a56decc677346f1bc5691cb3aaff0db8d6cc1d0ff61a6c705694",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "320": {
+  "archivo": "articulos/art-0320.md",
+  "sha256": "aa8655533d3f561efc44b04409f4eeef463ab4198a64d465f63042b4f20acbdc",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "321": {
+  "archivo": "articulos/art-0321.md",
+  "sha256": "cb8edfbc7d81fc9f66859961651659c21cd7024c6b4eaab543d5c105712215a4",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "322": {
+  "archivo": "articulos/art-0322.md",
+  "sha256": "b5b02fd04a4ece0e28a039547298f43e59f17a13835192ea6ddda149485db1aa",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "323": {
+  "archivo": "articulos/art-0323.md",
+  "sha256": "60bd0e284f378bbab19ead7c4abe45d9f324406d6fd7cfd00c2009533d57979d",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "324": {
+  "archivo": "articulos/art-0324.md",
+  "sha256": "e5d5017e87a2394502b4ac227e3e38141b8120b7242cc86d90e0b64c84aeaba1",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "325": {
+  "archivo": "articulos/art-0325.md",
+  "sha256": "af09f80262652922e7b07faf53baf22ee12c67c0c391a9bf701888fadf649e85",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "326": {
+  "archivo": "articulos/art-0326.md",
+  "sha256": "7818a7750a90e15fd5350a280e625b78b955d9e0d6e25b54ac2c97af5bf1a994",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "327": {
+  "archivo": "articulos/art-0327.md",
+  "sha256": "59c0cd0780d2f49e8a2fa748ac8b92fdd98b2dba8ff3732e574179f4f2bb2d11",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "328": {
+  "archivo": "articulos/art-0328.md",
+  "sha256": "dcb1189ff9b638735ee38459220f7ddfb4101f74a10c8f1c491c9d81a0935bf7",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "329": {
+  "archivo": "articulos/art-0329.md",
+  "sha256": "8723f13690a686bff1aff25da8aa3af1acaee2de324d032053ab5b01c3a97a55",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "330": {
+  "archivo": "articulos/art-0330.md",
+  "sha256": "53067216aa10693efedb89ba5dc68d4c99bc04eabdcc1ed503b05f9801f1e5a4",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "331": {
+  "archivo": "articulos/art-0331.md",
+  "sha256": "0d89fb16e173473bc003a441d948c790671db82e07a284164d138f4aeb58d38e",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "332": {
+  "archivo": "articulos/art-0332.md",
+  "sha256": "8d72f1ae98409129c01af6bda2b9a8cb3fa502bff81dd93d143f304b1f1c5521",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "333": {
+  "archivo": "articulos/art-0333.md",
+  "sha256": "7d42318d5243882b245e804d2c49d405705f2614a716192f87d5181ea42f757b",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "334": {
+  "archivo": "articulos/art-0334.md",
+  "sha256": "ca7a0ac5f5822b1f498bd52413976d75a703b916f580c3eb9fdc368c4bc8b2e8",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "335": {
+  "archivo": "articulos/art-0335.md",
+  "sha256": "76ae1275e3a4850a1033314f28369b152b011c26eed760c7097e29ee86f0c33f",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "336": {
+  "archivo": "articulos/art-0336.md",
+  "sha256": "9b94496e25e430ec867b23902e615cb1a6eff1a39a6f3ae396ce831e0b366a09",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "337": {
+  "archivo": "articulos/art-0337.md",
+  "sha256": "efc4091c9dfa5b3bebcbd2dc8ffc21f6e028e5f3c3750280889676e40bc6a2fe",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "338": {
+  "archivo": "articulos/art-0338.md",
+  "sha256": "c50a1c3cbb86a93e15c1eb9754b025c0d612c5b6065bbfcff6de822e49417477",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "339": {
+  "archivo": "articulos/art-0339.md",
+  "sha256": "064526fffc5a921b09abb6541228e9dbea242ea9ec7cb6fb05368d42ed4dfce5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "340": {
+  "archivo": "articulos/art-0340.md",
+  "sha256": "69d65c9118af2175875e4f050779e743a5a22968508acfa82ed161a8fbf0ed36",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "341": {
+  "archivo": "articulos/art-0341.md",
+  "sha256": "a13cf4e2ccec1eb3d5b02e2320375065cc9118d7f6b1dc892a1672a860319a90",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "342": {
+  "archivo": "articulos/art-0342.md",
+  "sha256": "fca4f1afd4fdcd521da56c51a2c54310524c4442f4ea83945b88f15921911b28",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "343": {
+  "archivo": "articulos/art-0343.md",
+  "sha256": "f3a39172854f12ec42810a6befae8dc18738fd5d9fa10f676f43643eff88c7db",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "344": {
+  "archivo": "articulos/art-0344.md",
+  "sha256": "4217d409a1dd664a9d194e00a3b15dba025391c6521d4677a774602daf168cd8",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "345": {
+  "archivo": "articulos/art-0345.md",
+  "sha256": "701a64a08b22a04930de2c4eddb1317877c3322424bf32bd672c447f66cf93aa",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "346": {
+  "archivo": "articulos/art-0346.md",
+  "sha256": "e5e09819b1cbb7b83629ab5a6cd3d38162263723c1bb8c7e9a3c3e6bfdbcda7c",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "347": {
+  "archivo": "articulos/art-0347.md",
+  "sha256": "415063167dccef80f800dc82489f4e4929237a128ae006cbdd90e360d8557ffa",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "348": {
+  "archivo": "articulos/art-0348.md",
+  "sha256": "3b2d007d82d82bf6555a503c5d166df3947d3a8bb94817aa8d7090b00ff7e152",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "349": {
+  "archivo": "articulos/art-0349.md",
+  "sha256": "71400fe18d9248f1694d90b6c23c31ffcd5df22feca8822d41fb95d4125939e2",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "350": {
+  "archivo": "articulos/art-0350.md",
+  "sha256": "a2d1f1ee2f45d28fdcc05113dcb21aef63908a60066860fd55d7b7bca843b9b0",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "351": {
+  "archivo": "articulos/art-0351.md",
+  "sha256": "b7b2a98bca0cbfa3142923c0d1249c564558b4546894dc96ddb97c50ad6abde1",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "352": {
+  "archivo": "articulos/art-0352.md",
+  "sha256": "2071efc1c58e767f8ae34a737c9e357f174d3e80129a2234f2a1c9f256df832a",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "353": {
+  "archivo": "articulos/art-0353.md",
+  "sha256": "a613edeef934f240916ae9a327a787b3f454070ebafe7401e02e82ed7eb32ec5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "354": {
+  "archivo": "articulos/art-0354.md",
+  "sha256": "84320b35420161ebaa2163e467acd45f06dd01785aaccf50cb466d08cac9f17b",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "355": {
+  "archivo": "articulos/art-0355.md",
+  "sha256": "91443b296ada2d34073f97d0517c7044859a558f6bbd34638fd7751c9cbf215a",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "356": {
+  "archivo": "articulos/art-0356.md",
+  "sha256": "d6d1bd2f855e6027a223026d962888781f573260a339e68fd6a975063610da97",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "357": {
+  "archivo": "articulos/art-0357.md",
+  "sha256": "de4fdb6df5f8e56c64b1efd799d363292c87c0cc909dd254c46d9ca70cac17c8",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "358": {
+  "archivo": "articulos/art-0358.md",
+  "sha256": "aa58753454b5cb2d5649a59d86c1f5e030fe142b47f15709aa5d8c1447e48cc5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "359": {
+  "archivo": "articulos/art-0359.md",
+  "sha256": "37e2810a95f63a0aecce2597a056f2893d6b973cbad5379da8510acad5f99471",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "360": {
+  "archivo": "articulos/art-0360.md",
+  "sha256": "28e37149797cbaeb74fef651c90626858c4f97af32d675ba394e2b28149e643c",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "361": {
+  "archivo": "articulos/art-0361.md",
+  "sha256": "87b42d78c70077da5d69ed8cfea6f4733481c78033f191ed7bcad663fd5ad874",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "362": {
+  "archivo": "articulos/art-0362.md",
+  "sha256": "373f47181f1ea6228c95e58855824b1df0d481252e1d3954768e6caec782bb57",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "363": {
+  "archivo": "articulos/art-0363.md",
+  "sha256": "11b1ab9107de1c97419963d5ca3d2f87b9d9d53c4e06a18c134c48e442bf1680",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo V · PRUEBAS",
+  "derogado": false
+ },
+ "364": {
+  "archivo": "articulos/art-0364.md",
+  "sha256": "1d37194d4a38b57a611fdcbe759305c2bec15a2f5fdd8ecb48b5fd89ae1836d5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo VI · SENTENCIA EJECUTORIA",
+  "derogado": false
+ },
+ "365": {
+  "archivo": "articulos/art-0365.md",
+  "sha256": "4f6be83036b98f070eff205302b21b10747d71c0f8a709d03e908fdead89b765",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo VI · SENTENCIA EJECUTORIA",
+  "derogado": false
+ },
+ "366": {
+  "archivo": "articulos/art-0366.md",
+  "sha256": "65592be4e56f682c3aea28a0b8f48c224208be7b335b04507e73cee64a304ce2",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo VI · SENTENCIA EJECUTORIA",
+  "derogado": false
+ },
+ "367": {
+  "archivo": "articulos/art-0367.md",
+  "sha256": "fa7bc7c52619b2ba293e780a8c362b9f2729600cc2361d5f6ff031d019904aa3",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo VI · SENTENCIA EJECUTORIA",
+  "derogado": false
+ },
+ "368": {
+  "archivo": "articulos/art-0368.md",
+  "sha256": "88429abe642b7c40fd68894852d0f0f13a7596045656c67d56a71aa65bd5abe5",
+  "ubicacion": "Título SEXTO · JUICIO ORDINARIO / Capítulo VI · SENTENCIA EJECUTORIA",
+  "derogado": false
+ },
+ "369": {
+  "archivo": "articulos/art-0369.md",
+  "sha256": "fc4455195de5bf7749fcc68d3446536ff91770d60c41ad1a1ed4168e21f3e155",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "370": {
+  "archivo": "articulos/art-0370.md",
+  "sha256": "3c2aaf950f39168bbc95b1542835e6ae87d5f9ebca80c657032cf2ba0f160d64",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "371": {
+  "archivo": "articulos/art-0371.md",
+  "sha256": "becc0fee9779f6755d0f02d54dd06920f7d42759ec94718b9c85f6147b299350",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "372": {
+  "archivo": "articulos/art-0372.md",
+  "sha256": "5101b826194b0ef2b112b8c6a42d7cc8ae52efc83849ec795c4defbab991c68d",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "373": {
+  "archivo": "articulos/art-0373.md",
+  "sha256": "e634db4698cd7fe5d10eae0b28152684d62cd62ac89565ba1ebba53c45fe9297",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "374": {
+  "archivo": "articulos/art-0374.md",
+  "sha256": "969516e514031bbbce36b7b6aecd8b12c0a0dc818ef951650fee55783d85cab8",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "375": {
+  "archivo": "articulos/art-0375.md",
+  "sha256": "846870251f5bb5af8ac7cd85d1b9c0e1253e3616f4c9676ac37b0a0696da5420",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "376": {
+  "archivo": "articulos/art-0376.md",
+  "sha256": "3e7ccd94477a99c8bc2b8e387fbf0441d25c4e1bbbdbd5b0dd555104632c6296",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "377": {
+  "archivo": "articulos/art-0377.md",
+  "sha256": "53e6b05a08cfcf1ba6777bedd28d0e1e2d2cbc5f9f9f32b842f433568e26da54",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "378": {
+  "archivo": "articulos/art-0378.md",
+  "sha256": "30959d386967b116575d6f463f11ca51db7a7ff40b20b55c4179262f8191c165",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "379": {
+  "archivo": "articulos/art-0379.md",
+  "sha256": "c15e2672a343177122c5046b3918d34ac6c81dcb85abc381d7e958bc88a62ed6",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "380": {
+  "archivo": "articulos/art-0380.md",
+  "sha256": "8c21215ef88c1ec0ab438c4131e75503758af66cfd4c07338ccd1fac60e6b290",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "381": {
+  "archivo": "articulos/art-0381.md",
+  "sha256": "3b3410b986b3e0c1054d6bb2a3fbbe4a0c0c411e16686406dff75634e74828ac",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "382": {
+  "archivo": "articulos/art-0382.md",
+  "sha256": "b06f74d8820b41de000c557a441f9f7e312e2ab5dacac86455b5a5235f5727c9",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "383": {
+  "archivo": "articulos/art-0383.md",
+  "sha256": "8f36bdfc3736a563d019bbd41919f69f403028fb93f85c6140b44f720dd78233",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo I · ACCIONES ESPECIALES",
+  "derogado": false
+ },
+ "384": {
+  "archivo": "articulos/art-0384.md",
+  "sha256": "720289220ec7cdf9dbe0d08d2943329ea92fba394ae8a59385de042815599d01",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo II · PROCEDIMIENTO EN CASO DE REBELDÍA",
+  "derogado": false
+ },
+ "385": {
+  "archivo": "articulos/art-0385.md",
+  "sha256": "49640004ffe11b5e1127e4a35f30d758f6d53a10f6dc925ca73c2878bd1fc9e2",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo II · PROCEDIMIENTO EN CASO DE REBELDÍA",
+  "derogado": false
+ },
+ "386": {
+  "archivo": "articulos/art-0386.md",
+  "sha256": "6ac3f1da269c9f54edc0169a64b33cce77072cae499c40439f23d2851f606af2",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo II · PROCEDIMIENTO EN CASO DE REBELDÍA",
+  "derogado": false
+ },
+ "387": {
+  "archivo": "articulos/art-0387.md",
+  "sha256": "8bb62b3344dc381626b64ae0dd015324762fedbb28cfd4fdc277d1b3596f20a4",
+  "ubicacion": "Título SÉPTIMO · DISPOSICIONES ESPECIALES / Capítulo II · PROCEDIMIENTO EN CASO DE REBELDÍA",
+  "derogado": false
+ },
+ "388": {
+  "archivo": "articulos/art-0388.md",
+  "sha256": "ed68e6f8a24adc87dd036add9d062be0edeba528a5c88b1d048a3d2d4abb1a1a",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "389": {
+  "archivo": "articulos/art-0389.md",
+  "sha256": "5642a14a0af28959b4cd272c839844650fe59bfb48b0e6188a0fec9bf772094c",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "390": {
+  "archivo": "articulos/art-0390.md",
+  "sha256": "df455ed7a5f73bdfb17c388c4ddf5836ea9db158e04fbb914bddb59a9381e2da",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "391": {
+  "archivo": "articulos/art-0391.md",
+  "sha256": "09df4adb0ee95f54302b0aa4dacd91ecc76e53d3ec3a7247f145269afb860934",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "392": {
+  "archivo": "articulos/art-0392.md",
+  "sha256": "5bb6d96401f6d26959202e0ef5282011ba5ef042e896071378749d9d0ec9e5f2",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "393": {
+  "archivo": "articulos/art-0393.md",
+  "sha256": "1c4db3021310851c76a12b627ee63586116369d5c1c2db5e7bb81a0040bde85a",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "394": {
+  "archivo": "articulos/art-0394.md",
+  "sha256": "9d15e4b4c14a0f9165adcbd76c059af9f64f5af1654cc8ad1b1b0711ce02b900",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "395": {
+  "archivo": "articulos/art-0395.md",
+  "sha256": "50e2c28491e62f2771bb89a88b415b19496f0f1d501b5c9bea3f998226a532d0",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "396": {
+  "archivo": "articulos/art-0396.md",
+  "sha256": "7bcff44e891f242a967de89ee355ad013db26ec5a15857266ba580cb52007916",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "397": {
+  "archivo": "articulos/art-0397.md",
+  "sha256": "22cfbdbc6a7c7b2c67fe98a67a0a43496b97806762d32dee4fd68194bb940bfe",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "398": {
+  "archivo": "articulos/art-0398.md",
+  "sha256": "70f3f7e5536b50b73d5f4d4e3a05cf955f2eea191d7713438fb1cf830c1bf1ad",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "399": {
+  "archivo": "articulos/art-0399.md",
+  "sha256": "d12e3f3ddb4fea7717de19823434c1946217856608e638f4516c68a6dc17f156",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "400": {
+  "archivo": "articulos/art-0400.md",
+  "sha256": "528b9df0b9e899cca2092b7f978fad5c0599fa20f776ac1fb3b0eb0c55f52634",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "401": {
+  "archivo": "articulos/art-0401.md",
+  "sha256": "786e29b4b5088706d7ce1df4cea716a4c519281fc1106c3f983876ee613cd976",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "402": {
+  "archivo": "articulos/art-0402.md",
+  "sha256": "1f630c6a167d34d7d5cf5b2702565f675ac634ff29a9d52d66ff601f71159ed6",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "403": {
+  "archivo": "articulos/art-0403.md",
+  "sha256": "02d226fdc62f06a70f9e35caaf4f2422ce6aa364d217c1a759e9e49d95acdca8",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "404": {
+  "archivo": "articulos/art-0404.md",
+  "sha256": "f0631b97403e22cc51eb075500cc87298deb9270895d62f7aa61cea692c0f442",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "405": {
+  "archivo": "articulos/art-0405.md",
+  "sha256": "327f3d4165bcac9a380eed9a13b7ff09e4782145b14f85f5d6fa6c731f0dfd02",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "406": {
+  "archivo": "articulos/art-0406.md",
+  "sha256": "6937b312ebbcd0ef9885c3d0617cd5e7744227e3cd21563d811f556dc87e191b",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "407": {
+  "archivo": "articulos/art-0407.md",
+  "sha256": "4cc15339c75d9cfb6c32d9d3c14241ce3ed0f22da21ed40acc4243c3e28b81d9",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "408": {
+  "archivo": "articulos/art-0408.md",
+  "sha256": "4f7f20a26c8cf58958c2714f5cf10e7d1ed49b5e842d8eb5c9918f5a760455d1",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "409": {
+  "archivo": "articulos/art-0409.md",
+  "sha256": "be07fbed64e0c0b3cf02a3a9b5bbd521d670ec6001bca6d5554567d5e076b063",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "410": {
+  "archivo": "articulos/art-0410.md",
+  "sha256": "b3b630855002fa50fe488d32079835f71308ec9e36a3ce88629e3407f03bcf89",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "411": {
+  "archivo": "articulos/art-0411.md",
+  "sha256": "63923a0c006bf4bcf1292a59783ad3088261989f5bd9deeedcbe961f724a4a9d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "412": {
+  "archivo": "articulos/art-0412.md",
+  "sha256": "deb435c21acd10b7b5a57b9120793991d44ac2bb27f8b7fd0bb4b8b9f486ffc5",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "413": {
+  "archivo": "articulos/art-0413.md",
+  "sha256": "614a08fbe5e8fa2d5b6b8d0f34e305bf397b97ac67b7326e84490e8060ce89f0",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "414": {
+  "archivo": "articulos/art-0414.md",
+  "sha256": "97dc316b3a35315a61ea224277e58de72cb105caec1ba1f8d2932783af474a7a",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "415": {
+  "archivo": "articulos/art-0415.md",
+  "sha256": "17cfcf7ad52389fa944a31b21c3601f678ed0ec3017923dad2bd6d99bb2b8968",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "416": {
+  "archivo": "articulos/art-0416.md",
+  "sha256": "256b2ac2bba67fe38ba45ec811eb75a0cec992f62601ff80d9cfa4cb913ef0cf",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "417": {
+  "archivo": "articulos/art-0417.md",
+  "sha256": "66db780de9eba84c62ac97b0c3a5344800d93c3358d39ef36c9a291e20be62c4",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo II · SUCESIÓN TESTAMENTARIA",
+  "derogado": false
+ },
+ "418": {
+  "archivo": "articulos/art-0418.md",
+  "sha256": "cdcfeb90373ebce48fd66149a91f675ee1d9448973ba4f8e26aa810ac8ce73cb",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "419": {
+  "archivo": "articulos/art-0419.md",
+  "sha256": "73f2b86460d6e702815a3059a58b0508f27083be825d2ea40d93ca9cb8d5b085",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "420": {
+  "archivo": "articulos/art-0420.md",
+  "sha256": "41f35ed9dbae5192adc658ef02f74ce3a18e2a3077098b29d1e580854334af6b",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "421": {
+  "archivo": "articulos/art-0421.md",
+  "sha256": "0f38d742090184cc2b2699b416831f21e41b8300388e879d790440c2ee4fb450",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "422": {
+  "archivo": "articulos/art-0422.md",
+  "sha256": "eb05e5fee5aadf47c9ba1ab6c14bccd12da571a602dbb4a321cae59c8e9d9198",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "423": {
+  "archivo": "articulos/art-0423.md",
+  "sha256": "2a8711fc8bacff94617fcafa1dd17a1e1eee2ca95c444e289c70663936903291",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "424": {
+  "archivo": "articulos/art-0424.md",
+  "sha256": "48942c68201ab90cda015b32dbf2caa11ccb875d1d7e67b8f8760560ba0a2c9d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "425": {
+  "archivo": "articulos/art-0425.md",
+  "sha256": "3a3e2095c34836c67e88c9ebd231cba6a9f6da6c4140998131a0688dddb22ffd",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "426": {
+  "archivo": "articulos/art-0426.md",
+  "sha256": "8dd092f019901f9947e09f69534e620edd124de1a8fad2378cf3a15300be55ae",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "427": {
+  "archivo": "articulos/art-0427.md",
+  "sha256": "1ec2da322443d994e2e6235fb4a6122b51206ffcade18975fe9523bfa71aa9cd",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "428": {
+  "archivo": "articulos/art-0428.md",
+  "sha256": "418d099f301d42ea181dafcdb832961cc40bc8297d413e00919d7e5bf3851cfe",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "429": {
+  "archivo": "articulos/art-0429.md",
+  "sha256": "02559cd87f34e5d87e3334aeac08d7131ee71f7d48af658ee554e604a93c71d8",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "430": {
+  "archivo": "articulos/art-0430.md",
+  "sha256": "5a450c1133702c8187b6449cbf583aa3171d3c7e3a3416a8f1cc4e0609860884",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo III · INTESTADOS",
+  "derogado": false
+ },
+ "431": {
+  "archivo": "articulos/art-0431.md",
+  "sha256": "3679ceec64ea73f138100a0bfe480afc558f10ab3cf2388e505cfb4d44655e02",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "432": {
+  "archivo": "articulos/art-0432.md",
+  "sha256": "1cc45a37a10e213b2ac63b24093dcf52789cb35e8f39fc73991e6074c75e58e1",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "433": {
+  "archivo": "articulos/art-0433.md",
+  "sha256": "5b7fab57924be3e6b6cd3ac578140eea12bb8f64f4a410f6133a2a3639179a40",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "434": {
+  "archivo": "articulos/art-0434.md",
+  "sha256": "71ca80e49560dc59846d91ab0d29392c2cf350ffd60caa217ea3d374404ce5eb",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "435": {
+  "archivo": "articulos/art-0435.md",
+  "sha256": "fed7ceac70af2e78bdf61edd9df30146e616790a601e085ee9f06a2671bad27e",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "436": {
+  "archivo": "articulos/art-0436.md",
+  "sha256": "a64ea4b578b02c8854549857ce96dab7dc95269d3535f5444be1fe3917a6685b",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "437": {
+  "archivo": "articulos/art-0437.md",
+  "sha256": "cabeef23cafb1a8065cecbf2883cd516306bc5907312b1bb2c4fa614bbfd8f9d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "438": {
+  "archivo": "articulos/art-0438.md",
+  "sha256": "bedba0a86fbc3f5f5a7e0a1c85f57b77c46f88f311da7ece225f5d8ed5cbe2a1",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "439": {
+  "archivo": "articulos/art-0439.md",
+  "sha256": "64ac5d28cf5857701092970a3ef5d870519ef00a09e7664f1b052311923083ea",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "440": {
+  "archivo": "articulos/art-0440.md",
+  "sha256": "d58f6e000b204db0c932545f49454ad54327ba9f4794b54053d0f2dabcaa24de",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "441": {
+  "archivo": "articulos/art-0441.md",
+  "sha256": "6f7a64157a6188722596a0bba782faa8c9d4a9d3cf7245aa8e7515b9f07d166d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "442": {
+  "archivo": "articulos/art-0442.md",
+  "sha256": "8f21a1ea268461ecbbeff80ca0bc0583e1a48045b385193af50fe0caeffc3403",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "443": {
+  "archivo": "articulos/art-0443.md",
+  "sha256": "b783c5d57edf1ce91d55e61565009774e6e01a1f19d6ee49b5bfeebfdfe61d6b",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IV · INVENTARIO Y AVALÚO",
+  "derogado": false
+ },
+ "444": {
+  "archivo": "articulos/art-0444.md",
+  "sha256": "4c75e214b5403136f5ff49f8758e65e82a3683ed881173cd765cd8cad6cbd3a6",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "445": {
+  "archivo": "articulos/art-0445.md",
+  "sha256": "22529a17d1a4b2706351dfc9456b831e1b8a8ddfe931155ecc2c9e46ce83d0bc",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "446": {
+  "archivo": "articulos/art-0446.md",
+  "sha256": "2fa62dcda08de7beaf59c00a8973f5814b68f32b99a1b37e796284fce3e638ae",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "447": {
+  "archivo": "articulos/art-0447.md",
+  "sha256": "592ba1155c87a059f252319d6624478ac3378978eee822abff782cda7aa76d8d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "448": {
+  "archivo": "articulos/art-0448.md",
+  "sha256": "edefa00abc3d22d418a2a6d048c5d2ae4c9b9ced258458d119b279290463fafa",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "449": {
+  "archivo": "articulos/art-0449.md",
+  "sha256": "1e4d8e7eb8f8fa224a1b1cacc150407f7141238d2548dc82d170e858f4d17000",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "450": {
+  "archivo": "articulos/art-0450.md",
+  "sha256": "f9fb2cc4ec1b27a6f255b6fbb537d4883713701e7ab6090c5093a4f3bb957a27",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "451": {
+  "archivo": "articulos/art-0451.md",
+  "sha256": "1601f01f337858138744d1fad37a193d79ae6ba1de7419ba4fdbc9926b386a87",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "452": {
+  "archivo": "articulos/art-0452.md",
+  "sha256": "5e241872475dbae63860d602b47f015f6905710716758ef142d1fb2231cf3899",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "453": {
+  "archivo": "articulos/art-0453.md",
+  "sha256": "f53ab76cb34104dc295fb411f784b2a87461f2603ad88b4acef9e14d5c2784b9",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "454": {
+  "archivo": "articulos/art-0454.md",
+  "sha256": "9883ce67ba76d1b55dee1d2915fb8976bcdb295ba6fd0db9fd1659729095bd33",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "455": {
+  "archivo": "articulos/art-0455.md",
+  "sha256": "681bb69931a1da6468dbfd249371246aeec7972c02916216d04fadf09dc4493d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "456": {
+  "archivo": "articulos/art-0456.md",
+  "sha256": "ee96f668f2e87e077bb3375c599699b2029a001a05a00be6e5e9835748b3fb43",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "457": {
+  "archivo": "articulos/art-0457.md",
+  "sha256": "49bda40f1e2b6dac5204b273ad1f787933b7006968783b574602655d8d8b9428",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "458": {
+  "archivo": "articulos/art-0458.md",
+  "sha256": "6619a8555264d5cfd73cea2010e1357b000f672a48c381305d426cd940cc4b02",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "459": {
+  "archivo": "articulos/art-0459.md",
+  "sha256": "c88b93465fd47301c3c4ba26b915a17cef3436e36a384abf46c3251194cc0bde",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "460": {
+  "archivo": "articulos/art-0460.md",
+  "sha256": "e5f2bffdf787f53275ccca1c9789f18925ee1807d50b53774e171e043dfdb394",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "461": {
+  "archivo": "articulos/art-0461.md",
+  "sha256": "6d43a1823724ba33ce3960a6cc59a26acae8ea2b855be3cdf48cd8adec8cbf4f",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "462": {
+  "archivo": "articulos/art-0462.md",
+  "sha256": "2065ae01b14caebbb172fc20cb4196f62422c1bf712b6425bc0c5cccec39de74",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "463": {
+  "archivo": "articulos/art-0463.md",
+  "sha256": "4461ae6c45d96ff003c0b5b148f2f058f4e710f1e06b3a3bed1d8f1d5e03b739",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "464": {
+  "archivo": "articulos/art-0464.md",
+  "sha256": "54763794f5aa830c2d0dd292e8374d6a3b1ed43be61ab3b3db4523a372d1e89e",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "465": {
+  "archivo": "articulos/art-0465.md",
+  "sha256": "19c0bfbdf0ada959258e9a67debbf84343e96dbba0167847a39f719650928589",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS",
+  "derogado": false
+ },
+ "466": {
+  "archivo": "articulos/art-0466.md",
+  "sha256": "43d5f5bcc0a17a215e7d9ef1477ef91b328a876ad95a52a187d4f9ad35e35ff6",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VI · LIQUIDACIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "467": {
+  "archivo": "articulos/art-0467.md",
+  "sha256": "33eb9f70c36e6f38dff061d35e719a769a8d6861b70c3b32848749e539c5bf07",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VI · LIQUIDACIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "468": {
+  "archivo": "articulos/art-0468.md",
+  "sha256": "8ff904e80b0b2d2973240fa25cda5f28c224a29e826147e968f0115a2c1b5f15",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VI · LIQUIDACIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "469": {
+  "archivo": "articulos/art-0469.md",
+  "sha256": "4d29c9fe602273cd4227e63428e14e2e0d773f1139a659b3c18e2f5aa0f4101c",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VI · LIQUIDACIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "470": {
+  "archivo": "articulos/art-0470.md",
+  "sha256": "6ce72ce809b0e1c1d707cb2f2fe46c61b00515788f7e82d7d9f096036463a8ef",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "471": {
+  "archivo": "articulos/art-0471.md",
+  "sha256": "224a0f649c8e04d672c74523e084bbbbea1ae46abfb5a2ed04602fa5bab89b51",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "472": {
+  "archivo": "articulos/art-0472.md",
+  "sha256": "7e09090fe39e1ea0b5fd154f581cfcdb8ba1c9c4547e83bf724736657c7f67d8",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "473": {
+  "archivo": "articulos/art-0473.md",
+  "sha256": "594bf53825805ceb4aa32662c739860a1c384e823b4afdef613e8651a797119e",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "474": {
+  "archivo": "articulos/art-0474.md",
+  "sha256": "dbab24f9c23163cbb71c3ac7de0480813aa6332125e6a6c337eed330d5f43781",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "475": {
+  "archivo": "articulos/art-0475.md",
+  "sha256": "06b927b4b1f64f9238ebf0c0ee49895c1aa975309a3b36244c605eaf2ad722d4",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "476": {
+  "archivo": "articulos/art-0476.md",
+  "sha256": "d12c8c60157826ce7e033ce43f18147e45d824cd735e6018ba296cfd5a4ad301",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "477": {
+  "archivo": "articulos/art-0477.md",
+  "sha256": "90e9f9114b41fafa0c5a4890ffce057892ebf2d087d2dbbc71dd8bca4c8df34d",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "478": {
+  "archivo": "articulos/art-0478.md",
+  "sha256": "ee8ccadb9af498a57f087e60cacf241f1e1b9257e72a6fec809828785ea0a000",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "479": {
+  "archivo": "articulos/art-0479.md",
+  "sha256": "ce5c51027b3ba7f86e56344c5dfca2a9da08998561e2f8ab80696fe6a2a3e3b9",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "480": {
+  "archivo": "articulos/art-0480.md",
+  "sha256": "44081be2450f3c30f0791a52fcb54fada83a9ecef33d7ec54aed8dbb80522f64",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "481": {
+  "archivo": "articulos/art-0481.md",
+  "sha256": "b6e4c28a54d57db07ea7b3b009c774a53416d9c5fcebfd724b87ccccbfd57cce",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "482": {
+  "archivo": "articulos/art-0482.md",
+  "sha256": "aada8206e68b7c12209318b92bdbc5ddd886f8515214e5766329a25871f381bd",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "483": {
+  "archivo": "articulos/art-0483.md",
+  "sha256": "98df1baa31f923a56d718c7c13a206145a4fa3b42d6fb800780b0396fbe71f08",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VII · PARTICIÓN DE LA HERENCIA",
+  "derogado": false
+ },
+ "484": {
+  "archivo": "articulos/art-0484.md",
+  "sha256": "472cf2bd07fcc0ec87350eeac004dafd8da780d07a7a17ac89d1865b5283a6ad",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES",
+  "derogado": false
+ },
+ "485": {
+  "archivo": "articulos/art-0485.md",
+  "sha256": "ddf3cd23660091a84c4ce868e5fba28283832c398bcf6c51f551dcdd94e68495",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES",
+  "derogado": false
+ },
+ "486": {
+  "archivo": "articulos/art-0486.md",
+  "sha256": "1187941e28ba356854a27cf83453afd11c2d96f9e1ef194064e42a5f193415fe",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES",
+  "derogado": false
+ },
+ "487": {
+  "archivo": "articulos/art-0487.md",
+  "sha256": "d95ed0c2f6831a03ae83c697233a343dc26ef3417365e6884c9df4c8d9e46cf7",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES",
+  "derogado": false
+ },
+ "488": {
+  "archivo": "articulos/art-0488.md",
+  "sha256": "27ced4f6a8ae53d712a6c479886604b1459275677919a2a771d6ddaaa5915b10",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES",
+  "derogado": false
+ },
+ "489": {
+  "archivo": "articulos/art-0489.md",
+  "sha256": "fb92d8aa7caeefe233afeb628547314aeb32f49ac19e260b03f91213503b3adf",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES",
+  "derogado": false
+ },
+ "490": {
+  "archivo": "articulos/art-0490.md",
+  "sha256": "dfb0662dc6c56337858d6251417363553e8b552308ba2a5c6edfc0042f6e23a7",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IX · PROCEDIMIENTO SUCESORIO ESPECIAL",
+  "derogado": false
+ },
+ "491": {
+  "archivo": "articulos/art-0491.md",
+  "sha256": "f299191eb6b4b25c1e70caac919d556256981a13c679e5cd035c10891a3d6aed",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IX · PROCEDIMIENTO SUCESORIO ESPECIAL",
+  "derogado": false
+ },
+ "492": {
+  "archivo": "articulos/art-0492.md",
+  "sha256": "a4a96c36a243c78f09ff74f35151e7c0c49ba93e2a573e25b073cc9175c68c9f",
+  "ubicacion": "Título OCTAVO · JUICIOS SUCESORIOS / Capítulo IX · PROCEDIMIENTO SUCESORIO ESPECIAL",
+  "derogado": false
+ },
+ "493": {
+  "archivo": "articulos/art-0493.md",
+  "sha256": "5d6073993e2528c0f76f72deaa9085ef70103601ddb066d11208046077963dc5",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "494": {
+  "archivo": "articulos/art-0494.md",
+  "sha256": "0c062bcd132153a792b5764a701bdd65bca72c62f19666412e6bc7e057b3f27b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "495": {
+  "archivo": "articulos/art-0495.md",
+  "sha256": "8d49bb5de8804d6fced376908d255cadd8231141a49b1c1c015ec06e56e68700",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "496": {
+  "archivo": "articulos/art-0496.md",
+  "sha256": "9acfd6f5feac821eca2a5500f16e2a733ae218801fe42a99ccffa807b7279ede",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "497": {
+  "archivo": "articulos/art-0497.md",
+  "sha256": "a9511b7af5d5d46bd30ef76f89eb0db6d0004ec056dd446b0f19bcce00eceab4",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "498": {
+  "archivo": "articulos/art-0498.md",
+  "sha256": "cf93d0b22f37c13623f02c87f1f67e60b44ccf7914e04c1f4457af2b4b268177",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "499": {
+  "archivo": "articulos/art-0499.md",
+  "sha256": "7a5d97690be30300d4d789233fa04713b801afb7f204da25b9f9b807281eb3d3",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "500": {
+  "archivo": "articulos/art-0500.md",
+  "sha256": "f8162abbac1f543ae66d6d62b2d0e5e227e18a154641d27f4aa7c7f237067bfa",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "501": {
+  "archivo": "articulos/art-0501.md",
+  "sha256": "7749a7f594147a9afb6c027c80c6d4f6d7f2883d2e32d73944c652c811f6651d",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "502": {
+  "archivo": "articulos/art-0502.md",
+  "sha256": "8f55e67f47225f60d4151f83fbc896dcccdf0358f3656b2f8f097c337b84d5a5",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "503": {
+  "archivo": "articulos/art-0503.md",
+  "sha256": "135c2c3ddfa3d8f08992ea670d5245eda5d8b943a1edb4ce9bbbd7b8c798a98e",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "504": {
+  "archivo": "articulos/art-0504.md",
+  "sha256": "71a05399bbb7faaa3222a3112f70567e1d2f1d30cb6dbecb0b2ff222a53231e5",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "505": {
+  "archivo": "articulos/art-0505.md",
+  "sha256": "a9b1237f71607be8337444957b513b9eaecd37fba1c92ab6cc3baca2f6a1cbcd",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "506": {
+  "archivo": "articulos/art-0506.md",
+  "sha256": "e513663e667900dbb5329d04f80ca6bd81ce9b10e1e44fffe471dca75114fcbf",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "507": {
+  "archivo": "articulos/art-0507.md",
+  "sha256": "68b63aadbfeb6a50e432a348100c9c12432c78a9901a390657f1b3d6e795a421",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "508": {
+  "archivo": "articulos/art-0508.md",
+  "sha256": "ebfd3129f9c3377d8e455a8dccdf79612915199dfe76745857641f3e90769a57",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "509": {
+  "archivo": "articulos/art-0509.md",
+  "sha256": "cead53aaa3024617f2c10e490b2b38873c18b74010826e02155a01e8c213ecb0",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "510": {
+  "archivo": "articulos/art-0510.md",
+  "sha256": "195a1cbb41e46b55b6769100fa1324f9ae31651189fd2e39907c94e8718aa0f8",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "511": {
+  "archivo": "articulos/art-0511.md",
+  "sha256": "cedaf68cd2ff251e50819eab19f8acb243b0b93aa5d26c86671c5e6159b22eea",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "512": {
+  "archivo": "articulos/art-0512.md",
+  "sha256": "b29912464e617056783d67984a41544998a03a684434e9902684103fac759f5b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "513": {
+  "archivo": "articulos/art-0513.md",
+  "sha256": "834b5137db8bac7c485b9d54d0a8869fc2c0483aa287cb95723bdad893e195bc",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "514": {
+  "archivo": "articulos/art-0514.md",
+  "sha256": "757f3fc5f8c32a6dec2325c1e6d3d820171bd31a1df04bab1dc43ff97bd5e656",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "515": {
+  "archivo": "articulos/art-0515.md",
+  "sha256": "3297fe461379104082f8a73203d3cd1ac5d39d723b2c47ccb479c282b56e1ee5",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "516": {
+  "archivo": "articulos/art-0516.md",
+  "sha256": "142669094245587549e8c683c589d32ac579475471a4544a62767603dad6afe3",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "517": {
+  "archivo": "articulos/art-0517.md",
+  "sha256": "66c63d572df11b749686d90f6c958c04f3c143c642663cc5b1e23db5cd39ccee",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "518": {
+  "archivo": "articulos/art-0518.md",
+  "sha256": "9223efabee5582d7fba35c59c4a379f93eee439d115f1164a3c31e4503464f58",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "519": {
+  "archivo": "articulos/art-0519.md",
+  "sha256": "6bac199c0f20a9a8a064b605844a4df22a7beba0a56aa3e8d3fd065d4840531b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "520": {
+  "archivo": "articulos/art-0520.md",
+  "sha256": "a88ae14c9a13d8f3ee967832b950a342c9a0c6e657cfdce22f7d1bc692b2fd89",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "521": {
+  "archivo": "articulos/art-0521.md",
+  "sha256": "6efc657b8f6c2de9813ad6a7154e1d13db1cd0aa937335e57a3fc15dc90d3369",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "522": {
+  "archivo": "articulos/art-0522.md",
+  "sha256": "1e360df2a5d423eac160e0185adc544465a170716591b36b31ad707b3f09fea8",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "523": {
+  "archivo": "articulos/art-0523.md",
+  "sha256": "b4eb769e9351397083c1eab7b6b682e28e4dccb8abaf211af8929e3d9353a4ec",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "524": {
+  "archivo": "articulos/art-0524.md",
+  "sha256": "ad5c149138ec394c6c3232d0fe261f1762ec1ae5eed8b07d7e2e0339f74e1ac7",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "525": {
+  "archivo": "articulos/art-0525.md",
+  "sha256": "c6deaf9acf6602934fef5eac5424dfecd5f002001fa6919d9b9f1c54634e2b29",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "526": {
+  "archivo": "articulos/art-0526.md",
+  "sha256": "f38be0300cfcc0f4aaa8d743868135929a0f079382f5c2695d95e3f0713c200f",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "527": {
+  "archivo": "articulos/art-0527.md",
+  "sha256": "c8296d04286d4bc7d60caf74f3dfd6a77f6a8209a5e8d204a5a12c457f51955b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "528": {
+  "archivo": "articulos/art-0528.md",
+  "sha256": "d7a44365efd48d93c8f07bd574fc90ef12453b623d25003147de7d572028ba4c",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "529": {
+  "archivo": "articulos/art-0529.md",
+  "sha256": "c4f0324810b209659c8608c3e6e7778de70d1e3d0168df9fc4da147a9f863a2a",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "530": {
+  "archivo": "articulos/art-0530.md",
+  "sha256": "b5b874ba075c66d2cc7bc42b416ee034730ceb7a029a4763d0487674aebf56e1",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "531": {
+  "archivo": "articulos/art-0531.md",
+  "sha256": "1610df9b366b2e5395d9568bd2e13d5007f1f498d896c3c356ed87847c716c95",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "532": {
+  "archivo": "articulos/art-0532.md",
+  "sha256": "6948124e5687f332848d643ec5cf2ee9a1298d32c918dac153eb34eb120ab66f",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "533": {
+  "archivo": "articulos/art-0533.md",
+  "sha256": "4bfe387a5a4e0c5cae362fc5ee64ebc01a41bb6c77ad52155f279feb9b3b24ef",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "534": {
+  "archivo": "articulos/art-0534.md",
+  "sha256": "a864aebed783f1110d5dd06f23320c8335626e3cdceae06a22ca436d6230e4a6",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "535": {
+  "archivo": "articulos/art-0535.md",
+  "sha256": "6b8c28466e56f292e884293f5fc6471a72a0d48af3becc7fa6a06023e280db6a",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "536": {
+  "archivo": "articulos/art-0536.md",
+  "sha256": "1adeb80dbb2c7237f1397f25bc86a60f8ac68c1573f8a883afb94a0c4924d6f5",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "537": {
+  "archivo": "articulos/art-0537.md",
+  "sha256": "5bc847e042090235444822ef1c7fabcd3b5b0f8a6669dec17f9135e9ba3c576d",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "538": {
+  "archivo": "articulos/art-0538.md",
+  "sha256": "075b70ba8c915c96b2c9a0e6f449653fdbfdb1195527de8ae50848c77f0bef0b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "539": {
+  "archivo": "articulos/art-0539.md",
+  "sha256": "dc5523273dce19406167e25de0443cc1dda450314001e23b71e19d3fbf0146d1",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "540": {
+  "archivo": "articulos/art-0540.md",
+  "sha256": "a73d3a23089d89a0ca4e4303f213957e96f21b92e913963cdc4dfa27bdc54c94",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "541": {
+  "archivo": "articulos/art-0541.md",
+  "sha256": "7c3929d808a80e2c2c3e3f7d925e5fc174857841306e69614d90adcebc9ca9ec",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "542": {
+  "archivo": "articulos/art-0542.md",
+  "sha256": "a09a66238e424a9146993b1531044fa8026d2e3194f1fc16218f6d82c7cbb92e",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "543": {
+  "archivo": "articulos/art-0543.md",
+  "sha256": "ed7f3b96dd404aa864b56fb2de3e6fce17f913ca7682b24e7bc9187455894013",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "544": {
+  "archivo": "articulos/art-0544.md",
+  "sha256": "0aacfabb2978a183d3146ef6ce4054ab24d853d71563c93b1394920c5972e093",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "545": {
+  "archivo": "articulos/art-0545.md",
+  "sha256": "7969c1b0f9c8037de59ded54b26d04981732cb93f151e0362c6a6d157dd30792",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "546": {
+  "archivo": "articulos/art-0546.md",
+  "sha256": "8c56cdfbc13395d35b2f8dd4bf96dd7db980b3568d9670c25de1ac8378c57e65",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "547": {
+  "archivo": "articulos/art-0547.md",
+  "sha256": "3e244517d07049c1c900f243bb138df885d60881fe95efd988a03e18bc987ebf",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "548": {
+  "archivo": "articulos/art-0548.md",
+  "sha256": "d7f9622c0900eb13acd693138c6644c81dc0be6a3df7b4e1ffd6464002e0f088",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo II · EMBARGOS",
+  "derogado": false
+ },
+ "549": {
+  "archivo": "articulos/art-0549.md",
+  "sha256": "cc11acdbb31147b83f48c87ec290210bd9d6446ce50bd2f5496d46ffb8e42233",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "550": {
+  "archivo": "articulos/art-0550.md",
+  "sha256": "1b4c87cf05df905f2acda7daf6f731984620c1244b23e2d28fc52ed805214e3d",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "551": {
+  "archivo": "articulos/art-0551.md",
+  "sha256": "04676c81e31c35160d57b11f4865caba6312781a8c5f20a7c58d0f922ebc22b1",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "552": {
+  "archivo": "articulos/art-0552.md",
+  "sha256": "399422bf2373cf24d8ea89f422ca140cd59fbfa28bb6c205b10f61c28693abd0",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "553": {
+  "archivo": "articulos/art-0553.md",
+  "sha256": "223cbe4302ce2db3e884007448a2fc0226ff2070aa61ba26c4478824df2e0e4e",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "554": {
+  "archivo": "articulos/art-0554.md",
+  "sha256": "8127617e14eb553c7fd9bbec7d8ec9726033269a04bce486d49b28e36f56d7c2",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "555": {
+  "archivo": "articulos/art-0555.md",
+  "sha256": "5c96aa664d80998698fdd9bfd63bfe738a96d6144a839e3da136cad46e887d4d",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "556": {
+  "archivo": "articulos/art-0556.md",
+  "sha256": "b9c236a3362e9a0c891da9315e78bff2c846ed74f6f79108f6a80dfcfbc4bf38",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "557": {
+  "archivo": "articulos/art-0557.md",
+  "sha256": "f25f7aa64106e4d4e558c67ba2bfc2bddf28c43125159c6ed2bb95e0a99df263",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "558": {
+  "archivo": "articulos/art-0558.md",
+  "sha256": "5ab98f4dcd9fa562199fb5c86f1ce147cb4f1e684174208104ff5f99433a7076",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "559": {
+  "archivo": "articulos/art-0559.md",
+  "sha256": "965d6c63df34b088b03ccad24857b1e93fcc3ce09477fedcf34ab1f91e07f49c",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "560": {
+  "archivo": "articulos/art-0560.md",
+  "sha256": "18f1b8ee51f0adfd963ed6d6c58862e0a8d2e5a65ee8bdcdbbe0d64053fb94c8",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "561": {
+  "archivo": "articulos/art-0561.md",
+  "sha256": "2a7a3e67dc72bbdc44b1f55508a3d6b6ee45318c521ac511b0f36a880c80cb00",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "562": {
+  "archivo": "articulos/art-0562.md",
+  "sha256": "5aa8cf85b33269895430e7575485dade274aa5d045b72feb5a9a2b4b228c94b3",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "563": {
+  "archivo": "articulos/art-0563.md",
+  "sha256": "71f001451531c5c127caa375da997bbed3110c6e5a20270595a0b7ecfba814a5",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "564": {
+  "archivo": "articulos/art-0564.md",
+  "sha256": "665bd37d50f7e393d8ee60abb400c4985f3ce39a6f488e825738287af800e6dd",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "565": {
+  "archivo": "articulos/art-0565.md",
+  "sha256": "8f0ba97148f61bc0ed2fddc0bb59f8eaf5d5cb79d5a5afa950a99d8074f689fe",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "566": {
+  "archivo": "articulos/art-0566.md",
+  "sha256": "2fb99757e006d6b0822967e275ed19e4a73adda8659e59ff5b454ed8bb621c7b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "567": {
+  "archivo": "articulos/art-0567.md",
+  "sha256": "b9ab567849015e9cc9f3486ec42d289cbd1f16bb6d1fe95841c79591d6aa8890",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "568": {
+  "archivo": "articulos/art-0568.md",
+  "sha256": "810923c10c6e9e36866bca1d689a225843ab9d90ba101203d59947aae1d370c0",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "569": {
+  "archivo": "articulos/art-0569.md",
+  "sha256": "e8cd95bdf02c76bdcc0dadfe4f40facbdf94531fd7a623ca713ff17a4cfb38cb",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "570": {
+  "archivo": "articulos/art-0570.md",
+  "sha256": "ea5725d615e988fab7b7526329c954741642bcc47789e5b6bee365619c615ba6",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "571": {
+  "archivo": "articulos/art-0571.md",
+  "sha256": "94c30ffd9b72491aea5b20f4094f3b0c904cf102c8334809aef2555a4a080667",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "572": {
+  "archivo": "articulos/art-0572.md",
+  "sha256": "85ce12721d34c934ccb3c0bee4aced11f5b5ae3004aa8d8d4e178ffde76ee888",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "573": {
+  "archivo": "articulos/art-0573.md",
+  "sha256": "599698b8f32c5493f201e8b8e7265832fae51603d3606e099f66180d74b01a8d",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "574": {
+  "archivo": "articulos/art-0574.md",
+  "sha256": "b9d7ae7eba212ee4b6de389cc4da7f6b5a923a8199e257dc00fb351683c995af",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "575": {
+  "archivo": "articulos/art-0575.md",
+  "sha256": "2dddfcf96243ac7f80fd4bfd01b005327a7bd606ca00c760e9f3e41dc21e7ef9",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "576": {
+  "archivo": "articulos/art-0576.md",
+  "sha256": "5383f64f983b2eff0d8cdc36db8add3ac646d55eea3dee0e8a26b2458a1a02e7",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "577": {
+  "archivo": "articulos/art-0577.md",
+  "sha256": "9b0c04224c06bfdff44d06734e122300b1f73cdfa639134558fe2ccbba741dfd",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "578": {
+  "archivo": "articulos/art-0578.md",
+  "sha256": "ff8dbc8f41d2b4193ac401fb72b19dcd3d6476b65cd28b1660e6d9e12e86e843",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "579": {
+  "archivo": "articulos/art-0579.md",
+  "sha256": "e1304538523c814cc90bc2558202ecca64c9420eda27cdf3f8df49fb87150448",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "580": {
+  "archivo": "articulos/art-0580.md",
+  "sha256": "de1cdc4f8c9f57bc0bc6ee9ca6ddb0b170a10d1d2cbf2ea0ff414a7300041855",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "581": {
+  "archivo": "articulos/art-0581.md",
+  "sha256": "78c9fbc4f66e8af4feab48302f09d354f13977ccb63b4e5af3465c30913d4b09",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "582": {
+  "archivo": "articulos/art-0582.md",
+  "sha256": "4b8d9917132715f525f5970e4e52d128efd55d671076eeca1189ed705f5e136b",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "583": {
+  "archivo": "articulos/art-0583.md",
+  "sha256": "d16cb5cc0c42c23c0ed237f939379a0886ae4cecd029e3262c07c5c27c4896b2",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo III · REMATES",
+  "derogado": false
+ },
+ "584": {
+  "archivo": "articulos/art-0584.md",
+  "sha256": "58fe9050dfc715f1547d69733ed76d884889565698ee92bb6061bd020edd202e",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS",
+  "derogado": false
+ },
+ "585": {
+  "archivo": "articulos/art-0585.md",
+  "sha256": "5fedad2cc33c58a8aa3fa6266da96011e2c720b9c06ed7f87af20f1c26fdb90c",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS",
+  "derogado": false
+ },
+ "586": {
+  "archivo": "articulos/art-0586.md",
+  "sha256": "c38963bd113e095cbc53197fc485d26cdd2ab82b8d02974e2c5d291ff407018a",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS",
+  "derogado": false
+ },
+ "587": {
+  "archivo": "articulos/art-0587.md",
+  "sha256": "80a141fbc063418b6afdbf2a7f72120a805aca2b119a0ed92b3207a1e77c8cf8",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS",
+  "derogado": false
+ },
+ "588": {
+  "archivo": "articulos/art-0588.md",
+  "sha256": "c1e3d908ef74eb51d110e5d00c7607f80376ee4062ab4b77bef39b6cea8050f8",
+  "ubicacion": "Título NOVENO · EJECUCIÓN DE SENTENCIAS / Capítulo IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS",
+  "derogado": false
+ },
+ "589": {
+  "archivo": "articulos/art-0589.md",
+  "sha256": "a98e8896a14a1557b1d8b2f715af62449b01cdd4f39dfeb084bfb5ffeaa0fe59",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "590": {
+  "archivo": "articulos/art-0590.md",
+  "sha256": "9b57888213df5924bc2b96e779d7a7e675ff15a74a41ed963b131120fa41a94c",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "591": {
+  "archivo": "articulos/art-0591.md",
+  "sha256": "54d4df5186731dc29ca1e066199012c6cf703ed09601fa1119768f9aab31abc9",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "592": {
+  "archivo": "articulos/art-0592.md",
+  "sha256": "87563daad2f0399195155a93cacb058d9ec7b665d8c14ed38073259292db9396",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "593": {
+  "archivo": "articulos/art-0593.md",
+  "sha256": "6d0cbafd32e48892475e5899c009fed4f244510257297782e5b875ee76780a8d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "594": {
+  "archivo": "articulos/art-0594.md",
+  "sha256": "b13682cd672f2fd4234edddedf90c716d9c200fc9ee1cb38aef57a717ca3baf1",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "595": {
+  "archivo": "articulos/art-0595.md",
+  "sha256": "b779bb7154b2ed4e619200c8e5a9c560dbccd44365e1ee91306990435b58410b",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "596": {
+  "archivo": "articulos/art-0596.md",
+  "sha256": "3be11b81f665e035447a60c92e22faba6fc883474c24018ee34ec528dbdcd13c",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "597": {
+  "archivo": "articulos/art-0597.md",
+  "sha256": "8adb459bdb81403d42dd38110e333464605ec670cd9cdd566a33604bc09680c3",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "598": {
+  "archivo": "articulos/art-0598.md",
+  "sha256": "baa1d7a2cd951a0c7a66dcdea657a0e1bc5995575028197477970b43b2d63307",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "599": {
+  "archivo": "articulos/art-0599.md",
+  "sha256": "dbd1861caa8ad875da658be835a0cfccd2c8ac0fa4928bafeeaefea6d759e080",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "600": {
+  "archivo": "articulos/art-0600.md",
+  "sha256": "0b8243b13e011614851472ce4784a101c5602f8959d706ec623c421b2389a1c1",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "601": {
+  "archivo": "articulos/art-0601.md",
+  "sha256": "5a2c2726d1f5e7ffe3d14ac6b2525d51aec2dbcbef3011c7836ac4c1f310ca9d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "602": {
+  "archivo": "articulos/art-0602.md",
+  "sha256": "87cbcb5dccc1af7b2efff4dabbd534173c6d21d7fd46d66e8b566f3ff7d5af33",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "603": {
+  "archivo": "articulos/art-0603.md",
+  "sha256": "782d41cebea1ad9c235239da40019cf26affa89179c997eb72c28342699cca84",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "604": {
+  "archivo": "articulos/art-0604.md",
+  "sha256": "150aa8adfd132b2fd825e4df6c45e03aaa0fe5d579870b83da46bda6e58e42c4",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "605": {
+  "archivo": "articulos/art-0605.md",
+  "sha256": "a85aaa77252758ea3289b7dcbe90b19fb92944c64a72a57a68e58e06d6f2f0e2",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "606": {
+  "archivo": "articulos/art-0606.md",
+  "sha256": "488602c8f7f12fab9ec7574c594a3120378b664ed66f4d38afe3eab67b5a4574",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "607": {
+  "archivo": "articulos/art-0607.md",
+  "sha256": "521eeb910a0cea18f0a6d6022e1f1d30f0b88ddf891bf08fd34a90033b280708",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "608": {
+  "archivo": "articulos/art-0608.md",
+  "sha256": "12bc108acbad269afabe1838829f19b957024a03580e65b5f05b5e90fc6ecba0",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "609": {
+  "archivo": "articulos/art-0609.md",
+  "sha256": "bc8a8a7c3a720a60c0ed51983af680f732040f3e3cc6a6134c42a54680d38af7",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "610": {
+  "archivo": "articulos/art-0610.md",
+  "sha256": "5d46b302de4410dcefeb9daf35c3552b2e76572cd8082760a358a91d186a0352",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "611": {
+  "archivo": "articulos/art-0611.md",
+  "sha256": "afd0d5ff3fce36ef8e615146800d48ad5d362a0cc6cfff7fb51df63fe08dee83",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "612": {
+  "archivo": "articulos/art-0612.md",
+  "sha256": "e63dd41b566dc245bd5994a533be2213e885f4403254781ac31b95e791a2584d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "613": {
+  "archivo": "articulos/art-0613.md",
+  "sha256": "75cd1fd147ccea97d7f00de88f858a0dc0b1a6b92e4bf8929b5e89eddc5bae4f",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "614": {
+  "archivo": "articulos/art-0614.md",
+  "sha256": "c1344d6c8a32e84128d48c3870ba90f297d7bb3327da8a8384470cca3242897d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS",
+  "derogado": false
+ },
+ "615": {
+  "archivo": "articulos/art-0615.md",
+  "sha256": "18ec94e115f1940d7c9335cf88186febe28d628368d141ddf854aa5a31c7f121",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · REGLAS GENERALES",
+  "derogado": false
+ },
+ "616": {
+  "archivo": "articulos/art-0616.md",
+  "sha256": "fa43ea7dad06a324af56c85df9b8088763cffa60968185b3d9ce9ddb6ef18ff2",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · REGLAS GENERALES",
+  "derogado": false
+ },
+ "617": {
+  "archivo": "articulos/art-0617.md",
+  "sha256": "34eca72c597bc186fc5a8e38b83098c74e3c64be1da31c5f10db23549032c233",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · REGLAS GENERALES",
+  "derogado": false
+ },
+ "618": {
+  "archivo": "articulos/art-0618.md",
+  "sha256": "645a2afc2f399107d0afab623b28194bc7224a70bfc4015a55f5a5204f5e4db0",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · REGLAS GENERALES",
+  "derogado": false
+ },
+ "619": {
+  "archivo": "articulos/art-0619.md",
+  "sha256": "83fdc7c86493a7ac55be1821c73f286527b0af4a7592ce6cc5f54ce21e61eb0c",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · REGLAS GENERALES",
+  "derogado": false
+ },
+ "620": {
+  "archivo": "articulos/art-0620.md",
+  "sha256": "f26b752ec697fe265b28484a1d8a22f1100e569fae47d19b2ef5ee56f650a702",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · RECURSO DE REVOCACIÓN",
+  "derogado": false
+ },
+ "621": {
+  "archivo": "articulos/art-0621.md",
+  "sha256": "6faaeaae9b9644d9efa0c6443358e7cc68fbef8df7a81e3740976a7233a7adb5",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · RECURSO DE REVOCACIÓN",
+  "derogado": false
+ },
+ "622": {
+  "archivo": "articulos/art-0622.md",
+  "sha256": "45ab8288ab51197392e901f9f2e70a7abd62733dcb10c9e29310ac1012ae87fd",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · RECURSO DE REVOCACIÓN",
+  "derogado": false
+ },
+ "623": {
+  "archivo": "articulos/art-0623.md",
+  "sha256": "77620f613c699b9b9ca70a34c9bf60090d568b63ee19e6dda6e404968149186d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · RECURSO DE REVOCACIÓN",
+  "derogado": false
+ },
+ "624": {
+  "archivo": "articulos/art-0624.md",
+  "sha256": "7a26d8fdd7a57353a87cd39bdd9f27d90c51c0daa77d1eaf72f0d629abf48d52",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "625": {
+  "archivo": "articulos/art-0625.md",
+  "sha256": "1c0c080c868acc3a4ba4f83dba80cf38c24975b48690ec701b151fb92603e7ac",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "626": {
+  "archivo": "articulos/art-0626.md",
+  "sha256": "63d39e172f41e8f221c3979f0b00b6d4f38e740810de7c0c2fe73e01b5e8fee5",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "627": {
+  "archivo": "articulos/art-0627.md",
+  "sha256": "6fd5d8140fae27e02db26fe322849397f0ddf24e1030092474257c245c022e2a",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "628": {
+  "archivo": "articulos/art-0628.md",
+  "sha256": "0c72d94a6cb8546e85ed4d372e26019a81d8707bb648e8e01f88d6ac9f17938d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "629": {
+  "archivo": "articulos/art-0629.md",
+  "sha256": "9650f7dd8317a3ec89cbf2481532da42e93327322afce6e36838e025d74324af",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "630": {
+  "archivo": "articulos/art-0630.md",
+  "sha256": "fb7d95da8d113e8a1ece4843a946e3b05b8b3d26fd55fdf5fdbaa45f5deb3c4d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "631": {
+  "archivo": "articulos/art-0631.md",
+  "sha256": "a75da96af735972e60da210a954b6df07b65b2e81c9880b94569a7c0ddaad53a",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "632": {
+  "archivo": "articulos/art-0632.md",
+  "sha256": "d9837daa3eec01ecc2c1086d36283219698d8d7b5e76b8a37c80518e489228e5",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "633": {
+  "archivo": "articulos/art-0633.md",
+  "sha256": "8ea06b9b7c3ce852d3756fef747c1fcb78297c31036681e45285f8b0706a2bbd",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "634": {
+  "archivo": "articulos/art-0634.md",
+  "sha256": "f06cf64a6f30d600448c3f2b4407d99b59cf26e5351f1e3fb0213035fd65e41d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "635": {
+  "archivo": "articulos/art-0635.md",
+  "sha256": "3883ece0e4a6e2e0500300305fe1bfefb6c74ff34e248edf826609ccb35d88c4",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "636": {
+  "archivo": "articulos/art-0636.md",
+  "sha256": "3f230b6abb8f4aa2ac4d0caab4db5ff4eaa8a26688dc33cf5442a1b6b847fd0b",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "637": {
+  "archivo": "articulos/art-0637.md",
+  "sha256": "aefaa8741faf2b804dd2046c521766b39c9df22625f5d34ebe0c251c33ce2e21",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "638": {
+  "archivo": "articulos/art-0638.md",
+  "sha256": "4bd554fd3881f0b6900c41167923fb8bdb42e810919dd702a21c335b3256d6a5",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "639": {
+  "archivo": "articulos/art-0639.md",
+  "sha256": "2fd0f42f45d81a426d1327929fb72d7bb01278b36eb2357c601a95463cfa7405",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "640": {
+  "archivo": "articulos/art-0640.md",
+  "sha256": "f7bdfd4ee7a2aabdd26a8ddb6fb22513c700739bf112e2e6b2a1b68e176cc961",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · RECURSO DE APELACIÓN",
+  "derogado": false
+ },
+ "641": {
+  "archivo": "articulos/art-0641.md",
+  "sha256": "a3bf900190b9f9b75832a5b46a808072a0920185c417ff213cf56090ef5f79ff",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo IV · RECURSO DE DENEGADA APELACIÓN",
+  "derogado": false
+ },
+ "642": {
+  "archivo": "articulos/art-0642.md",
+  "sha256": "3b010e1c5d9d51da3ae4cdcfc911d2fe709972be5922a6b3b51d91c303ec342a",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo IV · RECURSO DE DENEGADA APELACIÓN",
+  "derogado": false
+ },
+ "643": {
+  "archivo": "articulos/art-0643.md",
+  "sha256": "93a452e482d147040af09a2668f5ba046bd1a4ce15ebc3c2ad38ee773c9f5db8",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo IV · RECURSO DE DENEGADA APELACIÓN",
+  "derogado": false
+ },
+ "644": {
+  "archivo": "articulos/art-0644.md",
+  "sha256": "53c4dccd1d4a888df6b7965ce121a1ac6bf46c693dffffc422f6de1dadce168e",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo IV · RECURSO DE DENEGADA APELACIÓN",
+  "derogado": false
+ },
+ "645": {
+  "archivo": "articulos/art-0645.md",
+  "sha256": "d1bf03d1344bd4a45b952088d2c7cdddb3e7dd4fe1fda60716cc5920886f065a",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo IV · RECURSO DE DENEGADA APELACIÓN",
+  "derogado": false
+ },
+ "646": {
+  "archivo": "articulos/art-0646.md",
+  "sha256": "571b92294ca392ffe92e815de0c14210069e61f8e60f8fb4945fc292414f9b7e",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo IV · RECURSO DE DENEGADA APELACIÓN",
+  "derogado": false
+ },
+ "647": {
+  "archivo": "articulos/art-0647.md",
+  "sha256": "99c0bbdbee55c7abf24243e864b236b54b6fe5c6a5a63a6da552d33c62e72caf",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "648": {
+  "archivo": "articulos/art-0648.md",
+  "sha256": "bb83a00095efdaf28e2d11c94b1bb5677af9893d38bbe7b9e094156f27abd908",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "649": {
+  "archivo": "articulos/art-0649.md",
+  "sha256": "ca4458c6889e62a923f8a51a8cf9f2d311852cf0321e1bdbf34a0006ebd5f4b0",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "650": {
+  "archivo": "articulos/art-0650.md",
+  "sha256": "f2772451e1bf624027660c0c3243287096380df0eac8b41d10ae076557a4c2cd",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "651": {
+  "archivo": "articulos/art-0651.md",
+  "sha256": "44c3a69e0d867cc4658f673afba7e1d5dff6c8da1c83bd47e4a6b95303614428",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "652": {
+  "archivo": "articulos/art-0652.md",
+  "sha256": "52272827f2704242e831e22a0d240e688ac10fe17505ac264590ae0596eb8199",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "653": {
+  "archivo": "articulos/art-0653.md",
+  "sha256": "0887eb6216f432d2b12ed067aa3dd5f4e486ded10223133b73b99b90072c182b",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "654": {
+  "archivo": "articulos/art-0654.md",
+  "sha256": "4d1bfa1a05d2f50c43da018edfecbc6c7e0428e0001b3114bc97a2746314d8c6",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "655": {
+  "archivo": "articulos/art-0655.md",
+  "sha256": "25f13922e4be92fa3b737baa4c4f361055836b1e0e38b19368e7c347c03a1cc9",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "656": {
+  "archivo": "articulos/art-0656.md",
+  "sha256": "bdea4ed2fbe72ad6479a5694ab5f46d1df99783c0905e544a2388db0e3031f0a",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "657": {
+  "archivo": "articulos/art-0657.md",
+  "sha256": "eefdf0441a1d9093db043213c113b073a4969fd44e1310ca951ff81ef4db57ef",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo I · DISPOSICIONES GENERALES",
+  "derogado": false
+ },
+ "658": {
+  "archivo": "articulos/art-0658.md",
+  "sha256": "2121eb44bc837bc438d85aa195c6f013b5d1d7e28bc6933dcc05630316aa6d2a",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · INFORMACIONES AD PERPÉTUAM",
+  "derogado": false
+ },
+ "659": {
+  "archivo": "articulos/art-0659.md",
+  "sha256": "72e270045093b0e1f6a16c8e403eef6a49b2a9b86b0cfd46913176ad80278d95",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · INFORMACIONES AD PERPÉTUAM",
+  "derogado": false
+ },
+ "660": {
+  "archivo": "articulos/art-0660.md",
+  "sha256": "981b9151d0a01f158b63b9dd67e1fa1f7fc3b778adf201370d0db93673f960c8",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo II · INFORMACIONES AD PERPÉTUAM",
+  "derogado": false
+ },
+ "661": {
+  "archivo": "articulos/art-0661.md",
+  "sha256": "6157f358f00b56f18ca1254555d5c81e165a6622cb6cf26f82c0c9b0a46c6f2b",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "662": {
+  "archivo": "articulos/art-0662.md",
+  "sha256": "8bc8e71d5341423e4574178c03657a1d3b3f91deb88ad6b8751e27583ba907b6",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "663": {
+  "archivo": "articulos/art-0663.md",
+  "sha256": "f102c08111bf48d8f34887082bd5c2f6b76ee4e25e2f9425669138d3886f4a4b",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "664": {
+  "archivo": "articulos/art-0664.md",
+  "sha256": "12561766706e29f65be7b3ab1895ef58a7a8763b136fea2ae26bfc7070354471",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "665": {
+  "archivo": "articulos/art-0665.md",
+  "sha256": "7e01e39ac6359b248bd04f457f3b6f0fe865b9dd4bf972641c88c50b78fa1c6b",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "666": {
+  "archivo": "articulos/art-0666.md",
+  "sha256": "761a976a2204528431026465c72b87ef5ca152f28aae5f1721ec9d4f6bcbe978",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "667": {
+  "archivo": "articulos/art-0667.md",
+  "sha256": "a6e78476bcc45464c86402ddb82a9032a808a1f0756abbe0ab1c20e082ec0b9f",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "668": {
+  "archivo": "articulos/art-0668.md",
+  "sha256": "31cb67e110256a92a77e886d93170310525c63d6db91330ae3abf65f431d5586",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "669": {
+  "archivo": "articulos/art-0669.md",
+  "sha256": "b0a460d4b504ed01623a1d475517aac51269685963bedc187d13bc889aaa815d",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ },
+ "670": {
+  "archivo": "articulos/art-0670.md",
+  "sha256": "97250063bbb2a67ae2665e9e415ad166edb0f1537e0404c638eb3737cae05ada",
+  "ubicacion": "Título DÉCIMO · ACUMULACIÓN DE AUTOS / Capítulo III · APEO O DESLINDE",
+  "derogado": false
+ }
+}

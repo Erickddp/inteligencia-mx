@@ -1,0 +1,19 @@
+{
+ "clave": "CNPCF",
+ "nombre": "Código Nacional de Procedimientos Civiles y Familiares",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CNPCF.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": "2026-01-15",
+ "ultima_reforma_origen": "encabezado del PDF",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "6ed874d10a9e5823c6a7bd6a0df60c8ed110aeee9e660ae6aab3bf649d07d1f8",
+ "sha256_texto": "793b640bf7f0a5d20d1273731989d657c82abeece0972ee6f871b900bb802da9",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 1191,
+ "derogados": 0,
+ "materia": "civil"
+}

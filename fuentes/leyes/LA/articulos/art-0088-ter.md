@@ -2,7 +2,7 @@
 
 Ley: Ley Aduanera (LA)
 Ubicación: Título Tercero · Contribuciones, cuotas compensatorias y demás regulaciones y restricciones no arancelarias al comercio exterior / Capítulo IV · Determinación y pago
-Texto según: Cámara de Diputados, última reforma DOF 2025-11-19 · https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf
+Texto según: Cámara de Diputados, última reforma DOF 2026-10-23 · https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf
 Cotejado con el DOF: NO (no se firma ningún parámetro que cite este artículo)
 
 ARTICULO 88 ter. La Agencia Nacional de Aduanas de México podrá cancelar la autorización a que se refiere el artículo anterior por cualquiera de las siguientes causas, aplicando el procedimiento previsto en el artículo 144-A de esta Ley:

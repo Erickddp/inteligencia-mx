@@ -77,6 +77,16 @@ Objetivo: encontrar el artículo correcto con una pregunta en lenguaje de person
 | **M-406** | Vigilancia de cambios con un modelo de lenguaje (solo avisa) | `mejora/clasificadores-y-vigilancia` |
 | **M-407** | Limpiar las ramas viejas ya mezcladas | — |
 
+Después del [plan de 8 fases](PLAN_8_FASES.md) (v0.9.0):
+
+| ID | Qué | Rama |
+|---|---|---|
+| **M-501** | Cotejar con el DOF las leyes nuevas, empezando por lo que citan R-200 a R-204 | — |
+| **M-502** | Revisar las fracciones dudosas de la tarifa de la LIGIE | — |
+| **M-503** | Tratados de libre comercio (T-MEC) y reglas de origen | — |
+| **M-504** | Cuotas actualizadas de la LFD (Anexo 19 de la RMF) | — |
+| **M-505** | Regenerar el Código Fiscal de la CDMX con el extractor corregido | Hecha (4-dic-2026, texto del buscador de la SCJN) |
+
 ## Cómo mejorar esto
 
 1. **Elige** algo del [backlog](../mejoras/backlog.yaml) o **propón** algo nuevo con la plantilla de issue «Propuesta de mejora» (o un PR a `backlog.yaml`).

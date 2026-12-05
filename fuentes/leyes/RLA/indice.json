@@ -1,0 +1,1688 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "0800aaec7b791cf2ec12296ceb2fca883cd86fdd64333cdd67e7742f30a22b6c",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "a51ad58236135dc7c041cb43bf052abec18a99070843f8c5aef2d39bf1f8eb9d",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "6d0bca8a0996aeb07812ba95dac302dc85a6b5c87b240477ab05d9eb7d80360e",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "981c17eabc84242237aff47b73a4ed0bfbbf06c1398b9f0efcfb8671e59a7c0f",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "21a794a0f40ab12cfc9fd572589697dd468d0c964e5460eed6f35d8f713aef2b",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo II · Transmisión Electrónica de Información",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "fa3f9a795fc1ee25f36b508d9be034134eec7e415a16e40bc659734f6174420d",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo II · Transmisión Electrónica de Información",
+  "derogado": false
+ },
+ "6-a": {
+  "archivo": "articulos/art-0006-a.md",
+  "sha256": "cdab22f20594cd20bdf2b3b7e5dd35143a783f9dc3888b9dc31c24d75ac5e77e",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo II · Transmisión Electrónica de Información",
+  "derogado": false
+ },
+ "6-b": {
+  "archivo": "articulos/art-0006-b.md",
+  "sha256": "f583dd434f17d5bea6d05daeaf844d127368db1f67c14be13d14755ddd003156",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo II · Transmisión Electrónica de Información",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "78d9dcd9c80769004dc28167685fddfc7f9f6a55bbbf6d2cef64fabfa5481d44",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo III · Prestación de Servicios de Procesamiento Electrónico de Datos y Prevalidación Electrónica Denominación del Capítulo reformada DOF 23-02-2026",
+  "derogado": false
+ },
+ "7-a": {
+  "archivo": "articulos/art-0007-a.md",
+  "sha256": "cfa07ab252bdeead4dd3024fc0bcece73554a8f39f1f28a788e5a040d57b384b",
+  "ubicacion": "Título PRIMERO · GENERALIDADES / Capítulo III · Prestación de Servicios de Procesamiento Electrónico de Datos y Prevalidación Electrónica Denominación del Capítulo reformada DOF 23-02-2026",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "795a7ba8f96d692b48b4f14430b1a22a0a9f5018f04b353dacc4c3980f879a4a",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "963282eb45138731b510d67ec081fb9e7fa8c6590dcf4a0850b01f4c6b18e229",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "84185079abdd606a488125f2daf923d6608ebd0e4187157411150a65faf2c044",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "0c8bfc5edfec6744e6c3d45f46f5f5a0c8ba3f9c4c6f7903ca98ffa54fb7a98f",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "ac249e1d282209cc98d36a761acbf94c5de7ef613e54cf796f7b84c12e51df5c",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "ae98513ef4a4c6b4012d5ee7f55869a7d9815b091f50ca7d546ab49df4e5d304",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "13-a": {
+  "archivo": "articulos/art-0013-a.md",
+  "sha256": "6e12a5c5a395562ae5bab2a88154ff62f8154355faebdd863796363400da1438",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "d2843dda3924824326e1210084dbec8424520d4605d26969db55cdd820abac7c",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "26c242cd421d1f4af93202d433a3b07997fcea69482e37ce6dced8030983e211",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "ff7c7f1c0938612c666e64a500117a6fb7bfb4826622c9ab440e7fb4de4c25fc",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "325be3076156fe86c6c620ca7af6f8e29bf24fa664cc82f41b94d6d685484fd8",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "17-a": {
+  "archivo": "articulos/art-0017-a.md",
+  "sha256": "bdb49a38905f272d2688f33fdc0a7bce24618ee2c45fe90b81e1824b7be92197",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "290e22df89931cbb146bf491b859ef922d165a274041e1778477f3d6858d3be0",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "d4592ceaf1092887be6fa18ac55e258325d958c03fdd829b1b6921cd56781d89",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "0d891e2fc52eecb2bc90b01c848b08d3e634b4a6e3b3a0b9e75e94a03cc2d3ad",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "2f04f6c0185e6b7766fb5a9e35ff8eec686da8c0761677b0a6c2ae5f4db2eb04",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "7930578c7b7b4040e0b1bf7ad6710e7c9a066a8a03bd42a5525937a9ac765057",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "89d0de15403f4d30f32b577001c560c21c2c470ea81661adf66fd0645e35ad47",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "c93a96911b277747c7fe679d11f261e64c8440e3fc65eafed0818ef8d7533ff9",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "c943ffad0f97f74b47d672fecb6a45ce0a22c43394a45b923e3d85361531b849",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "895397eb1889cbe2f74c0ee592d23037a158947d82a2df004fe00553dd3e9d42",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "6b1c9c0aeb41c5d70333cc26440f88a9b1366895ad954eff7baf33584314e1d5",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "a2f7afeafaec80e5ebb476de3dfb242c98569529c1c833f5df5126590fa68aed",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "adc329d3be00efdb4cf43a543dab926b1a1a8a43b837c29d3d31f301962f3511",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "b3db8c207fc23ae9de60b8f3208e1867fb9c2a1544dfc320266c5486607e831e",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "1057b47d4408762cbc7afabd82a584ef890dcf037496ca580b81ede42a3934b1",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "a2fd41657f3c5ddd6567c816b35a3f7b05092c24be0bad1272123aa69980e64f",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "a0a4465912ca137141568d94dfd5f1f22177251b6090fcfd685cd253c794e3fb",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "20fe4d030ca2e01ca0eeba960ee17dd303b329883ecc434aa75ba5e38eec290f",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "c0e974b21f8b12431268a385a9ab8daa941063dddff395892066dd20dbd43e75",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "7ae9b5ade03bf72c7de187705e1ddc69749347eb0ad188ab83c6d299e6c882f5",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "368336ddb3e17c07a4465417c52e407f4986085a5225d2f059e71add26459384",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "9f01cd61dd84a0a498c36728e44b966989001f7f68c1c03055fa237cac2894cf",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "38-a": {
+  "archivo": "articulos/art-0038-a.md",
+  "sha256": "119772c474b8d124c3788c1f0443de8bc3b948cc80c785f0a678339e4cb96105",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "38-b": {
+  "archivo": "articulos/art-0038-b.md",
+  "sha256": "3236b9a76cc9fd7a7d390c60c0ec7f34a1c780ebc4eba7730fc8fe44f746cbc6",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "38-c": {
+  "archivo": "articulos/art-0038-c.md",
+  "sha256": "59b1edbea08f875e27541bc996c0a2128a4277862a912e4a3cb39889f2149eaf",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "7d0c949e1703637b2127122954619eb4db549358dd690e83ea441fc82da1595e",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo I · Entrada, Salida, Control de Mercancías y Medios de Transporte",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "11e979a7f8e7859c72f41137b4245487434b3c22b96b52761c079ea8da6bf312",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "aa724c43b7d40f1a1a21836859166425b12979128a8c07d9778123fbf615c542",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "04b12fc80fa0909ce7964e271aed88b03de9690fdaa106545d8297772944f7b1",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "36e89e46aa5fcbaa9a1f6aa4cd414e000418daa5d71af2461edb6e06f5bde0f9",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "0a3a41d7b3afe1e6bf37cab40af23509f9d23413baf6f1afe905a0effddc7a49",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "442484057843f1e435923b0dc534de85289338c023a389e3bffefc4d3026702a",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "23b58d56bd1e90f3e820da1cef6413e48fcdd56cd482c553f7fe9c53e7cb2c7f",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "21a4abad69bbbf525ce772ba7daa2a4573a367bc23e4b424bf98acad22615ac8",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo II · Carga, Descarga y Transbordo de Mercancías",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "0f37b25dd2df5d08465d6a90405a67f4a829a9360babc23e33063e58ea20f22a",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "b125cf223d68cd7d978d1e8d3c768663e56a8d392166ad4a8347a38d1c119729",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "f308acdc2be5ddc50b5224ba84abcdf3d96d1d8aa2df334a783702cab23c4a74",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "56ab477e6cff35e2dbcbddbeeab9cb57b22cf0b5e9b1caa99a366193b97b1e75",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "52": {
+  "archivo": "articulos/art-0052.md",
+  "sha256": "f8521d663b73d53ddf930daca5e9de1eff7d6179f63993a275d0b0d1c1a837d5",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "53": {
+  "archivo": "articulos/art-0053.md",
+  "sha256": "ed7be0815eaf53c787167e6ae034ef17985a70cacb0df03e68b529fb0c121790",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "54": {
+  "archivo": "articulos/art-0054.md",
+  "sha256": "c2355bc1d08d1922f4dd741048c8b768a5abe2b3b909f5d4a5263d2863ea9781",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "54-a": {
+  "archivo": "articulos/art-0054-a.md",
+  "sha256": "bb94e189bc39b2fe09da809f1c6ebed47c446ed31d50fd6ad1f1337f7bb808af",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "55": {
+  "archivo": "articulos/art-0055.md",
+  "sha256": "a72389639562d77c15da4c11f0a878b4c7fe1892d4da7546512060fa3cea0f9a",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "56": {
+  "archivo": "articulos/art-0056.md",
+  "sha256": "559a1014df5cab052f4af28bb32072e81e6f55e2cfd7e65b77562c7db9a94dee",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "57": {
+  "archivo": "articulos/art-0057.md",
+  "sha256": "15cf7bc8b0f8cf3f5d028ec0a7452d9aa36833a9dbefc91254978c20ec957225",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "58": {
+  "archivo": "articulos/art-0058.md",
+  "sha256": "3561812331a0bfdf419006fbb192f8997736d749d17c5bff5c981d177d706457",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "59": {
+  "archivo": "articulos/art-0059.md",
+  "sha256": "0d85937a4882c48deac650bfd3950cebf9c00a6d4bce34bbd9e1a08752bc45b7",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "60": {
+  "archivo": "articulos/art-0060.md",
+  "sha256": "35c505c1e4290ecfc5ac32966d0f6c606bbaf3d49d76cfde155c99833139dcea",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "61": {
+  "archivo": "articulos/art-0061.md",
+  "sha256": "8d67ac2181582e95bc5c4a3bc7b1b7a7b47744ba969c5d4819b8a465a9d3bae3",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "62": {
+  "archivo": "articulos/art-0062.md",
+  "sha256": "b682f2004b1b0ca462650c2d7f23c3e80794bedfaf0ee66c3e6319dad2b6a404",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "63": {
+  "archivo": "articulos/art-0063.md",
+  "sha256": "3773b3c40ab1032ab8fa3c709f5e62d65f77d6434362c3a625215aaedc788d6b",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo III · Depósito ante la Aduana",
+  "derogado": false
+ },
+ "64": {
+  "archivo": "articulos/art-0064.md",
+  "sha256": "c77998cda451dfee1121d39d37969a658883bd3fe5e84d655b519312398c2679",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "64-a": {
+  "archivo": "articulos/art-0064-a.md",
+  "sha256": "eaddd0b5d0bb149873903a0fd300930575b707350dbb9586fa60867730064eff",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "65": {
+  "archivo": "articulos/art-0065.md",
+  "sha256": "37c6a1d96622fe992ede745b14b78d0b95e28ab9156edb50615e2b63cefa1a79",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "66": {
+  "archivo": "articulos/art-0066.md",
+  "sha256": "fedc7fa9ddc692738a24222b6cf155908a5b4c2a3d1f54f34959f543a28ed30b",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "67": {
+  "archivo": "articulos/art-0067.md",
+  "sha256": "3877c3311bc4e53256fdc7b51752e94abafad0812be4cc28745dbae7ba6273c3",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "68": {
+  "archivo": "articulos/art-0068.md",
+  "sha256": "e779522f32ee367d36cbe52709c8ae95b4904e9d9c42962da0acbd0fd745491d",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "69": {
+  "archivo": "articulos/art-0069.md",
+  "sha256": "ce8afef829db4b4c5d03c758496d495bde08886200d1c90399a21b442e44a76c",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "70": {
+  "archivo": "articulos/art-0070.md",
+  "sha256": "efa8bc2587ec97c54e1b34a147145c8156943dcbe20493a51fc6ac6efbfae142",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "71": {
+  "archivo": "articulos/art-0071.md",
+  "sha256": "6bcb2add8bc8dd04af2737ba5e2cfa6b3be9b6f153a7865a2bf5a4bf958f7c89",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "72": {
+  "archivo": "articulos/art-0072.md",
+  "sha256": "0a84a3f9caaba7b9236a9e8e69858d892a89d890473ab5573f4f075341f820be",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "73": {
+  "archivo": "articulos/art-0073.md",
+  "sha256": "f13f4e39f9f541e3c83621767fea4031146cd5907b7b9d506c49fc86ceaf2c48",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "74": {
+  "archivo": "articulos/art-0074.md",
+  "sha256": "cf5f28470d622e3a39de313a557b5f5b84cf692e58fde33e4f0e3168b1641756",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "75": {
+  "archivo": "articulos/art-0075.md",
+  "sha256": "c7e14cb7ea875bfe428068ebe0169ce6147a1921f8128c0d063718793e8cc783",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "76": {
+  "archivo": "articulos/art-0076.md",
+  "sha256": "0c8571c693de3fb5f20851659a93b4d47d3312b092ba9ab0fc5ad16303f19563",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "76-a": {
+  "archivo": "articulos/art-0076-a.md",
+  "sha256": "5bf74bc8ae15d5892c67f1384d85cb5490f7179e84b65cb8d21c652d84b6ab2f",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "76-b": {
+  "archivo": "articulos/art-0076-b.md",
+  "sha256": "7d0eb4a0cd3083aa1c89e0e5a35da519506e239d41aa02d888bb3dfae20af88d",
+  "ubicacion": "Título SEGUNDO · CONTROL DE LA ADUANA EN EL DESPACHO / Capítulo IV · Despacho de las Mercancías",
+  "derogado": false
+ },
+ "77": {
+  "archivo": "articulos/art-0077.md",
+  "sha256": "b568579ba6e204ad999fa0fa04b51f8f65c11a8135cca6110d39ba2fbab68000",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "78": {
+  "archivo": "articulos/art-0078.md",
+  "sha256": "9553568935a28c698f02915d967eb85b4f1395201ad1321297d9b84fa3910361",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "79": {
+  "archivo": "articulos/art-0079.md",
+  "sha256": "c8a3d388282c3692f65cb10a450fc1e55dfb96d49f55e1633038039fcde338da",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "80": {
+  "archivo": "articulos/art-0080.md",
+  "sha256": "6dddd3ee74f4300cf0c086f3b879a90397ad990dbbd5cd225243f9440bfd3b84",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "81": {
+  "archivo": "articulos/art-0081.md",
+  "sha256": "143dbf9d3711d18af3f7f92bc8795a5e440bf1b3e863c32ccb0f1362dfe9281b",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "81-a": {
+  "archivo": "articulos/art-0081-a.md",
+  "sha256": "70d4dd7649474b735b1a54e882d64cf14b22245fa6bb46f3ab4caf44da61d37a",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "82": {
+  "archivo": "articulos/art-0082.md",
+  "sha256": "6dfddd32248c646dd14d562b4cb4809ebc1da912b2acc20178bce3f3a503fd7e",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "83": {
+  "archivo": "articulos/art-0083.md",
+  "sha256": "b8e1c6c1ec0dd7ccfec5da45cda31bc7e70d88ac476b14f9a066b6ace87d7f37",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "84": {
+  "archivo": "articulos/art-0084.md",
+  "sha256": "357a73eaaffec70a939e02ad93f31951cece5b854aa0de329a5d4a18be38096b",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "85": {
+  "archivo": "articulos/art-0085.md",
+  "sha256": "a06a0f73d5c65a6f22c300e20924bb8adb2e9de1d429e51c018cc092197d9d6c",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "86": {
+  "archivo": "articulos/art-0086.md",
+  "sha256": "cf804840ac0f35a59dda9db0ccf66506c5563a5e8de913a7bc9db82b44185a4d",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "87": {
+  "archivo": "articulos/art-0087.md",
+  "sha256": "7e1fa59735d25a6bce12757fe5d1385921c340a35d526a8af89a42954ce44fb3",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo I · Contribuyentes, Responsables y Padrones",
+  "derogado": false
+ },
+ "89": {
+  "archivo": "articulos/art-0089.md",
+  "sha256": "1b008cc6fd9a8019d1893c4b611d691b5b672e43c24ad19e56154096be467eda",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "90": {
+  "archivo": "articulos/art-0090.md",
+  "sha256": "f4c1e8bed5b838cf2cf9289737833e849cd67fd6d5c0946d6f402a91536d4683",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "91": {
+  "archivo": "articulos/art-0091.md",
+  "sha256": "9619f5d2567e6661028a21fce63104841b4afeb34229ce9cb3caf878d0d3451e",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "92": {
+  "archivo": "articulos/art-0092.md",
+  "sha256": "f8816296e14c477654f331f9af11a6100ae4ca5e19b6490bd7f25239098ff4e6",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "93": {
+  "archivo": "articulos/art-0093.md",
+  "sha256": "78eabb3ab7aa7d77997e094650e689eceb66b1f020ecf9c8678c48373f7bbd8e",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "94": {
+  "archivo": "articulos/art-0094.md",
+  "sha256": "1a9e8947dcda8305fa3dd204c862beb9e6fed26fd3602bac760824e2992691ed",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "95": {
+  "archivo": "articulos/art-0095.md",
+  "sha256": "6789124b907f6edd6f2fd3d313dbee26ddd4e5b27ad36bc452c632ec287b1417",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "96": {
+  "archivo": "articulos/art-0096.md",
+  "sha256": "b9e24717bf6cae254389e0aeb3ca6dd503e68e218cbee3a8acd7887228599ff3",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "97": {
+  "archivo": "articulos/art-0097.md",
+  "sha256": "6694d0bf7da8bedd8de294b8d1f132f985a24e497dce14b5e8f81139b4316938",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "98": {
+  "archivo": "articulos/art-0098.md",
+  "sha256": "ae0f1feaad9c64c2e8cf089e02470bb36674003cad8dd991ddd4420285810091",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "99": {
+  "archivo": "articulos/art-0099.md",
+  "sha256": "ac8dcc47f9c79a4ac446c7b22bf4c479f9494135ab5a9ca4efa1f15c2aba085c",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "100": {
+  "archivo": "articulos/art-0100.md",
+  "sha256": "1511cd30be47f77f90ba9cfdac9e2fe443041fe4d682a112b3fe22600269987d",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "101": {
+  "archivo": "articulos/art-0101.md",
+  "sha256": "328095cf87ca6995380f175be11defdf28a5b30800da1d243a5f066cc812f08a",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "102": {
+  "archivo": "articulos/art-0102.md",
+  "sha256": "a14d05021d885e96b0b5e0446bc8e710b5f23571188ac578f700556f1ae0f0c7",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "103": {
+  "archivo": "articulos/art-0103.md",
+  "sha256": "98c1104330266941ba7d92ebc743b3ea2da2b3f5ccc79395c4d6cd0253a19dea",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "104": {
+  "archivo": "articulos/art-0104.md",
+  "sha256": "35eb241c402a2e2d6ee96f41ab973610b47f7dc154a38948c0f84a670cab4027",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "105": {
+  "archivo": "articulos/art-0105.md",
+  "sha256": "7b01a3847e61c9ed44648acc19cb803622e0a0e54c74e35bc153fb03c06594fa",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "106": {
+  "archivo": "articulos/art-0106.md",
+  "sha256": "b443faafa7d83084bbe7a404a145c014c8720db7713d67392c1f9d26558c60f8",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "107": {
+  "archivo": "articulos/art-0107.md",
+  "sha256": "d95e69d55fb43abbc108773a589abe5224791d521b7dc56cbea79fd5968ed4db",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "108": {
+  "archivo": "articulos/art-0108.md",
+  "sha256": "525e495808bdd3f688d3a4c87890444b6ea2ef27c277a3da12ed9b18e2d73251",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "109": {
+  "archivo": "articulos/art-0109.md",
+  "sha256": "ceacfcbcf9f93b9beedda0e895e70e8adb10b694fa8868eb1ac94568cc7f32f4",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo II · Exenciones",
+  "derogado": false
+ },
+ "110": {
+  "archivo": "articulos/art-0110.md",
+  "sha256": "4a2a9f377e387afbbb3aad53bc2929fb9a7798f9dd891b19bbf5dec3c6415b88",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "111": {
+  "archivo": "articulos/art-0111.md",
+  "sha256": "5bda2f69d9cc17feba890d7263a25a99d9baa34827ee93c3b12f7f931404e45b",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "112": {
+  "archivo": "articulos/art-0112.md",
+  "sha256": "98ea026901f118d1b2ca0170e0d5ef72906942144d05b41711ee93a23f2c1a27",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "113": {
+  "archivo": "articulos/art-0113.md",
+  "sha256": "819a2c654cd2a1e321c9c7c4d40508cbb1f223bb92d84fe41fe5f20d5b9d1df7",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "114": {
+  "archivo": "articulos/art-0114.md",
+  "sha256": "61cde122c179b8ef15e5b791ccd18c366e49f85c0af9fe04adf9cecc54d624b0",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "115": {
+  "archivo": "articulos/art-0115.md",
+  "sha256": "dc277a5fd5718c339caa9b1d2ac560052cad6ca168976cfed20fc89880d86bbb",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "116": {
+  "archivo": "articulos/art-0116.md",
+  "sha256": "a73556c2b1b4875443570b8a1b4719d9a9dc4657848e7a2fb1a2e683c7df5db4",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "117": {
+  "archivo": "articulos/art-0117.md",
+  "sha256": "58ca7f9fc57fb1bafdda18c590fc91603adf1052c7d94755f3b6181a2bc31211",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "118": {
+  "archivo": "articulos/art-0118.md",
+  "sha256": "b2d045be3ac93866d03ee137810a5e04a7bff579cd95a9876f801f1349c2c588",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "119": {
+  "archivo": "articulos/art-0119.md",
+  "sha256": "319e79a7f7f4a6e53f41d3640383fffb164842610b8caf3f5e40f143a64984cd",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "120": {
+  "archivo": "articulos/art-0120.md",
+  "sha256": "ae8104ed87468664b45c797028ee138f314504491ce528fd1a665b77e214ca1f",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "121": {
+  "archivo": "articulos/art-0121.md",
+  "sha256": "ee2a5a3cfe95fbb337959bd89f62b2f64dd84c58101d75508356969ddc56b677",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "122": {
+  "archivo": "articulos/art-0122.md",
+  "sha256": "596eb669e30200339d893c0873e25b3027b5d592e11aee5da9814ea766e30dcb",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "123": {
+  "archivo": "articulos/art-0123.md",
+  "sha256": "c37e7710f75712ba2042cd18a5d5f5fc614d540656434f22ba0ff342bfb567a3",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "124": {
+  "archivo": "articulos/art-0124.md",
+  "sha256": "18453291d79a6aa7035f330bc6b9528d7aacd2f649538f1bc43c0167071f9c16",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "125": {
+  "archivo": "articulos/art-0125.md",
+  "sha256": "44175cf5f9fd8062f0ca4a581e2ae6a7ee1f66d3fb13dabd3ab7f41a5ced2d21",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "126": {
+  "archivo": "articulos/art-0126.md",
+  "sha256": "20581256f65b42f1d9a0d60f485aef082648c29effa107e18e9fed1917b7235e",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "127": {
+  "archivo": "articulos/art-0127.md",
+  "sha256": "a14ef5bdbca59d631af62661cf01d31e72a7b33f274f77c341bf73e69f5c01d7",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "128": {
+  "archivo": "articulos/art-0128.md",
+  "sha256": "23cf1aeb10a6cec48b1ab02e967a92db25182e53241b94dfbe900c6c36ef1477",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "129": {
+  "archivo": "articulos/art-0129.md",
+  "sha256": "9b766774da7c07cc517251d36e4a6e7179195b5acdbb0677c19b2f81e97c874e",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "130": {
+  "archivo": "articulos/art-0130.md",
+  "sha256": "5754b9f99ad7b6a3d0287fffd33a253b328478d643ebecd5ba7123a795bb4c8e",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "131": {
+  "archivo": "articulos/art-0131.md",
+  "sha256": "f0139762c841f6c4a9f164a69f8359231dd91775e2969a12aab26e5763759388",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "132": {
+  "archivo": "articulos/art-0132.md",
+  "sha256": "1c55a36e72e873579d96dcaed312b8ef4ca100ec2a831ca1c5f5cbc244f5df84",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "133": {
+  "archivo": "articulos/art-0133.md",
+  "sha256": "570e48b93c1136e323c7f256bb67d5c6c5d731925a4f2228ab27181e23f75073",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo III · Base Gravable en Importaciones",
+  "derogado": false
+ },
+ "134": {
+  "archivo": "articulos/art-0134.md",
+  "sha256": "9772069eb59d3fe4d625189f91d34005c1384c1e1495418f0db6096a021daab3",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo IV · Determinación y Pago",
+  "derogado": false
+ },
+ "134-a": {
+  "archivo": "articulos/art-0134-a.md",
+  "sha256": "2d3218282951dd0d11b686001a6d171e2026cd6a4dfae16742b242e7de6bfda1",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo IV · Determinación y Pago",
+  "derogado": false
+ },
+ "135": {
+  "archivo": "articulos/art-0135.md",
+  "sha256": "b5301402023603e3ecb4d1fdeb4166956cab3209d39b373e6b604afd207028cf",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo IV · Determinación y Pago",
+  "derogado": false
+ },
+ "136": {
+  "archivo": "articulos/art-0136.md",
+  "sha256": "e6625e8b1823a051cc0d54dd5706067b24d0164c3e7cd68bd85d75dce9688bfe",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo IV · Determinación y Pago",
+  "derogado": false
+ },
+ "137": {
+  "archivo": "articulos/art-0137.md",
+  "sha256": "945697bc20db5ddf87a64498d8d72936c1bdaf41d0bcea47a52c1382aa17e2ad",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo IV · Determinación y Pago",
+  "derogado": false
+ },
+ "138": {
+  "archivo": "articulos/art-0138.md",
+  "sha256": "2a8d6bd432382b97ea4473267c854f7348fa22a699de9873ab531a6a24742823",
+  "ubicacion": "Título TERCERO · CONTRIBUCIONES, CUOTAS COMPENSATORIAS Y DEMÁS REGULACIONES Y RESTRICCIONES NO ARANCELARIAS AL COMERCIO EXTERIOR / Capítulo IV · Determinación y Pago",
+  "derogado": false
+ },
+ "139": {
+  "archivo": "articulos/art-0139.md",
+  "sha256": "eed27068ee35e7acc44fe0603555df37f652cfe4005c3e21b706041ced89e3b6",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo I · Disposiciones Comunes",
+  "derogado": false
+ },
+ "140": {
+  "archivo": "articulos/art-0140.md",
+  "sha256": "aa500e7d45316c9ccf9829226b14e63a02e5c76bc3f3f4a6303fcd7244a08bd3",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo I · Disposiciones Comunes",
+  "derogado": false
+ },
+ "141": {
+  "archivo": "articulos/art-0141.md",
+  "sha256": "79acd58b12afdfbc8b48d6aba996f7ad802ec47232d76a0ed36d1d0ab0417d55",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo I · Disposiciones Comunes",
+  "derogado": false
+ },
+ "141-a": {
+  "archivo": "articulos/art-0141-a.md",
+  "sha256": "56cdb222a0b7efbe42a823a3aa63c2b0be254d5b891cb547cf704ee71cb79e40",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo I · Disposiciones Comunes",
+  "derogado": false
+ },
+ "142": {
+  "archivo": "articulos/art-0142.md",
+  "sha256": "8d72e9bef2310e3e0bfb1ef2572b4deaeff8fb4c66faf091a34430a870d1fd2d",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo I · Disposiciones Comunes",
+  "derogado": false
+ },
+ "143": {
+  "archivo": "articulos/art-0143.md",
+  "sha256": "f56b6de70aaa863069d145397872cc04c9c25cf77c49a11011158b91a68b8732",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo II · Certificaciones",
+  "derogado": false
+ },
+ "144": {
+  "archivo": "articulos/art-0144.md",
+  "sha256": "57eda83713b7c8e9c655332ec382050c096be1aed89018f01dda2bac8362eef0",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo II · Certificaciones",
+  "derogado": false
+ },
+ "145": {
+  "archivo": "articulos/art-0145.md",
+  "sha256": "94b617be31dc63f4bb756334d781d91d1a1eb425014692e9125723485e1f6fa0",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo II · Certificaciones",
+  "derogado": false
+ },
+ "146": {
+  "archivo": "articulos/art-0146.md",
+  "sha256": "47686ba130c3d3d318e12cce2d104df679b6abad2d94374e2ee69b9d67bd03be",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo II · Certificaciones",
+  "derogado": false
+ },
+ "147": {
+  "archivo": "articulos/art-0147.md",
+  "sha256": "e6f82916b9f44daf21dd21692c62985e40d379396e457be73aeb8f1e685bbe09",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo II · Certificaciones",
+  "derogado": false
+ },
+ "148": {
+  "archivo": "articulos/art-0148.md",
+  "sha256": "34213a50d77d982d2a9fe0666a674d837a522c08e708c0f582a85459ba0da3bf",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo II · Certificaciones",
+  "derogado": false
+ },
+ "149": {
+  "archivo": "articulos/art-0149.md",
+  "sha256": "025dbac494f28af818061bcacbcab4c97581f2b4e98959c26104bd04b2e79ee8",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo III · Definitivos de Importación y Exportación",
+  "derogado": false
+ },
+ "150": {
+  "archivo": "articulos/art-0150.md",
+  "sha256": "2f6a3273b5fdd731a14378e3165b0a3a8c183c03e6e9c2a028b2b3574317b6a9",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo III · Definitivos de Importación y Exportación",
+  "derogado": false
+ },
+ "151": {
+  "archivo": "articulos/art-0151.md",
+  "sha256": "2e42a39153207e1e36e74aab721002ead0f31e8229bb62451be64c7eeca15907",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo III · Definitivos de Importación y Exportación",
+  "derogado": false
+ },
+ "152": {
+  "archivo": "articulos/art-0152.md",
+  "sha256": "edf85024f50c9c9616ea6abdbab3a9b451b3f37a4c43abf445068df2826d2fd5",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "153": {
+  "archivo": "articulos/art-0153.md",
+  "sha256": "d2198291bd18021caf450ce1ab56da1e9c9a5fe3ad53bc81108bcb652ae059a4",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "154": {
+  "archivo": "articulos/art-0154.md",
+  "sha256": "d458a5c3c49816edcd6619c379a3794cf0daefd3195e9705ba6f714b0902d808",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "155": {
+  "archivo": "articulos/art-0155.md",
+  "sha256": "15c425eb11ded9bb3bff9e1ab4dc0585f51846944a5a5029205f99c50f5f11be",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "156": {
+  "archivo": "articulos/art-0156.md",
+  "sha256": "bad29144c0910228d2613231cd1355f218972f08e0535976ea6987cb75ae4a02",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "157": {
+  "archivo": "articulos/art-0157.md",
+  "sha256": "998e6293c7e2708e0c43d374c811f5e379af760c59330ba22f5de4f36bc6e678",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "158": {
+  "archivo": "articulos/art-0158.md",
+  "sha256": "78bbe63564e9c7cfff3e02406c5243f0cbf93cd98c0732cba1f69fe649de563a",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "159": {
+  "archivo": "articulos/art-0159.md",
+  "sha256": "87eca4511d53d4f8895637ffd424baf5dbc1b85f4d0d8e7a8a46323d3ec2dfbb",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "160": {
+  "archivo": "articulos/art-0160.md",
+  "sha256": "a4042e420a0e97464dc79107971e44c538bf27e2cff66f4550db4ccc27f68809",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "161": {
+  "archivo": "articulos/art-0161.md",
+  "sha256": "517a5523c5ef7f78f7240ba301e5f1c701872b68f0acf7db768bde79a4a7fac3",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "162": {
+  "archivo": "articulos/art-0162.md",
+  "sha256": "85fcd83bac3f0f4448eb6a12e0a3960a76b3ec5977f27d2ac27609160a945588",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "163": {
+  "archivo": "articulos/art-0163.md",
+  "sha256": "50920b90e46dc37d6f282ab84a6ed8a652dffbb6c462348f54e0c9f4d3db9c4c",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "164": {
+  "archivo": "articulos/art-0164.md",
+  "sha256": "cafb987061f130740827c88d6bb4f81ee9abfe9405830e4562fac002518229b7",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "165": {
+  "archivo": "articulos/art-0165.md",
+  "sha256": "b10ae8ce70dea325162c293ea830f1f486059f9ceeac8f98ebe83831f689ef31",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "165-a": {
+  "archivo": "articulos/art-0165-a.md",
+  "sha256": "fd5364ac941a0c013e1b547afff8eb551995042e40ad6860e4b56c4551f8ed14",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "166": {
+  "archivo": "articulos/art-0166.md",
+  "sha256": "b8901f53c97d7e83a61cf40a145627cbf6fe2a049239f669938de26183a57b61",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "167": {
+  "archivo": "articulos/art-0167.md",
+  "sha256": "2630858d061902997d2ef9b754eae60733325718d310a545dc86d4a362932cf8",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "168": {
+  "archivo": "articulos/art-0168.md",
+  "sha256": "05741b2f501779e2067972e3b0dd229ce628c5264a8deabefd3c44134a9f66a3",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "169": {
+  "archivo": "articulos/art-0169.md",
+  "sha256": "5f263508f0ee27788a3affbbbefcbab5dc5e0ba69f152c392f7efa05145ed1d9",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "170": {
+  "archivo": "articulos/art-0170.md",
+  "sha256": "ba72d760bf4ef578d8a280b64cfdbb5d68fb76eef11b1fee99075a67b9fb0cc7",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "171": {
+  "archivo": "articulos/art-0171.md",
+  "sha256": "a579cb0b6ed6411feea4657a6048a7ccabe14a522107655ef39e43a6243727db",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "172": {
+  "archivo": "articulos/art-0172.md",
+  "sha256": "2c489c27f4d0508cfddf37451bfceddca427c96ee33d5bdad3e4536f3be74990",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "173": {
+  "archivo": "articulos/art-0173.md",
+  "sha256": "786e4aed0651272ff52420bf120679bf5db455080c280513019f173351e87a48",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "174": {
+  "archivo": "articulos/art-0174.md",
+  "sha256": "3808e32d77512b06084dbba37004d05c372590d16bd963146633b0f154c6a0c8",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "175": {
+  "archivo": "articulos/art-0175.md",
+  "sha256": "893359cd5783a9e5df372a6c7c546ade11d82b52b70735f913d45b49a19b3db0",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "176": {
+  "archivo": "articulos/art-0176.md",
+  "sha256": "91fc3d4f03fd6bc6bd88a0640a35ca381659f58d34c17763acac3f4ffd7ad8f9",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo IV · Temporales de Importación y Exportación",
+  "derogado": false
+ },
+ "177": {
+  "archivo": "articulos/art-0177.md",
+  "sha256": "fc753aec6a88f33198ef0eee775e6b4476cbd3024641dfc03992b4974b208a3f",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "178": {
+  "archivo": "articulos/art-0178.md",
+  "sha256": "dc2218fe19ffd2b4b6ef5c7a76ed973bd128141114bf1fd0e9092c3ab847d546",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "178-a": {
+  "archivo": "articulos/art-0178-a.md",
+  "sha256": "42257c0a13b7f5dc666232e571587e67e618da042b2ade5b540e04dd2f744ba3",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "179": {
+  "archivo": "articulos/art-0179.md",
+  "sha256": "2bc6af73dc2e919837916a55e3629bae7fc466f78539e4d28219ce04aab30c87",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "180": {
+  "archivo": "articulos/art-0180.md",
+  "sha256": "c96cddaf53caefe58d4556ceac35d7883c69f5d37ef70ab6fb6edfd7661b5b93",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "181": {
+  "archivo": "articulos/art-0181.md",
+  "sha256": "6157694b3bed97374c3f7b0e7d6e35a834c01b0e1a0eb1bc27c8a33b70ad7ba1",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "182": {
+  "archivo": "articulos/art-0182.md",
+  "sha256": "ef11346c613e7fb17d383758a10c71e5ff2248b93ce74aa69979f7e3563aacb5",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "183": {
+  "archivo": "articulos/art-0183.md",
+  "sha256": "3f4541fc6b5b3a1c2c89a3010d98e1e22885d2775199e122841b4e018fd880d6",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "184": {
+  "archivo": "articulos/art-0184.md",
+  "sha256": "53d7886e9576ce053f8c3604ce5d3e7a7873d4fae1f4938d734e30d68d41613f",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "185": {
+  "archivo": "articulos/art-0185.md",
+  "sha256": "eb41fd32261c4bb7c1884aa047d0db698c546109f850e24d43f1161ed9635adf",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo V · Depósito Fiscal",
+  "derogado": false
+ },
+ "186": {
+  "archivo": "articulos/art-0186.md",
+  "sha256": "57ed8c1930629dd69352696921493af0fad5b4a05229676bcf5a216c76feda96",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VI · Tránsito de Mercancías",
+  "derogado": false
+ },
+ "187": {
+  "archivo": "articulos/art-0187.md",
+  "sha256": "557f115c2055a90a5292ed428579f719e9a4f34a0fd0e15dce3068bae62bc62f",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VI · Tránsito de Mercancías",
+  "derogado": false
+ },
+ "188": {
+  "archivo": "articulos/art-0188.md",
+  "sha256": "1d970745b18d7dffb68656587108d52a3cd60bd19bfa851a767e80fec6d671ab",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VI · Tránsito de Mercancías",
+  "derogado": false
+ },
+ "189": {
+  "archivo": "articulos/art-0189.md",
+  "sha256": "ab7fdaec3c37fe297d2bd506e9a7d5d0ab7fcc1b7d31585facd2ba4618c23270",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VI · Tránsito de Mercancías",
+  "derogado": false
+ },
+ "189-a": {
+  "archivo": "articulos/art-0189-a.md",
+  "sha256": "5fd1e19078cb1685dbc67f5362b1ecb9b4b5173fa2280d873655603b49c409b2",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VI · Tránsito de Mercancías",
+  "derogado": false
+ },
+ "190": {
+  "archivo": "articulos/art-0190.md",
+  "sha256": "6d71d550765a1db77da6f76f3c458712d81e295d69330f3387a76edf55f01273",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VII · Recinto Fiscalizado Estratégico",
+  "derogado": false
+ },
+ "190-a": {
+  "archivo": "articulos/art-0190-a.md",
+  "sha256": "ca728afdd61ff0588452dc5cb1a81160670892a46d40b2ad870c4a4f938af443",
+  "ubicacion": "Título CUARTO · REGÍMENES ADUANEROS / Capítulo VII · Recinto Fiscalizado Estratégico",
+  "derogado": false
+ },
+ "191": {
+  "archivo": "articulos/art-0191.md",
+  "sha256": "28717e830bd00612385b8aad30b50ed5ce7cf610456abe4dc2809cebb0f44529",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "192": {
+  "archivo": "articulos/art-0192.md",
+  "sha256": "d2c801f26b2b5dfd8056d87896035a742e0f2e1f1f2c408296b4b26a9d7a2557",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "193": {
+  "archivo": "articulos/art-0193.md",
+  "sha256": "2ad6078608a4812a96642642b9404768f39a3ae863109f30b3cca454a29e074d",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "194": {
+  "archivo": "articulos/art-0194.md",
+  "sha256": "ca8b5676dd6f04bb96bbef1b012007be89cf1682f099a848c6f5c0ff859c8746",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "195": {
+  "archivo": "articulos/art-0195.md",
+  "sha256": "4ab42547ff6c78e789e6f9def7e5fc015c85cbb422c1f02dc4d6202ed340c182",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "196": {
+  "archivo": "articulos/art-0196.md",
+  "sha256": "891a56ed4737df4fde9ddb49e5195e1c6971612b8689fcf7fe3087fc36a5b731",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "197": {
+  "archivo": "articulos/art-0197.md",
+  "sha256": "36b5a7592afd5ec8db0904d8e221382acd8c05d56fa8ee38a9be62a02cdbeae0",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "198": {
+  "archivo": "articulos/art-0198.md",
+  "sha256": "b78a751cbf7192949995dd8c3943743c3d6a88f91927fa8832df5e2a4c509161",
+  "ubicacion": "Título QUINTO · FRANJA Y REGIÓN FRONTERIZA / Capítulo Único · Internación, Traslado y Reexpedición de Mercancías en la Franja y Región Fronteriza",
+  "derogado": false
+ },
+ "199": {
+  "archivo": "articulos/art-0199.md",
+  "sha256": "4ba6778586d31bac38eb980897f8b1730b7f10d0d1d69cf7a38cecd24321d957",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo I · Disposiciones Generales",
+  "derogado": false
+ },
+ "200": {
+  "archivo": "articulos/art-0200.md",
+  "sha256": "9218567c9fac2aa4d3fe9fa86cb949a2922c611d2c0bec72e815ab6f0ef51080",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo II · Procedimientos Administrativos",
+  "derogado": false
+ },
+ "201": {
+  "archivo": "articulos/art-0201.md",
+  "sha256": "f6173f516721e93f169122c26e66c157f5ba09c66ef68c72ef7800f53e8a1438",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo II · Procedimientos Administrativos",
+  "derogado": false
+ },
+ "202": {
+  "archivo": "articulos/art-0202.md",
+  "sha256": "ccbfa14dd8707c889c08a046cc5f42b1a86dec83d5bf1386a77a5214d8e4c413",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo II · Procedimientos Administrativos",
+  "derogado": false
+ },
+ "203": {
+  "archivo": "articulos/art-0203.md",
+  "sha256": "d6490955037915a1a902e1168447df2e8a436f60e6c1f0cf3d84cdfbbe8f7848",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo II · Procedimientos Administrativos",
+  "derogado": false
+ },
+ "204": {
+  "archivo": "articulos/art-0204.md",
+  "sha256": "f1e98cb2e0a3f3924af4f500ff3d4348a85d1fc99a6416b41b5a672df35cdcae",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo II · Procedimientos Administrativos",
+  "derogado": false
+ },
+ "205": {
+  "archivo": "articulos/art-0205.md",
+  "sha256": "97a1970618f6207640abab8804d463c0dc15d1586b9305d1b86f1ff40d029b02",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo III · Indemnización por parte de la Autoridad Aduanera",
+  "derogado": false
+ },
+ "206": {
+  "archivo": "articulos/art-0206.md",
+  "sha256": "b9ae41309449a0dfa2d2e7733ad6ebede5783a17212fe45da5f211624c9b2011",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo III · Indemnización por parte de la Autoridad Aduanera",
+  "derogado": false
+ },
+ "207": {
+  "archivo": "articulos/art-0207.md",
+  "sha256": "a625391bc46a7411a8d268cca56df389af44447d78ae96d538ceb3679bc55877",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo IV · Del Consejo Asesor",
+  "derogado": false
+ },
+ "208": {
+  "archivo": "articulos/art-0208.md",
+  "sha256": "334096abe8b844b67207e172495da816c20e8988121b75e2b71043e93f285802",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo IV · Del Consejo Asesor",
+  "derogado": false
+ },
+ "209": {
+  "archivo": "articulos/art-0209.md",
+  "sha256": "5c074e6d445c969429fb8bcdfc497903b82bf8f04e565eae69da42795ed840cd",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo IV · Del Consejo Asesor",
+  "derogado": false
+ },
+ "210": {
+  "archivo": "articulos/art-0210.md",
+  "sha256": "f80cc6689651e63b68e19ac71e944bffeb60768c7ff33f69ed36207a54f83a34",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo IV · Del Consejo Asesor",
+  "derogado": false
+ },
+ "211": {
+  "archivo": "articulos/art-0211.md",
+  "sha256": "3077e860bcb20dfd943876904db3b098c006053dedc70dc94d0a5867a4f7fdcf",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo IV · Del Consejo Asesor",
+  "derogado": false
+ },
+ "211-a": {
+  "archivo": "articulos/art-0211-a.md",
+  "sha256": "023f55bfcc49b2889ad2aaad9058ea6981a3712f4cc990998ba16efff45f8e6b",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo V · Del Consejo Aduanero Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "211-b": {
+  "archivo": "articulos/art-0211-b.md",
+  "sha256": "8c1ee0d8edbf1ce00b41e552113687ef8755663aa907217adf0f822129e2ae9a",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo V · Del Consejo Aduanero Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "211-c": {
+  "archivo": "articulos/art-0211-c.md",
+  "sha256": "fa99606b7e4afbda1bfe0c86124a7a803ae371ca4913d504c4b6a718ea4b19ae",
+  "ubicacion": "Título SEXTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES / Capítulo V · Del Consejo Aduanero Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "212": {
+  "archivo": "articulos/art-0212.md",
+  "sha256": "96f41e00ccfd8bd50ee82a220993780c55cb7894d89b590efa51100d483bf6a2",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "213": {
+  "archivo": "articulos/art-0213.md",
+  "sha256": "6cd050a2aa663687ba0a771c863cd37b6ee6763c1ff2d7f5a78ac884fa030b08",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "214": {
+  "archivo": "articulos/art-0214.md",
+  "sha256": "0299c1fff381997d758a112216609e065366b1fb616b5bd6a4fb2d16b5877943",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "215": {
+  "archivo": "articulos/art-0215.md",
+  "sha256": "00ceeb6a3bacfb4c0ca9f6e9c6333a19038842a877bb9b3946ad110149425b52",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "216": {
+  "archivo": "articulos/art-0216.md",
+  "sha256": "be0c3d1fdfe7c781cdcf7d2a90b141fc84411dafe4da3d0ee46d9fcb78deb643",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "217": {
+  "archivo": "articulos/art-0217.md",
+  "sha256": "41fceb5ae626330e9a8f35390027d1ad3d7923fd311fb5ce9d2bc1d3bb96dad8",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "218": {
+  "archivo": "articulos/art-0218.md",
+  "sha256": "76eb8ddafaebf63710418af12846a49e4be73c3821bf4adced80f9c6c5a95e30",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "219": {
+  "archivo": "articulos/art-0219.md",
+  "sha256": "4b07affd2a19b0247e853a7516bc17a0fc92d3d88d36b68fa6a1212a5d31320a",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "220": {
+  "archivo": "articulos/art-0220.md",
+  "sha256": "50439fc9cedb5d3b74a33b0b78531750c974a48448a1a098004ad365c8b069bc",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "221": {
+  "archivo": "articulos/art-0221.md",
+  "sha256": "0c8ac3009a7367573770fd3edd55b6712a382f013b5e6cda197ad2ed0de489b3",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "222": {
+  "archivo": "articulos/art-0222.md",
+  "sha256": "5582c7699334bb04341b621ce7fb50356dc461cc5e430ac48af92201a8f0bf10",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "223": {
+  "archivo": "articulos/art-0223.md",
+  "sha256": "1af0065c124d12fa3510b5dcc7d742c88246f493706004c4b58530d46aab9632",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "224": {
+  "archivo": "articulos/art-0224.md",
+  "sha256": "c982dd1d9f4dd8dd22cb3328ac135c9fb50de3443108fc5169ba14c87547ab4b",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "225": {
+  "archivo": "articulos/art-0225.md",
+  "sha256": "22175160a71f52750d33f2c1b8cd211cb89282f89bce5ec1b215d877930ccbb7",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "226": {
+  "archivo": "articulos/art-0226.md",
+  "sha256": "e0668f076847dcfffd5c42363358f239e04e43b299dbabdc031578fe80bfbd15",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "227": {
+  "archivo": "articulos/art-0227.md",
+  "sha256": "a6453d5f04da13339437af1bb00bfc7cfe8b1052ebec6d8acfacd8d392cd3b16",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "228": {
+  "archivo": "articulos/art-0228.md",
+  "sha256": "0182a11772e0e4fc3c5ab5441d688aea62bc68c1cc145fd8d6920ee94932a17d",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "229": {
+  "archivo": "articulos/art-0229.md",
+  "sha256": "a4d03f54553c366c754823c04d9578f5604211299b8de1fbc8a911b7bcdd4423",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "230": {
+  "archivo": "articulos/art-0230.md",
+  "sha256": "546bd97a9c4cfcf6da55557a18e3ed30b037f6605d2435a6c1f3831326a68190",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "231": {
+  "archivo": "articulos/art-0231.md",
+  "sha256": "ebf41f06b64475e4acadc4b8ff1772cfcd8ae53fbc92f5de6973f8be10b3a272",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "232": {
+  "archivo": "articulos/art-0232.md",
+  "sha256": "e28baf5fbebd5fedb120eb04495a4d7b72c65b3aa9f4840f92816dd895a3e0dd",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "233": {
+  "archivo": "articulos/art-0233.md",
+  "sha256": "a5b839244b84abfe18751c31fc298b7da98ba0f04bfb24956fa9405259e4c88c",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "234": {
+  "archivo": "articulos/art-0234.md",
+  "sha256": "6cb400c4ea0839921c261891888923377d8c26c0429df5066975cc2d0bb94109",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "235": {
+  "archivo": "articulos/art-0235.md",
+  "sha256": "46508ca9ccf0777d12c1fa4b45d971097ed558b1e761f306f9ba0deb6fb52576",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo I · Agentes Aduanales",
+  "derogado": false
+ },
+ "235-a": {
+  "archivo": "articulos/art-0235-a.md",
+  "sha256": "b0dfa040a3f297c8c40b88a783196175356636d7ca30badd88f52f31ee39b7e7",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-b": {
+  "archivo": "articulos/art-0235-b.md",
+  "sha256": "5824eb2b1504b30f348bf9bb59f6e36d7f05500a95cb09a0b32b059299779c87",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-c": {
+  "archivo": "articulos/art-0235-c.md",
+  "sha256": "589a985bd58fab232c745c7db1dc30c3071642c3446f2f55ae9614bc1a41984d",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-d": {
+  "archivo": "articulos/art-0235-d.md",
+  "sha256": "853a8dd79795f072b5200c536035d442e9738bee9dda5fd25aa8219929a90bfe",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-e": {
+  "archivo": "articulos/art-0235-e.md",
+  "sha256": "2ec7fd53f4990e3c4ef40093f9ec6fba88ba84217df830a4419aee911338baf6",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-f": {
+  "archivo": "articulos/art-0235-f.md",
+  "sha256": "428d79c31e2cb7c15576838827f6c11266470dff472d74ab33218ebddbcee6a7",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-g": {
+  "archivo": "articulos/art-0235-g.md",
+  "sha256": "265400c8cbf2423b05fd05316136833bf40104eba57a95ddc12b34784b144f56",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-h": {
+  "archivo": "articulos/art-0235-h.md",
+  "sha256": "79361ff5d07075005c581851e2d62abe27f870690bcc5d69524919ab5ff20f98",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-i": {
+  "archivo": "articulos/art-0235-i.md",
+  "sha256": "69bdf4699f382bbe4ad3e64b023bc1af11ed9404501c84c26f5cfe86e5cb6fec",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-j": {
+  "archivo": "articulos/art-0235-j.md",
+  "sha256": "8578b0b0319d138cc1cda48a63a5a44745286189a982367f1269775d31f17eb3",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "235-k": {
+  "archivo": "articulos/art-0235-k.md",
+  "sha256": "979e7cea8faf8ce2eed3a6dc7216959eb547d6b2897d8c7be2675bfa097fcafe",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo II · Agencias Aduanales Capítulo adicionado DOF 23-02-2026",
+  "derogado": false
+ },
+ "236": {
+  "archivo": "articulos/art-0236.md",
+  "sha256": "a9cdf088321bb2794af1c537f5d08ae945b1985ac79b217bb6dbfbbb7c221c0a",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "237": {
+  "archivo": "articulos/art-0237.md",
+  "sha256": "fbb3ba0ebac02ce72874613808951d295f02cd8c031b4b3a51cb52a31f0ec815",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "238": {
+  "archivo": "articulos/art-0238.md",
+  "sha256": "4de6d2d6ad8fc74c281092ddec13578f5e884cb42af0b501c8c3adbf56f94955",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "239": {
+  "archivo": "articulos/art-0239.md",
+  "sha256": "002a0f28a90c32761ea10a33daeb4f36b9ed59cb8e8ae3cc77a902607eca9c4e",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "240": {
+  "archivo": "articulos/art-0240.md",
+  "sha256": "576bda2930ec27b5878582661cd02cf9b3964d4331d20657be4016d366782610",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "241": {
+  "archivo": "articulos/art-0241.md",
+  "sha256": "19da56b77b50cb84815f22c33bc017625480213f3abc2a8dce36faf0ea265d98",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "242": {
+  "archivo": "articulos/art-0242.md",
+  "sha256": "610e8e246378330071f343ff590181abbaa089389c93fb704add628478f098ab",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "243": {
+  "archivo": "articulos/art-0243.md",
+  "sha256": "05596a337bb734be5e05c7191aa8afd65993319f6aebd84a821daa9481b5b82a",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "244": {
+  "archivo": "articulos/art-0244.md",
+  "sha256": "662cd33fc34763f998f77c7357261d530cb65304a2d4a3f0dcfc6e8c0146413b",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "245": {
+  "archivo": "articulos/art-0245.md",
+  "sha256": "870ca4ed864c9b41786d281ef39cf296b0fe2f80eb833d7db86348a519c7e7ab",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "246": {
+  "archivo": "articulos/art-0246.md",
+  "sha256": "2675bba1fc12248d3cc776562d74e2fdb67fe202ef4d3fc321c49b22195e415b",
+  "ubicacion": "Título SÉPTIMO · AGENTES ADUANALES, AGENCIAS ADUANALES Y REPRESENTANTES LEGALES Denominación del Título reformada DOF 23-02-2026 / Capítulo III · Representante Legal Capítulo recorrido (antes Capítulo II) DOF 23-02-2026",
+  "derogado": false
+ },
+ "247": {
+  "archivo": "articulos/art-0247.md",
+  "sha256": "5cb956aa924e542498506facb874745141621a2df3ce2285a3e298c82ddfb241",
+  "ubicacion": "Título OCTAVO · INFRACCIONES / Capítulo Único · Disposiciones en materia de Infracciones",
+  "derogado": false
+ },
+ "248": {
+  "archivo": "articulos/art-0248.md",
+  "sha256": "78957a04b0fcf7fc81acc6f6c1e317b808b0e45c1ca2f98f173b5b007e6f6080",
+  "ubicacion": "Título OCTAVO · INFRACCIONES / Capítulo Único · Disposiciones en materia de Infracciones",
+  "derogado": false
+ },
+ "249": {
+  "archivo": "articulos/art-0249.md",
+  "sha256": "e6fe693b8be5c270040b84f0cff86acafc30ea5683f694521d43cfaef57789c5",
+  "ubicacion": "Título OCTAVO · INFRACCIONES / Capítulo Único · Disposiciones en materia de Infracciones",
+  "derogado": false
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "clave": "LIF2027",
+ "nombre": "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+ "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2027.pdf",
+ "fuente": "Cámara de Diputados (texto vigente); cotejar contra el DOF",
+ "ultima_reforma_segun_pdf": null,
+ "ultima_reforma_origen": "sin dato",
+ "descargado": "2026-12-04",
+ "sha256_pdf": "1c247831459988960cbb9ef86868c9174e1bce7532957e8156b359e214ac10db",
+ "sha256_texto": "e39a867bf562ecdde5aa79e5b2a07e35d762e06c539d95dd65c538bbc513c96e",
+ "cotejado_dof": {
+  "ley_completa": null,
+  "articulos": {}
+ },
+ "advertencias": [],
+ "articulos": 34,
+ "derogados": 0,
+ "materia": "fiscal"
+}

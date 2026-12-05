@@ -1,0 +1,374 @@
+{
+ "1": {
+  "archivo": "articulos/art-0001.md",
+  "sha256": "ecaefc90640d79e5470f79d77d4ff5d3e1797046a2001dfee8cb34d70ab53c57",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · DEL OBJETO",
+  "derogado": false
+ },
+ "2": {
+  "archivo": "articulos/art-0002.md",
+  "sha256": "4afb02b15d72ced0f8c05f12f7cdb68c41a55391d9fb667426c3a77e2ba19f77",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · DEL OBJETO",
+  "derogado": false
+ },
+ "3": {
+  "archivo": "articulos/art-0003.md",
+  "sha256": "9108e5310458541383e45d6cf83c36c36c9df169128ab5d7ee6109d6efe21944",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · DEL OBJETO",
+  "derogado": false
+ },
+ "4": {
+  "archivo": "articulos/art-0004.md",
+  "sha256": "403ba4455df388e9a9cd23a553702ad56fd1b19b2c772c70c4497d6c8b5e08c9",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo I · DEL OBJETO",
+  "derogado": false
+ },
+ "5": {
+  "archivo": "articulos/art-0005.md",
+  "sha256": "33ae89150714e180d93830e8ba0c0cc17e14c92018afd05fbc6e316c7eb9ea16",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo II · DE LAS DEFINICIONES",
+  "derogado": false
+ },
+ "6": {
+  "archivo": "articulos/art-0006.md",
+  "sha256": "15f978efe00516f7a61f5ebd894c208074c34fb5298923e6784203ef8331c61d",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo III · DE LAS BASES PARA LA COORDINACIÓN Y LA COLABORACIÓN ADMINISTRATIVA",
+  "derogado": false
+ },
+ "7": {
+  "archivo": "articulos/art-0007.md",
+  "sha256": "60360bc19a1841d0404dad4184623444ef9bf0b7aa2ee1ddf2e9437bd4744313",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo III · DE LAS BASES PARA LA COORDINACIÓN Y LA COLABORACIÓN ADMINISTRATIVA",
+  "derogado": false
+ },
+ "8": {
+  "archivo": "articulos/art-0008.md",
+  "sha256": "a39242bfaa615ef13476d570fa7e96ca1392f10b24bc6f8d5f839b3a4b0389f0",
+  "ubicacion": "Título PRIMERO · DISPOSICIONES GENERALES / Capítulo III · DE LAS BASES PARA LA COORDINACIÓN Y LA COLABORACIÓN ADMINISTRATIVA",
+  "derogado": false
+ },
+ "9": {
+  "archivo": "articulos/art-0009.md",
+  "sha256": "d2ca938b8c135d8366983601ec56cec46082b844f86a74fa3d9308a3cb0dcfc0",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo I · DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "10": {
+  "archivo": "articulos/art-0010.md",
+  "sha256": "9d57531b5298b1252ddbdbed00c2924622c489d5d692cb8ea56ce95bfcdb7a2a",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo I · DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "11": {
+  "archivo": "articulos/art-0011.md",
+  "sha256": "4117f8324569013e6a0f4d0e6a828743854b6ebaba8e9f5c2e67c72504e442a7",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "12": {
+  "archivo": "articulos/art-0012.md",
+  "sha256": "24cb0091bc1077f6af4cbabd071753f693e99ece93683e9c03ec16ac50eea90a",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "13": {
+  "archivo": "articulos/art-0013.md",
+  "sha256": "1b476c188a20b891418fa6ec6b6827e467ad21def6ed0e812cb265a2ee1c20a5",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "14": {
+  "archivo": "articulos/art-0014.md",
+  "sha256": "ed647762f5ffe6ae75c0e8ef0861662a52721de580983eac232e97348959eb20",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "15": {
+  "archivo": "articulos/art-0015.md",
+  "sha256": "7342221a2815fbad5164631fbd83aa310450ca75de9a12ebafd2df54a2f61378",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "16": {
+  "archivo": "articulos/art-0016.md",
+  "sha256": "7781b3e72e516ea628616733815f06780e45201d83fad10bff0155bc30f31b44",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "17": {
+  "archivo": "articulos/art-0017.md",
+  "sha256": "fac879d740a2b366f1581d79be5210fa49ae558a8ae4e807f863b278adc02893",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "18": {
+  "archivo": "articulos/art-0018.md",
+  "sha256": "96811970483123866556c10bc7d1b778b52896567c9122a1b67c2ab022fbe13c",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "19": {
+  "archivo": "articulos/art-0019.md",
+  "sha256": "8b1d390981ed362a7dcd396e618a3e806e4fdaebb4929d22c0f7c90b97cf4e7d",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "20": {
+  "archivo": "articulos/art-0020.md",
+  "sha256": "b846e615cc9ebed395a6b6400d48604a8843cbf800fb81882e47a26b5be620ec",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "21": {
+  "archivo": "articulos/art-0021.md",
+  "sha256": "526a719db60a9e8e6b6fb51e5df224f39f52f1f4dc97498bfe499b90026ed232",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "22": {
+  "archivo": "articulos/art-0022.md",
+  "sha256": "94fcc979ba5f512f6ac7995b7dc275e7a3f84f12086afd4f1d846e21f4e69926",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "23": {
+  "archivo": "articulos/art-0023.md",
+  "sha256": "fa166ccf88627389688579b86fea00cff02f90f011a04160270f78520ce17db7",
+  "ubicacion": "Título SEGUNDO · DEL SISTEMA HACENDARIO ESTATAL Y SUS ORGANISMOS / Capítulo II · DE LOS ORGANISMOS DEL SISTEMA HACENDARIO ESTATAL",
+  "derogado": false
+ },
+ "24": {
+  "archivo": "articulos/art-0024.md",
+  "sha256": "acdeecc4336382e98fc606c7c3238d6204f0c861c374222c132957719fb135dd",
+  "ubicacion": "Título TERCERO · DE LA COORDINACIÓN EN MATERIA DE DERECHOS CON LA FEDERACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "25": {
+  "archivo": "articulos/art-0025.md",
+  "sha256": "f72c8c62294c9f4b32aae0219a2b04986800a88d33ea3704358d4c60ebb4e8b4",
+  "ubicacion": "Título TERCERO · DE LA COORDINACIÓN EN MATERIA DE DERECHOS CON LA FEDERACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "26": {
+  "archivo": "articulos/art-0026.md",
+  "sha256": "0ec6ca9c7b5f189493334ef19f0a4dbc8bd620854ea2ba91a026dece888eb3a9",
+  "ubicacion": "Título TERCERO · DE LA COORDINACIÓN EN MATERIA DE DERECHOS CON LA FEDERACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "27": {
+  "archivo": "articulos/art-0027.md",
+  "sha256": "1accb51de2cd9ba8d5f7bc87b1d6d0a4876bf5981a06036840d6eedec744cb9b",
+  "ubicacion": "Título TERCERO · DE LA COORDINACIÓN EN MATERIA DE DERECHOS CON LA FEDERACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "28": {
+  "archivo": "articulos/art-0028.md",
+  "sha256": "a37649f1e78a219da49b9d808300208bf8875abddfd01a72ad50a05bb0637ede",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "29": {
+  "archivo": "articulos/art-0029.md",
+  "sha256": "e624feba0104e61b5f8016c250103b6106c15d671175c430e3b913e923a5513a",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "30": {
+  "archivo": "articulos/art-0030.md",
+  "sha256": "c563d2677b839b0c9e3355a301b50a82c13cd99d2f40ca0602c6cd501a483d5b",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "31": {
+  "archivo": "articulos/art-0031.md",
+  "sha256": "dcd6164fd9bf07fd83be5d8b280c0b7ca70ace3ec9886a5eb9e54b1be444218a",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "32": {
+  "archivo": "articulos/art-0032.md",
+  "sha256": "f2f2f80887b5797d56ea34e664a6f9e8712087ec5310065fe552d2f1e0cb5e82",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "33": {
+  "archivo": "articulos/art-0033.md",
+  "sha256": "f476c5524932d1b333cd39887579f0a6b517d72552c78a9e33d65c5097e245f8",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "33-1": {
+  "archivo": "articulos/art-0033-1.md",
+  "sha256": "0f32824ce52fb22924d0a9942fc6852f6d7f0e2c14fd2acf5cb7e080d7c873b3",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "34": {
+  "archivo": "articulos/art-0034.md",
+  "sha256": "d330708af580adcc0fade9607ce7750a80caac692580e5227a9cef078b189fe4",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "34-1": {
+  "archivo": "articulos/art-0034-1.md",
+  "sha256": "83bc55fd7a73635c7802fb7701e699474792c912205c775111b21a3f36d65415",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo I · DEL SISTEMA ESTATAL DE PARTICIPACIONES",
+  "derogado": false
+ },
+ "35": {
+  "archivo": "articulos/art-0035.md",
+  "sha256": "ddb6c2c74061c28bed3f7f20222209d9419499e830c3d98842c296d1e611c756",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "36": {
+  "archivo": "articulos/art-0036.md",
+  "sha256": "0d9502d553d31e2e746028397a088f5a714d8e4b5fae3178d88daaa8879540d5",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "37": {
+  "archivo": "articulos/art-0037.md",
+  "sha256": "935c1fd79a4d7c84f59be7a4c8b288f14997ec9f1bc33486c8c72bac2e52056c",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38": {
+  "archivo": "articulos/art-0038.md",
+  "sha256": "49219b88ff164a16be29e7ee20fe10efc1a23e067034be01e3c7f45fea3149f4",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-1": {
+  "archivo": "articulos/art-0038-1.md",
+  "sha256": "1fc61cf90cbc5ab938236e33789e875c5be8c8c6bb2a8cac1467c2af42c3ec6a",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-2": {
+  "archivo": "articulos/art-0038-2.md",
+  "sha256": "bd00ae8430389a8ac11f2df47978c0cfa171ba3bd0afb4e001ff57db8c3c8958",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-3": {
+  "archivo": "articulos/art-0038-3.md",
+  "sha256": "1dba1f385a456bb1ffbc9423e24cafcf51ae923af148d9a0200de6f23d54a1b1",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-4": {
+  "archivo": "articulos/art-0038-4.md",
+  "sha256": "a499ed651a1c2bf8b26b6f26790aedb397ed883dd231e02779e8cc4954b53058",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-5": {
+  "archivo": "articulos/art-0038-5.md",
+  "sha256": "5c53643b4f64fd3e5ebac60828f6a6d85324f4bb63194357e4d83487d0841fec",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-6": {
+  "archivo": "articulos/art-0038-6.md",
+  "sha256": "cce7ddf2ce75a6559c2f8dd10acebbee5cf94806d3a70a524b7d498e8f7a5b9e",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-7": {
+  "archivo": "articulos/art-0038-7.md",
+  "sha256": "20abf42bdbf6d684a55a5f6adee97191abe751abb69d98e3d6b3aea5fb8ded4d",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-8": {
+  "archivo": "articulos/art-0038-8.md",
+  "sha256": "e1496ad57f4683379a759425d122747a18a0ab35e8b3d7df2ca45e305b7d966e",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "38-9": {
+  "archivo": "articulos/art-0038-9.md",
+  "sha256": "5189561094b37bacceeb6af4bceb792e99af6a0354640bc6f55f960113f9f136",
+  "ubicacion": "Título CUARTO · DEL SISTEMA ESTATAL DE PARTICIPACIONES Y FONDOS DE APORTACIONES / Capítulo II · DE LOS FONDOS DE APORTACIONES",
+  "derogado": false
+ },
+ "39": {
+  "archivo": "articulos/art-0039.md",
+  "sha256": "c0c901df7cf9a3ea8f2174ddad45d2d5da3df23e8cedce994ff83c64ce105581",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "40": {
+  "archivo": "articulos/art-0040.md",
+  "sha256": "01fd206bcd3a40c67b9baa78d956dc4c76bfbe96dd6e1b28b5820db5990dd547",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "41": {
+  "archivo": "articulos/art-0041.md",
+  "sha256": "c2f9beb7ca564fac8fe18b16d90bb7232a92edc2b065357a1908f8a98b6d08fc",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "42": {
+  "archivo": "articulos/art-0042.md",
+  "sha256": "7986c8243ceb8b1f6125ac545bed592e251417a78c354ce9b39b6a6e597ee456",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "43": {
+  "archivo": "articulos/art-0043.md",
+  "sha256": "c87c04df96e19d3517a75f65b73df078e8ad5a24b6454cfe3420f7ee7ad61b17",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "44": {
+  "archivo": "articulos/art-0044.md",
+  "sha256": "f3a8d122e5814ea6ce21fc5fa4703fbfea44baa587110d6d4d6cf510bad5c976",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "45": {
+  "archivo": "articulos/art-0045.md",
+  "sha256": "aa46ff7425ff5f22c6009b0524938fe412b446733cbb9e8267d3c92ab1cfd166",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "46": {
+  "archivo": "articulos/art-0046.md",
+  "sha256": "427926ab98306cac5d1206d18df1164926c17d8960e1bc08e196abecaa6cf43f",
+  "ubicacion": "Título QUINTO · DE LA COORDINACIÓN Y COLABORACIÓN ADMINISTRATIVA EN INGRESOS / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "47": {
+  "archivo": "articulos/art-0047.md",
+  "sha256": "c602ce20a7e5b312f2d979f802d228e73c68504b3d14571635d366d7a7f9a3b4",
+  "ubicacion": "Título SEXTO · DEL SISTEMA DE INFORMACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "48": {
+  "archivo": "articulos/art-0048.md",
+  "sha256": "481c91b3119f3aaeac0f7e16027d9238e747e20a5666dd0c9316df134ec10cab",
+  "ubicacion": "Título SEXTO · DEL SISTEMA DE INFORMACIÓN / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "49": {
+  "archivo": "articulos/art-0049.md",
+  "sha256": "ad460a6311489299753999d3a38eb99c16954edd9f95a4293cb2e2ffc1c03c73",
+  "ubicacion": "Título SÉPTIMO · DE LAS INCONFORMIDADES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "50": {
+  "archivo": "articulos/art-0050.md",
+  "sha256": "908fde9001679a71fea9051a7ded3186c0124c2d91b5ac8aa2adbfbd7ba7b251",
+  "ubicacion": "Título SÉPTIMO · DE LAS INCONFORMIDADES / Capítulo ÚNICO",
+  "derogado": false
+ },
+ "51": {
+  "archivo": "articulos/art-0051.md",
+  "sha256": "e89028659060eb001e7aa014b304d08a69cb59afcf42450af8d231355f0e5f96",
+  "ubicacion": "Título SÉPTIMO · DE LAS INCONFORMIDADES / Capítulo ÚNICO",
+  "derogado": false
+ }
+}
