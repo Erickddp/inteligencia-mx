@@ -2,6 +2,27 @@
 
 Generado por `scripts/release.py --changelog` al preparar cada versión. Cada entrada sale de la comparación contra la versión anterior.
 
+## [v0.10.0] - 2026-12-07
+
+Pruebas: 480 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
+
+### Parámetros nuevos
+
+- PLATAFORMAS_IVA_COBRO_DIRECTO_TASA
+- PLATAFORMAS_IVA_PD_TOPE_ANUAL
+
+### Reglas nuevas
+
+- R-217: IVA definitivo de la persona física en plataformas (LIVA 18-L y 18-M; RMF 2026 12.3.3, 12.3.8, 12.3.10, 12.3.12, 12.3.14 y 12.3.15), calculadora `iva_plataformas_pf_mensual`, 16 casos. Para la Previa del régimen 625 de Timbra.
+
+### Reglas que cambian
+
+- R-187 (`obligaciones_625_pf`): nueva salida `declaracion_iva` (ninguna, plataformas_pago_definitivo, plataformas, iva o iva_rf) y entradas opcionales cobros_directos, frontera y otra_actividad_gravada. Los 4 casos de antes conservan sus salidas y suman `declaracion_iva`; 3 casos nuevos.
+
+### Pendiente
+
+- Cotejar con el DOF LIVA 18-J a 18-M y las reglas 12.3.x de la RMF 2026; los dos parámetros nuevos quedan por_confirmar y sin firma.
+
 ## [v0.9.0] - 2026-12-04
 
 Pruebas: 436 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).

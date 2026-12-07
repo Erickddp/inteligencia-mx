@@ -16,7 +16,7 @@
 #    pero marcado ARRASTRADO (estimación en pantalla), para que enero no se quede en blanco.
 #    hasta con fecha = vence de verdad (estímulos con plazo, LIF anual): después da SinValor.
 
-version_base: "0.9.0"
+version_base: "0.10.0"
 fecha_corte: "2026-11-05"
 
 parametros:
@@ -1728,6 +1728,36 @@ parametros:
         confirmado_hasta: "2026-12-31"
         estado: por_confirmar
         fuente: "LISR art. 113-B fr. I y art. 113-A último párrafo; texto de la Cámara de Diputados, sin cotejar con el DOF"
+  PLATAFORMAS_IVA_PD_TOPE_ANUAL:
+    nombre: Tope de ingresos del ejercicio anterior para optar por el IVA definitivo (plataformas, persona física)
+    tipo: importe
+    unidad: MXN
+    citas: [{ley: LIVA, articulo: "18-l"}]
+    que_dice: "La persona física que vende o presta servicios por plataformas puede tomar como definitiva la retención de IVA si el año anterior esos ingresos no pasaron de 300,000 pesos y sólo tiene además salarios o intereses."
+    correcto_si: "Se compara con los ingresos por plataformas del ejercicio inmediato anterior (anualizados ×365/días si fue el primer ejercicio). Es el tope del IVA (LIVA 18-L), distinto del tope del ISR (PLATAFORMAS_PD_TOPE_ANUAL, LISR 113-B), aunque hoy valgan lo mismo."
+    valores:
+      - valor: "300000"
+        desde: "2020-06-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LIVA art. 18-L primer párrafo (adicionado DOF 09-dic-2019, vigente desde el 1-jun-2020); texto de la Cámara de Diputados (última reforma DOF 12-nov-2021), sin cotejar con el DOF"
+    firma: {validado: false, por: null, fecha: null}
+  PLATAFORMAS_IVA_COBRO_DIRECTO_TASA:
+    nombre: Tasa de IVA de los cobros directos de quien optó por el IVA definitivo (plataformas, persona física)
+    tipo: porcentaje
+    citas: [{ley: LIVA, articulo: "18-m"}, {ley: RMF, anio: "2026", articulo: "12.3.8"}]
+    que_dice: "Si optaste por el IVA definitivo y además cobraste tú directamente algunas operaciones de la plataforma, pagas cada mes 8 % de esos cobros, sin restar el IVA de tus gastos."
+    correcto_si: "Se aplica a la contraprestación cobrada directamente (sin IVA) y es pago definitivo; no hay acreditamiento (18-M fr. II). Se declara el día 17 del mes siguiente en la «Declaración de pago del IVA personas físicas plataformas tecnológicas, pago definitivo» (RMF 12.3.8)."
+    valores:
+      - valor: "8"
+        desde: "2020-06-01"
+        hasta: null
+        confirmado_hasta: "2026-12-31"
+        estado: por_confirmar
+        fuente: "LIVA art. 18-M segundo párrafo (adicionado DOF 09-dic-2019, vigente desde el 1-jun-2020); texto de la Cámara de Diputados (última reforma DOF 12-nov-2021), sin cotejar con el DOF"
+    nota: "Es una tasa propia del régimen opcional, no el estímulo de la región fronteriza. POR CONFIRMAR si en la región fronteriza baja a 4 % (la ley no lo dice)."
+    firma: {validado: false, por: null, fecha: null}
 
   CONTA_CODIGO_AGRUPADOR:
     nombre: Código agrupador de cuentas del SAT (catálogo completo)

@@ -255,3 +255,13 @@ mejoras:
     rama: null
     datos: [fuentes/leyes/CMX-CF, scripts/extraer_ley.py]
     como_aportar: "python scripts/extraer_ley.py CMX-CF --url <URL del manifiesto> con los datos de su manifiesto (ámbito, entidad, materia, emisor)."
+  - id: M-506
+    fase: 1
+    titulo: Cotejar con el DOF el IVA definitivo de plataformas (R-217, v0.10.0)
+    que_es: "LIVA 18-J a 18-M entraron con el texto de la Cámara (última reforma DOF 12-nov-2021) y las reglas 12.3.x de la RMF 2026 con el texto del DOF sin revisión humana. Quedan por confirmar: si en la región fronteriza el 8 % de los cobros directos baja a 4 %, qué pasa si la plataforma retiene menos del 50 % y la errata de 18-M último párrafo («fracción IV» por V)."
+    criterio_de_aceptacion: "LIVA 18-J a 18-M con cotejado_dof en su manifiesto; PLATAFORMAS_IVA_PD_TOPE_ANUAL y PLATAFORMAS_IVA_COBRO_DIRECTO_TASA pasan a vigente; el hallazgo de R-217 cierra o mantiene cada POR CONFIRMAR con su fuente (decreto de estímulos de la región fronteriza, RMF 11.9.x)."
+    estado: abierta
+    quien: abierto
+    rama: null
+    datos: [fuentes/leyes/LIVA, fuentes/rmf/2026/RMF2026/reglas, base/parametros.yaml, base/reglas.yaml]
+    como_aportar: "Abre el DOF del 09-dic-2019 (adición del Capítulo III BIS) y del 08-dic-2020 (reforma de 18-J), compara el texto y llena cotejado_dof.articulos en el manifiesto de la LIVA."

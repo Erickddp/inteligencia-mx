@@ -1,7 +1,7 @@
 {
  "nombre": "Datos abiertos de inteligencia-mx",
  "licencia": "CC BY 4.0",
- "version_base": "0.9.0",
+ "version_base": "0.10.0",
  "archivos": {
   "parametros.csv": {
    "descripcion": "Cada parámetro de ley con sus tramos, estado y vigencia (valor solo si es un dato simple).",
@@ -20,8 +20,8 @@
     "formula",
     "fuente_ultimo"
    ],
-   "filas": 177,
-   "sha256": "bcab41f06ca0ffa58e566f558fa54f6be95a3b38fff3bfa7df3b3a232912d4c3"
+   "filas": 179,
+   "sha256": "25d996efc1d28ff897ee273f153caed7ef5f9bc27b04eb4529919b355102605c"
   },
   "reglas.csv": {
    "descripcion": "Cada regla R-xx con su estado, calculadora, número de casos y citas.",
@@ -37,8 +37,8 @@
     "tiene_que_dice",
     "fuente"
    ],
-   "filas": 151,
-   "sha256": "b3efd82ec173ec10d7ef982ee14f451cf6cfce4a674bdf74b75af2c151d42436"
+   "filas": 152,
+   "sha256": "ed5ba9dd11a2aa6d16432e28b424a1559f0f78a85175fdff816ed45136c33a80"
   },
   "leyes.csv": {
    "descripcion": "Cada ley, código o reglamento de la biblioteca con su ámbito, materia, huella y si tiene cotejo humano.",
@@ -69,8 +69,8 @@
     "articulo",
     "existe_en_biblioteca"
    ],
-   "filas": 301,
-   "sha256": "827d072e471459d15afc475ba5181f7437e32d386d89b09613e0e7128c97b815"
+   "filas": 316,
+   "sha256": "265142ea3ef832bcec482fbfffa44ef7627a3b6e54664c7038e4c8a754bd626f"
   },
   "cotejo_pendiente.csv": {
    "descripcion": "Artículos citados por la base que nadie ha cotejado con el diario oficial, por prioridad.",
@@ -82,8 +82,8 @@
     "origenes",
     "cotejado"
    ],
-   "filas": 139,
-   "sha256": "fe870d127c3243bb1338157cd1f1127bdd5f74e71e674fee05cbdea9122f7b96"
+   "filas": 142,
+   "sha256": "d89a4be6f28334eebfba240dae4c06e9ff79d3a1f9ed37393e3870df35813238"
   },
   "nif.csv": {
    "descripcion": "Índice de las NIF (sin texto, que es del CINIF): si se cotejó, contra qué documento del CINIF y qué reglas o parámetros la citan.",
