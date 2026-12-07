@@ -86,6 +86,7 @@ Después del [plan de 8 fases](PLAN_8_FASES.md) (v0.9.0):
 | **M-503** | Tratados de libre comercio (T-MEC) y reglas de origen | — |
 | **M-504** | Cuotas actualizadas de la LFD (Anexo 19 de la RMF) | — |
 | **M-505** | Regenerar el Código Fiscal de la CDMX con el extractor corregido | Hecha (4-dic-2026, texto del buscador de la SCJN) |
+| **M-506** | Cotejar con el DOF el IVA definitivo de plataformas (LIVA 18-J a 18-M, R-217) y cerrar sus POR CONFIRMAR (frontera, retención parcial) | — |
 
 ## Cómo mejorar esto
 

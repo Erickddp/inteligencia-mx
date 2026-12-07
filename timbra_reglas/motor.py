@@ -34,7 +34,7 @@ def dir_base() -> Path:
         if (c / "parametros.yaml").is_file() and (c / "reglas.yaml").is_file():
             return c
     raise FileNotFoundError("No encontré parametros.yaml y reglas.yaml: " + ", ".join(str(c) for c in candidatas))
-VERSION_MOTOR = "0.9.0"
+VERSION_MOTOR = "0.10.0"
 
 # Estados de un tramo. Los NO_APLICABLES nunca se usan salvo en simulación.
 ESTADOS_APLICABLES = {"vigente", "por_confirmar"}
@@ -1099,15 +1099,95 @@ def calc_plataformas_en_anual(b, f, opta_definitivo, ingresos_plataformas_ejerci
 
 
 def calc_obligaciones_625_pf(b, f, opta_definitivo, ingresos_plataformas_ejercicio_anterior, ingresos_totales_ejercicio_anterior,
-                             otros_ingresos="no"):
+                             otros_ingresos="no", cobros_directos="no", frontera="no", otra_actividad_gravada="no"):
     """Obligaciones de la persona física en plataformas (625): pago provisional mensual (RMF 12.3.13, día 17), declaración anual (LISR 150:
-    abril; no la presenta por los ingresos definitivos, pero sí si tiene otros ingresos) y DIOT/contabilidad electrónica (relevadas con
-    ingresos del ejercicio anterior hasta el tope de RMF 2.8.1.17; si no, LIVA 32 fr. VIII, mensual)."""
+    abril; no la presenta por los ingresos definitivos, pero sí si tiene otros ingresos), DIOT/contabilidad electrónica (relevadas con
+    ingresos del ejercicio anterior hasta el tope de RMF 2.8.1.17; si no, LIVA 32 fr. VIII, mensual) y la declaración mensual de IVA que le
+    toca (LIVA 18-L y 18-M; RMF 12.3.8 y 12.3.14; ver calc_iva_plataformas_pf_mensual). `otros_ingresos` (si/no) es para la anual;
+    `otra_actividad_gravada` (si/no) dice si además tiene actividades gravadas con IVA fuera de la plataforma."""
     definitivo = _pago_definitivo_plataformas(b, f, opta_definitivo, ingresos_plataformas_ejercicio_anterior)
     relevada = D(ingresos_totales_ejercicio_anterior) <= b.valor("CONTA_ELEC_RELEVO_PF_INGRESOS", f)
+    iva_def = (opta_definitivo == "si" and otra_actividad_gravada != "si"
+               and D(ingresos_plataformas_ejercicio_anterior) <= b.valor("PLATAFORMAS_IVA_PD_TOPE_ANUAL", f))
     return {"pago_provisional": "no" if definitivo else "mensual_dia_17",
             "declaracion_anual": "abril" if (not definitivo or otros_ingresos == "si") else "no",
-            "diot": "no" if relevada else "mensual_dia_17"}
+            "diot": "no" if relevada else "mensual_dia_17",
+            "declaracion_iva": _declaracion_iva_plataformas(iva_def, cobros_directos == "si", frontera, otra_actividad_gravada == "si")}
+
+
+# ---------- IVA definitivo de la persona física en plataformas (LIVA 18-L y 18-M) ----------
+def _declaracion_iva_plataformas(definitivo, hay_cobros_directos, frontera, otra_actividad_gravada):
+    """Qué declaración mensual de IVA presenta. Definitivo: sólo si cobró directo, la «de pago del IVA personas físicas plataformas
+    tecnológicas, pago definitivo» (RMF 12.3.8); si todo lo cobró la plataforma, la retención es el pago y no hay declaración (18-M primer
+    párrafo). No definitivo: la «de pago del IVA personas físicas plataformas tecnológicas» (RMF 12.3.14 primer párrafo), salvo estímulo de
+    región fronteriza («IVA RF») u otra actividad gravada, aun a tasa 0 («Declaración IVA») (12.3.14 segundo párrafo)."""
+    if definitivo:
+        return "plataformas_pago_definitivo" if hay_cobros_directos else "ninguna"
+    if frontera == "si":
+        return "iva_rf"
+    return "iva" if otra_actividad_gravada else "plataformas"
+
+
+def calc_iva_plataformas_pf_mensual(b, f, opta_definitivo, ingresos_plataformas_ejercicio_anterior, contraprestacion_plataforma,
+                                    iva_trasladado_plataforma, iva_retenido_plataforma, otros_ingresos="ninguno", cobros_directos="0",
+                                    iva_acreditable="0", frontera="no", primer_ejercicio_ingresos="", primer_ejercicio_dias="",
+                                    dejo_supuesto_en="", otra_actividad_gravada=""):
+    """IVA del mes de la persona física que vende, presta servicios u otorga el uso o goce por plataformas (régimen 625).
+    Elegible para el IVA definitivo (LIVA 18-L): ingresos por plataformas del ejercicio inmediato anterior hasta el tope y sin otros
+    ingresos salvo salarios o intereses (LISR Título IV, Capítulos I y VI). Si el ejercicio anterior fue el inicial (menos de 12 meses),
+    se anualiza: ingresos / días × 365 (18-L segundo párrafo). Si deja de estar en el supuesto, el IVA deja de ser definitivo desde el
+    ejercicio siguiente (RMF 12.3.10) y ya no puede volver a optar (18-M último párrafo).
+    Definitivo (optó y es elegible): la retención de la plataforma es el pago; por los cobros directos paga la tasa de 18-M (8 %) sobre la
+    contraprestación sin IVA, sin acreditar nada (18-M fr. II); la retención no se acredita.
+    No definitivo (LIVA 18-K, 1o.-A y 5o.-D): IVA trasladado (plataforma + cobros directos a la tasa general o de frontera) − retenido −
+    acreditable; si sale negativo es saldo a favor. `contraprestacion_plataforma` va sin IVA y sólo se usa para revisar la retención."""
+    anio = int(f[:4])
+    tope = b.valor("PLATAFORMAS_IVA_PD_TOPE_ANUAL", f)
+    tasa_directos_def = b.valor("PLATAFORMAS_IVA_COBRO_DIRECTO_TASA", f)
+    pct_ret = b.valor("PLATAFORMAS_IVA_RET_PCT", f)
+    if otros_ingresos not in ("ninguno", "salarios_intereses", "otros"):
+        raise ValueError("otros_ingresos debe ser ninguno, salarios_intereses u otros")
+    if otra_actividad_gravada == "si" and otros_ingresos != "otros":
+        raise ValueError("otra_actividad_gravada: si exige otros_ingresos: otros (esa actividad también es un ingreso)")
+    if primer_ejercicio_ingresos != "":
+        dias = int(primer_ejercicio_dias or 0)
+        if not 0 < dias <= 366:
+            raise ValueError("primer_ejercicio_dias debe ir de 1 a 366")
+        referencia = D(primer_ejercicio_ingresos) / dias * 365 if dias < 365 else D(primer_ejercicio_ingresos)
+    else:
+        referencia = D(ingresos_plataformas_ejercicio_anterior)
+    if dejo_supuesto_en != "" and anio > int(dejo_supuesto_en):
+        elegible, motivo = False, f"dejó el supuesto en {dejo_supuesto_en}: desde {int(dejo_supuesto_en) + 1} ya no es definitivo y no puede volver a optar (LIVA 18-M último párrafo; RMF 12.3.10)"
+    elif dejo_supuesto_en != "" and anio == int(dejo_supuesto_en) and referencia <= tope:
+        elegible, motivo = True, f"dejó el supuesto en {anio}: este ejercicio sigue siendo definitivo y desde {anio + 1} ya no (RMF 12.3.10)"
+    elif otros_ingresos == "otros":
+        elegible, motivo = False, "tiene ingresos distintos de plataformas, salarios o intereses (LIVA 18-L primer párrafo)"
+    elif referencia > tope:
+        elegible = False
+        motivo = (f"primer ejercicio anualizado {red(referencia)} pasa del tope {tope}: el ejercicio siguiente no puede optar (LIVA 18-L segundo párrafo)"
+                  if primer_ejercicio_ingresos != "" else f"ingresos del ejercicio anterior {red(referencia)} pasan del tope {tope} (LIVA 18-L primer párrafo)")
+    else:
+        elegible, motivo = True, f"ingresos de referencia {red(referencia)} hasta el tope {tope} (LIVA 18-L)"
+    definitivo = elegible and opta_definitivo == "si"
+    trasladado, retenido, acreditable, directos = D(iva_trasladado_plataforma), D(iva_retenido_plataforma), D(iva_acreditable), D(cobros_directos)
+    gravada = (otros_ingresos == "otros") if otra_actividad_gravada == "" else otra_actividad_gravada == "si"
+    if definitivo:
+        iva_directos = red(directos * tasa_directos_def / 100)
+        a_cargo, a_favor, aplicado = iva_directos, D("0.00"), D("0.00")
+    else:
+        tasa = b.valor("IVA_TASA_FRONTERA_NORTE", f) if frontera == "si" else b.valor("IVA_TASA_GENERAL", f)
+        iva_directos = red(directos * tasa / 100)
+        neto = trasladado + iva_directos - retenido - acreditable
+        a_cargo, a_favor, aplicado = red(max(neto, D(0))), red(max(-neto, D(0))), red(acreditable)
+    out = {"elegible": "si" if elegible else "no", "motivo": motivo, "ingresos_referencia": str(red(referencia)),
+           "iva_definitivo": "si" if definitivo else "no", "iva_cobros_directos": str(iva_directos), "iva_a_cargo": str(a_cargo),
+           "iva_a_favor": str(a_favor), "acreditable_aplicado": str(aplicado),
+           "declaracion": _declaracion_iva_plataformas(definitivo, directos > 0, frontera, gravada),
+           "fundamento": ("LIVA 18-L y 18-M (retención definitiva; cobros directos a la tasa de 18-M sin acreditamiento, fr. II); RMF 12.3.8"
+                          if definitivo else "LIVA 18-K, 1o.-A y 5o.-D (trasladado − retenido − acreditable); RMF 12.3.14")}
+    if definitivo and red(retenido) < red(trasladado * pct_ret / 100):
+        out["aviso"] = "la plataforma retuvo menos del porcentaje de ley: 18-M pide retención por la totalidad de las actividades; POR CONFIRMAR si sigue siendo definitivo"
+    return out
 
 
 # ---------- dividendos y donatarias (pedido 06, bloque 4) ----------
