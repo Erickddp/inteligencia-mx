@@ -8,7 +8,7 @@ R-10,IVA a flujo (PUE al emitir; PPD con REP),CORREGIR,2,,0,,0,no,LIVA arts. 1-B
 R-100,Actualización y recargos por pago tardío,NUEVA,2,parametro,6,RECARGOS_MORA_MENSUAL;RECARGOS_PRORROGA_MENSUAL;RECARGOS_PARCIALIDADES_12M;RECARGOS_PARCIALIDADES_24M;RECARGOS_PARCIALIDADES_MAS24M;ACTUALIZACION_FACTOR_DECIMALES,2,si,
 R-101,Contabilidad electrónica (Anexo 24),NUEVA,2,,0,CONTA_ELEC_DIA_ENVIO_PM;CONTA_ELEC_DIA_ENVIO_PF;CONTA_ELEC_BALANZA_AJUSTADA_PM;CONTA_ELEC_BALANZA_AJUSTADA_PF;CONTA_ELEC_RELEVO_PF_INGRESOS,0,no,
 R-102,ISN por entidad (ampliada),REVISAR,4,isn,3,ISN_TASA_TABLA,0,no,
-R-103,Estímulo ISR región fronteriza (ampliada),NUEVA,3,estimulo_frontera_isr,6,FRONTERA_ISR_DIVISOR;FRONTERA_ISR_PROPORCION_MIN,2,si,
+R-103,Estímulo ISR región fronteriza (ampliada),NUEVA,3,estimulo_frontera_isr,8,FRONTERA_ISR_DIVISOR;FRONTERA_ISR_PROPORCION_MIN,2,si,
 R-104,Declaraciones anuales PF y PM,NUEVA,3,,0,,0,no,
 R-105,"PTU (10%, topes por trabajador)",NUEVA,4,,0,,0,no,
 R-106,Alertas de vigencia y propuestas de ley,NUEVA,1,parametro,6,RESICO_PF_TOPE_ANUAL;IVA_RESICO_PF_OPCION_TASA;RESICO_PM_TOPE_ANUAL;INTERESES_NETOS_LIMITE_PCT;ISR_RET_INTERESES,0,no,
@@ -39,7 +39,7 @@ R-137,Plazo del complemento de pago,OK,2,rep_fecha_limite,2,REP_DIA_LIMITE,1,si,
 R-138,Serie de tipo de cambio para CFF 20,OK,2,,0,BANXICO_SERIE_TC_CFF20;TIPO_CAMBIO_REGLA,0,no,
 R-14,Saldo a favor de IVA,CORREGIR,2,iva_mes,1,,1,si,LIVA art. 6
 R-140,Integridad de tarifas por periodo (diaria × días),OK,4,tarifa_periodica_es_diaria_por_dias,3,ISR_TARIFA_DIARIA;ISR_TARIFA_SEMANAL;ISR_TARIFA_DECENAL;ISR_TARIFA_QUINCENAL,0,no,Anexo 8 RMF 2026 apartado B fr. I a IV (PDF oficial)
-R-15,"Tasas de IVA (16, 8 frontera, 0, exento)",LISTO_FIRMA,1,parametro,2,IVA_TASA_GENERAL;IVA_TASA_FRONTERA_NORTE,1,si,
+R-15,"Tasas de IVA (16, 8 frontera, 0, exento)",LISTO_FIRMA,1,parametro,4,IVA_TASA_GENERAL;IVA_TASA_FRONTERA_NORTE,1,si,
 R-150,"Póliza tipo: CFDI emitido (clientes, ingreso por tasa, IVA trasladado no cobrado)",CRITERIO,4,poliza_emitido,3,,5,si,CFF art. 28; RCFF art. 33; LIVA art. 1-B; NIF D-1 y C-3 (referencia)
 R-151,"Póliza tipo: cobro (banco o caja, IVA cobrado y diferencia cambiaria)",CRITERIO,4,poliza_cobro,6,,5,si,"LIVA art. 1-B; CFF art. 28; NIF C-3, C-1 y B-15 (referencia)"
 R-152,"Póliza tipo: CFDI recibido (gasto o inventario, IVA acreditable pendiente, proveedores)",CRITERIO,4,poliza_recibido,4,,5,si,CFF art. 28; RCFF art. 33; LIVA art. 5; NIF C-4 y A-1 Marco Conceptual (referencia)
@@ -65,13 +65,13 @@ R-171,Póliza tipo: cobro con tarjeta (la terminal deposita neto de comisión),C
 R-172,Deducción de inversiones en RESICO personas morales (art. 209),NUEVA,3,inversion_resico_pm,12,RESICO_PM_INVERSIONES;RESICO_PM_INVERSIONES_TOPE;DEPRECIACION_TASAS_ART34;AUTO_TOPE_DEDUCCION,6,si,"LISR arts. 31, 32, 36, 208 fr. IV, 209, 210 fr. I y 211"
 R-173,"Porciento máximo de deducción por bien, actividad o diferido (arts. 33 a 35)",NUEVA,3,tasa_depreciacion,6,DEPRECIACION_TASAS_ART34;DEPRECIACION_TASAS_ART35;DEPRECIACION_TASAS_ART33;DEPRECIACION_CONTABLE_REFERENCIA,4,si,"LISR arts. 33, 34 y 35; NIF C-6 para la tasa contable (CRITERIO)"
 R-174,"IVA acreditable por destino del gasto (LIVA 5 fr. V): gravado 100 %, exento 0 %, indistinto por proporción",NUEVA,2,iva_acreditable_destino,8,IVA_EXENTO_PROFESIONES_MEDICAS,5,si,"LIVA art. 5 fr. V incisos a), b), c) y d) numeral 3; arts. 4-A, 5-A, 5-C y 15 fr. XIV"
-R-175,IVA en la región fronteriza (8 %) y qué pasa cuando vence el decreto,NUEVA,2,iva_frontera,4,IVA_TASA_FRONTERA_NORTE;IVA_TASA_FRONTERA_SUR;IVA_TASA_GENERAL,4,si,"Decretos de estímulos fiscales región fronteriza norte (DOF 31-dic-2018) y sur (DOF 30-dic-2020), prorrogados al 31-dic-2026 por el Decreto DOF 31-dic-2025 (nota 5777697); RMF 2026 reglas 11.9.2, 11.9.3 y 11.9.23; LISR 113-I"
+R-175,IVA en la región fronteriza (8 %) y qué pasa cuando vence el decreto,NUEVA,2,iva_frontera,6,IVA_TASA_FRONTERA_NORTE;IVA_TASA_FRONTERA_SUR;IVA_TASA_GENERAL,4,si,"Decretos de estímulos fiscales región fronteriza norte (DOF 31-dic-2018) y sur (DOF 30-dic-2020), prorrogados al 31-dic-2026 por el Decreto DOF 31-dic-2025 (nota 5777697) y al 31-dic-2027 por el Decreto DOF 28-dic-2026 (nota 5809123); RMF 2026 reglas 11.9.2, 11.9.3 y 11.9.23; LISR 113-I"
 R-176,"Días hábiles para plazos fiscales: festivos del CFF 12, inhábiles y vacaciones del SAT, y recorrido del vencimiento",NUEVA,2,dia_habil,6,CFF_DIAS_INHABILES,2,si,CFF art. 12; RMF 2026 regla 2.1.6 (DOF 28-dic-2025) reformada por la Primera (DOF 9-jul-2026) y la Cuarta (DOF 30-oct-2026) Resoluciones de Modificaciones; serie series/dias_inhabiles.yaml
 R-177,"Vencimiento recorrido al siguiente día hábil (CFF 12, quinto párrafo), con la regla del viernes en banco",NUEVA,2,vencimiento_recorrido,4,CFF_DIAS_INHABILES,2,si,"CFF art. 12, segundo y quinto párrafos; RMF 2026 regla 2.1.6 y modificaciones; serie dias_inhabiles"
 R-178,Plazo en días hábiles contado desde que surte efectos la notificación (CFF 12),NUEVA,2,plazo_dias_habiles,4,CFF_DIAS_INHABILES,2,si,"CFF art. 12, primer y segundo párrafos; RMF 2026 regla 2.1.6 y modificaciones; serie dias_inhabiles"
 R-179,"Deducción inmediata de bienes nuevos, Plan México 2027-2030 (incluye RESICO PM)",NUEVA,3,deduccion_inmediata,8,DEDUCCION_INMEDIATA_PLAN_MEXICO,0,si,"Decreto por el que se reforma la LISR, DOF 13-nov-2026 (nota 5803758), art. Segundo fr. I incisos a) a d)"
 R-18,Saldo a favor solicitado en devolución vs acreditado,OK,2,,0,,0,no,
-R-180,RESICO PF: declaración anual (tabla anual del 113-F),NUEVA,3,resico_pf_anual,6,RESICO_PF_TABLA_ANUAL;RESICO_PF_TOPE_ANUAL;RESICO_PF_RETENCION_PM,3,si,"LISR art. 113-F (tabla anual y acreditamiento de pagos mensuales y retenciones del 113-J); texto de la Cámara de Diputados, sin cotejar con el DOF"
+R-180,RESICO PF: declaración anual (tabla anual del 113-F),NUEVA,3,resico_pf_anual,10,RESICO_PF_TABLA_ANUAL;RESICO_PF_TOPE_ANUAL;RESICO_PF_RETENCION_PM,3,si,"LISR art. 113-F (tabla anual y acreditamiento de pagos mensuales y retenciones del 113-J); texto de la Cámara de Diputados, sin cotejar con el DOF"
 R-181,RESICO PF: cuándo deja de aplicar el régimen y desde qué fecha,NUEVA,3,resico_pf_salida,8,RESICO_PF_TOPE_ANUAL,4,si,"LISR art. 113-E (tercer y séptimo párrafos) y 113-I; RMF 2026 regla 3.13.5 (el texto sale del Word del DOF, sin revisión humana)"
 R-182,Coeficiente de utilidad del ejercicio (para los pagos provisionales del siguiente),NUEVA,3,coeficiente_utilidad,7,ISR_PM_TASA,3,si,"LISR art. 14 fr. I y art. 9 fr. I; RLISR art. 10 (calcula el coeficiente «hasta el diezmilésimo»); textos de la Cámara de Diputados, sin cotejar con el DOF"
 R-183,Qué coeficiente de utilidad usar si el último ejercicio no tuvo (máximo cinco años atrás),NUEVA,3,coeficiente_aplicable,4,,1,si,"LISR art. 14 fr. I, último párrafo (texto de la Cámara de Diputados, sin cotejar con el DOF)"
@@ -112,6 +112,7 @@ R-214,"Importación desde EE. UU. con trato T-MEC: arancel 0, DTA de cuota fija 
 R-215,"T-MEC: vigencia de la certificación de origen, solicitud posterior y conservación de registros",NUEVA,3,tmec_plazos,4,TMEC_CERTIFICACION_VIGENCIA_ANIOS;TMEC_SOLICITUD_POSTERIOR_ANIOS;TMEC_CONSERVACION_REGISTROS_ANIOS,3,si,"T-MEC arts. 5.3.6, 5.8.1 y 5.11.2. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
 R-216,T-MEC: envíos de entrega rápida (mensajería) entre México y Estados Unidos,NUEVA,3,tmec_entrega_rapida,4,TMEC_ENTREGA_RAPIDA_TABLA,1,si,"T-MEC art. 7.8.1(f) y 7.8.2. T-MEC, publicación consolidada de la Secretaría de Economía (2021), sin cotejar con el DOF (Decreto promulgatorio, DOF 29-jun-2020)"
 R-217,Plataformas (625): IVA definitivo de la persona física (retención de la plataforma y 8 % de los cobros directos),NUEVA,3,iva_plataformas_pf_mensual,16,PLATAFORMAS_IVA_PD_TOPE_ANUAL;PLATAFORMAS_IVA_COBRO_DIRECTO_TASA;PLATAFORMAS_IVA_RET_PCT;IVA_TASA_GENERAL;IVA_TASA_FRONTERA_NORTE,12,si,"LIVA arts. 18-J, 18-K, 18-L y 18-M (texto de la Cámara de Diputados, última reforma DOF 12-nov-2021, sin cotejar con el DOF); RMF 2026 reglas 12.3.3, 12.3.8, 12.3.10, 12.3.12, 12.3.14 y 12.3.15 (texto del DOF 28-dic-2025 en la biblioteca, sin revisión humana)"
+R-218,Salarios mínimos generales: zona general y Zona Libre de la Frontera Norte,NUEVA,3,parametro,6,SM_GENERAL_DIARIO;SM_ZLFN_DIARIO,2,si,"Resoluciones del H. Consejo de Representantes de la CONASAMI: DOF 09-dic-2025 (nota 5775534) para 2026 y DOF 21-dic-2026 (nota 5808309, https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026) para 2027"
 R-22,RESICO PF pago mensual,OK,1,resico_pf_mensual,4,RESICO_PF_TABLA;RESICO_PF_TOPE_ANUAL;RESICO_PF_RETENCION_PM,2,si,
 R-23,RESICO PM provisional,REVISAR,3,,0,ISR_PM_TASA;RESICO_PM_TOPE_ANUAL,0,no,
 R-24,601 provisional con coeficiente de utilidad,REVISAR,3,,0,ISR_PM_TASA,0,no,
@@ -144,7 +145,7 @@ R-75,ISR estimado PM en estados financieros,CORREGIR,1,,0,ISR_PM_TASA,0,no,
 R-76,Listo para presentar,OK,1,,0,,0,no,
 R-80,Parámetros de nómina con vigencia por fecha de pago,REVISAR,4,,0,,0,no,
 R-81,SDI y factor de integración,OK,1,parametro,1,FACTOR_INTEGRACION_PRIMER_ANIO;SBC_TOPE_VECES_UMA;UMA_DIARIA,5,si,
-R-82,ISR de nómina y subsidio para el empleo,OK,1,parametro,4,ISR_TARIFA_MENSUAL;SUBSIDIO_EMPLEO_MENSUAL;SUBSIDIO_EMPLEO_LIMITE_INGRESO;DIAS_POR_MES_SM,1,si,
+R-82,ISR de nómina y subsidio para el empleo,OK,1,parametro,10,ISR_TARIFA_MENSUAL;SUBSIDIO_EMPLEO_MENSUAL;SUBSIDIO_EMPLEO_PCT_UMA;SUBSIDIO_EMPLEO_LIMITE_INGRESO;DIAS_POR_MES_SM,1,si,
 R-83,"Exentos de aguinaldo, prima vacacional y PTU",OK,1,exento_veces_uma,1,EXENTO_AGUINALDO_VECES_UMA;EXENTO_PRIMA_VAC_VECES_UMA;EXENTO_PTU_VECES_UMA;UMA_DIARIA,1,si,
 R-84,Cuotas IMSS obrero-patronales,CORREGIR,4,,0,PRIMA_RIESGO_INICIAL_POR_CLASE;PRIMA_RIESGO_MINIMA;PRIMA_RIESGO_MAXIMA,0,no,
 R-85,Infonavit,REVISAR,4,,0,,0,no,

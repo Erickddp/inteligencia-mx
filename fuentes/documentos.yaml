@@ -11,3 +11,53 @@ documentos:
     usado_en: [CONTA_CODIGO_AGRUPADOR, CONTA_CONCEPTO_AGRUPADOR]
     cotejado: false
     nota: "Es la versión de dic-2014. El vigente es el Anexo 24 de la RMF 2026, apartado A, inciso a) (RMF 2.8.1.5); falta descargarlo y cotejarlo."
+  - id: dof_conasami_salarios_minimos_2027
+    titulo: "Resolución del H. Consejo de Representantes de la CONASAMI que fija los salarios mínimos generales y profesionales que rigen a partir del 1o de enero de 2027"
+    emisor: CONASAMI
+    url: https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026
+    publicado: "2026-12-21"
+    formato: "Word del DOF (https://dof.gob.mx/nota_to_doc.php?codnota=5808309)"
+    sha256: a6190fa00c782cd57bbd58ed137b61c034664803358a6d680989ab1c459ca775
+    usado_en: [SM_GENERAL_DIARIO, SM_ZLFN_DIARIO]
+    cotejado: true
+    nota: "Cotejado el 29-dic-2026, resolutivos TERCERO y CUARTO: 348.12 (zona general) y 462.91 (frontera norte)."
+  - id: dof_decreto_subsidio_empleo_2027
+    titulo: "Decreto por el que se modifica el diverso que otorga el subsidio para el empleo"
+    emisor: DOF
+    url: https://dof.gob.mx/nota_detalle.php?codigo=5809124&fecha=28/12/2026
+    publicado: "2026-12-28"
+    formato: "Word del DOF (https://dof.gob.mx/nota_to_doc.php?codnota=5809124)"
+    sha256: b115ae50d12a72e1d956ea605aa97d8aca494f0c15e63fda0e05619c8d815bf6
+    usado_en: [SUBSIDIO_EMPLEO_PCT_UMA, SUBSIDIO_EMPLEO_LIMITE_INGRESO]
+    cotejado: true
+    nota: "Cotejado el 29-dic-2026: artículo Segundo (17.13 % de la UMA mensual; límite de $12,699.39) y transitorio SEGUNDO (17.82 % en enero de 2027). Edición vespertina."
+  - id: dof_decreto_prorroga_frontera_2027
+    titulo: "Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte, el de la región fronteriza sur y los de combustibles"
+    emisor: DOF
+    url: https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026
+    publicado: "2026-12-28"
+    formato: "Word del DOF (https://dof.gob.mx/nota_to_doc.php?codnota=5809123)"
+    sha256: f22acaa589025b8d1a0542403e70c04a21cbbb49e34ad45cfafea8205b58174e
+    usado_en: [IVA_TASA_FRONTERA_NORTE, IVA_TASA_FRONTERA_SUR, FRONTERA_ISR_DIVISOR, FRONTERA_ISR_PROPORCION_MIN]
+    cotejado: true
+    nota: "Cotejado el 29-dic-2026: arts. Primero y Segundo reforman el transitorio Primero de cada decreto, vigentes hasta el 31-dic-2027. Sólo cambia la vigencia. Edición vespertina."
+  - id: dof_lif_2027
+    titulo: "Decreto por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027"
+    emisor: DOF
+    url: https://dof.gob.mx/nota_detalle.php?codigo=5803757&fecha=13/11/2026
+    publicado: "2026-11-13"
+    formato: "Word del DOF (https://dof.gob.mx/nota_to_doc.php?codnota=5803757)"
+    sha256: 8ae9c76ce50f9d6d085a9e048f91d7ffc16971c3a36dee7178484d53e23fe01b
+    usado_en: [RECARGOS_PRORROGA_MENSUAL, RECARGOS_PARCIALIDADES_12M, RECARGOS_PARCIALIDADES_24M, RECARGOS_PARCIALIDADES_MAS24M, ISR_RET_INTERESES, IVA_RESICO_PF_OPCION_TASA]
+    cotejado: true
+    nota: "Cotejado el 29-dic-2026: art. 11 (1.38, 1.42, 1.63 y 1.97), art. 24 (0.68) y art. 25 fr. XVIII (7 %)."
+  - id: dof_reforma_lisr_2027
+    titulo: "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta y se expiden disposiciones de vigencia transitoria"
+    emisor: DOF
+    url: https://dof.gob.mx/nota_detalle.php?codigo=5803758&fecha=13/11/2026
+    publicado: "2026-11-13"
+    formato: "Word del DOF (https://dof.gob.mx/nota_to_doc.php?codnota=5803758)"
+    sha256: 117f13a371422ddc0d51504e93a16c5473b72ef2cca7c2b7cdd2edddf5152676
+    usado_en: [RESICO_PF_TABLA, RESICO_PF_TABLA_ANUAL, RESICO_PF_TOPE_ANUAL, RESICO_PM_TOPE_ANUAL, RESICO_PM_INVERSIONES, DEDUCCION_INMEDIATA_PLAN_MEXICO, INTERESES_NETOS_LIMITE_PCT]
+    cotejado: true
+    nota: "Cotejado el 29-dic-2026: 28 fr. XXXII (20 %), 113-E (5 M y TABLA MENSUAL), 113-F (TABLA ANUAL), 206 (50 M), 209 y transitorio Segundo fr. I (deducción inmediata; el renglón 5 del DOF junta autos eléctricos y autobuses/camiones, ambos 83 %, que la base separa en dos claves)."
