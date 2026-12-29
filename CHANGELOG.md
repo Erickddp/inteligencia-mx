@@ -2,6 +2,60 @@
 
 Generado por `scripts/release.py --changelog` al preparar cada versión. Cada entrada sale de la comparación contra la versión anterior.
 
+## [v0.11.0] - 2026-12-29
+
+Pruebas: 502 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).
+
+### Estados cambiados
+
+- RESICO_PF_TABLA_ANUAL desde 2027-01-01: por_confirmar -> vigente
+
+### Vigencias cambiadas
+
+- SM_GENERAL_DIARIO desde 2026-01-01: hasta None -> 2026-12-31
+- SM_ZLFN_DIARIO desde 2026-01-01: hasta None -> 2026-12-31
+- SUBSIDIO_EMPLEO_LIMITE_INGRESO desde 2026-01-01: hasta None -> 2026-12-31
+- SUBSIDIO_EMPLEO_PCT_UMA desde 2026-02-01: hasta None -> 2026-12-31
+
+### Tramos nuevos
+
+- FRONTERA_ISR_DIVISOR desde 2027-01-01 (vigente)
+- FRONTERA_ISR_PROPORCION_MIN desde 2027-01-01 (vigente)
+- IVA_TASA_FRONTERA_NORTE desde 2027-01-01 (vigente)
+- IVA_TASA_FRONTERA_SUR desde 2027-01-01 (vigente)
+- SM_GENERAL_DIARIO desde 2027-01-01 (vigente)
+- SM_ZLFN_DIARIO desde 2027-01-01 (vigente)
+- SUBSIDIO_EMPLEO_LIMITE_INGRESO desde 2027-01-01 (vigente)
+- SUBSIDIO_EMPLEO_PCT_UMA desde 2027-01-01 (vigente)
+- SUBSIDIO_EMPLEO_PCT_UMA desde 2027-02-01 (vigente)
+
+### Reglas nuevas
+
+- R-218
+
+### Valores 2027 cotejados contra el DOF (29-dic-2026)
+
+| Parámetro | 2026 | 2027 | Fuente |
+|---|---|---|---|
+| SM_GENERAL_DIARIO | 315.04 | 348.12 | CONASAMI, DOF 21-dic-2026 (nota 5808309) |
+| SM_ZLFN_DIARIO | 440.87 | 462.91 | CONASAMI, DOF 21-dic-2026 (nota 5808309) |
+| SUBSIDIO_EMPLEO_PCT_UMA | 15.02 (ene: 15.59) | 17.13 (ene: 17.82 sobre la UMA 2026) | Decreto DOF 28-dic-2026 (nota 5809124) |
+| SUBSIDIO_EMPLEO_LIMITE_INGRESO | 11,492.66 | 12,699.39 | Decreto DOF 28-dic-2026 (nota 5809124) |
+| IVA_TASA_FRONTERA_NORTE / SUR | 8 | 8 (prórroga al 31-dic-2027) | Decreto DOF 28-dic-2026 (nota 5809123) |
+| FRONTERA_ISR_DIVISOR / PROPORCION_MIN | 3 / 90 | 3 / 90 (prórroga al 31-dic-2027) | Decreto DOF 28-dic-2026 (nota 5809123) |
+| RESICO_PF_TABLA_ANUAL | tope 3.5 M | último renglón 5 M (pasa a vigente) | Reforma LISR, DOF 13-nov-2026 (nota 5803758) |
+
+Los tramos 2027 de la LIF 2027 y la reforma a la LISR (DOF 13-nov-2026) que ya estaban en `main` se cotejaron contra el texto: coinciden.
+
+### Casos que cambian de fecha
+
+R-15, R-103 y R-175 probaban «sin prórroga en 2027». El decreto del 28-dic-2026 los volvió falsos: ahora prueban 2028 (cuando vence la prórroga) y se agregaron casos de 2027 y del 31-dic-2027.
+
+### Pendiente (sin publicación oficial)
+
+- Anexo 8 de la RMF 2027 (todas las ISR_TARIFA_*): la RMF 2027 no se ha publicado. Las tarifas de 2026 salen como estimación (arrastrado) o SinValor desde el 1-ene-2027.
+- UMA 2027: el INEGI la publica en enero; la de 2026 rige hasta el 31-ene-2027.
+
 ## [v0.10.0] - 2026-12-07
 
 Pruebas: 480 pasan · 0 fallan · 0 pendientes   (* = pasa contra un esperado aún no confirmado).

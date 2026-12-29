@@ -16,7 +16,7 @@
 #    pero marcado ARRASTRADO (estimación en pantalla), para que enero no se quede en blanco.
 #    hasta con fecha = vence de verdad (estímulos con plazo, LIF anual): después da SinValor.
 
-version_base: "0.10.0"
+version_base: "0.11.0"
 fecha_corte: "2026-11-05"
 
 parametros:
@@ -77,10 +77,14 @@ parametros:
         fuente: "CONASAMI, resolución del H. Consejo de Representantes, DOF 19-dic-2024 (nota 5745678). Verificado el 7-nov-2026 contra el texto: 278.80 (zona general) y 419.88 (frontera norte)"
       - valor: "315.04"
         desde: "2026-01-01"
-        hasta: null
-        confirmado_hasta: "2026-12-31"
+        hasta: "2026-12-31"
         fuente: "CONASAMI, resolución del H. Consejo de Representantes del 3-dic-2025, DOF 09-dic-2025 (nota 5775534). Verificado el 7-nov-2026 contra el texto: 315.04 (zona general) y 440.87 (frontera norte)"
-    revisar_antes: "2026-12-15"
+      - valor: "348.12"
+        desde: "2027-01-01"
+        hasta: null
+        confirmado_hasta: "2027-12-31"
+        fuente: "CONASAMI, resolución del H. Consejo de Representantes del 7-dic-2026, DOF 21-dic-2026 (nota 5808309, https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026), resolutivo TERCERO. Verificado el 29-dic-2026 contra el texto: 348.12 (zona general) y 462.91 (frontera norte)"
+    revisar_antes: "2027-12-15"
     firma: {validado: false, por: null, fecha: null}
 
   SM_ZLFN_DIARIO:
@@ -94,10 +98,14 @@ parametros:
         fuente: "CONASAMI, resolución del H. Consejo de Representantes, DOF 19-dic-2024 (nota 5745678). Verificado el 7-nov-2026 contra el texto: 278.80 (zona general) y 419.88 (frontera norte)"
       - valor: "440.87"
         desde: "2026-01-01"
-        hasta: null
-        confirmado_hasta: "2026-12-31"
+        hasta: "2026-12-31"
         fuente: "CONASAMI, resolución del H. Consejo de Representantes del 3-dic-2025, DOF 09-dic-2025 (nota 5775534). Verificado el 7-nov-2026 contra el texto: 315.04 (zona general) y 440.87 (frontera norte)"
-    revisar_antes: "2026-12-15"
+      - valor: "462.91"
+        desde: "2027-01-01"
+        hasta: null
+        confirmado_hasta: "2027-12-31"
+        fuente: "CONASAMI, resolución del H. Consejo de Representantes del 7-dic-2026, DOF 21-dic-2026 (nota 5808309, https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026), resolutivo TERCERO. Verificado el 29-dic-2026 contra el texto: 348.12 (zona general) y 462.91 (frontera norte)"
+    revisar_antes: "2027-12-15"
     firma: {validado: false, por: null, fecha: null}
 
   # ───────────────────────── ISR personas físicas ─────────────────────────
@@ -150,9 +158,17 @@ parametros:
         fuente: "Decreto que modifica el subsidio para el empleo, DOF 31-dic-2025 (transitorio enero, se aplica sobre UMA 2025)"
       - valor: "15.02"
         desde: "2026-02-01"
-        hasta: null
-        confirmado_hasta: "2026-12-31"
+        hasta: "2026-12-31"
         fuente: "Decreto que modifica el subsidio para el empleo, DOF 31-dic-2025"
+      - valor: "17.82"
+        desde: "2027-01-01"
+        hasta: "2027-01-31"
+        fuente: "Decreto que modifica el diverso que otorga el subsidio para el empleo, DOF 28-dic-2026 (nota 5809124, https://dof.gob.mx/nota_detalle.php?codigo=5809124&fecha=28/12/2026), transitorio SEGUNDO: en enero de 2027 se aplica 17.82 % sobre la UMA mensual vigente en 2026"
+      - valor: "17.13"
+        desde: "2027-02-01"
+        hasta: null
+        confirmado_hasta: "2027-12-31"
+        fuente: "Decreto que modifica el diverso que otorga el subsidio para el empleo, DOF 28-dic-2026 (nota 5809124, https://dof.gob.mx/nota_detalle.php?codigo=5809124&fecha=28/12/2026), artículo Segundo, primer párrafo: 17.13 % de la UMA mensual"
     nota: "Verificado el 7-nov-2026 contra el texto del decreto en el DOF (31-dic-2025, edición matutina, nota 5777649): 15.02 % de la UMA mensual, 15.59 % en enero de 2026 sobre la UMA de 2025, y límite de ingresos de $11,492.66; los valores de la base coinciden tal cual. Decreto anterior (31-dic-2024, nota 5746529): 13.8 % (14.39 % en enero de 2025) y límite $10,171.00. El considerando del decreto menciona $536.22, pero el artículo segundo (lo que obliga) manda multiplicar la UMA mensual por el %. Enero: 3,439.46 × 15.59% = 536.21; feb-dic: 3,566.22 × 15.02% = 535.65. La semilla del repo (536.22) toma el considerando."
     revisar_antes: "2026-12-20"
     firma: {validado: false, por: null, fecha: null}
@@ -170,9 +186,13 @@ parametros:
     valores:
       - valor: "11492.66"
         desde: "2026-01-01"
-        hasta: null
-        confirmado_hasta: "2026-12-31"
+        hasta: "2026-12-31"
         fuente: "Decreto DOF 31-dic-2025 (nota 5777649), artículo segundo reformado: límite mensual de $11,492.66"
+      - valor: "12699.39"
+        desde: "2027-01-01"
+        hasta: null
+        confirmado_hasta: "2027-12-31"
+        fuente: "Decreto que modifica el diverso que otorga el subsidio para el empleo, DOF 28-dic-2026 (nota 5809124, https://dof.gob.mx/nota_detalle.php?codigo=5809124&fecha=28/12/2026), artículo Segundo, primer párrafo: ingresos mensuales que no excedan de $12,699.39"
     nota: "Verificado el 7-nov-2026 contra el texto del decreto en el DOF: el límite es $11,492.66 tal cual. El decreto anterior (31-dic-2024) fijaba $10,171.00."
     revisar_antes: "2026-12-20"
     firma: {validado: false, por: null, fecha: null}
@@ -242,8 +262,8 @@ parametros:
       - desde: "2027-01-01"
         hasta: null
         confirmado_hasta: "2027-12-31"
-        estado: por_confirmar
-        fuente: "LISR art. 113-F, TABLA ANUAL. POR CONFIRMAR: el Decreto DOF 13-nov-2026 (nota 5803758) sube a 5,000,000.00 el tope de 113-E y el último renglón de su TABLA MENSUAL; el texto del decreto sobre la TABLA ANUAL no está en la biblioteca. Se supone que sólo cambia el último renglón (a 5,000,000.00) para igualar el tope; una persona debe leer el decreto antes de firmar"
+        estado: vigente
+        fuente: "LISR art. 113-F, primer párrafo, TABLA ANUAL, reformada por Decreto DOF 13-nov-2026, art. Primero (nota 5803758, https://dof.gob.mx/nota_detalle.php?codigo=5803758&fecha=13/11/2026). Verificado el 29-dic-2026 contra el texto del decreto, renglón por renglón: 300,000.00 1.00 %, 600,000.00 1.10 %, 1,000,000.00 1.50 %, 2,500,000.00 2.00 %, 5,000,000.00 2.50 %"
         valor:
           - ["300000.00",  "1.00"]
           - ["600000.00",  "1.10"]
@@ -542,8 +562,12 @@ parametros:
         desde: "2019-01-01"
         hasta: "2026-12-31"
         fuente: "Decreto de estímulos fiscales región fronteriza norte DOF 31-dic-2018; prorrogado hasta el 31-dic-2026 por el Decreto DOF 31-dic-2025, art. Primero (https://dof.gob.mx/nota_detalle.php?codigo=5777697&fecha=31/12/2025)"
-    revisar_antes: "2026-11-01"
-    nota: "VENCE el 31-dic-2026. Si no sale prórroga en DOF, desde el 1-ene-2027 el motor ya no da 8% y la app debe avisar."
+      - valor: "8"
+        desde: "2027-01-01"
+        hasta: "2027-12-31"
+        fuente: "Decreto de estímulos fiscales región fronteriza norte DOF 31-dic-2018; prorrogado hasta el 31-dic-2027 por el Decreto DOF 28-dic-2026, art. Primero (https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026). Sólo cambia la vigencia; el estímulo es el mismo"
+    revisar_antes: "2027-11-01"
+    nota: "VENCE el 31-dic-2027 (prórroga del DOF 28-dic-2026). Si no sale otra prórroga en el DOF, desde el 1-ene-2028 el motor ya no da 8% y la app debe avisar."
   IVA_TASA_FRONTERA_SUR:
     nombre: Tasa efectiva IVA región fronteriza sur (estímulo, no ley)
     tipo: porcentaje
@@ -552,8 +576,12 @@ parametros:
         desde: "2021-01-01"
         hasta: "2026-12-31"
         fuente: "Decreto de estímulos fiscales región fronteriza sur DOF 30-dic-2020; prorrogado hasta el 31-dic-2026 por el Decreto DOF 31-dic-2025, art. Segundo (https://dof.gob.mx/nota_detalle.php?codigo=5777697&fecha=31/12/2025)"
-    revisar_antes: "2026-11-01"
-    nota: "VENCE el 31-dic-2026, igual que el de la frontera norte."
+      - valor: "8"
+        desde: "2027-01-01"
+        hasta: "2027-12-31"
+        fuente: "Decreto de estímulos fiscales región fronteriza sur DOF 30-dic-2020; prorrogado hasta el 31-dic-2027 por el Decreto DOF 28-dic-2026, art. Segundo (https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026). Sólo cambia la vigencia; el estímulo es el mismo"
+    revisar_antes: "2027-11-01"
+    nota: "VENCE el 31-dic-2027 (prórroga del DOF 28-dic-2026), igual que el de la frontera norte."
     firma: {validado: false, por: null, fecha: null}
 
   IVA_RET_DOS_TERCIOS:
@@ -1314,12 +1342,14 @@ parametros:
     tipo: numero
     valores:
       - {valor: "3", desde: "2019-01-01", hasta: "2026-12-31", fuente: "Decreto de estímulos región fronteriza norte, DOF 31-dic-2018; prorrogado hasta el 31-dic-2026 por el Decreto DOF 31-dic-2025 (https://dof.gob.mx/nota_detalle.php?codigo=5777697&fecha=31/12/2025)"}
-    revisar_antes: "2026-11-01"
+      - {valor: "3", desde: "2027-01-01", hasta: "2027-12-31", fuente: "Decretos de estímulos región fronteriza norte (DOF 31-dic-2018) y sur (DOF 30-dic-2020); prorrogados hasta el 31-dic-2027 por el Decreto DOF 28-dic-2026, arts. Primero y Segundo (https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026). Sólo cambia la vigencia; el estímulo es el mismo"}
+    revisar_antes: "2027-11-01"
   FRONTERA_ISR_PROPORCION_MIN:
     nombre: Ingresos mínimos en la región, % del total, para el estímulo de ISR
     tipo: porcentaje
     valores:
       - {valor: "90", desde: "2019-01-01", hasta: "2026-12-31", fuente: "Decreto de estímulos región fronteriza norte, DOF 31-dic-2018; prorrogado hasta el 31-dic-2026 por el Decreto DOF 31-dic-2025 (https://dof.gob.mx/nota_detalle.php?codigo=5777697&fecha=31/12/2025)"}
+      - {valor: "90", desde: "2027-01-01", hasta: "2027-12-31", fuente: "Decretos de estímulos región fronteriza norte (DOF 31-dic-2018) y sur (DOF 30-dic-2020); prorrogados hasta el 31-dic-2027 por el Decreto DOF 28-dic-2026, arts. Primero y Segundo (https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026). Sólo cambia la vigencia; el estímulo es el mismo"}
   PLATAFORMAS_ISR_TABLA:
     nombre: Retención ISR por plataformas digitales, por actividad
     tipo: tabla

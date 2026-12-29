@@ -5,7 +5,7 @@
 # fase: en qué fase se termina de investigar
 # casos: los corre "python motor.py probar". confirmado:false = no cuenta como falla (espera firma o dato oficial)
 
-version_base: "0.10.0"
+version_base: "0.11.0"
 
 reglas:
 
@@ -95,10 +95,12 @@ reglas:
     fase: 1
     parametros: [IVA_TASA_GENERAL, IVA_TASA_FRONTERA_NORTE]
     calculadora: parametro
-    hallazgo: "El 8% es un ESTÍMULO con vigencia hasta 31-dic-2026, no una tasa de ley. Desde el 1-ene-2027 el motor ya no lo da si no se carga la prórroga publicada. Esto es justo tu ejemplo de 'el IVA cambia el próximo año'."
+    hallazgo: "El 8% es un ESTÍMULO con vigencia, no una tasa de ley. Venció el 31-dic-2026 y el Decreto DOF 28-dic-2026 lo prorrogó hasta el 31-dic-2027 (tramo nuevo, mismo 8 %). Desde el 1-ene-2028 el motor ya no lo da si no se carga otra prórroga publicada. Esto es justo tu ejemplo de 'el IVA cambia el próximo año'."
     casos:
       - {nombre: "8% vigente hoy", fecha: "2026-11-04", entradas: {id: IVA_TASA_FRONTERA_NORTE}, esperado: "8"}
-      - {nombre: "8% sin prórroga en 2027 → aviso", fecha: "2027-01-15", entradas: {id: IVA_TASA_FRONTERA_NORTE}, espera_error: SinValor}
+      - {nombre: "8% sin prórroga en 2028 → aviso (el decreto vence el 31-dic-2027)", fecha: "2028-01-15", entradas: {id: IVA_TASA_FRONTERA_NORTE}, espera_error: SinValor}
+      - {nombre: "8% en 2027 por la prórroga del DOF 28-dic-2026: primer día", fecha: "2027-01-01", entradas: {id: IVA_TASA_FRONTERA_NORTE}, esperado: "8"}
+      - {nombre: "Límite: último día de la prórroga, 31-dic-2027", fecha: "2027-12-31", entradas: {id: IVA_TASA_FRONTERA_NORTE}, esperado: "8"}
   - id: R-16
     nombre: Retenciones de IVA
     citas: [{ley: "LIVA", articulo: "1-a"}, {ley: "RLIVA", articulo: "3"}]
@@ -372,12 +374,18 @@ reglas:
     correcto_si: "La tarifa y el subsidio son los vigentes en la fecha de pago (el subsidio de enero usa la UMA anterior) y el subsidio solo aplica si el ingreso mensual no pasa del límite del decreto."
     estado: OK
     fase: 1
-    parametros: [ISR_TARIFA_MENSUAL, SUBSIDIO_EMPLEO_MENSUAL, SUBSIDIO_EMPLEO_LIMITE_INGRESO, DIAS_POR_MES_SM]
+    parametros: [ISR_TARIFA_MENSUAL, SUBSIDIO_EMPLEO_MENSUAL, SUBSIDIO_EMPLEO_PCT_UMA, SUBSIDIO_EMPLEO_LIMITE_INGRESO, DIAS_POR_MES_SM]
     calculadora: parametro
-    hallazgo: "Enero 2026 usa 15.59% sobre UMA 2025; febrero-diciembre 15.02% sobre UMA 2026. El motor lo resuelve por fecha de pago. La semilla del repo dice 536.22 para enero: sale de un considerando del decreto; el artículo que obliga manda la fórmula y da 536.21."
+    hallazgo: "Enero 2026 usa 15.59% sobre UMA 2025; febrero-diciembre 15.02% sobre UMA 2026. 2027 (Decreto DOF 28-dic-2026): enero 17.82 % sobre la UMA de 2026 (635.50) y desde febrero 17.13 % sobre la UMA de 2027; el límite sube a 12,699.39. Mientras el INEGI no publique la UMA de 2027, el subsidio de febrero en adelante sale como estimación (arrastrado) con la UMA de 2026; el decreto menciona 635.38, que supone una UMA que aún no existe y no se usa. El motor lo resuelve por fecha de pago. La semilla del repo dice 536.22 para enero: sale de un considerando del decreto; el artículo que obliga manda la fórmula y da 536.21."
     casos:
       - {nombre: "Subsidio enero 2026", fecha: "2026-01-15", entradas: {id: SUBSIDIO_EMPLEO_MENSUAL}, esperado: "536.21"}
       - {nombre: "Subsidio junio 2026", fecha: "2026-06-15", entradas: {id: SUBSIDIO_EMPLEO_MENSUAL}, esperado: "535.65"}
+      - {nombre: "Subsidio enero 2027: 17.82 % de la UMA mensual de 2026 (117.31 × 30.4)", fecha: "2027-01-15", entradas: {id: SUBSIDIO_EMPLEO_MENSUAL}, esperado: "635.50"}
+      - {nombre: "Límite: 31-ene-2027 todavía 17.82 %", fecha: "2027-01-31", entradas: {id: SUBSIDIO_EMPLEO_PCT_UMA}, esperado: "17.82"}
+      - {nombre: "Límite: 1-feb-2027 pasa a 17.13 %", fecha: "2027-02-01", entradas: {id: SUBSIDIO_EMPLEO_PCT_UMA}, esperado: "17.13"}
+      - {nombre: "Febrero 2027 sin UMA 2027 publicada: el subsidio es estimación", fecha: "2027-02-01", calculadora: estado_parametro, entradas: {id: SUBSIDIO_EMPLEO_MENSUAL}, esperado: "arrastrado"}
+      - {nombre: "Límite de ingresos 2027: 12,699.39", fecha: "2027-01-01", entradas: {id: SUBSIDIO_EMPLEO_LIMITE_INGRESO}, esperado: "12699.39"}
+      - {nombre: "Límite: el 31-dic-2026 sigue el de 2026", fecha: "2026-12-31", entradas: {id: SUBSIDIO_EMPLEO_LIMITE_INGRESO}, esperado: "11492.66"}
       - {nombre: "Divisor de días por mes, 2026", fecha: "2026-06-15", entradas: {id: DIAS_POR_MES_SM}, esperado: "30.4"}
       - {nombre: "Divisor de días por mes, límite de vigencia confirmada", fecha: "2027-12-31", entradas: {id: DIAS_POR_MES_SM}, esperado: "30.4"}
   - id: R-83
@@ -569,15 +577,17 @@ reglas:
     calculadora: estimulo_frontera_isr
     citas: [{ley: LISR, articulo: "113-i"}, {ley: RMF, anio: "2026", articulo: "11.9.23"}]
     que_dice: "En la frontera, quien tributa en el 612 o como persona moral puede reducir su ISR en una tercera parte (si al menos 90 % de sus ingresos son de la región y está en el padrón); la RESICO de personas físicas no puede."
-    correcto_si: "El crédito es el ISR proporcional entre 3 sólo si los ingresos en la región son 90 % o más; para RESICO PF es cero (LISR 113-I y RMF 11.9.23); después del 31-dic-2026 no hay crédito sin decreto nuevo."
-    hallazgo: "Decreto vigente hasta el 31-dic-2026 (DOF 31-dic-2025, nota 5777697, cotejado en el DOF el 14-nov-2026); sin prórroga publicada al 14-nov-2026. Requiere aviso al padrón (RMF 11.9.1). RESICO PF excluida: regla 11.9.23 cotejada palabra por palabra contra el Word del DOF (SHA256 489d4d7c…, igual al de la biblioteca). RESICO PM (título VII cap. XII): si puede aplicar el crédito, POR CONFIRMAR (la regla 11.9.23 sólo habla de la sección IV del título IV)."
+    correcto_si: "El crédito es el ISR proporcional entre 3 sólo si los ingresos en la región son 90 % o más; para RESICO PF es cero (LISR 113-I y RMF 11.9.23); después del 31-dic-2027 no hay crédito sin decreto nuevo."
+    hallazgo: "Decreto vigente hasta el 31-dic-2027: prorrogado por el Decreto DOF 28-dic-2026 (nota 5809123), que sólo cambia la vigencia (antes: DOF 31-dic-2025, nota 5777697, cotejado el 14-nov-2026). Requiere aviso al padrón (RMF 11.9.1). RESICO PF excluida: regla 11.9.23 cotejada palabra por palabra contra el Word del DOF (SHA256 489d4d7c…, igual al de la biblioteca). RESICO PM (título VII cap. XII): si puede aplicar el crédito, POR CONFIRMAR (la regla 11.9.23 sólo habla de la sección IV del título IV)."
     casos:
       - {nombre: "100% en la región", fecha: "2026-12-31", entradas: {isr: "30000", proporcion_region: "1"}, esperado: "10000.00"}
       - {nombre: "612 al 100 % en la región: tercera parte", fecha: "2026-12-31", entradas: {isr: "30000", proporcion_region: "1", regimen: "612"}, esperado: "10000.00"}
       - {nombre: "RESICO PF en la frontera: sin crédito de ISR (RMF 11.9.23)", fecha: "2026-12-31", entradas: {isr: "30000", proporcion_region: "1", regimen: "626_pf"}, esperado: "0.00"}
       - {nombre: "Límite: exactamente 90 % en la región sí aplica", fecha: "2026-12-31", entradas: {isr: "30000", proporcion_region: "0.90", regimen: "612"}, esperado: "9000.00"}
       - {nombre: "89.99% en la región", fecha: "2026-12-31", entradas: {isr: "30000", proporcion_region: "0.8999"}, esperado: "0.00"}
-      - {nombre: "Enero 2027 sin decreto", fecha: "2027-01-31", entradas: {isr: "30000", proporcion_region: "1"}, espera_error: SinValor}
+      - {nombre: "Enero 2028 sin decreto (la prórroga vence el 31-dic-2027)", fecha: "2028-01-31", entradas: {isr: "30000", proporcion_region: "1"}, espera_error: SinValor}
+      - {nombre: "Enero 2027 con la prórroga del DOF 28-dic-2026: tercera parte", fecha: "2027-01-31", entradas: {isr: "30000", proporcion_region: "1"}, esperado: "10000.00"}
+      - {nombre: "Límite: 31-dic-2027 con exactamente 90 % en la región", fecha: "2027-12-31", entradas: {isr: "30000", proporcion_region: "0.90", regimen: "612"}, esperado: "9000.00"}
 
   - id: R-117
     nombre: Donatarias y tope de donativos
@@ -1238,15 +1248,17 @@ reglas:
     fase: 2
     parametros: [IVA_TASA_FRONTERA_NORTE, IVA_TASA_FRONTERA_SUR, IVA_TASA_GENERAL]
     calculadora: iva_frontera
-    fuente: "Decretos de estímulos fiscales región fronteriza norte (DOF 31-dic-2018) y sur (DOF 30-dic-2020), prorrogados al 31-dic-2026 por el Decreto DOF 31-dic-2025 (nota 5777697); RMF 2026 reglas 11.9.2, 11.9.3 y 11.9.23; LISR 113-I"
+    fuente: "Decretos de estímulos fiscales región fronteriza norte (DOF 31-dic-2018) y sur (DOF 30-dic-2020), prorrogados al 31-dic-2026 por el Decreto DOF 31-dic-2025 (nota 5777697) y al 31-dic-2027 por el Decreto DOF 28-dic-2026 (nota 5809123); RMF 2026 reglas 11.9.2, 11.9.3 y 11.9.23; LISR 113-I"
     citas: [{ley: RMF, anio: "2026", articulo: "11.9.2"}, {ley: RMF, anio: "2026", articulo: "11.9.3"}, {ley: RMF, anio: "2026", articulo: "11.9.23"}, {ley: LIVA, articulo: "1"}]
     que_dice: "En la frontera norte o sur el IVA se cobra al 8 % mientras el decreto esté vigente y se haya presentado el aviso; la RESICO de personas físicas sí puede usarlo (lo que no puede es el de ISR). Al vencer el decreto, se vuelve al 16 %."
-    correcto_si: "La tasa es 8 % hasta el 31-dic-2026 en la región que corresponde; desde el 1-ene-2027, sin decreto nuevo en el DOF, es 16 % y la app avisa."
-    hallazgo: "Al 14-nov-2026 no hay prórroga publicada. El 1-ene-2027 la tasa vuelve sola al 16 %: los CFDI desde esa fecha deben llevar 16 % y la app debe avisar desde noviembre (revisar_antes 2026-11-01). Si sale prórroga, se agrega un tramo nuevo desde 2027-01-01 con su nota del DOF. RESICO PF y el IVA de frontera: la LISR 113-I y la RMF 11.9.23 sólo prohíben el estímulo de ISR; que la RESICO PF sí aplique el de IVA es CRITERIO (no hay regla que lo diga en positivo). Requisito de aviso 72 horas antes de usarlo en el CFDI (RMF 11.9.2 y 11.9.3)."
+    correcto_si: "La tasa es 8 % hasta el 31-dic-2027 en la región que corresponde; desde el 1-ene-2028, sin decreto nuevo en el DOF, es 16 % y la app avisa."
+    hallazgo: "Prórroga publicada en el DOF el 28-dic-2026 (nota 5809123, arts. Primero y Segundo): el 8 % sigue del 1-ene al 31-dic-2027 con un tramo nuevo. El 1-ene-2028 la tasa vuelve sola al 16 % si no sale otra prórroga (revisar_antes 2027-11-01). Las reglas 11.9.x citadas son de la RMF 2026; la RMF 2027 aún no se publica. RESICO PF y el IVA de frontera: la LISR 113-I y la RMF 11.9.23 sólo prohíben el estímulo de ISR; que la RESICO PF sí aplique el de IVA es CRITERIO (no hay regla que lo diga en positivo). Requisito de aviso 72 horas antes de usarlo en el CFDI (RMF 11.9.2 y 11.9.3)."
     casos:
       - {nombre: "Frontera norte, venta de 1,000 en 2026: IVA 80", fecha: "2026-11-14", entradas: {base: "1000", region: norte}, esperado: {tasa: "8", iva: "80.00", aviso: ""}}
       - {nombre: "Frontera sur, servicio de 2,500 en 2026: IVA 200", fecha: "2026-12-31", entradas: {base: "2500", region: sur}, esperado: {tasa: "8", iva: "200.00", aviso: ""}}
-      - {nombre: "Límite: 1-ene-2027 sin prórroga en el DOF: 16 % y aviso", fecha: "2027-01-01", entradas: {base: "1000", region: norte}, esperado: {tasa: "16", iva: "160.00", aviso: "Sin decreto de frontera norte vigente a 2027-01-01: se cobra la tasa general. Revisar prórroga en el DOF."}}
+      - {nombre: "Límite: 1-ene-2028 sin prórroga en el DOF: 16 % y aviso", fecha: "2028-01-01", entradas: {base: "1000", region: norte}, esperado: {tasa: "16", iva: "160.00", aviso: "Sin decreto de frontera norte vigente a 2028-01-01: se cobra la tasa general. Revisar prórroga en el DOF."}}
+      - {nombre: "Frontera norte el 1-ene-2027 con la prórroga del DOF 28-dic-2026: IVA 80", fecha: "2027-01-01", entradas: {base: "1000", region: norte}, esperado: {tasa: "8", iva: "80.00", aviso: ""}}
+      - {nombre: "Límite: frontera sur el 31-dic-2027, último día de la prórroga", fecha: "2027-12-31", entradas: {base: "2500", region: sur}, esperado: {tasa: "8", iva: "200.00", aviso: ""}}
       - {nombre: "Redondeo: 8 % de 333.33 es 26.67", fecha: "2026-06-30", entradas: {base: "333.33", region: norte}, esperado: {tasa: "8", iva: "26.67", aviso: ""}}
   - id: R-176
     nombre: "Días hábiles para plazos fiscales: festivos del CFF 12, inhábiles y vacaciones del SAT, y recorrido del vencimiento"
@@ -1329,14 +1341,18 @@ reglas:
     fuente: "LISR art. 113-F (tabla anual y acreditamiento de pagos mensuales y retenciones del 113-J); texto de la Cámara de Diputados, sin cotejar con el DOF"
     que_dice: "En abril, el RESICO de personas físicas declara el año: aplica la tasa de la tabla ANUAL sobre todo lo cobrado en el año sin IVA, y le resta lo que ya pagó cada mes y lo que le retuvieron las personas morales."
     correcto_si: "La tasa sale de la tabla anual (300 mil, 600 mil, 1 M, 2.5 M y el tope), no de la mensual por 12; se aplica a todo el ingreso, sin deducciones; el saldo es el ISR anual menos pagos mensuales y retenciones (a cargo o a favor)."
-    hallazgo: "Las dos tablas casi nunca dan lo mismo que sumar los pagos mensuales: la mensual brinca de tasa por mes y la anual por año, por eso puede haber saldo a cargo o a favor. Si el ingreso rebasa el último renglón la calculadora avisa (SinValor): el contribuyente ya salió del régimen (R-181). El tramo 2027 es por_confirmar: sólo está leído el artículo 113-E reformado por el DOF 13-nov-2026, no su 113-F. Para Motor626PF.anual de Timbra."
+    hallazgo: "Las dos tablas casi nunca dan lo mismo que sumar los pagos mensuales: la mensual brinca de tasa por mes y la anual por año, por eso puede haber saldo a cargo o a favor. Si el ingreso rebasa el último renglón la calculadora avisa (SinValor): el contribuyente ya salió del régimen (R-181). El tramo 2027 se cotejó el 29-dic-2026 con el Decreto DOF 13-nov-2026 (113-F, TABLA ANUAL): sólo cambia el último renglón, a 5,000,000.00 al 2.50 %, y pasa a vigente."
     casos:
       - {nombre: "900,000 anuales: tasa 1.50 %", fecha: "2026-12-31", entradas: {ingresos_del_anio: "900000.00", pagos_mensuales: "11000.00", retenciones: "1000.00"}, esperado: {isr_anual: "13500.00", a_cargo: "1500.00", a_favor: "0.00"}}
       - {nombre: "3,000,000 anuales: tasa 2.50 %, queda saldo a favor", fecha: "2026-12-31", entradas: {ingresos_del_anio: "3000000.00", pagos_mensuales: "70000.00", retenciones: "7500.00"}, esperado: {isr_anual: "75000.00", a_cargo: "0.00", a_favor: "2500.00"}}
       - {nombre: "Límite exacto 1,000,000: todavía 1.50 %", fecha: "2026-12-31", entradas: {ingresos_del_anio: "1000000.00", pagos_mensuales: "15000.00"}, esperado: {isr_anual: "15000.00", a_cargo: "0.00", a_favor: "0.00"}}
       - {nombre: "Un centavo arriba: brinca a 2.00 % sobre TODO", fecha: "2026-12-31", entradas: {ingresos_del_anio: "1000000.01"}, esperado: {isr_anual: "20000.00", a_cargo: "20000.00", a_favor: "0.00"}}
       - {nombre: "Rebasa el tope de 3.5 M en 2026: sin tasa", fecha: "2026-12-31", entradas: {ingresos_del_anio: "3500000.01"}, espera_error: SinValor}
-      - {nombre: "2027 (tope 5 M, tabla anual por confirmar): 4 M a 2.50 %", fecha: "2027-12-31", entradas: {ingresos_del_anio: "4000000.00"}, esperado: {isr_anual: "100000.00", a_cargo: "100000.00", a_favor: "0.00"}, confirmado: false}
+      - {nombre: "2027 (tope 5 M, DOF 13-nov-2026): 4 M a 2.50 %", fecha: "2027-12-31", entradas: {ingresos_del_anio: "4000000.00"}, esperado: {isr_anual: "100000.00", a_cargo: "100000.00", a_favor: "0.00"}}
+      - {nombre: "Límite 2027: 2,500,000.00 todavía 2.00 %", fecha: "2027-12-31", entradas: {ingresos_del_anio: "2500000.00"}, esperado: {isr_anual: "50000.00", a_cargo: "50000.00", a_favor: "0.00"}}
+      - {nombre: "Límite 2027: un centavo arriba de 2.5 M brinca a 2.50 %", fecha: "2027-12-31", entradas: {ingresos_del_anio: "2500000.01"}, esperado: {isr_anual: "62500.00", a_cargo: "62500.00", a_favor: "0.00"}}
+      - {nombre: "Límite 2027: exactamente 5,000,000.00 a 2.50 %", fecha: "2027-12-31", entradas: {ingresos_del_anio: "5000000.00"}, esperado: {isr_anual: "125000.00", a_cargo: "125000.00", a_favor: "0.00"}}
+      - {nombre: "2027: un centavo arriba de 5 M ya no es RESICO", fecha: "2027-12-31", entradas: {ingresos_del_anio: "5000000.01"}, espera_error: SinValor}
 
   - id: R-181
     nombre: "RESICO PF: cuándo deja de aplicar el régimen y desde qué fecha"
@@ -2023,3 +2039,21 @@ reglas:
       - {nombre: "Optó pero la plataforma retuvo menos del 50 %: avisa", fecha: "2026-06-30", entradas: {"opta_definitivo": "si", "ingresos_plataformas_ejercicio_anterior": "250000", "contraprestacion_plataforma": "20000", "iva_trasladado_plataforma": "3200", "iva_retenido_plataforma": "1000", "iva_acreditable": "900"}, esperado: {"elegible": "si", "motivo": "ingresos de referencia 250000.00 hasta el tope 300000 (LIVA 18-L)", "ingresos_referencia": "250000.00", "iva_definitivo": "si", "iva_cobros_directos": "0.00", "iva_a_cargo": "0.00", "iva_a_favor": "0.00", "acreditable_aplicado": "0.00", "declaracion": "ninguna", "fundamento": "LIVA 18-L y 18-M (retención definitiva; cobros directos a la tasa de 18-M sin acreditamiento, fr. II); RMF 12.3.8", "aviso": "la plataforma retuvo menos del porcentaje de ley: 18-M pide retención por la totalidad de las actividades; POR CONFIRMAR si sigue siendo definitivo"}}
       - {nombre: "Antes del 1-jun-2020 no existía el régimen", fecha: "2020-05-31", entradas: {"opta_definitivo": "si", "ingresos_plataformas_ejercicio_anterior": "250000", "contraprestacion_plataforma": "20000", "iva_trasladado_plataforma": "3200", "iva_retenido_plataforma": "1600", "iva_acreditable": "900"}, espera_error: SinValor}
 
+  - id: R-218
+    nombre: "Salarios mínimos generales: zona general y Zona Libre de la Frontera Norte"
+    estado: NUEVA
+    fase: 3
+    parametros: [SM_GENERAL_DIARIO, SM_ZLFN_DIARIO]
+    calculadora: parametro
+    citas: [{ley: LFT, articulo: "90"}, {ley: LFT, articulo: "570"}]
+    fuente: "Resoluciones del H. Consejo de Representantes de la CONASAMI: DOF 09-dic-2025 (nota 5775534) para 2026 y DOF 21-dic-2026 (nota 5808309, https://dof.gob.mx/nota_detalle.php?codigo=5808309&fecha=21/12/2026) para 2027"
+    que_dice: "El salario mínimo diario lo fija la CONASAMI cada año y rige desde el 1 de enero: en 2027 es de 348.12 pesos en la zona general y 462.91 en la Zona Libre de la Frontera Norte."
+    correcto_si: "Se toma el salario del año de la fecha (rige del 1-ene al 31-dic) y de la zona del centro de trabajo; el mensual es el diario × 365 / 12 (10,588.65 y 14,080.18 en 2027) y no se fracciona por hora."
+    hallazgo: "2027: +10.5 % en la zona general (MIR de 11.83 más 6.5 % de fijación) y +5.0 % en la frontera norte (MIR de cero), resolutivo TERCERO del DOF 21-dic-2026, cotejado el 29-dic-2026 contra el texto. Los salarios mínimos profesionales no están en la base."
+    casos:
+      - {nombre: "Zona general, último día de 2026: 315.04", fecha: "2026-12-31", entradas: {id: SM_GENERAL_DIARIO}, esperado: "315.04"}
+      - {nombre: "Límite: zona general el 1-ene-2027 sube a 348.12", fecha: "2027-01-01", entradas: {id: SM_GENERAL_DIARIO}, esperado: "348.12"}
+      - {nombre: "Zona general a mitad de 2027", fecha: "2027-06-30", entradas: {id: SM_GENERAL_DIARIO}, esperado: "348.12"}
+      - {nombre: "Frontera norte, último día de 2026: 440.87", fecha: "2026-12-31", entradas: {id: SM_ZLFN_DIARIO}, esperado: "440.87"}
+      - {nombre: "Límite: frontera norte el 1-ene-2027 sube a 462.91", fecha: "2027-01-01", entradas: {id: SM_ZLFN_DIARIO}, esperado: "462.91"}
+      - {nombre: "2028 sin resolución publicada: estimación con el de 2027", fecha: "2028-01-01", calculadora: estado_parametro, entradas: {id: SM_GENERAL_DIARIO}, esperado: "arrastrado"}
